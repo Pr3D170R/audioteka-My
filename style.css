@@ -1,0 +1,42 @@
+#cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(290px,100%),1fr));gap:16px;margin:18px 0 28px}
+#cards .cover{display:flex;align-items:start;justify-content:end;flex-direction:column;gap:12px;padding:26px;min-height:208px;border:1px solid #ffffff24;border-radius:20px;background:radial-gradient(circle at 85% 22%,#edbb75 0 21px,#f9c77618 22px 40px,transparent 41px),linear-gradient(145deg,#305463,#142934 75%);box-shadow:0 12px 25px #0002;overflow-wrap:anywhere;transition:transform .2s}
+#cards .cover:nth-child(3n+2){background-color:#563951;background-blend-mode:screen,luminosity}
+#cards .cover:nth-child(3n){background-color:#20564b;background-blend-mode:screen,luminosity}
+#cards .cover:hover{transform:translateY(-3px);border-color:var(--gold)}
+.cover strong{font: bold 29px Georgia,serif;color:#fff4df;margin-top:55px}
+.cover span,#manage p,#feedback,#visibleChapters{font:14px/1.6 system-ui;color:var(--dim)}
+#manage,#general{border-top:1px solid var(--line);padding:16px 0}
+#library input,#library select,#batch,#inherit{padding:10px;border:1px solid var(--line);border-radius:10px;max-width:100%;min-width:0}
+#newbook,#general,#queue div,#chapterSettings,#library .bar{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+#queue div{flex-wrap:nowrap;margin-top:10px}
+#queue input:first-child,#general input{width:80px}
+#queue input+input,#newbook input{flex:1 1 165px}
+#list .row .dl{flex:0 0 40px;justify-content:center;color:var(--gold);font-size:22px}
+#jumpchapter{max-width:62%}
+#title,h1,.row span,#result{overflow-wrap:anywhere}
+#library,#library .bar{min-width:0}
+#feedback{margin:8px}
+#backToLibrary{margin:0 0 16px}
+#cards .cover{position:relative;overflow:hidden;isolation:isolate}
+.cover:before,.cover:after{content:'';position:absolute;inset:0;z-index:-1;background:#ffffff0e;clip-path:polygon(0 41%,14% 25%,28% 42%,55% 18%,74% 44%,94% 28%,100% 37%,100% 100%,0 100%)}
+.cover:after{background:#07152755;clip-path:polygon(0 36%,20% 48%,39% 27%,63% 46%,85% 32%,100% 52%,100% 100%,0 100%)}
+.cover small{color:var(--gold)}
+#manage input:not([type=file]){cursor:text}
+#queue input+input{flex-basis:0}
+#feedback:empty{display:none}
+#access,#transfer{margin:0 0 8px;padding:0}
+#visibleChapters{margin:12px 0}
+#library .bar{margin:0}
+#library .bar h2{margin:12px 0}
+#newbook button,#publish{color:var(--gold)}
+@media(max-width:500px){#account{margin-bottom:10px}#transfer summary,#access summary{padding:7px 0}#library .bar h2{font-size:19px}#library .bar button{padding:8px 12px}}
+.fileButton{position:relative;display:inline-flex;padding:12px 20px;border-radius:12px;background:var(--gold);color:#152832;font-weight:700;overflow:hidden}.fileButton:focus-within{outline:2px solid white}
+.pages{display:grid;grid-template-columns:48px 1fr 48px;gap:8px;margin:12px 0}
+.pages button,.pages select{border:1px solid var(--line);border-radius:12px;color:var(--gold);text-align:center}
+.pages button{font-size:22px}
+.pages select{width:100%;min-width:0}
+#archive{border:1px solid var(--line);border-radius:12px;padding:8px 14px;color:var(--gold);white-space:nowrap}
+#zipForm{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+#zipForm select{display:block;width:100%;margin-top:8px;border:1px solid var(--line);border-radius:10px;padding:8px}
+#zipForm p,#zipForm button{grid-column:1/-1;margin:0}
+#zipSave{background:var(--gold);color:#142934}

@@ -1,0 +1,19 @@
+{
+	"name": "my-audio-shelf-f42350",
+	"main": "worker.js",
+	"compatibility_date": "2026-01-01",
+	"workers_dev": true,
+	"preview_urls": false,
+	"assets": {
+		"directory": "./public",
+		"binding": "ASSETS",
+		"run_worker_first": true
+	},
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_name": "private-audio-shelf-9787b1",
+			"database_id": "dddbcb9b-3488-43de-8c4e-bcd83dbef54f"
+		}
+	]
+}

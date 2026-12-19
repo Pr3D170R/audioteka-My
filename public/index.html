@@ -1,0 +1,665 @@
+<!doctype html><html lang="ru"><meta charset=utf-8><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#10232e"><link rel="manifest" href="/app.webmanifest"><link rel="apple-touch-icon" href="/crown192.png"><title>Аватар Короля · Аудиокнига</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;background:radial-gradient(ellipse at 10% 0,#17323d,transparent 58%),#0a161e;color:#f4f3e9;font:16px system-ui;max-width:1120px;padding:5vh 4%;--gold:#ffce85;--line:#ffffff1a;--dim:#aac2cb;color-scheme:dark}header,nav,footer,.row,.bar,form{display:flex;align-items:center;justify-content:space-between;gap:8px}main{display:grid;grid-template-columns:1fr 1.05fr;gap:5%;align-items:start}article{background:#142934;border:1px solid var(--line);border-radius:24px;padding:26px;text-align:center;overflow:hidden}header{margin-bottom:28px}h1{font:normal clamp(27px,4vw,46px) Georgia;margin:6px 0}small,#num{color:var(--gold);letter-spacing:2px;font-size:12px;font-weight:650}button,a,select,input{font:inherit;color:inherit;cursor:pointer;background:none;border:0;text-decoration:none;padding:0;accent-color:var(--gold)}button,a,select{min-height:44px;display:inline-flex;align-items:center;justify-content:center}button:hover,a:hover{color:var(--gold)}button:disabled{opacity:.3}svg{width:24px;height:24px;fill:currentColor}#art{display:block;width:calc(100% + 52px);height:156px;margin:-26px -26px 18px}h2{font-size:21px;margin:9px 0 15px}#title{min-height:54px;margin-bottom:0}#seek{width:100%;margin:0;height:32px}#seek::-webkit-slider-runnable-track{background:linear-gradient(to right,var(--gold) var(--pct),#395460 var(--pct));height:6px;border-radius:8px}#seek::-webkit-slider-thumb{margin-top:-5px}form,.bar,footer,.row a,time{font-size:14px;color:var(--dim);font-variant-numeric:tabular-nums}nav{margin:14px auto 22px;max-width:360px}nav button{width:44px;font-weight:600}#play{background:var(--gold);color:#152633;border-radius:50%;width:66px;height:66px}#play svg{width:32px;height:32px}footer{border-top:1px solid var(--line);padding-top:12px}select,header a,#stamp{border:1px solid #ffffff35;border-radius:12px;padding:8px;font-size:14px}option{background:#132735}header a{padding:10px 16px;color:var(--gold)}#stamp{width:68px;text-align:center;cursor:text}form button{font-size:13px;color:var(--gold)}.row{padding:6px 10px;border-bottom:1px solid var(--line);gap:4px}.row button{text-align:left;justify-content:start;flex:1;gap:13px;padding:7px 0;min-height:54px}.row b{font-size:13px;color:var(--dim)}.row a{width:36px}.row.active{background:#ffcf8514;border-radius:12px;color:var(--gold)}.active b{color:inherit}.row span em{display:block;font:12px system-ui;color:var(--dim);margin-top:4px}.bar{margin:0 10px 12px}.bar strong{font-size:20px;color:white}#err{color:#ffb89a}label{display:flex;align-items:center;gap:4px;cursor:pointer}label input{height:18px;width:18px}
+@media(max-width:800px){main{display:block}body{max-width:560px;padding:18px 14px}article{margin-bottom:24px;padding:18px}header{margin-bottom:14px}header a{padding:8px}#art{height:106px;margin-bottom:8px}#title{font-size:19px;min-height:46px}nav{margin:6px auto 14px}footer{padding-top:6px}.row{padding:4px}.row button{font-size:15px;gap:8px}}
+@media(min-width:801px){article{position:sticky;top:15px}}@media(max-width:800px){.row button{scroll-margin:12px}} dialog{width:min(390px,92vw);padding:24px;border:1px solid #46616b;background:#142934;color:#fff4df;border-radius:22px;text-align:center;box-shadow:0 20px 70px #0008}dialog::backdrop{background:#020910c9;backdrop-filter:blur(4px)}dialog button{width:100%;border-radius:12px;margin-top:10px;font-weight:600}#resume{background:var(--gold);color:#142934;min-height:52px}#zero{border:1px solid #53707c}#cancel{color:var(--dim)}dialog p{margin:8px 0;color:#bdd2da;font-size:15px}#where{font-size:19px;color:white;font-variant-numeric:tabular-nums}.row span em.mark,#status.mark{display:table;padding:4px 9px;border-radius:8px;font:600 13px system-ui;color:#ffd69c;background:#483a28;font-variant-numeric:tabular-nums}.row span em.done,#status.done{color:#082e27;background:#80e7bc;font-weight:750}.row.finished b{color:#80e7bc}#status{margin:6px auto}#status:empty{display:none}
+#transfer{margin:12px 0 20px;font-size:14px;color:var(--dim)}summary{cursor:pointer;color:var(--gold);padding:10px 0}#transfer button{padding:10px 14px;border:1px solid var(--line);border-radius:12px;margin:3px}#notice{padding-top:6px}#account,#people div{display:flex;align-items:center;gap:12px;flex-wrap:wrap;font-size:14px}#sync{color:var(--dim);flex:1}#access input,#access button,#leave{padding:9px 12px;border:1px solid var(--line);border-radius:10px}#access input{min-width:0;flex:1;cursor:text}#keyout{overflow-wrap:anywhere;color:var(--gold)}#people button{margin-left:auto}#people div{margin-top:8px}#access{padding:8px 0}[hidden]{display:none!important} #library button,#backToLibrary{border:1px solid var(--line);border-radius:12px;padding:10px 16px} #chapterSettings{margin:12px 0;color:var(--dim)} #chapterLimit{width:5em;border:1px solid var(--line);padding:6px;border-radius:8px} #visibleChapters{margin:8px}#cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(290px,100%),1fr));gap:16px;margin:18px 0 28px}
+#cards .cover{display:flex;align-items:start;justify-content:end;flex-direction:column;gap:12px;padding:26px;min-height:208px;border:1px solid #ffffff24;border-radius:20px;background:radial-gradient(circle at 85% 22%,#edbb75 0 21px,#f9c77618 22px 40px,transparent 41px),linear-gradient(145deg,#305463,#142934 75%);box-shadow:0 12px 25px #0002;overflow-wrap:anywhere;transition:transform .2s}
+#cards .cover:nth-child(3n+2){background-color:#563951;background-blend-mode:screen,luminosity}
+#cards .cover:nth-child(3n){background-color:#20564b;background-blend-mode:screen,luminosity}
+#cards .cover:hover{transform:translateY(-3px);border-color:var(--gold)}
+.cover strong{font: bold 29px Georgia,serif;color:#fff4df;margin-top:55px}
+.cover span,#manage p,#feedback,#visibleChapters{font:14px/1.6 system-ui;color:var(--dim)}
+#manage,#general{border-top:1px solid var(--line);padding:16px 0}
+#library input,#library select,#batch,#inherit{padding:10px;border:1px solid var(--line);border-radius:10px;max-width:100%;min-width:0}
+#newbook,#general,#queue div,#chapterSettings,#library .bar{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+#queue div{flex-wrap:nowrap;margin-top:10px}
+#queue input:first-child,#general input{width:80px}
+#queue input+input,#newbook input{flex:1 1 165px}
+#list .row .dl{flex:0 0 40px;justify-content:center;color:var(--gold);font-size:22px}
+#jumpchapter{max-width:62%}
+#title,h1,.row span,#result{overflow-wrap:anywhere}
+#library,#library .bar{min-width:0}
+#feedback{margin:8px}
+#backToLibrary{margin:0 0 16px}
+#cards .cover{position:relative;overflow:hidden;isolation:isolate}
+.cover:before,.cover:after{content:'';position:absolute;inset:0;z-index:-1;background:#ffffff0e;clip-path:polygon(0 41%,14% 25%,28% 42%,55% 18%,74% 44%,94% 28%,100% 37%,100% 100%,0 100%)}
+.cover:after{background:#07152755;clip-path:polygon(0 36%,20% 48%,39% 27%,63% 46%,85% 32%,100% 52%,100% 100%,0 100%)}
+.cover small{color:var(--gold)}
+#manage input:not([type=file]){cursor:text}
+#queue input+input{flex-basis:0}
+#feedback:empty{display:none}
+#access,#transfer{margin:0 0 8px;padding:0}
+#visibleChapters{margin:12px 0}
+#library .bar{margin:0}
+#library .bar h2{margin:12px 0}
+#newbook button,#publish{color:var(--gold)}
+@media(max-width:500px){#account{margin-bottom:10px}#transfer summary,#access summary{padding:7px 0}#library .bar h2{font-size:19px}#library .bar button{padding:8px 12px}}
+.fileButton{position:relative;display:inline-flex;padding:12px 20px;border-radius:12px;background:var(--gold);color:#152832;font-weight:700;overflow:hidden}.fileButton:focus-within{outline:2px solid white}
+.pages{display:grid;grid-template-columns:48px 1fr 48px;gap:8px;margin:12px 0}
+.pages button,.pages select{border:1px solid var(--line);border-radius:12px;color:var(--gold);text-align:center}
+.pages button{font-size:22px}
+.pages select{width:100%;min-width:0}
+#archive{border:1px solid var(--line);border-radius:12px;padding:8px 14px;color:var(--gold);white-space:nowrap}
+#zipForm{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+#zipForm select{display:block;width:100%;margin-top:8px;border:1px solid var(--line);border-radius:10px;padding:8px}
+#zipForm p,#zipForm button{grid-column:1/-1;margin:0}
+#zipSave{background:var(--gold);color:#142934}
+</style>
+<header><div><small>АУДИОКНИГА</small><h1>Аватар Короля</h1></div><button id="archive" hidden>↓ Скачать</button></header>
+<dialog id="zipDialog" aria-labelledby="zipTitle">
+<h2 id="zipTitle">Скачать главы</h2>
+<form id="zipForm">
+<label>С главы<select id="zipFrom"></select></label>
+<label>По главу<select id="zipTo"></select></label>
+<p id="zipInfo" role="status"></p>
+<button id="zipSave">Скачать ZIP</button>
+<button type="button" id="zipCancel">Отмена</button>
+</form>
+</dialog>
+<div id="account"><strong id="reader"></strong><span id="sync">Подключение…</span><button id="leave">Выйти</button></div>
+<details hidden id="access"><summary>Управление доступом</summary><form id="invite"><input required maxlength="40" placeholder="Имя друга" aria-label="Имя друга"><button>Создать ключ</button></form><p id="keyout" role="status"></p><div id="people"></div></details><details id="transfer"><summary>Прогресс и настройки</summary>
+<p>Сохрани отметки, позицию и скорость чтения для переноса на другое устройство.</p>
+<button id="exportData">↓ Сохранить прогресс</button>
+<button id="importData">↑ Загрузить прогресс</button>
+<input hidden id="fromJSON" type="file" accept=".json,application/json">
+<div role="status" id="notice"></div></details>
+<dialog id="choice" aria-labelledby="bookpart" aria-describedby="where"><small id="part"></small><h2 id="bookpart"></h2><p id="where"></p><p id="hint"></p><button id="resume" autofocus></button><button id="zero">Начать сначала</button><button id="cancel">Отмена</button></dialog><section id="library">
+<div class="bar"><h2>Библиотека</h2><button id="offlineTab">Загруженное</button></div>
+<div id="cards"></div><form id="general"><label>Глав на странице по умолчанию <input id="defaultLimit" required type="number" min="1" max="100"></label><button>Сохранить</button></form>
+<details hidden id="createSection"><summary>Создать книгу</summary><form id="newbook"><input required maxlength="120" placeholder="Название книги"><input maxlength="90" placeholder="Автор"><button>Создать книгу</button></form></details><div id="manage" hidden>
+<select id="destination" aria-label="Книга для загрузки"></select>
+<p>MP3 до 20 МБ каждый. Номер и название можно исправить в имени файла до загрузки.</p>
+<label class="fileButton">Добавить файл<input style="position:absolute;opacity:0;inset:0;width:100%;cursor:pointer" aria-label="Добавить файл" id="files" type="file" multiple accept=".mp3,audio/mpeg"></label>
+<div id="queue"></div><p id="result" role="status"></p></div>
+</section>
+<button id="backToLibrary" hidden>← Библиотека</button><main hidden><article>
+<svg id="art" viewBox="0 0 480 156" preserveAspectRatio="xMidYMid slice">
+<defs><radialGradient id="sky"><stop stop-color="#557e85"/><stop offset="1" stop-color="#10212e"/></radialGradient><pattern id="stars" width="79" height="51" patternUnits="userSpaceOnUse"><circle cx="6" cy="21" r=".8" fill="#ffda91"/><circle cx="43" cy="9" r=".6" fill="white"/><circle cx="60" cy="44" r="1" fill="#aacbd2"/></pattern></defs>
+<path fill="url(#sky)" d="M0 0h480v156H0z"/><path fill="url(#stars)" d="M0 0h480v156H0z"/><circle cx="240" cy="82" r="59" stroke="#fdd698" stroke-opacity=".45" fill="none"/><circle cx="240" cy="82" r="49" fill="#ffcf85"/>
+<path fill="#345463" d="M0 61l80 42 46-33 91 56 50-7 95-55 45 39 73-43v100H0"/>
+<path fill="#203c4a" d="M0 103l61-39 86 55 27-16 74 37 94-45 44 14 64-50 30 16v81H0"/>
+<path fill="#142934" d="M0 102l100 34 39-9 85 11 16-9 31 9 52-14 40 6 117-37v63H0"/>
+<path fill="#142934" d="M206 61l22 16 12-29 12 29 22-16-9 37h-50zm10 42h48v5h-48z"/><path fill="#ffcf85" d="M240 73l5 10-5 9-5-9z"/></svg>
+<div id="num"></div><h2 id="title"></h2><div id="status"></div><audio id="audio" preload="metadata"></audio>
+<input aria-label="Перемотка" type="range" min="0" max="600" step="0.1" value="0" id="seek">
+<div class="bar"><span id="now"></span><form id="jump"><input id="stamp" aria-label="Минуты и секунды" placeholder="м:сс" required pattern="[0-9]{1,2}:[0-5][0-9]"><button>Перейти</button></form><span id="end"></span></div>
+<nav><button id="prev" aria-label="Предыдущая глава"></button><button id="back" aria-label="Назад на 15 секунд">−15</button><button id="play"></button><button id="ahead" aria-label="Вперёд на 15 секунд">+15</button><button id="next" aria-label="Следующая глава"></button></nav>
+<footer><select aria-label="Скорость" id="rate"></select><label><input id="auto" type="checkbox" checked>Автопереход</label><a id="mp3" download>↓ MP3</a></footer><div style="font-size:14px;color:var(--dim)">Таймер сна <select id="sleep" aria-label="Таймер сна"><option value="0">Выкл.</option><option value="-1">До конца главы</option><option value="15">15 минут</option><option value="30">30 минут</option><option value="45">45 минут</option><option value="60">60 минут</option></select></div><div id="err" role="status"></div>
+</article><section><div class="bar"><strong>Главы</strong><select aria-label="К главе" id="jumpchapter"><option value="">К главе</option><option value="0">344</option><option value="1">345</option><option value="2">346</option><option value="3">347</option><option value="4">348</option><option value="5">349</option><option value="6">350</option><option value="7">351</option><option value="8">352</option><option value="9">353</option><option value="10">354</option><option value="11">355</option><option value="12">356</option><option value="13">357</option><option value="14">358</option><option value="15">359</option><option value="16">360</option><option value="17">361</option><option value="18">362</option><option value="19">363</option><option value="20">364</option><option value="21">365</option><option value="22">366</option><option value="23">367</option><option value="24">368</option><option value="25">369</option><option value="26">370</option><option value="27">371</option><option value="28">372</option><option value="29">373</option><option value="30">374</option><option value="31">375</option><option value="32">376</option><option value="33">377</option><option value="34">378</option><option value="35">379</option><option value="36">380</option><option value="37">381</option><option value="38">382</option><option value="39">383</option><option value="40">384</option><option value="41">385</option><option value="42">386</option><option value="43">387</option><option value="44">388</option><option value="45">389</option><option value="46">390</option><option value="47">391</option><option value="48">392</option><option value="49">393</option><option value="50">394</option><option value="51">395</option><option value="52">396</option><option value="53">397</option><option value="54">398</option><option value="55">399</option><option value="56">400</option></select></div><form id="chapterSettings"><label for="chapterLimit">Глав на странице</label><input id="chapterLimit" type="number" min="1" max="100" step="1" required><button>Сохранить</button></form>
+<button id="inherit">Вернуть общий лимит</button> <button id="batch">↓ Следующие 3 главы</button><div id="feedback" role="status">Нажми ↓ рядом с главой, чтобы слушать без сети.</div><p id="visibleChapters" role="status"></p><div id="list"></div></section></main>
+<script>
+(async()=>{
+
+const $=id=>document.getElementById(id),a=$('audio'),s=$('seek'),names=['Решимость Чень Го','Первый шаг в развитии','Побит до черноты и синевы','Создание гильдии','Новички','Стремительный рост','Высокоуровневые персонажи',"Дымка сомнений и подозрений", "У каждого свои мотивы", "Даже если вы хотите умереть, вы не можете этого сделать", "Твёрдое решение", "Кто уходит? Кто остаётся?", "Спасибо за помощь :)", "Одинокая опора не может удержать разваливающееся здание", "Прямо в точку", "Нянька Лазурный Поток", "Стабильное развитие","Нехватка персонажей", "Есть ещё одна хитрость", "И ещё одна", "Следующая стадия", "Нет друзей ни слева, ни справа", "В ожидании засады", "Волны", "Избиение посредством утопления", "В ловушке", "Слишком мало врагов", "Без результатов", "Погибла еще одна команда", "Анализ Лазурного Потока", "Наблюдать за пожаром с другой стороны берега", "Сдадите территорию или выплатите репарации?", "Слишком беспечны", "Один за другим", "Раздельные атаки", "Два типа устрашения", "Ключ", "Отдалённый контроль", "Битвы одна за другой", "Воспользоваться возможностями", "Даже ничего не делая, он по-прежнему остается страшным", "Взять контроль над ситуацией · Повтор главы 383 в FB2", "Эксплуатация", "Тебе не убежать!", "Перемещать камень при этом теряя ногу", "Три выбора", "Принятие сдачи", "Ветер утих – волны успокоились", "Что такого хорошего в Великолепной Эре?", "Где-то не здесь", "Скрестить мечи", "Опасный баланс", "Победитель", "Слова, которые уже давно не были видны", "Затишье", "Наступление Весеннего Фестиваля", "Я Е Цю"],dur=[592,595,570,374,397,547,523,641, 414, 559, 647, 396, 613, 603, 558, 629, 595,623, 628, 617, 541, 627, 624, 633, 617, 645, 662, 672, 622, 631, 546, 638, 663, 630, 637, 549, 598, 586, 626, 661, 643, 661, 627, 600, 670, 580, 594, 639, 654, 557, 637, 619, 600, 640, 571, 613, 605],fmt=t=>Math.floor(t/60)+':'+String(Math.floor(t%60)).padStart(2,'0'),icon=d=>'<svg viewBox="0 0 24 24"><path d="'+d+'"/></svg>'
+
+const post=(path,obj={})=>fetch(path,{method:'POST',keepalive:true,headers:{'Content-Type':'application/json'},body:JSON.stringify(obj)})
+const query=new URLSearchParams(location.search)
+const book=query.get('book')||'king'
+const endpoint=path=>path+'?book='+encodeURIComponent(book)
+const catalogResponse=await fetch('/catalog')
+if(catalogResponse.status===401){location.reload();return}
+const catalog=await catalogResponse.json()
+const current=catalog.books.find(item=>item.id===book)
+if(!current){if(book==='king')throw Error();location.replace('/');return}
+const chapters=catalog.tracks.filter(item=>item.book===book)
+const additions=[["Временный гость", 660], ["Жизненный опыт", 672], ["Счастливого Нового Года!", 583], ["Уход Е Цю", 608], ["Мирный ивент Весеннего Фестиваля", 667], ["Канун Нового Года", 607], ["Длинные каникулы Весеннего Фестиваля", 603], ["Преобразование Су Мученг", 686], ["В этом вся Великолепная Эра", 625], ["Испытание Небесной Сферы… Стартует!", 627], ["Истинный Бог", 670], ["Командный секрет", 640], ["Наблюдатель", 657], ["Тотальное поражение", 685], ["Сенсация", 678], ["Против Великого Героя", 650], ["Конфликт 50 уровня", 646], ["Вхождение в Небесную Сферу", 654], ["Всё не так просто", 664], ["Я его босс", 641], ["Обманчиво могучий враг", 692], ["Остановись и сражайся", 651], ["Кто, вы думаете, я такой?", 583], ["Таинственная Туманная Мгла", 637], ["Сложный старт", 633], ["Потерять деньги вместо того, чтобы их получить", 624], ["Слишком напуганы для опрометчивых действий", 613], ["Подмести поле", 623], ["Встреча с вызовом", 675], ["Превосходная победа", 634], ["Любопытство", 647], ["Эксперты позади сцены", 661], ["Не сочтите за дерзость, могу я вам сделать предложение?", 671], ["Исчезнувшие персонажи", 648], ["Сделавший первый шаг – проиграл", 660], ["Непреодолимая стена", 678], ["С каким классом вы бы хотели сразиться?", 698], ["Слишком сильный противник", 643], ["Сильный Альянс", 590], ["Командная особенность", 666], ["Флуд", 707], ["Бедолага Рубака Лоулань", 646], ["Берсерк на 20 секунд", 626], ["Раунд робин", 683], ["Есть на что посмотреть", 637], ["Умирающие клетки мозга", 626], ["Комбинация персонажа без специализации", 623], ["Ты можешь меня слышать?", 646], ["У каждого свои мысли", 664], ["Усердие", 624], ["Таинственный человек", 665], ["Контратака правдой", 598], ["Без возможности говорить", 611], ["Много шума из ничего", 654], ["Сборщик остатков", 715], ["Неплохое укрытие", 582], ["Профессиональные сборщики остатков", 728], ["Максимум точности", 623], ["Ошибки", 597], ["Настройки высокого разрешения", 578], ["Болезненный опыт", 593], ["Чтобы поймать банду воров, нужно сперва поймать их лидера", 619], ["Без названия", 627], ["Обман", 654], ["Погоня", 628], ["Нетрадиционные методы", 586], ["Это возможность", 638], ["Я не могу стоять просто так, когда меня игнорируют", 692], ["Выход", 631], ["Сбор остатков и игра с жизнями", 586], ["У каждого своя сторона", 582], ["Ниндзюцу: техника исчезновения тела", 629], ["Сложно найти путь для побега", 637], ["Ниндзюцу: танец теней", 594], ["Чем тебе не угодили Лаунчеры?", 617], ["Обида Чень Го", 624], ["Разрыв", 674], ["Хороший урок", 662], ["Защитное контрнаступление… начинается!", 677], ["Одна минута расплаты", 633], ["Ещё одна встреча с Золотым Ароматом", 679], ["Бронебойная пушка", 698], ["Есть ли здесь свободное место?", 720], ["Построение", 722], ["Атака подобная пламени", 688], ["Никто не уйдёт", 674], ["Какова ситуация?", 660], ["Заманить врага в глубину окружения", 691], ["Враг окапывается, а мы отступаем", 696], ["Команда Великолепной Эры", 683], ["Сильные враги!", 676], ["Сун Сян демонстрирует дракона поднявшего голову", 691], ["Ценный учебный материал", 648], ["Скрытая атака под прикрытием", 650], ["Засада", 645], ["Запугивание", 707], ["Большинство против меньшинства", 650], ["Бесполезный навык", 668], ["Возможность лишь раз стучится в двери", 611], ["Слава совершенно тебе не подходит", 649], ["Самопожертвование", 682], ["Награда", 671], ["Сообщник", 708], ["Нескончаемые новости", 656], ["Путь под откос", 723], ["Сяоцян Продакшн", 673], ["Оставить их в покое", 713], ["Вне ожиданий", 714], ["Мне ничего не нужно", 709], ["Онлайн засада", 656], ["Командир-эксперт", 635], ["Старый Бог", 634], ["Позади тебя кое-кто есть", 673], ["Ты уже готов!", 748], ["Вот это я понимаю ультимативный навык", 651], ["Погоня", 650], ["Рука смерти", 715], ["Старина Вэй", 634], ["Причина", 647], ["Квалификационный турнир", 647], ["Место, где начинаются мечты", 644], ["Управление хранилищем гильдии", 612], ["Истинная цель", 722], ["Полнейший хаос", 717], ["Мы не можем удержать босса", 662], ["Убийство посреди хаоса", 583], ["Сокровище", 674], ["Счастье начинает набирать форму", 702], ["Шпионские взносы", 647], ["50 Уровень зонта тысячи вероятностей", 631], ["Зачем мы здесь собрались?", 681], ["Мирный путь", 602], ["Нет удачных возможностей? Мы их создадим!", 660], ["Ядовитые мухи", 706], ["Яростный богомол", 700], ["Никому не двигаться!", 681], ["Скрывающиеся в тени", 610], ["Кто меня убил?", 666], ["Завершение охоты", 594], ["Вымогательство", 603], ["Охраняемый секрет", 719], ["Причины и следствия", 647], ["Шпионы", 619], ["Третий шаг", 628], ["Спасение", 647], ["Прорыв", 640], ["Богатые - агрессивные и могущественные", 692], ["Невероятный Супер Красавчик", 639], ["Я танк", 625], ["Ты можешь быть простым прицепом", 679], ["Доказательство силы", 567], ["Контроль агрессии через урон", 663], ["Соревнование по исходящему урону", 670], ["Костяной Дракон Алдтон", 675], ["Рыцарский дух", 732], ["Жертвенный рёв", 589], ["Высокомерная юность получает звонкую оплеуху", 655], ["Проверка", 763], ["Четыре ветви Амбиций Тирана", 632], ["Команда для прохождения подземелья на сто человек", 710], ["Я забыл", 690], ["Собрание вокруг танков", 725], ["Братец, притормози", 715], ["Держите их неподвижно!", 617], ["Танк, который заставляет всех устыдиться", 635], ["Я не заставлю вас испытывать свою удачу", 613], ["Водные битвы? Я кое-что знаю о них", 706], ["Вот это по-настоящему сильный танк", 730], ["Финальный босс. Три железных лопаты!", 665], ["Заклятый враг", 722], ["Подземелье пройдено или это вайп?", 697], ["Кто этот парень?", 744], ["Истинный Рыцарь", 694], ["2х2", 641], ["Грубая координация", 634], ["Дубовое сражение", 710], ["Зеркальная победа", 683], ["Люди из Амбиций Тирана", 708], ["Старт с вершины", 678], ["Наравне", 653], ["Довольные Рыцари", 678], ["Под атаками", 666], ["Ослепительно, но неэффективно", 656], ["Создание атмосферы", 640], ["Начало пути", 704], ["Эстафета провокаций", 624], ["Честная вихревая контратака", 598], ["Испытание крестоносца", 624], ["Отступление или поражение?", 653], ["Скрытая повестка дня", 612], ["Работа на гильдию", 564], ["Распределение рабочей силы", 582], ["Время определяет агрессию", 615], ["Потеря инициативы", 648], ["Простой подъём наверх", 646], ["Скрытый Клерик", 580], ["Я уйду первым, потому что мне нужно ещё кое-что сделать", 667], ["Сердце Чемпиона", 707], ["Продолжившаяся забота", 725], ["Первый контакт", 611], ["Множество вопросов", 751], ["Всегда есть что-то, что может сработать", 655], ["Командный групповой чат", 594], ["Начальная шестёрка", 681], ["Время изменилось", 627]]
+if(book==='king'){
+ for(const [title,seconds] of additions){
+  names.push(title)
+  dur.push(seconds)
+ }
+}
+const numbers=names.map((_,j)=>344+j)
+if(book!=='king'){names.length=0;dur.length=0;numbers.length=0}
+const originalCount=names.length
+for(const track of chapters){
+ names.push(track.title)
+ dur.push(track.duration)
+ numbers.push(track.num)
+}
+function file(j){
+ return j<originalCount?(j?j+344+'.mp3':'Avatar-344.mp3'):'/track/'+chapters[j-originalCount].id
+}
+function escapeText(value){
+ const el=document.createElement('span')
+ el.textContent=value
+ return el.innerHTML
+}
+const offline=query.has('offline')
+const registration='serviceWorker' in navigator?await navigator.serviceWorker.register('/sw.js').catch(()=>null):null
+const sizes=(book==='king'?[7105677, 8330947, 7973787, 5229660, 5565306, 7665328, 7327326, 8979440, 5794148, 7832049, 9062746, 5544169, 8587311, 8444245, 7815173, 8813445, 8326578, 8720034, 8795974, 8635007, 7579644, 8781539, 8735821, 8867175, 8634711, 9027118, 9272081, 9412186, 8714330, 8837641, 7650927, 8926381, 9281820, 8818807, 8918940, 7681121, 8373588, 8209314, 8766065, 9260342, 9004016, 9260674, 8782181, 8407881, 9384002, 8117232, 8322872, 8954246, 9161572, 7799048, 8924648, 8664248, 8405856, 8967026, 7999626, 8584985, 8466999, 5282650, 5379992, 4667305, 4862541, 5339898, 4853533, 4824194, 5488107, 4998127, 5017919, 5357908, 5117532, 5254034, 5479266, 5423948, 5202596, 5171677, 5235246, 5313372, 5131343, 5538407, 5211621, 4662503, 5095663, 7597302, 7488210, 7353133, 7480662, 8096701, 7613154, 7767507, 7937733, 8047232, 7771558, 7921912, 8133858, 8375811, 7722317, 7076312, 7996774, 8486052, 7752265, 7514656, 8196338, 7644262, 7513223, 7471205, 7752262, 7970850, 7494762, 7980068, 7180000, 7330923, 7844706, 8584572, 6981852, 8732351, 7475198, 7160681, 6942709, 7118364, 7431206, 7521556, 7850151, 7538536, 7028518, 7652026, 8304984, 7578279, 7035156, 6980422, 7544639, 7641969, 7127588, 7406097, 7487285, 8084872, 7949524, 8128998, 7601635, 8147134, 8382686, 8641907, 8660592, 8255399, 8092951, 7919578, 8295453, 8347864, 8192907, 8111670, 8296630, 7782217, 7798642, 7738120, 8488946, 7803255, 8011742, 7330658, 7788859, 8190878, 8051178, 8493549, 7869476, 8681911, 8079418, 8562976, 8574772, 8505952, 7869174, 7622076, 7608240, 8072521, 8971347, 7815938, 7796008, 8578514, 7609106, 7763178, 7764938, 7723759, 7343317, 8662902, 8607608, 7947245, 6991367, 8088046, 8425048, 7763196, 7569983, 8170730, 7221458, 7918759, 8476854, 8407164, 8175617, 7326305, 7995029, 7125564, 7239320, 8628350, 7760033, 7426216, 7542288, 7766924, 7679944, 8307844, 7663293, 7506568, 8145405, 6800426, 7961080, 8038856, 8105359, 8786458, 7066236, 7855425, 9151632, 7590426, 8516105, 8282732, 8703535, 8577383, 7406669, 7617236, 7353421, 8470845, 8761444, 7980392, 8664057, 8363425, 8932763, 8334590, 7690593, 7610567, 8526687, 8200100, 8501061, 8133853, 7842382, 8132412, 7992721, 7867763, 7682271, 8443729, 7489601, 7178000, 7494213, 7837229, 7345602, 6775068, 6989646, 7379020, 7777885, 7754276, 6967159, 8002879, 8482905, 8695749, 7328887, 10514943, 9166947, 8321208, 9530127, 8772443]:[]).concat(chapters.map(t=>t.size))
+const resp=await fetch(endpoint('/me'),{cache:'no-store'})
+if(resp.status===401){location.reload();return}
+if(!resp.ok){if(!navigator.onLine&&book!=='king'){location.replace('/?offline=1');return}throw Error()}
+const me=await resp.json()
+const cacheName='audio-'+me.id
+const cache=window.caches?await caches.open(cacheName).catch(()=>null):null
+const saved=new Map()
+if(cache)for(const request of await cache.keys()){
+ const response=await cache.match(request)
+ saved.set(new URL(request.url).pathname,Number(response.headers.get('x-size')))
+}
+const keyFor=j=>new URL(file(j),location.href).pathname
+const linkFor=id=>'/?book='+id+(offline?'&offline=1':'')
+$('offlineTab').textContent=offline?'Все книги':'Загруженное'
+$('offlineTab').onclick=()=>location.href=offline?'/':'/?offline=1'
+document.querySelector('h1').textContent=query.has('book')||location.hash?current.title:'Аудиотека'
+for(const item of catalog.books){
+ const tracks=catalog.tracks.filter(t=>t.book===item.id)
+ const count=tracks.length+(item.id==='king'?57+additions.length:0)
+ const downloads=[...saved.keys()].filter(path=>item.id==='king'&&path.endsWith('.mp3')||tracks.some(t=>path==='/track/'+t.id))
+ const option=new Option(item.title,item.id)
+ $('destination').add(option)
+ if(offline&&!downloads.length)continue
+ const card=document.createElement('a')
+ card.href=linkFor(item.id)
+ card.className='cover'
+ const title=document.createElement('strong')
+ title.textContent=item.title
+ const detail=document.createElement('span')
+ detail.textContent=[item.author,'Глав · '+count,'На устройстве · '+downloads.length].filter(Boolean).join('   /   ')
+ card.append(title,detail)
+ const last=catalog.history?.[item.id]
+ if(last&&item.id!==book&&!offline){
+  const mark=document.createElement('small')
+  mark.textContent='Глава '+last.num+(last.time>0?' · '+fmt(last.time):last.time===-1?' · Прослушано':'')
+  card.append(mark)
+ }
+ $('cards').append(card)
+}
+if(!$('cards').children.length)$('cards').textContent='Здесь появятся главы, сохранённые на этом устройстве.'
+if(me.owner&&!offline){
+ $('manage').hidden=false; $('createSection').hidden=false
+ $('newbook').onsubmit=async e=>{
+  e.preventDefault()
+  const form=e.target
+  const r=await post('/books',{title:form[0].value,author:form[1].value})
+  if(!r.ok){$('result').textContent='Проверь название книги и подключение.';return}
+  location.href='/?add='+(await r.json()).id
+ }
+ $('destination').value=book
+ if(query.has('add')){$('destination').value=query.get('add');$('manage').open=true}
+ let queue=[]
+ $('files').onchange=()=>{
+  $('queue').replaceChildren()
+  queue=Array.from($('files').files).sort((a,b)=>a.name.localeCompare(b.name,'ru',{numeric:true})).map((audio,index)=>{
+   const line=document.createElement('div')
+   const number=document.createElement('input'),title=document.createElement('input')
+   number.type='number';number.min=1;number.max=999999
+   number.value=audio.name.match(/\d+/)?.[0]||(Math.max(0,...catalog.tracks.filter(t=>t.book===$('destination').value).map(t=>t.num),$('destination').value==='king'?400+additions.length:0)+index+1)
+   title.value=audio.name.replace(/\.mp3$/i,'').replace(/^(глава\s*)?\d+[\s. –_-]*/i,'')||'Глава '+number.value
+   number.readOnly=true;title.readOnly=true;line.append(number,title);$('queue').append(line)
+   return {number,title,audio,line}
+  })
+  if(queue.length)uploadFiles()
+ }
+ async function uploadFiles(){
+  const dest=$('destination').value
+  const seen=new Set(catalog.tracks.filter(t=>t.book===dest).map(t=>t.num))
+  $('files').disabled=true; $('destination').disabled=true
+  try{
+   for(const entry of queue.filter(e=>!e.done)){
+    const n=entry.number.valueAsNumber
+    if(!Number.isInteger(n)||n<1||n>999999||!entry.title.value.trim()||seen.has(n)||dest==='king'&&n<=400+additions.length)throw Error('Проверь номер и название главы '+entry.number.value+'. Такой номер может быть занят.')
+    if(entry.audio.size>20000000)throw Error('Файл превышает 20 МБ.')
+    seen.add(n)
+   }
+   for(const entry of queue.filter(e=>!e.done)){
+    const {audio,number,title}=entry
+    $('result').textContent='Загрузка · '+audio.name
+    const probe=new Audio(),src=URL.createObjectURL(audio)
+    try{
+     await new Promise((resolve,reject)=>{probe.onloadedmetadata=resolve;probe.onerror=()=>reject(Error('Не удалось прочитать MP3'));probe.src=src})
+     const params=new URLSearchParams({book:dest,num:number.value,title:title.value,duration:Math.ceil(probe.duration)})
+     const r=await fetch('/upload?'+params,{method:'POST',headers:{'Content-Type':'audio/mpeg'},body:audio})
+     if(!r.ok)throw Error('Глава '+number.value+' не загружена. Проверь номер, размер и доступное место.')
+     entry.done=true;entry.line.textContent='✓ '+title.value
+    }finally{URL.revokeObjectURL(src)}
+   }
+   location.href='/?book='+dest
+  }catch(error){$('result').textContent=error.message}finally{$('files').disabled=false; $('destination').disabled=false; $('files').value=''}
+ }
+}
+if(registration&&navigator.onLine){
+ const warm=()=>Promise.all(['/',endpoint('/me'),'/me?book=king','/catalog'].map(path=>fetch(path))).catch(()=>{})
+ if(!navigator.serviceWorker.controller)navigator.serviceWorker.addEventListener('controllerchange',warm,{once:true})
+ else if(book!=='king')fetch('/me?book=king').catch(()=>{})
+}
+const stable=numbers.map(n=>book==='king'?n-344:n)
+function convert(obj,encode){
+ const result={}
+ const map=n=>encode?stable[n]:stable.indexOf(+n)
+ for(const [k,v] of Object.entries(obj)){
+  if(k==='i'){if(map(v)>=0)result.i=map(v)}
+  else if(/^\d+$/.test(k)){if(map(k)>=0)result[map(k)]=v}
+  else result[k]=v
+ }
+ return result
+}
+me.progress=convert(me.progress,false)
+
+$('reader').textContent=me.label
+let data=me.progress,rev=me.revision,pending=false,busy=false,active=false,blocked=false
+const status=t=>$('sync').textContent=t
+status('Синхронизировано')
+const localKey='shelf:'+me.id+(book==='king'?'':':'+book)
+try{let draft=JSON.parse(localStorage.getItem(localKey));if(draft&&(draft.rev>rev||draft.pending&&(draft.rev===rev||!navigator.onLine||confirm("На другом устройстве есть изменения. Использовать позицию с этого устройства? Отмена загрузит серверную версию.")))){data=draft.stable?convert(draft.state,false):draft.state;pending=draft.pending;rev=Math.max(rev,draft.rev)}}catch{}
+function stash(){try{localStorage.setItem(localKey,JSON.stringify({state:convert(data,true),stable:true,rev,pending}))}catch{}}
+function save(){if(!active)return;pending=true;stash();if(!navigator.onLine)status('Без сети · сохранено на устройстве')}
+async function flush(){
+ if(!pending||busy||blocked||!navigator.onLine)return
+ busy=true
+ const snapshot=JSON.stringify(data)
+ try{
+  const r=await post(endpoint('/sync'),{reader:me.id,rev,state:convert(data,true)})
+  if(r.status===401){blocked=true;status('Войди заново');return}
+  if(r.status===409){
+   blocked=true;a.pause()
+   blocked=false
+   const fresh=await (await fetch(endpoint('/me'))).json()
+   if(fresh.id!==me.id){blocked=true;status('Войди заново');return}
+   blocked=true
+   if(confirm('Прогресс изменился на другом устройстве. Заменить его отметками с этого устройства? Отмена откроет серверную версию.')){
+    rev=fresh.revision;blocked=false;setTimeout(flush,0)
+   }else{active=false;pending=false;localStorage.removeItem(localKey);location.reload()}
+   return
+  }
+  if(r.status===400){status('Сервер отклонил прогресс. Сохраните резервную копию.');return}
+  if(!r.ok)throw Error()
+  rev=(await r.json()).rev
+  pending=snapshot!==JSON.stringify(data);stash();status('Синхронизировано')
+ }catch{status('Нет связи. Повторим сохранение позже.')}finally{busy=false}
+}
+window.addEventListener('online',flush);if(!navigator.onLine)status('Без сети · сохранение на устройстве');setInterval(flush,15000)
+document.addEventListener('visibilitychange',()=>{if(document.hidden)flush()})
+$('leave').onclick=async()=>{a.pause();await flush();if((await post('/logout')).ok){active=false;for(const key of Object.keys(localStorage))if(key.startsWith('shelf:'+me.id))localStorage.removeItem(key);if(window.caches)await Promise.all([caches.delete(cacheName),caches.delete('shelf-shell-v1')]);location.replace('/')}}
+if(me.owner&&navigator.onLine&&!query.has('book')&&!location.hash&&!offline){
+ $('access').hidden=false
+ async function people(){
+  const rows=await (await fetch('/readers')).json();$('people').replaceChildren()
+  for(const u of rows){
+   const el=document.createElement('div'),b=document.createElement('button')
+   el.textContent=u.label;b.textContent='Отозвать доступ'
+   b.onclick=async()=>{if(confirm('Удалить аккаунт и прогресс читателя «'+u.label+'»?')){await post('/readers',{remove:u.id});people()}}
+   el.append(b);$('people').append(el)
+  }
+ }
+ $('invite').onsubmit=async e=>{e.preventDefault();const label=e.target.querySelector('input').value.trim()
+  const r=await post('/readers',{label})
+  $('keyout').textContent=r.ok?'Скопируй личный ключ для '+label+'. Он показывается один раз. '+(await r.json()).key:'Укажи другое имя.'
+  e.target.reset();people()}
+ people().catch(()=>{$('access').hidden=true})
+}
+const chosen=numbers.indexOf(Number(location.hash.slice(1)))
+const openPage=query.has('book')||chosen>=0
+$('transfer').hidden=!openPage
+$('library').hidden=openPage&&names.length>0
+$('backToLibrary').hidden=$('library').hidden===false
+document.querySelector('main').hidden=!$('library').hidden
+$('defaultLimit').value=data.chapterLimit??me.globalLimit??50
+$('general').hidden=offline||book!=='king'
+$('general').onsubmit=e=>{e.preventDefault();data.chapterLimit=$('defaultLimit').valueAsNumber;save();flush()}
+if(!$('library').hidden){
+ active=true
+ window.addEventListener("pagehide",flush)
+ document.title='Аудиотека'
+ if(!names.length)$('result').textContent='В этой книге пока нет глав.'
+ if(data.i!=null&&names[data.i]&&!offline){
+ const link=document.querySelector('#cards .cover[href*="book='+book+'"]')
+ if(link){const mark=document.createElement('small');mark.textContent='Глава '+numbers[data.i]+(data[data.i]>0?' · '+fmt(data[data.i]):data[data.i]===-1?' · Прослушано':'');link.append(mark)}
+ }
+ if(pending)flush()
+ return
+}
+let i=data.i??0,ready=false,target=0
+let manual=false
+const dialog=$('choice')
+function row(j){
+ const t=data[j],live=j===i&&!a.paused
+ const label=t===-1?'✓  Прослушано':t>0?(live?'Сейчас · ':'Остановка · ')+fmt(t):''
+ const cls=t===-1?'mark done':t>0?'mark':''
+ const el=$('pos'+j)
+ el.className=cls;el.textContent=label||(book==='king'&&j===0?'Прежняя озвучка':'')
+ $('r'+j).classList.toggle('finished',t===-1)
+ if(j===i){$('status').textContent=live?'':label;$('status').className=live?'':cls}
+}
+function requestPlay(){
+ const t=data[i]
+ if(!manual&&t>=1){
+  const from=Math.max(0,t-10)
+  $('part').textContent='ГЛАВА '+(numbers[i])
+  $('bookpart').textContent=names[i]
+  $('where').textContent='Вы остановились на '+fmt(t)
+  $('hint').textContent=t<10?'До отметки меньше 10 секунд':'Повторим последние 10 секунд'
+  $('resume').textContent='Продолжить с '+fmt(from)
+  $('resume').onclick=()=>begin(from)
+  dialog.showModal()
+ }else if(t===-1)begin(0)
+ else start()
+}
+function begin(t){dialog.close();move(t);start()}
+$('zero').onclick=()=>begin(0)
+$('cancel').onclick=()=>dialog.close()
+names.forEach((name,j)=>{
+ $('list').insertAdjacentHTML('beforeend','<div class="row" id="r'+j+'"><button><b>'+(numbers[j])+'</b><span>'+escapeText(name)+'<em id="pos'+j+'"></em></span></button><time>'+fmt(dur[j])+'</time><a aria-label="Скачать главу '+(numbers[j])+'" download href="'+file(j)+'">'+icon('M11 3h2v10l4-4 1.5 1.5L12 17l-6.5-6.5L7 9l4 4zM4 19h16v2H4z')+'</a></div>')
+ const dl=document.createElement('button');dl.className='dl';dl.id='dl'+j;dl.onclick=()=>download([j]);$('r'+j).lastChild.replaceWith(dl)
+ $('r'+j).firstChild.onclick=()=>{if(i===j)toggle();else load(j,true);if(innerWidth<=800)window.scrollTo(0,0)};row(j)
+})
+const limited=()=>data.bookLimit??data.chapterLimit??me.globalLimit??50
+const local=j=>saved.has(keyFor(j))
+const outdated=j=>local(j)&&saved.get(keyFor(j))!==sizes[j]
+const playSaved=j=>local(j)&&(!outdated(j)||!navigator.onLine)
+function showDownloadHelp(){
+ const needsUpdate=numbers.some((_,j)=>outdated(j)&&!$('r'+j).hidden)
+ if(needsUpdate){
+  $('feedback').textContent=navigator.onLine?'↻ Обновить сохранённую озвучку главы':'↻ Для обновления озвучки подключитесь к сети'
+ }else if($('feedback').textContent.startsWith('↻'))$('feedback').textContent=''
+}
+const allowed=j=>!offline||local(j)
+const pageStart=j=>Math.floor(numbers[j]/limited())*limited()
+let currentPage=pageStart(i)
+const pagers=['before','after'].map(position=>{
+ const bar=document.createElement('div')
+ bar.className='pages'
+ bar.innerHTML='<button aria-label="Предыдущая страница">←</button><select aria-label="Диапазон глав"></select><button aria-label="Следующая страница">→</button>'
+ $('list')[position](bar)
+ const [back,range,next]=bar.children
+ function change(index){
+  currentPage=Number(range.options[index].value)
+  updateChapterList()
+  if(position==='after')$('visibleChapters').scrollIntoView({block:'start'})
+ }
+ back.onclick=()=>change(range.selectedIndex-1)
+ next.onclick=()=>change(range.selectedIndex+1)
+ range.onchange=()=>change(range.selectedIndex)
+ return pages=>{
+  bar.hidden=pages.length<2
+  range.replaceChildren()
+  for(const start of pages)range.add(new Option(start+'–'+(start+limited()-1),start))
+  range.value=currentPage
+  back.disabled=range.selectedIndex<=0
+  next.disabled=range.selectedIndex>=pages.length-1
+ }
+})
+function followChapter(){
+ currentPage=pageStart(i)
+ updateChapterList()
+}
+
+function step(d){
+ let j=i+d
+ while(offline&&j>=0&&j<names.length&&!allowed(j))j+=d
+ return j
+}
+function updateChapterList(){
+ const available=numbers.map((_,j)=>j).filter(allowed)
+ const pages=[...new Set(available.map(pageStart))]
+ if(!pages.includes(currentPage))currentPage=pages.find(start=>start>currentPage)??pages.at(-1)
+ pagers.forEach(render=>render(pages))
+ $('chapterLimit').value=limited()
+ $('inherit').hidden=offline||!data.bookLimit
+ $('jumpchapter').length=1
+ let total=0
+ names.forEach((name,j)=>{
+  $('r'+j).hidden=!allowed(j)||pageStart(j)!==currentPage
+  if(allowed(j)){$('jumpchapter').add(new Option(numbers[j]+' · '+name,j))}
+  if(local(j))total+=saved.get(keyFor(j))
+  const b=$('dl'+j)
+  b.textContent=outdated(j)?'↻':local(j)?'✓':'↓'
+  b.title=b.ariaLabel=(outdated(j)?'Обновить озвучку':local(j)?'Удалить загрузку':'Сохранить офлайн')+' · '+numbers[j]
+ })
+ showDownloadHelp()
+ $('visibleChapters').textContent=(offline?'Загружено':'Всего глав')+' · '+available.length+' · '+(total/1e6).toFixed(1)+' МБ офлайн'
+ $('prev').disabled=step(-1)<0;$('next').disabled=step(1)>=names.length
+}
+let saving=false
+async function download(indices,batch=false){
+ if(saving)return
+ if(!indices.length){$('feedback').textContent='Нет следующих глав для загрузки.';return}
+ saving=true
+ try{
+  if(!cache||!navigator.serviceWorker?.controller)throw Error('Для загрузки обновите страницу при подключённом интернете.')
+  for(const j of indices){
+   const key=keyFor(j)
+   if(local(j)&&!outdated(j)){
+    if(!batch&&confirm('Удалить главу '+numbers[j]+' с устройства? Отметка сохранится.')){
+     await cache.delete(key);saved.delete(key);updateChapterList()
+     if(offline){a.pause();await flush();location.reload()}
+    }
+    continue
+   }
+   $('feedback').textContent='Загружаю главу '+numbers[j]+'…'
+   const r=await fetch(key,{cache:'no-store'})
+   if(r.status!==200)throw Error('Не удалось получить аудио.')
+   const blob=await r.blob()
+   if(!blob.size||blob.size!==sizes[j])throw Error('Файл неполный. Повторите загрузку.')
+   await cache.put(key,new Response(blob,{headers:{'Content-Type':'audio/mpeg','x-size':blob.size}}))
+   saved.set(key,blob.size);updateChapterList()
+  }
+  $('feedback').textContent='Готово'
+  showDownloadHelp()
+ }catch(e){$('feedback').textContent=e.name==='QuotaExceededError'?'Недостаточно места на устройстве.':'Загрузка не завершена. Проверьте подключение и свободное место.'}
+ finally{saving=false}
+}
+$('batch').onclick=()=>download(names.map((_,j)=>j).filter(j=>j>i&&!local(j)&&allowed(j)).slice(0,3) ,true)
+$('batch').hidden=offline
+$('chapterSettings').hidden=offline
+$('chapterSettings').onsubmit=e=>{e.preventDefault();data.bookLimit=$('chapterLimit').valueAsNumber;followChapter();save();flush()}
+$('inherit').onclick=()=>{delete data.bookLimit;followChapter();save();flush()}
+$('backToLibrary').onclick=async()=>{a.pause();await flush();location.href=offline?'/?offline=1':'/'}
+updateChapterList()
+
+async function removeFinishedDownload(index){
+ if(!local(index))return
+ const key=keyFor(index)
+ try{
+  await cache.delete(key)
+ }catch{
+  $('feedback').textContent='Не удалось удалить офлайн-копию главы '+numbers[index]
+  return
+ }
+ saved.delete(key)
+ updateChapterList()
+ $('feedback').textContent='Глава '+numbers[index]+' прослушана. Офлайн-копия удалена.'
+ if(offline && i===index && a.ended){
+  ready=false
+  a.removeAttribute('src')
+  a.load()
+  $('play').disabled=true
+ }
+}
+const archiveDialog=$('zipDialog')
+const first=$('zipFrom'),last=$('zipTo')
+let zipJob=null
+$('archive').hidden=false
+function archiveSize(j){
+ return playSaved(j)?saved.get(keyFor(j)):sizes[j]
+}
+function selectedFiles(){
+ return numbers.map((_,j)=>j).filter(j=>allowed(j)&&j>=+first.value&&j<=+last.value)
+}
+function describeZip(){
+ if(+last.value<+first.value)last.value=first.value
+ const selected=selectedFiles()
+ const bytes=selected.reduce((sum,j)=>sum+archiveSize(j),0)
+ $('zipInfo').textContent='Глав в архиве · '+selected.length+'  /  '+(bytes/1e6).toFixed(1)+' МБ'
+ $('zipSave').disabled=!selected.length||bytes>4294000000||selected.length>65535
+ if($('zipSave').disabled)$('zipInfo').textContent='Выберите меньший диапазон.'
+}
+first.onchange=describeZip
+last.onchange=()=>{if(+last.value<+first.value)first.value=last.value;describeZip()}
+$('archive').onclick=()=>{
+ first.replaceChildren()
+ last.replaceChildren()
+ numbers.forEach((number,j)=>{
+  if(allowed(j)){
+   first.add(new Option(number,j))
+   last.add(new Option(number,j))
+  }
+ })
+ if(allowed(i))first.value=i
+ last.value=first.value
+ describeZip()
+ archiveDialog.showModal()
+}
+$('zipCancel').onclick=()=>archiveDialog.close()
+archiveDialog.onclose=()=>zipJob?.abort()
+function zipRecord(length,fields){
+ const view=new DataView(new ArrayBuffer(length))
+ for(const [offset,width,value] of fields)view['setUint'+width](offset,value,true)
+ return view.buffer
+}
+async function createZip(indices,signal,write){
+ const crcTable=Uint32Array.from({length:256},(_,value)=>{
+  for(let bit=0;bit<8;bit++)value=(value>>>1)^((value&1)?0xedb88320:0)
+  return value
+ })
+ let position=0
+ const directory=[]
+ for(const [index,j] of indices.entries()){
+  signal.throwIfAborted()
+  $('zipInfo').textContent='Глава '+numbers[j]+' · '+(index+1)+' из '+indices.length
+  const cached=playSaved(j)&&await cache.match(keyFor(j))
+  const expected=cached?saved.get(keyFor(j)):sizes[j]
+  const response=cached||await fetch(file(j),{signal,cache:'no-store'})
+  if(response.status!==200)throw Error()
+  const blob=await response.blob()
+  if(blob.size!==expected)throw Error()
+  let crc=-1
+  for(const byte of new Uint8Array(await blob.arrayBuffer()))crc=crcTable[(crc^byte)&255]^(crc>>>8)
+  const name=new TextEncoder().encode(numbers[j]+'.mp3')
+  // ZIP Store. Both headers share version, date, checksum, sizes and filename length.
+  const common=[[4,16,20],[12,16,33],[14,32,~crc],[18,32,blob.size],[22,32,blob.size],[26,16,name.length]]
+  const header=zipRecord(30,[[0,32,0x04034b50],...common])
+  directory.push(zipRecord(46,[[0,32,0x02014b50],[4,16,20],...common.map(([offset,width,value])=>[offset+2,width,value]),[42,32,position]]),name)
+  signal.throwIfAborted()
+  await write(new Blob([header,name,blob]))
+  position+=30+name.length+blob.size
+ }
+ const listing=new Blob(directory)
+ const end=zipRecord(22,[[0,32,0x06054b50],[8,16,indices.length],[10,16,indices.length],[12,32,listing.size],[16,32,position]])
+ await write(new Blob([listing,end]))
+}
+$('zipForm').onsubmit=async event=>{
+ event.preventDefault()
+ if(zipJob)return
+ const indices=selectedFiles()
+ const filename=current.title.replace(/[\\/:*?"<>|]/g,'-')+' '+numbers[indices[0]]+'-'+numbers[indices.at(-1)]+'.zip'
+ zipJob=new AbortController()
+ const {signal}=zipJob
+ first.disabled=last.disabled=$('zipSave').disabled=true
+ const parts=[]
+ let stream
+ try{
+  if(window.showSaveFilePicker){
+   const handle=await showSaveFilePicker({suggestedName:filename,types:[{description:'ZIP',accept:{'application/zip':['.zip']}}]})
+   stream=await handle.createWritable()
+  }
+  await createZip(indices,signal,part=>stream?stream.write(part):parts.push(part))
+  signal.throwIfAborted()
+  if(stream)await stream.close()
+  else{
+   const link=document.createElement('a')
+   link.href=URL.createObjectURL(new Blob(parts,{type:'application/zip'}))
+   link.download=filename
+   document.body.append(link)
+   link.click()
+   link.remove()
+   setTimeout(()=>URL.revokeObjectURL(link.href),120000)
+  }
+  archiveDialog.close()
+ }catch(error){
+  if(stream)await stream.abort().catch(()=>{})
+  if(error.name==='AbortError')describeZip()
+  else $('zipInfo').textContent='Не удалось собрать архив. Проверьте подключение и свободное место.'
+ }finally{
+  first.disabled=last.disabled=$('zipSave').disabled=false
+  zipJob=null
+ }
+}
+
+function paint(t){s.value=t;s.style.setProperty('--pct',100*t/s.max+'%');$('now').textContent=fmt(t);s.setAttribute('aria-valuetext',fmt(t))}
+function remember(t){if(t>0&&t<1)t=0;data[i]=t;save();row(i)}
+function move(t){manual=true;target=Math.max(0,Math.min(+s.max,t));if(ready)a.currentTime=target;paint(target);remember(target)}
+function start(){a.play().catch(e=>{if(e.name!=='AbortError')$('err').textContent='Нажмите кнопку воспроизведения ещё раз.'})}
+function toggle(){if(a.paused)requestPlay();else a.pause()}
+function state(){$('play').innerHTML=icon(a.paused?'M7 3v18l15-9z':'M5 4h5v16H5zm9 0h5v16h-5z');$('play').ariaLabel=a.paused?'Воспроизвести':'Пауза'}
+function load(j,run){
+ if(j<0||j>=names.length)return
+ if(ready&&!a.paused&&!a.ended)remember(a.currentTime);
+ $('play').disabled=false;const old=i;manual=false;ready=false;a.pause();$('r'+i).classList.remove('active');i=data.i=j;followChapter();save();$('r'+i).classList.add('active')
+ $('num').textContent='ГЛАВА '+(numbers[i]);$('title').textContent=names[i];document.title=(numbers[i])+' · '+names[i]+' — '+current.title
+ $('err').textContent=$('stamp').value='';$('mp3').href=file(i);$('prev').disabled=step(-1)<0;$('next').disabled=step(1)>=names.length
+ target=Math.max(0,data[i]||0);s.max=dur[i];paint(target);$('end').textContent=fmt(dur[i])
+ if('mediaSession' in navigator && window.MediaMetadata)navigator.mediaSession.metadata=new MediaMetadata({title:(numbers[i])+' · '+names[i],artist:current.title,artwork:[{src:'/crown512.png',sizes:'512x512',type:'image/png'}]});a.src=file(i)+(playSaved(i)?'?local='+me.id:'?player='+sizes[i]);a.defaultPlaybackRate=a.playbackRate=+$('rate').value
+ row(old);row(i);if(run)requestPlay();state()
+}
+a.onloadedmetadata=()=>{s.max=a.duration;$('end').textContent=fmt(Math.round(a.duration));ready=true;a.currentTime=Math.min(target,a.duration);a.playbackRate=+$('rate').value;paint(target)}
+window.addEventListener('pagehide',()=>{if(ready&&!a.paused&&!a.ended&&data[i]!==-1)remember(a.currentTime)})
+a.ontimeupdate=()=>{if(ready&&!a.paused&&!a.ended&&!a.seeking){paint(a.currentTime);remember(a.currentTime)}}
+a.onplay=()=>{manual=false;row(i);state();$('err').textContent=''};a.onpause=()=>{state();if(ready&&!a.ended&&data[i]!==-1)remember(a.currentTime)}
+let deadline=0
+$('sleep').onchange=()=>{deadline=+$('sleep').value>0?Date.now()+60000*Number($('sleep').value):0}
+function checkSleep(){if(deadline&&Date.now()>=deadline){deadline=0;$('sleep').value=0;a.pause()}}
+a.addEventListener('timeupdate',checkSleep)
+setInterval(checkSleep,1000)
+if('mediaSession' in navigator){
+ for(const [key,fn] of Object.entries({play:()=>{if(a.paused)start()},pause:()=>a.pause(),nexttrack:()=>$('next').click(),previoustrack:()=>$('prev').click(),seekbackward:()=>move(+s.value-15),seekforward:()=>move(+s.value+15),seekto:e=>move(e.seekTime)})){
+ try{navigator.mediaSession.setActionHandler(key,fn)}catch{}
+ }
+}
+a.onended=()=>{remember(-1);removeFinishedDownload(i);if($('sleep').value==='-1'){$('sleep').value=0;return}if($('auto').checked&&i<names.length-1)load(step(1),true)}
+a.onerror=()=>{$('err').textContent='Не удалось загрузить главу. Обновите страницу или скачайте MP3.'}
+s.oninput=()=>move(+s.value)
+$('jump').onsubmit=e=>{e.preventDefault();let [m,b]=$('stamp').value.split(':').map(Number);if(m*60+b>=+s.max){$('err').textContent='Укажите время до '+$('end').textContent;return}$('err').textContent='';move(m*60+b);$('stamp').value='';$('stamp').blur()}
+$('play').onclick=toggle;$('back').onclick=()=>move(+s.value-15);$('ahead').onclick=()=>move(+s.value+15)
+$('prev').innerHTML=icon('M4 5h3v14H4zm16 0L8 12l12 7z');$('next').innerHTML=icon('M17 5h3v14h-3zM4 5l12 7-12 7z')
+$('prev').onclick=()=>load(step(-1),!a.paused);$('next').onclick=()=>load(step(1),!a.paused)
+for(let r of [.75,.9,1,1.1,1.25,1.5,1.75,2])$('rate').add(new Option(String(r).replace('.',',')+'×',r))
+$('rate').value=data.rate||1;$('rate').onchange=()=>{a.defaultPlaybackRate=a.playbackRate=data.rate=+$('rate').value;save()}
+$('auto').checked=data.auto??true;$('auto').onchange=()=>{data.auto=$('auto').checked;save()}
+document.onkeydown=e=>{if(dialog.open)return;if(e.target.matches('input,select,button,a'))return;if(e.code==='Space'){e.preventDefault();toggle()}if(e.key==='ArrowRight')move(+s.value+15);if(e.key==='ArrowLeft')move(+s.value-15)}
+$('jumpchapter').onchange=function(){if(this.value!==''){const j=+this.value;if(j!==i)load(j,false);else followChapter();$('r'+j).scrollIntoView({block:'center'});this.value=''}}
+if(offline&&!local(i))i=names.findIndex((_,j)=>local(j))
+if(i<0){location.replace('/?offline=1');return}
+load(names[chosen]&&(!offline||local(chosen))?chosen:i,false)
+if(names[chosen])history.replaceState(null,'','/?book='+book)
+function getBackup(){
+ let state={...data,i}
+ if(ready&&!a.ended&&state[i]!==-1)state[i]=a.currentTime
+ return JSON.stringify({format:book+'-player-1',state:convert(state,true)},null,2)
+}
+$('exportData').onclick=()=>{
+ const link=document.createElement('a')
+ link.href=URL.createObjectURL(new Blob([getBackup()],{type:'application/json'}))
+ link.download='king-progress-'+Date.now()+'.json'
+ document.body.append(link);link.click();link.remove();setTimeout(()=>URL.revokeObjectURL(link.href),30000)
+}
+$('importData').onclick=()=>$('fromJSON').click()
+$('fromJSON').onchange=async e=>{
+ const f=e.target.files[0];e.target.value='';if(!f)return
+ try{
+  if(f.size>100000)throw Error()
+  const {format,state:stored}=JSON.parse(await f.text());const state=convert(stored,false)
+  if(format!==book+'-player-1'||!Number.isInteger(state.i)||!names[state.i])throw Error()
+  const next={i:state.i,chapterLimit:data.chapterLimit??50}
+  if(Number.isInteger(state.chapterLimit)&&state.chapterLimit>=1&&state.chapterLimit<=100)next.chapterLimit=state.chapterLimit
+  if([.75,.9,1,1.1,1.25,1.5,1.75,2].includes(state.rate))next.rate=state.rate
+  if(typeof state.auto==='boolean')next.auto=state.auto
+  names.forEach((_,j)=>{const t=state[j];if(t===undefined)return
+    if(t!==-1&&!(Number.isFinite(t)&&t>=0&&t<=dur[j]+2))throw Error()
+    next[j]=t})
+  if(!confirm('Заменить текущие отметки данными из файла? Выбранная глава — '+(numbers[next.i])+'.'))return
+  a.pause();ready=false;data=next;updateChapterList()
+  $('rate').value=next.rate||1;$('auto').checked=next.auto??true
+  load(next.i,false);names.forEach((_,j)=>row(j));save();flush()
+  $('notice').textContent='Прогресс восстановлен. Открыта глава '+(numbers[i])+'.'
+ }catch{$('notice').textContent='Не удалось прочитать файл. Выбери JSON, сохранённый в этом плеере.'}
+}
+active=true
+window.addEventListener('pagehide',flush)
+a.addEventListener('pause',flush)
+a.addEventListener('ended',flush)
+})().catch(()=>{document.getElementById('sync').textContent='Ошибка подключения. Обнови страницу.'})
+</script></html>

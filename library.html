@@ -1,0 +1,9 @@
+<section id="library">
+<div class="bar"><h2>Библиотека</h2><button id="offlineTab">Загруженное</button></div>
+<div id="cards"></div>
+<details hidden id="createSection"><summary>Создать книгу</summary><form id="newbook"><input required maxlength="120" placeholder="Название книги"><input maxlength="90" placeholder="Автор"><button>Создать книгу</button></form></details><div id="manage" hidden>
+<select id="destination" aria-label="Книга для загрузки"></select>
+<p>MP3 до 20 МБ каждый. Номер и название можно исправить в имени файла до загрузки.</p>
+<label class="fileButton">Добавить файл<input style="position:absolute;opacity:0;inset:0;width:100%;cursor:pointer" aria-label="Добавить файл" id="files" type="file" multiple accept=".mp3,audio/mpeg"></label>
+<div id="queue"></div><p id="result" role="status"></p></div>
+</section>

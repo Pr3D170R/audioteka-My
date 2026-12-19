@@ -1,0 +1,7 @@
+node_modules/
+.wrangler/
+.dev.vars*
+.env*
+public/*.mp3
+public/*.bin
+public/*.partial
