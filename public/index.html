@@ -45,6 +45,17 @@
 #zipForm select{display:block;width:100%;margin-top:8px;border:1px solid var(--line);border-radius:10px;padding:8px}
 #zipForm p,#zipForm button{grid-column:1/-1;margin:0}
 #zipSave{background:var(--gold);color:#142934}
+
+#textToggle { width:100%; margin-top:12px; border-radius:14px; border:1px solid #ffce853d; color:var(--gold); gap:10px; font-size:15px; font-weight:600 }
+#textToggle::before { content:""; width:16px; height:12px; background:linear-gradient(currentColor,currentColor) left bottom/65% 2px no-repeat, repeating-linear-gradient(currentColor 0 2px,transparent 2px 5px) left top/100% 9px no-repeat }
+#textToggle[aria-expanded=true] { background:#ffce8510 }
+#textToggle[hidden],#textPanel[hidden] { display:none }
+#textPanel { position:relative; height:clamp(216px,32vh,300px); overflow:hidden; mask-image:linear-gradient(transparent,#000 15%,#000 85%,transparent) }
+#textLines { position:relative; transition:transform .32s ease-out; text-align:left; overflow-wrap:anywhere }
+#textLines p { margin:0; padding:8px 4px; font:600 clamp(18px,2vw,21px)/1.38 system-ui; color:#94adb7; transform:scale(.88); transform-origin:left center; transition:color .22s,transform .28s; cursor:pointer }
+#textLines [aria-current=true] { color:#ffe0ac; transform:scale(1) }
+#textStatus { position:absolute; inset:0; display:grid; place-items:center; color:var(--dim); pointer-events:none }
+@media(prefers-reduced-motion:reduce){#textLines,#textLines p{transition:none}}
 </style>
 <header><div><small>АУДИОКНИГА</small><h1>Аватар Короля</h1></div><button id="archive" hidden>↓ Скачать</button></header>
 <dialog id="zipDialog" aria-labelledby="zipTitle">
@@ -86,6 +97,8 @@
 <div class="bar"><span id="now"></span><form id="jump"><input id="stamp" aria-label="Минуты и секунды" placeholder="м:сс" required pattern="[0-9]{1,2}:[0-5][0-9]"><button>Перейти</button></form><span id="end"></span></div>
 <nav><button id="prev" aria-label="Предыдущая глава"></button><button id="back" aria-label="Назад на 15 секунд">−15</button><button id="play"></button><button id="ahead" aria-label="Вперёд на 15 секунд">+15</button><button id="next" aria-label="Следующая глава"></button></nav>
 <footer><select aria-label="Скорость" id="rate"></select><label><input id="auto" type="checkbox" checked>Автопереход</label><a id="mp3" download>↓ MP3</a></footer><div style="font-size:14px;color:var(--dim)">Таймер сна <select id="sleep" aria-label="Таймер сна"><option value="0">Выкл.</option><option value="-1">До конца главы</option><option value="15">15 минут</option><option value="30">30 минут</option><option value="45">45 минут</option><option value="60">60 минут</option></select></div><div id="err" role="status"></div>
+<button type="button" id="textToggle" aria-expanded="false" aria-controls="textPanel" hidden>Текст главы</button>
+<div id="textPanel" hidden><div id="textLines"></div><div id="textStatus" role="status"></div></div>
 </article><section><div class="bar"><strong>Главы</strong><select aria-label="К главе" id="jumpchapter"><option value="">К главе</option><option value="0">344</option><option value="1">345</option><option value="2">346</option><option value="3">347</option><option value="4">348</option><option value="5">349</option><option value="6">350</option><option value="7">351</option><option value="8">352</option><option value="9">353</option><option value="10">354</option><option value="11">355</option><option value="12">356</option><option value="13">357</option><option value="14">358</option><option value="15">359</option><option value="16">360</option><option value="17">361</option><option value="18">362</option><option value="19">363</option><option value="20">364</option><option value="21">365</option><option value="22">366</option><option value="23">367</option><option value="24">368</option><option value="25">369</option><option value="26">370</option><option value="27">371</option><option value="28">372</option><option value="29">373</option><option value="30">374</option><option value="31">375</option><option value="32">376</option><option value="33">377</option><option value="34">378</option><option value="35">379</option><option value="36">380</option><option value="37">381</option><option value="38">382</option><option value="39">383</option><option value="40">384</option><option value="41">385</option><option value="42">386</option><option value="43">387</option><option value="44">388</option><option value="45">389</option><option value="46">390</option><option value="47">391</option><option value="48">392</option><option value="49">393</option><option value="50">394</option><option value="51">395</option><option value="52">396</option><option value="53">397</option><option value="54">398</option><option value="55">399</option><option value="56">400</option></select></div><form id="chapterSettings"><label for="chapterLimit">Глав на странице</label><input id="chapterLimit" type="number" min="1" max="100" step="1" required><button>Сохранить</button></form>
 <button id="inherit">Вернуть общий лимит</button> <button id="batch">↓ Следующие 3 главы</button><div id="feedback" role="status">Нажми ↓ рядом с главой, чтобы слушать без сети.</div><p id="visibleChapters" role="status"></p><div id="list"></div></section></main>
 <script>
@@ -424,7 +437,7 @@ async function download(indices,batch=false){
    const key=keyFor(j)
    if(local(j)&&!outdated(j)){
     if(!batch&&confirm('Удалить главу '+numbers[j]+' с устройства? Отметка сохранится.')){
-     await cache.delete(key);saved.delete(key);updateChapterList()
+     await cache.delete(key);if(cueUrl(j))await cache.delete(cueUrl(j));saved.delete(key);updateChapterList()
      if(offline){a.pause();await flush();location.reload()}
     }
     continue
@@ -436,6 +449,7 @@ async function download(indices,batch=false){
    if(!blob.size||blob.size!==sizes[j])throw Error('Файл неполный. Повторите загрузку.')
    await cache.put(key,new Response(blob,{headers:{'Content-Type':'audio/mpeg','x-size':blob.size}}))
    saved.set(key,blob.size);updateChapterList()
+   if(cueUrl(j))await readCues(j,true).catch(()=>{})
   }
   $('feedback').textContent='Готово'
   showDownloadHelp()
@@ -455,6 +469,7 @@ async function removeFinishedDownload(index){
  const key=keyFor(index)
  try{
   await cache.delete(key)
+  if(cueUrl(index))await cache.delete(cueUrl(index))
  }catch{
   $('feedback').textContent='Не удалось удалить офлайн-копию главы '+numbers[index]
   return
@@ -579,7 +594,88 @@ $('zipForm').onsubmit=async event=>{
  }
 }
 
-function paint(t){s.value=t;s.style.setProperty('--pct',100*t/s.max+'%');$('now').textContent=fmt(t);s.setAttribute('aria-valuetext',fmt(t))}
+const textToggle = $('textToggle')
+const textPanel = $('textPanel')
+const textLines = $('textLines')
+const cueUrl = j => book === 'king' && numbers[j] >= 460 && numbers[j] <= 605
+  ? '/cues/' + numbers[j] + '.json' : null
+let cues = []
+let activeLine = -1
+let textRequest = 0
+
+async function readCues(j, store = false) {
+  const url = cueUrl(j)
+  if (!url) return []
+  const cached = cache && await cache.match(url)
+  const response = cached || await fetch(url)
+  if (!response.ok) throw Error('Текст недоступен')
+  const rows = await response.json()
+  if (!cached && store && cache && local(j)) {
+    await cache.put(url, Response.json(rows)).catch(() => {})
+  }
+  return rows
+}
+
+function centerLine() {
+  const line = textLines.children[activeLine]
+  if (!line || textPanel.hidden) return
+  const y = (textPanel.clientHeight - line.offsetHeight) / 2 - line.offsetTop
+  textLines.style.transform = 'translateY(' + y + 'px)'
+}
+
+function highlightLine(seconds) {
+  if (textPanel.hidden || !cues.length) return
+  let left = 0, right = cues.length
+  while (left + 1 < right) {
+    const mid = Math.floor((left + right) / 2)
+    if (cues[mid][0] <= seconds) left = mid
+    else right = mid
+  }
+  if (left === activeLine) return
+  textLines.children[activeLine]?.removeAttribute('aria-current')
+  activeLine = left
+  textLines.children[left].setAttribute('aria-current', 'true')
+  centerLine()
+}
+
+async function refreshText() {
+  const request = ++textRequest
+  textToggle.hidden = !cueUrl(i)
+  textPanel.hidden = textToggle.hidden || textToggle.getAttribute('aria-expanded') !== 'true'
+  cues = []
+  activeLine = -1
+  textLines.replaceChildren()
+  if (textPanel.hidden) return
+  $('textStatus').textContent = 'Загружаю текст…'
+  try {
+    const rows = await readCues(i, local(i))
+    if (request !== textRequest) return
+    cues = rows
+    $('textStatus').textContent = ''
+    textLines.style.transition = 'none'
+    textLines.replaceChildren(...rows.map(([time, text]) => {
+      const line = document.createElement('p')
+      line.textContent = text
+      line.onclick = () => move(time)
+      return line
+    }))
+    highlightLine(ready ? a.currentTime : target)
+    requestAnimationFrame(() => { textLines.style.transition = '' })
+  } catch {
+    if (request === textRequest) $('textStatus').textContent = 'Текст недоступен. Открой суфлёр повторно при подключении к сети.'
+  }
+}
+
+textToggle.onclick = () => {
+  const open = textPanel.hidden
+  textToggle.setAttribute('aria-expanded', String(open))
+  textToggle.textContent = open ? 'Скрыть текст' : 'Текст главы'
+  refreshText()
+}
+new ResizeObserver(centerLine).observe(textPanel)
+a.addEventListener('seeked', () => highlightLine(a.currentTime))
+
+function paint(t){highlightLine(t);s.value=t;s.style.setProperty('--pct',100*t/s.max+'%');$('now').textContent=fmt(t);s.setAttribute('aria-valuetext',fmt(t))}
 function remember(t){if(t>0&&t<1)t=0;data[i]=t;save();row(i)}
 function move(t){manual=true;target=Math.max(0,Math.min(+s.max,t));if(ready)a.currentTime=target;paint(target);remember(target)}
 function start(){a.play().catch(e=>{if(e.name!=='AbortError')$('err').textContent='Нажмите кнопку воспроизведения ещё раз.'})}
@@ -593,7 +689,7 @@ function load(j,run){
  $('err').textContent=$('stamp').value='';$('mp3').href=file(i);$('prev').disabled=step(-1)<0;$('next').disabled=step(1)>=names.length
  target=Math.max(0,data[i]||0);s.max=dur[i];paint(target);$('end').textContent=fmt(dur[i])
  if('mediaSession' in navigator && window.MediaMetadata)navigator.mediaSession.metadata=new MediaMetadata({title:(numbers[i])+' · '+names[i],artist:current.title,artwork:[{src:'/crown512.png',sizes:'512x512',type:'image/png'}]});a.src=file(i)+(playSaved(i)?'?local='+me.id:'?player='+sizes[i]);a.defaultPlaybackRate=a.playbackRate=+$('rate').value
- row(old);row(i);if(run)requestPlay();state()
+ refreshText();row(old);row(i);if(run)requestPlay();state()
 }
 a.onloadedmetadata=()=>{s.max=a.duration;$('end').textContent=fmt(Math.round(a.duration));ready=true;a.currentTime=Math.min(target,a.duration);a.playbackRate=+$('rate').value;paint(target)}
 window.addEventListener('pagehide',()=>{if(ready&&!a.paused&&!a.ended&&data[i]!==-1)remember(a.currentTime)})
