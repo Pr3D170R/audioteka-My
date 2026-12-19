@@ -5,3 +5,4 @@ node_modules/
 public/*.mp3
 public/*.bin
 public/*.partial
+.venv/
