@@ -148,6 +148,10 @@ export default {async fetch(req,env){
   const r=await db('INSERT OR IGNORE INTO readers(id,label,keyhash) VALUES (?,?,?)',random(),label,await digest(key)).run()
   return r.meta.changes?json({key}):json({},409)
  }
+ if(!post && /^\/cues\/(46\d|4[7-9]\d|5\d\d|60[0-5])\.json$/.test(p)){
+  const asset=await env.ASSETS.fetch(req)
+  return new Response(asset.body,{status:asset.status,headers:{...headers,'content-type':'application/json;charset=utf-8'}})
+ }
  const name=p.slice(1)
  if(Object.hasOwn(bundles,name)){
   const size=bundles[name];let i=0

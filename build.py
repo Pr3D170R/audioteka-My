@@ -85,3 +85,10 @@ s=re.sub(r'<a download href="391-400.zip">.*?</a></header>',lambda _:read('archi
 s=re.sub(r'(<div id="list"></div>).*?</section></main>',r'\1</section></main>',s)
 s=s.replace('function paint(t)',read('archive.js')+'\nfunction paint(t)')
 Path('public/index.html').write_text(s)
+
+s=s.replace('</article>', '''<button type="button" id="textToggle" aria-expanded="false" aria-controls="textPanel" hidden>Текст главы</button>
+<div id="textPanel" hidden><div id="textLines"></div><div id="textStatus" role="status"></div></div>
+</article>''',1)
+s=s.replace('function paint(t){',read('prompter.js')+'\nfunction paint(t){highlightLine(t);')
+s=s.replace('row(old);row(i);if(run)', 'refreshText();row(old);row(i);if(run)')
+Path('public/index.html').write_text(s)

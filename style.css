@@ -40,3 +40,14 @@
 #zipForm select{display:block;width:100%;margin-top:8px;border:1px solid var(--line);border-radius:10px;padding:8px}
 #zipForm p,#zipForm button{grid-column:1/-1;margin:0}
 #zipSave{background:var(--gold);color:#142934}
+
+#textToggle { width:100%; margin-top:12px; border-radius:14px; border:1px solid #ffce853d; color:var(--gold); gap:10px; font-size:15px; font-weight:600 }
+#textToggle::before { content:""; width:16px; height:12px; background:linear-gradient(currentColor,currentColor) left bottom/65% 2px no-repeat, repeating-linear-gradient(currentColor 0 2px,transparent 2px 5px) left top/100% 9px no-repeat }
+#textToggle[aria-expanded=true] { background:#ffce8510 }
+#textToggle[hidden],#textPanel[hidden] { display:none }
+#textPanel { position:relative; height:clamp(216px,32vh,300px); overflow:hidden; mask-image:linear-gradient(transparent,#000 15%,#000 85%,transparent) }
+#textLines { position:relative; transition:transform .32s ease-out; text-align:left; overflow-wrap:anywhere }
+#textLines p { margin:0; padding:8px 4px; font:600 clamp(18px,2vw,21px)/1.38 system-ui; color:#94adb7; transform:scale(.88); transform-origin:left center; transition:color .22s,transform .28s; cursor:pointer }
+#textLines [aria-current=true] { color:#ffe0ac; transform:scale(1) }
+#textStatus { position:absolute; inset:0; display:grid; place-items:center; color:var(--dim); pointer-events:none }
+@media(prefers-reduced-motion:reduce){#textLines,#textLines p{transition:none}}

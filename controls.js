@@ -76,7 +76,7 @@ async function download(indices,batch=false){
    const key=keyFor(j)
    if(local(j)&&!outdated(j)){
     if(!batch&&confirm('Удалить главу '+numbers[j]+' с устройства? Отметка сохранится.')){
-     await cache.delete(key);saved.delete(key);updateChapterList()
+     await cache.delete(key);if(cueUrl(j))await cache.delete(cueUrl(j));saved.delete(key);updateChapterList()
      if(offline){a.pause();await flush();location.reload()}
     }
     continue
@@ -88,6 +88,7 @@ async function download(indices,batch=false){
    if(!blob.size||blob.size!==sizes[j])throw Error('Файл неполный. Повторите загрузку.')
    await cache.put(key,new Response(blob,{headers:{'Content-Type':'audio/mpeg','x-size':blob.size}}))
    saved.set(key,blob.size);updateChapterList()
+   if(cueUrl(j))await readCues(j,true).catch(()=>{})
   }
   $('feedback').textContent='Готово'
   showDownloadHelp()
@@ -107,6 +108,7 @@ async function removeFinishedDownload(index){
  const key=keyFor(index)
  try{
   await cache.delete(key)
+  if(cueUrl(index))await cache.delete(cueUrl(index))
  }catch{
   $('feedback').textContent='Не удалось удалить офлайн-копию главы '+numbers[index]
   return
