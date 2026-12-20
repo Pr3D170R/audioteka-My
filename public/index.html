@@ -399,6 +399,27 @@ names.forEach((name,j)=>{
  const dl=document.createElement('button');dl.className='dl';dl.id='dl'+j;dl.onclick=()=>download([j]);$('r'+j).lastChild.replaceWith(dl)
  $('r'+j).firstChild.onclick=()=>{if(i===j)toggle();else load(j,true);if(innerWidth<=800)window.scrollTo(0,0)};row(j)
 })
+// Both current voices share the same timeline. Only these static audio paths
+// depend on /cues/<chapter>.json; uploads and other chapters are independent.
+function cuePathForAudio(path){
+ const match=/^\/(?:film\/)?(\d+)\.mp3$/.exec(path)
+ const number=Number(match?.[1])
+ return number>=460&&number<=620?'/cues/'+number+'.json':null
+}
+async function deleteSavedChapter(index){
+ const key=keyFor(index),text=cuePathForAudio(key)
+ await cache.delete(key)
+ saved.delete(key)
+ savedVersions.delete(key)
+ if(!text)return
+ try{
+  const requests=await cache.keys()
+  const needed=requests.some(request=>cuePathForAudio(new URL(request.url).pathname)===text)
+  if(!needed)await cache.delete(text)
+ }catch{
+  // Retaining an unused text is safer than losing another voice's offline text.
+ }
+}
 const limited=()=>data.bookLimit??data.chapterLimit??me.globalLimit??50
 const local=j=>saved.has(keyFor(j))
 const outdated=j=>local(j)&&outdatedAudio(saved.get(keyFor(j)),savedVersions.get(keyFor(j)),sizes[j],versionFor(j))
@@ -477,7 +498,7 @@ async function download(indices,batch=false){
    const key=keyFor(j)
    if(local(j)&&!outdated(j)){
     if(!batch&&confirm('Удалить главу '+numbers[j]+' с устройства? Отметка сохранится.')){
-     await cache.delete(key);if(cueUrl(j))await cache.delete(cueUrl(j));saved.delete(key);savedVersions.delete(key);updateChapterList()
+     await deleteSavedChapter(j);updateChapterList()
      if(offline){a.pause();await flush();location.reload()}
     }
     continue
@@ -508,16 +529,12 @@ updateChapterList()
 
 async function removeFinishedDownload(index){
  if(!local(index))return
- const key=keyFor(index)
  try{
-  await cache.delete(key)
-  if(cueUrl(index))await cache.delete(cueUrl(index))
+  await deleteSavedChapter(index)
  }catch{
   $('feedback').textContent='Не удалось удалить офлайн-копию главы '+numbers[index]
   return
  }
- saved.delete(key)
- savedVersions.delete(key)
  updateChapterList()
  $('feedback').textContent='Глава '+numbers[index]+' прослушана. Офлайн-копия удалена.'
  if(offline && i===index && a.ended){
@@ -640,20 +657,20 @@ $('zipForm').onsubmit=async event=>{
 const textToggle = $('textToggle')
 const textPanel = $('textPanel')
 const textLines = $('textLines')
-const cueUrl = j => book === 'king' && numbers[j] >= 460 && numbers[j] <= 620
-  ? '/cues/' + numbers[j] + '.json' : null
+const cueUrl = j => book === 'king' ? cuePathForAudio(keyFor(j)) : null
 let cues = []
 let activeLine = -1
 let textRequest = 0
 
 async function readCues(j, store = false) {
   const url = cueUrl(j)
+  const audioKey = keyFor(j)
   if (!url) return []
   const cached = cache && await cache.match(url)
   const response = cached || await fetch(url)
   if (!response.ok) throw Error('Текст недоступен')
   const rows = await response.json()
-  if (!cached && store && cache && local(j)) {
+  if (!cached && store && cache && await cache.match(audioKey)) {
     await cache.put(url, Response.json(rows)).catch(() => {})
   }
   return rows

@@ -1,20 +1,20 @@
 const textToggle = $('textToggle')
 const textPanel = $('textPanel')
 const textLines = $('textLines')
-const cueUrl = j => book === 'king' && numbers[j] >= 460 && numbers[j] <= 620
-  ? '/cues/' + numbers[j] + '.json' : null
+const cueUrl = j => book === 'king' ? cuePathForAudio(keyFor(j)) : null
 let cues = []
 let activeLine = -1
 let textRequest = 0
 
 async function readCues(j, store = false) {
   const url = cueUrl(j)
+  const audioKey = keyFor(j)
   if (!url) return []
   const cached = cache && await cache.match(url)
   const response = cached || await fetch(url)
   if (!response.ok) throw Error('Текст недоступен')
   const rows = await response.json()
-  if (!cached && store && cache && local(j)) {
+  if (!cached && store && cache && await cache.match(audioKey)) {
     await cache.put(url, Response.json(rows)).catch(() => {})
   }
   return rows
