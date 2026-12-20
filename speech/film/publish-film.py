@@ -15,7 +15,12 @@ def command(args,input=None):
 def api(path,payload=None,method=None):
  args=['gh','api',path]
  if payload is not None:args+=['--method',method or 'POST','--input','-']
- return json.loads(command(args,json.dumps(payload) if payload is not None else None))
+ for attempt in range(3):
+  try:return json.loads(command(args,json.dumps(payload) if payload is not None else None))
+  except RuntimeError as error:
+   transient=any(code in str(error) for code in ('HTTP 502','HTTP 503','HTTP 504'))
+   if payload is not None or not transient or attempt==2:raise
+   time.sleep(3*(attempt+1))
 def assets_for(release):
  result={}
  for page in range(1,10):
