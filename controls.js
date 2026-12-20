@@ -1,6 +1,6 @@
 const limited=()=>data.bookLimit??data.chapterLimit??me.globalLimit??50
 const local=j=>saved.has(keyFor(j))
-const outdated=j=>local(j)&&saved.get(keyFor(j))!==sizes[j]
+const outdated=j=>local(j)&&outdatedAudio(saved.get(keyFor(j)),savedVersions.get(keyFor(j)),sizes[j],versionFor(j))
 const playSaved=j=>local(j)&&(!outdated(j)||!navigator.onLine)
 function showDownloadHelp(){
  const needsUpdate=numbers.some((_,j)=>outdated(j)&&!$('r'+j).hidden)
@@ -76,17 +76,19 @@ async function download(indices,batch=false){
    const key=keyFor(j)
    if(local(j)&&!outdated(j)){
     if(!batch&&confirm('Удалить главу '+numbers[j]+' с устройства? Отметка сохранится.')){
-     await cache.delete(key);if(cueUrl(j))await cache.delete(cueUrl(j));saved.delete(key);updateChapterList()
+     await cache.delete(key);if(cueUrl(j))await cache.delete(cueUrl(j));saved.delete(key);savedVersions.delete(key);updateChapterList()
      if(offline){a.pause();await flush();location.reload()}
     }
     continue
    }
    $('feedback').textContent='Загружаю главу '+numbers[j]+'…'
-   const r=await fetch(key,{cache:'no-store'})
+   const r=await fetch(key+'?version='+encodeURIComponent(versionFor(j)),{cache:'no-store'})
    if(r.status!==200)throw Error('Не удалось получить аудио.')
    const blob=await r.blob()
-   if(!blob.size||blob.size!==sizes[j])throw Error('Файл неполный. Повторите загрузку.')
-   await cache.put(key,new Response(blob,{headers:{'Content-Type':'audio/mpeg','x-size':blob.size}}))
+   const version=versionFor(j)
+   const response=await versionedAudioResponse(blob,sizes[j],version)
+   await cache.put(key,response)
+   savedVersions.set(key,version)
    saved.set(key,blob.size);updateChapterList()
    if(cueUrl(j))await readCues(j,true).catch(()=>{})
   }
@@ -114,6 +116,7 @@ async function removeFinishedDownload(index){
   return
  }
  saved.delete(key)
+ savedVersions.delete(key)
  updateChapterList()
  $('feedback').textContent='Глава '+numbers[index]+' прослушана. Офлайн-копия удалена.'
  if(offline && i===index && a.ended){

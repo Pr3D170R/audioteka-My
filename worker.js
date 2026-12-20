@@ -1,3 +1,4 @@
+import { audioVersion } from './audio-version.js'
 import filmAssets from './film-assets.json'
 import { releaseAudio } from './release-audio.js'
 import releaseAssets from './release-assets.json'
@@ -58,7 +59,7 @@ export default {async fetch(req,env){
   await db('DELETE FROM sessions WHERE hash=?',hash).run()
   return json({},200,{'set-cookie':cookie('',0)})
  }
- if(p==='/audio-variants'&&!post)return json(Object.fromEntries(Object.entries(filmAssets).map(([number,asset])=>[number,{size:asset.size,duration:asset.duration}])))
+ if(p==='/audio-variants'&&!post)return json(Object.fromEntries(Object.entries(filmAssets).map(([number,asset])=>[number,{size:asset.size,duration:asset.duration,version:audioVersion(asset)}])))
  const filmMatch=/^\/film\/(5\d\d|60[0-5])\.mp3$/.exec(p)
  if(filmMatch&&!post){
   const asset=filmAssets[filmMatch[1]]

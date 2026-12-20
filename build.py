@@ -18,7 +18,22 @@ def audio_size(number):
   return local.stat().st_size
  return release_assets[name]['size']
 sizes=[audio_size(n) for n in range(344,401+len(extra))]
+def audio_version(number):
+ name=('Avatar-344' if number==344 else str(number))+'.mp3'
+ asset=release_assets.get(name,{})
+ if asset.get('sha256'):
+  return 'sha256:'+asset['sha256']
+ local=Path('public')/name
+ if local.is_file():
+  import hashlib
+  return 'sha256:'+hashlib.sha256(local.read_bytes()).hexdigest()
+ if asset.get('parts'):
+  return 'parts:'+'.'.join(str(part.get('sha256') or part['id']) for part in asset['parts'])
+ return 'asset:'+str(asset['id']) if asset.get('id') is not None else ''
+versions=[audio_version(n) for n in range(344,401+len(extra))]
+
 s=s.replace("const resp=await fetch('/me',",read('library.js').replace('STATIC_AUDIO',json.dumps(extra,ensure_ascii=False).replace('<',r'\u003c'))+f"const sizes=(book==='king'?{sizes}:[]).concat(chapters.map(t=>t.size))\nconst resp=await fetch(endpoint('/me'),")
+s=s.replace('const sizes=',read('audio-version.js').replace('export ', '')+'\nconst originalVersions=(book==="king"?'+json.dumps(versions)+':[]).concat(chapters.map(track=>"track:"+track.id))\nconst versionFor=j=>usesFilm(j)?filmVariants[numbers[j]].version||"":originalVersions[j]||""\nconst sizes=',1)
 s=s.replace('const me=await resp.json()','const me=await resp.json()\n'+read('cards.js'))
 s=s.replace("post('/sync',{rev,state:data})","post(endpoint('/sync'),{reader:me.id,rev,state:convert(data,true)})").replace("const localKey='shelf:'+me.id","const localKey='shelf:'+me.id+(book==='king'?'':':'+book)")
 s=s.replace('draft?.pending&&draft.rev===rev','draft&&(draft.rev>rev||draft.pending&&(draft.rev===rev||!navigator.onLine||confirm("На другом устройстве есть изменения. Использовать позицию с этого устройства? Отмена загрузит серверную версию.")))').replace('data=draft.state;pending=true','data=draft.stable?convert(draft.state,false):draft.state;pending=draft.pending;rev=Math.max(rev,draft.rev)').replace('{state:data,rev,pending}','{state:convert(data,true),stable:true,rev,pending}')
@@ -56,7 +71,7 @@ if(!$('library').hidden){
 let i=data.i??Math.max(0,names.length-(data.bookLimit??data.chapterLimit??me.globalLimit??50))""")
 s=s.replace(" $('r'+j).firstChild.onclick", """ const dl=document.createElement('button');dl.className='dl';dl.id='dl'+j;dl.onclick=()=>download([j]);$('r'+j).lastChild.replaceWith(dl)
  $('r'+j).firstChild.onclick""")
-s=s.replace("+' — Аватар Короля'","+' — '+current.title").replace("artist:'Аватар Короля'","artist:current.title").replace("a.src=file(i)+'?player=2'","a.src=file(i)+(playSaved(i)?'?local='+me.id:'?player='+sizes[i])").replace("disabled=!i;","disabled=step(-1)<0;").replace("disabled=i===names.length-1","disabled=step(1)>=names.length").replace('load(i+1,','load(step(1),').replace('load(i-1,','load(step(-1),')
+s=s.replace("+' — Аватар Короля'","+' — '+current.title").replace("artist:'Аватар Короля'","artist:current.title").replace("a.src=file(i)+'?player=2'","a.src=audioPlayerSource(file(i),me.id,playSaved(i),versionFor(i),sizes[i])").replace("disabled=!i;","disabled=step(-1)<0;").replace("disabled=i===names.length-1","disabled=step(1)>=names.length").replace('load(i+1,','load(step(1),').replace('load(i-1,','load(step(-1),')
 s=s[:s.index('const chosen=Number')]+"""if(offline&&!local(i))i=names.findIndex((_,j)=>local(j))
 if(i<0){location.replace('/?offline=1');return}
 load(names[chosen]&&(!offline||local(chosen))?chosen:i,false)
