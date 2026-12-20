@@ -1,0 +1,489 @@
+{
+  "engine": "speech/461-600/voices600.py",
+  "engine_sha256": "2cee40e4cd1857bd688abbc99e1eda0a7a1e06f1d9b4a15952543970c1eab5f6",
+  "models": {
+    "ru.pt": "896ab96347d5bd781ab97959d4fd6885620e5aab52405d3445626eb7c1414b00",
+    "man10.pt": "3511178352a94ab98d8feaf6700e6984f4b3696c04bfdb854b568c852049cae0",
+    "man9.pt": "f1d28fd59b9adbda26f749a50f6447d74cb8e5f408dc073592d2883cabd87d42",
+    "trial/bun.pt": "c0e80d1a0b871aeccf86bce7a53029a5dc7a0e3afebef9ac66be8909650775a9",
+    "redo/K.pt": "12597140367b930d52961bcef0348f67de26e73fce42a33053d642b299c0de73"
+  },
+  "chapters": [
+    {
+      "chapter": 606,
+      "title": "Глава 606. Сбор",
+      "duration": 632.3091666666667,
+      "segments": 60,
+      "sha256": "d29b55f0de0ab9b11ecae1ee4d00bd52e3b41cdcae497736bbcdc686834e5600",
+      "bytes": 7588932,
+      "voices": {
+        "B": [
+          "trial/bun.pt",
+          1.09
+        ],
+        "C": [
+          "xenia",
+          1.015
+        ],
+        "E": [
+          "eugene",
+          0.965
+        ],
+        "n": [
+          "man10.pt",
+          1
+        ],
+        "w": [
+          "man9.pt",
+          0.92
+        ]
+      }
+    },
+    {
+      "chapter": 607,
+      "title": "Глава 607. Особый день",
+      "duration": 632.0826666666667,
+      "segments": 63,
+      "sha256": "351133ad634abb8e2baeb3556e96ebed751caf5aab063b9a846d2d8ed5e243c6",
+      "bytes": 7586065,
+      "voices": {
+        "B": [
+          "trial/bun.pt",
+          1.09
+        ],
+        "C": [
+          "xenia",
+          1.015
+        ],
+        "E": [
+          "eugene",
+          0.965
+        ],
+        "n": [
+          "man10.pt",
+          1
+        ]
+      }
+    },
+    {
+      "chapter": 608,
+      "title": "Глава 608. Невообразимое дело",
+      "duration": 664.5621666666667,
+      "segments": 108,
+      "sha256": "214556788760d2b7b466f845c00df20ddb68953f5b81345d0f9203da0fb5257c",
+      "bytes": 7976031,
+      "voices": {
+        "B": [
+          "trial/bun.pt",
+          1.09
+        ],
+        "C": [
+          "xenia",
+          1.015
+        ],
+        "E": [
+          "eugene",
+          0.965
+        ],
+        "T": [
+          "kseniya",
+          0.97
+        ],
+        "n": [
+          "man10.pt",
+          1
+        ]
+      }
+    },
+    {
+      "chapter": 609,
+      "title": "Глава 609. Неожиданность рядом",
+      "duration": 648.5082083333333,
+      "segments": 142,
+      "sha256": "cc1a257f6f596d9978458f9eeacb2ca37d78fddce23f572d2f6de5299bd01f81",
+      "bytes": 7783361,
+      "voices": {
+        "B": [
+          "trial/bun.pt",
+          1.09
+        ],
+        "C": [
+          "xenia",
+          1.015
+        ],
+        "E": [
+          "eugene",
+          0.965
+        ],
+        "M": [
+          "man9.pt",
+          0.935
+        ],
+        "Q": [
+          "aidar",
+          0.94
+        ],
+        "T": [
+          "kseniya",
+          0.97
+        ],
+        "n": [
+          "man10.pt",
+          1
+        ]
+      }
+    },
+    {
+      "chapter": 610,
+      "title": "Глава 610. Прибытие Вэй Чэня",
+      "duration": 637.742625,
+      "segments": 95,
+      "sha256": "843aca556cd12ca6dd9be7d9606871515593cc15089fd0bb4f8251a1dd332414",
+      "bytes": 7654044,
+      "voices": {
+        "B": [
+          "trial/bun.pt",
+          1.09
+        ],
+        "C": [
+          "xenia",
+          1.015
+        ],
+        "E": [
+          "eugene",
+          0.965
+        ],
+        "Q": [
+          "aidar",
+          0.94
+        ],
+        "n": [
+          "man10.pt",
+          1
+        ],
+        "w": [
+          "man9.pt",
+          0.92
+        ]
+      }
+    },
+    {
+      "chapter": 611,
+      "title": "Глава 611. Настоящее начало",
+      "duration": 657.3430833333333,
+      "segments": 143,
+      "sha256": "3454de154a7340aa82b4544af24d8e28883bcc97296bf8936ad88ea1b2c86c3f",
+      "bytes": 7889339,
+      "voices": {
+        "B": [
+          "trial/bun.pt",
+          1.09
+        ],
+        "C": [
+          "xenia",
+          1.015
+        ],
+        "E": [
+          "eugene",
+          0.965
+        ],
+        "n": [
+          "man10.pt",
+          1
+        ],
+        "w": [
+          "man9.pt",
+          0.92
+        ]
+      }
+    },
+    {
+      "chapter": 612,
+      "title": "Глава 612. Проиграть битву, но выиграть войну",
+      "duration": 642.07875,
+      "segments": 90,
+      "sha256": "980b53e7a794f8df0159bc9052038246b2258ee67da9fe4efd1974f55c083e53",
+      "bytes": 7706203,
+      "voices": {
+        "B": [
+          "trial/bun.pt",
+          1.09
+        ],
+        "C": [
+          "xenia",
+          1.015
+        ],
+        "E": [
+          "eugene",
+          0.965
+        ],
+        "n": [
+          "man10.pt",
+          1
+        ],
+        "w": [
+          "man9.pt",
+          0.92
+        ]
+      }
+    },
+    {
+      "chapter": 613,
+      "title": "Глава 613. Сопартиец",
+      "duration": 615.8318333333333,
+      "segments": 101,
+      "sha256": "c3dedcbe602ab621e7ff84df9164718999749d0d1ba93e74b57dfabaa87bab1c",
+      "bytes": 7391086,
+      "voices": {
+        "B": [
+          "trial/bun.pt",
+          1.09
+        ],
+        "C": [
+          "xenia",
+          1.015
+        ],
+        "E": [
+          "eugene",
+          0.965
+        ],
+        "T": [
+          "kseniya",
+          0.97
+        ],
+        "n": [
+          "man10.pt",
+          1
+        ],
+        "w": [
+          "man9.pt",
+          0.92
+        ]
+      }
+    },
+    {
+      "chapter": 614,
+      "title": "Глава 614. Сведение счётов",
+      "duration": 697.2590416666667,
+      "segments": 178,
+      "sha256": "ab1ec23d8cb9ac64247a9e60244c803e15e59fc5503e35f576e98c6b3aad6c8e",
+      "bytes": 8368281,
+      "voices": {
+        "B": [
+          "trial/bun.pt",
+          1.09
+        ],
+        "C": [
+          "xenia",
+          1.015
+        ],
+        "E": [
+          "eugene",
+          0.965
+        ],
+        "T": [
+          "kseniya",
+          0.97
+        ],
+        "n": [
+          "man10.pt",
+          1
+        ],
+        "w": [
+          "man9.pt",
+          0.92
+        ]
+      }
+    },
+    {
+      "chapter": 615,
+      "title": "Глава 615. Фестиваль Цинмин",
+      "duration": 615.9409583333334,
+      "segments": 96,
+      "sha256": "c0ac9b4fd65cee93319630388fa35e1eed649246ce8685a4563b9c97f9cc0b92",
+      "bytes": 7392539,
+      "voices": {
+        "C": [
+          "xenia",
+          1.015
+        ],
+        "E": [
+          "eugene",
+          0.965
+        ],
+        "L": [
+          "aidar",
+          0.99
+        ],
+        "S": [
+          "baya",
+          1.01
+        ],
+        "n": [
+          "man10.pt",
+          1
+        ]
+      }
+    },
+    {
+      "chapter": 616,
+      "title": "Глава 616. Су Муцю",
+      "duration": 636.7037083333333,
+      "segments": 82,
+      "sha256": "8e078f61184cf6cc4955ddf6c372597e6c5caeef82f96bb823f84d989a86af49",
+      "bytes": 7641641,
+      "voices": {
+        "C": [
+          "xenia",
+          1.015
+        ],
+        "E": [
+          "eugene",
+          0.965
+        ],
+        "S": [
+          "baya",
+          1.01
+        ],
+        "n": [
+          "man10.pt",
+          1
+        ]
+      }
+    },
+    {
+      "chapter": 617,
+      "title": "Глава 617. Давайте все будем больше работать",
+      "duration": 625.2394583333333,
+      "segments": 106,
+      "sha256": "0f4ef3e8f78286d72a0f81194cc7709353d325c2938843ae8e4299178c5257ff",
+      "bytes": 7504026,
+      "voices": {
+        "B": [
+          "trial/bun.pt",
+          1.09
+        ],
+        "C": [
+          "xenia",
+          1.015
+        ],
+        "E": [
+          "eugene",
+          0.965
+        ],
+        "S": [
+          "baya",
+          1.01
+        ],
+        "T": [
+          "kseniya",
+          0.97
+        ],
+        "n": [
+          "man10.pt",
+          1
+        ],
+        "w": [
+          "man9.pt",
+          0.92
+        ]
+      }
+    },
+    {
+      "chapter": 618,
+      "title": "Глава 618. Тренировочная комната",
+      "duration": 609.198875,
+      "segments": 87,
+      "sha256": "2c3b90a5a465fe8bfaf4ae83836a69d181b1ba4d29a79e36adc1479281bdf312",
+      "bytes": 7311621,
+      "voices": {
+        "B": [
+          "trial/bun.pt",
+          1.09
+        ],
+        "C": [
+          "xenia",
+          1.015
+        ],
+        "E": [
+          "eugene",
+          0.965
+        ],
+        "L": [
+          "aidar",
+          0.99
+        ],
+        "T": [
+          "kseniya",
+          0.97
+        ],
+        "n": [
+          "man10.pt",
+          1
+        ],
+        "w": [
+          "man9.pt",
+          0.92
+        ]
+      }
+    },
+    {
+      "chapter": 619,
+      "title": "Глава 619. Ваша совесть чиста?",
+      "duration": 629.7918333333333,
+      "segments": 99,
+      "sha256": "d0e1c1ceb41344c3c4f2e95e1331f98563451f031b26c9c1cc16ea276ba0642a",
+      "bytes": 7558719,
+      "voices": {
+        "C": [
+          "xenia",
+          1.015
+        ],
+        "E": [
+          "eugene",
+          0.965
+        ],
+        "n": [
+          "man10.pt",
+          1
+        ],
+        "w": [
+          "man9.pt",
+          0.92
+        ]
+      }
+    },
+    {
+      "chapter": 620,
+      "title": "Глава 620. Исключение Великолепной Эры",
+      "duration": 633.4045833333333,
+      "segments": 52,
+      "sha256": "1f394c46ff70ce4afdcb810299627098c531038de4227207a49ad719cc0a83fc",
+      "bytes": 7601936,
+      "voices": {
+        "C": [
+          "xenia",
+          1.015
+        ],
+        "E": [
+          "eugene",
+          0.965
+        ],
+        "K": [
+          "redo/K.pt",
+          1.045
+        ],
+        "n": [
+          "man10.pt",
+          1
+        ],
+        "w": [
+          "man9.pt",
+          0.92
+        ]
+      }
+    }
+  ],
+  "duration": 9577.996958333333,
+  "bytes": 114953824
+}

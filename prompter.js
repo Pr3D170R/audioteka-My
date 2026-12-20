@@ -1,7 +1,7 @@
 const textToggle = $('textToggle')
 const textPanel = $('textPanel')
 const textLines = $('textLines')
-const cueUrl = j => book === 'king' && numbers[j] >= 460 && numbers[j] <= 605
+const cueUrl = j => book === 'king' && numbers[j] >= 460 && numbers[j] <= 620
   ? '/cues/' + numbers[j] + '.json' : null
 let cues = []
 let activeLine = -1
