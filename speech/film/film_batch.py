@@ -1,7 +1,7 @@
 from voices import *
 import hashlib,time,sys,gc,ctypes
 from collections import defaultdict,Counter
-ROOT=Path('/workspace/work')
+ROOT=Path(os.environ.get('AUDIO_WORKSPACE','/workspace/work'))
 DEST=ROOT/'film-output'
 DEST.mkdir(exist_ok=True)
 config=json.loads((ROOT/'film/voices.json').read_text())
