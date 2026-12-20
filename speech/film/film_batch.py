@@ -37,6 +37,7 @@ def profile_for(rows,j):
   if identity.replace('ё','е') in aside:return target
  return name
 
+torch.backends.mkldnn.enabled=False
 model=Converter()
 model.m.requires_grad_(False)
 torch.set_num_threads(2)
@@ -89,6 +90,10 @@ for n in map(int,sys.argv[1:]):
  src=ROOT/f'shelf/public/{n}.mp3'
  x=np.frombuffer(sp.check_output(['ffmpeg','-v','error','-i',str(src),'-ar',str(s),'-ac','1','-f','f32le','-']),'<f4').copy()
  used=[]
+ cache_root=DEST/'segments'/str(n)
+ cache_root.mkdir(parents=True,exist_ok=True)
+ source_hash=hashlib.sha256(src.read_bytes()).hexdigest()
+ base_key=source_hash+json.dumps(config,sort_keys=True,ensure_ascii=False)+'film-v1'
  start=time.time()
  for j,(paragraph,role,text) in enumerate(rows):
   if role=='n':continue
@@ -97,6 +102,14 @@ for n in map(int,sys.argv[1:]):
   # Wei Chen has no confirmed film reference. Retain the configured synthetic voice.
   if not profiles[name].get('reference'):continue
   t,d=times[j];a=round(t*s);b=min(len(x),round((t+d)*s))
+  segment_key=hashlib.sha256((base_key+str(j)+name).encode()).hexdigest()[:20]
+  segment_path=cache_root/(str(j)+'-'+segment_key+'.npy')
+  if segment_path.exists():
+   cached=np.load(segment_path,allow_pickle=False)
+   if len(cached)==b-a and np.isfinite(cached).all():
+    x[a:b]=cached
+    print(n,j,'CACHED',flush=True)
+    continue
   source=x[a:b].copy()
   converted=[]
   for chunk_number,chunk in enumerate(chunks_at_pauses(source)):
@@ -116,6 +129,10 @@ for n in map(int,sys.argv[1:]):
   result=np.concatenate(converted)
   assert len(result)==b-a
   x[a:b]=result
+  temporary_segment=segment_path.with_suffix('.tmp')
+  with temporary_segment.open('wb') as stream:
+   np.save(stream,x[a:b],allow_pickle=False)
+  temporary_segment.replace(segment_path)
   del source,converted,result
   gc.collect()
   allocator.malloc_trim(0)

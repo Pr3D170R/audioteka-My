@@ -1,6 +1,6 @@
 """Upload, verify and publish one completed film chapter."""
 from pathlib import Path
-import os,json,subprocess,hashlib,time,sys
+import os,json,subprocess,hashlib,time,sys,shutil
 ROOT=Path('/workspace/work')
 project=ROOT/'release-project'
 repo='Pr3D170R/audioteka-My'
@@ -97,3 +97,5 @@ print('PUBLISHED',n,commit['sha'],flush=True)
 for path in files:
  if path!=audio:path.unlink()
 if n!=500:audio.unlink()
+
+shutil.rmtree(ROOT/f'film-output/segments/{n}',ignore_errors=True)

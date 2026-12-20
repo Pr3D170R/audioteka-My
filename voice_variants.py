@@ -11,7 +11,10 @@ def apply_variant_ui(html):
         '\n<footer><select aria-label="Скорость" ', 1)
     html = html.replace('function file(j){', """let preferredVoice='old'
 try{preferredVoice=localStorage.getItem('audio-voice:'+book)||'old'}catch{}
-const variantsResponse=await fetch('/audio-variants',{cache:'no-store'}).catch(()=>null)
+const variantCache=window.caches?await caches.open('film-catalog-v1').catch(()=>null):null
+let variantsResponse=await fetch('/audio-variants',{cache:'no-store'}).catch(()=>null)
+if(variantsResponse?.ok&&variantCache)await variantCache.put('/audio-variants',variantsResponse.clone()).catch(()=>{})
+if(!variantsResponse?.ok&&variantCache)variantsResponse=await variantCache.match('/audio-variants').catch(()=>null)
 const filmVariants=variantsResponse?.ok?await variantsResponse.json():{}
 const usesFilm=j=>book==='king'&&preferredVoice==='film'&&!!filmVariants[numbers[j]]
 function file(j){
