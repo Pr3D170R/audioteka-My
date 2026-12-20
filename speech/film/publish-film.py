@@ -204,7 +204,7 @@ def main():
     print('PUBLISHED', n, result['deployed_sha'], flush=True)
     if n != 500:
         audio.unlink()
-    shutil.rmtree(args.audio_dir / 'segments' / str(n), ignore_errors=True)
+    # Keep verified segments for selective regeneration after editorial changes.
 
 
 if __name__ == '__main__':

@@ -1,6 +1,6 @@
 """Process and publish chapters sequentially, with a durable checkpoint per chapter."""
 from pathlib import Path
-import os,json,subprocess,time,hashlib
+import os,json,subprocess,time
 root=Path('/workspace/work')
 env=os.environ.copy()
 env['PYTHONPATH']=str(root/'lib')+':'+str(root/'castref')
@@ -19,17 +19,11 @@ for n in range(500,606):
  for attempt in range(1,4):
   state(chapter=n,attempt=attempt,status='rendering',completed=len(list((root/'film-output').glob('*.published'))))
   with (root/f'film-output/{n}.log').open('a') as log:
-   audio=root/f'film-output/{n}-film.mp3'
-   audit=root/f'film-output/{n}.json'
-   valid=False
-   if audio.exists() and audit.exists():
-    try:valid=json.loads(audit.read_text()).get('sha256')==hashlib.sha256(audio.read_bytes()).hexdigest()
-    except json.JSONDecodeError:pass
-   if not valid:
-    result=subprocess.run(['python','-u','film_batch.py',str(n)],cwd=root/'castref',env=env,stdout=log,stderr=subprocess.STDOUT)
-    if result.returncode:
-     if attempt==3:raise RuntimeError(f'Rendering failed: {n}')
-     continue
+   # The renderer validates inputs and artifacts; a matching MP3 alone is insufficient.
+   result=subprocess.run(['python','-u',str(Path(__file__).with_name('film_batch.py')),str(n)],cwd=root/'castref',env=env,stdout=log,stderr=subprocess.STDOUT)
+   if result.returncode:
+    if attempt==3:raise RuntimeError(f'Rendering failed: {n}')
+    continue
    state(chapter=n,attempt=attempt,status='publishing',completed=len(list((root/'film-output').glob('*.published'))))
    result=subprocess.run(['python','-u',str(Path(__file__).with_name('publish-film.py')),str(n)],cwd=root,env=env,stdout=log,stderr=subprocess.STDOUT)
   if result.returncode==0:break
