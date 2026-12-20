@@ -1,3 +1,4 @@
+import filmAssets from './film-assets.json'
 import { releaseAudio } from './release-audio.js'
 import releaseAssets from './release-assets.json'
 function encodePart(bytes){
@@ -56,6 +57,15 @@ export default {async fetch(req,env){
  if(p==='/logout'&&post){
   await db('DELETE FROM sessions WHERE hash=?',hash).run()
   return json({},200,{'set-cookie':cookie('',0)})
+ }
+ if(p==='/audio-variants'&&!post)return json(Object.fromEntries(Object.entries(filmAssets).map(([number,asset])=>[number,{size:asset.size,duration:asset.duration}])))
+ const filmMatch=/^\/film\/(5\d\d|60[0-5])\.mp3$/.exec(p)
+ if(filmMatch&&!post){
+  const asset=filmAssets[filmMatch[1]]
+  if(!asset)return json({},404)
+  if(!env.AUDIO_GITHUB_TOKEN)return json({},503)
+  try{return await releaseAudio(req,env,asset)}
+  catch{return json({error:'Озвучка film временно недоступна'},503)}
  }
  const book=url.searchParams.get('book')||'king'
  if(p==='/catalog'){
