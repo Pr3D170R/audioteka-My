@@ -9,7 +9,15 @@ s=s[:s.index('function updateChapterList')]+read('controls.js')+s[s.index('funct
 s=s.replace('344+i','numbers[i]').replace('344+j','numbers[j]').replace('344+next.i','numbers[next.i]').replace('+name+','+escapeText(name)+').replace("j===0?'Прежняя","book==='king'&&j===0?'Прежняя")
 import json
 extra=json.loads(read('extra.json'))
-sizes=[Path('public/'+(str(n) if n!=344 else 'Avatar-344')+'.mp3').stat().st_size for n in range(344,401+len(extra))]
+release_path=Path('release-assets.json')
+release_assets=json.loads(release_path.read_text()) if release_path.exists() else {}
+def audio_size(number):
+ name=('Avatar-344' if number==344 else str(number))+'.mp3'
+ local=Path('public')/name
+ if local.is_file():
+  return local.stat().st_size
+ return release_assets[name]['size']
+sizes=[audio_size(n) for n in range(344,401+len(extra))]
 s=s.replace("const resp=await fetch('/me',",read('library.js').replace('STATIC_AUDIO',json.dumps(extra,ensure_ascii=False).replace('<',r'\u003c'))+f"const sizes=(book==='king'?{sizes}:[]).concat(chapters.map(t=>t.size))\nconst resp=await fetch(endpoint('/me'),")
 s=s.replace('const me=await resp.json()','const me=await resp.json()\n'+read('cards.js'))
 s=s.replace("post('/sync',{rev,state:data})","post(endpoint('/sync'),{reader:me.id,rev,state:convert(data,true)})").replace("const localKey='shelf:'+me.id","const localKey='shelf:'+me.id+(book==='king'?'':':'+book)")

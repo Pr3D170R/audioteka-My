@@ -1,3 +1,5 @@
+import { releaseAudio } from './release-audio.js'
+import releaseAssets from './release-assets.json'
 function encodePart(bytes){
  if(bytes.toBase64)return bytes.toBase64()
  let raw=''
@@ -165,6 +167,11 @@ export default {async fetch(req,env){
   return new Response(req.method==='HEAD'?null:stream,{headers:{...headers,'content-type':'application/zip','content-disposition':'attachment; filename="'+name+'"'}})
  }
  if(!/^\/(voices-601-605|Avatar-344|\d{3})\.mp3$/.test(p))return json({},404)
+ const releaseAsset=releaseAssets[p.slice(1)]
+ if(releaseAsset && env.AUDIO_GITHUB_TOKEN){
+  try{return await releaseAudio(req,env,releaseAsset)}
+  catch{return json({error:'Хранилище аудио временно недоступно'},503)}
+ }
  const r=await env.ASSETS.fetch(req)
  const range=/^bytes=(\d*)-(\d*)$/.exec(req.headers.get('range')||'')
  if(range&&r.status===200&&req.method==='GET'){
