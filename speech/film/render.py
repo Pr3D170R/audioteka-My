@@ -33,8 +33,15 @@ def load_inputs(script_path, config_path):
         if role not in config["voices"]:
             raise ValueError(f"Строка {index}: неизвестный голос {role!r}")
         voice = dict(config["voices"][role])
-        if voice["speaker"] not in ("aidar", "eugene", "kseniya", "xenia", "baya"):
+        if voice["speaker"] not in ("aidar", "eugene", "kseniya", "xenia", "baya", "random"):
             raise ValueError(f"Голос {role}: неизвестный speaker")
+        if voice.get("voice_path"):
+            path = (config_path.parent / voice["voice_path"]).resolve()
+            if not path.is_file():
+                raise ValueError(f"Нет параметров голоса {path}")
+            voice["voice_path"] = str(path)
+        if voice["speaker"] == "random" and not voice.get("voice_path"):
+            raise ValueError(f"Голос {role}: для random нужен voice_path")
         strength = voice.get("strength", 0.72)
         if not isinstance(strength, (int, float)) or not math.isfinite(strength) or not 0 <= strength <= 1:
             raise ValueError(f"Голос {role}: strength должен быть от 0 до 1")
@@ -112,6 +119,10 @@ def render(args, rows):
     for path in (args.tts, args.converter, args.converter_config):
         hashes[str(path.resolve())] = hashlib.sha256(path.read_bytes()).hexdigest()
     for _, _, _, voice in rows:
+        if voice.get("voice_path"):
+            path = voice["voice_path"]
+            hashes[path] = hashlib.sha256(Path(path).read_bytes()).hexdigest()
+    for _, _, _, voice in rows:
         path = voice.get("reference")
         if not path or path in references:
             continue
@@ -148,7 +159,10 @@ def render(args, rows):
                     samples = []
                     for piece in pieces:
                         # TTS accepts + immediately before an accented vowel.
-                        base = tts.apply_tts(text=piece, speaker=voice["speaker"],
+                        options = {"speaker": voice["speaker"]}
+                        if voice.get("voice_path"):
+                            options["voice_path"] = voice["voice_path"]
+                        base = tts.apply_tts(text=piece, **options,
                                              sample_rate=24000, put_accent=True, put_yo=True).numpy()
                         base = resample_poly(base, 147, 160)
                         if len(base) < 1024:
@@ -189,9 +203,9 @@ def render(args, rows):
         subprocess.run(["ffmpeg", "-v", "error", "-xerror", "-i", str(staging / "chapter.mp3"),
                         "-f", "null", "-"], check=True)
         (staging / "chapter.pcm").unlink()
-        (staging / "segments.json").write_text(json.dumps(timings, ensure_ascii=False, indent=2))
+        (staging / "segments.json").write_text(json.dumps(timings, ensure_ascii=False, indent=2), encoding="utf-8")
         (staging / "render.json").write_text(json.dumps({"models": hashes, "voices": rows,
-                                                         "torch": torch.__version__}, ensure_ascii=False, indent=2))
+                                                         "torch": torch.__version__}, ensure_ascii=False, indent=2), encoding="utf-8")
         create_player(staging / "index.html")
         # Refuse an existing destination, including when another renderer finished first.
         staging.rename(args.output)

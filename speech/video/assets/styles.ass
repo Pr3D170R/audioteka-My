@@ -1,0 +1,15 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Book,Open Sans,42,&H00D5E9F5,&H00FFFFFF,&H00101B26,&H90000000,0,0,0,0,100,100,4,0,1,1,1,8,0,0,0,1
+Style: Heading,Open Sans,24,&H00B7D7E8,&H00FFFFFF,&H00101B26,&H90000000,0,0,0,0,100,100,0,0,1,1,1,8,0,0,0,1
+Style: Active,Open Sans,38,&H00F3F4F7,&H00FFFFFF,&H00101B26,&H90000000,0,0,0,0,100,100,0,0,1,1.3,1.2,7,0,0,0,1
+Style: Context,Open Sans,25,&H889CAEB8,&H00FFFFFF,&H00101B26,&H90000000,0,0,0,0,100,100,0,0,1,1,0,7,0,0,0,1
+Style: Speaker,Open Sans,18,&H00A9D1E6,&H00FFFFFF,&H00101B26,&H90000000,0,0,0,0,100,100,2,0,1,1,1,7,0,0,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text

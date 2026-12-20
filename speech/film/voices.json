@@ -1,10 +1,11 @@
 {
   "voices": {
     "n": {
-      "speaker": "aidar",
+      "speaker": "random",
       "reference": null,
       "strength": 0,
-      "note": "Синтетический рассказчик"
+      "note": "Рассказчик глав 461–600, man10.pt",
+      "voice_path": "../461-600/man10.pt"
     },
     "w": {
       "speaker": "aidar",
@@ -215,6 +216,18 @@
       "reference": "references/Юй Вэньчжоу_film.wav",
       "strength": 0.72,
       "note": "Предварительная идентификация по контексту, требуется проверка"
+    },
+    "extra": {
+      "speaker": "eugene",
+      "reference": null,
+      "strength": 0,
+      "note": "Безымянные игроки и посетители"
+    },
+    "reception": {
+      "speaker": "kseniya",
+      "reference": null,
+      "strength": 0,
+      "note": "Регистратор интернет-кафе"
     }
   },
   "aliases": {

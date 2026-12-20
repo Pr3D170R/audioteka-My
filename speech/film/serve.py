@@ -1,4 +1,4 @@
-"""Serve a rendered chapter with HTTP byte ranges for audio seeking."""
+"""Serve rendered audio or video with HTTP byte ranges for seeking."""
 
 import argparse
 from functools import partial
@@ -11,9 +11,13 @@ import re
 class PlayerHandler(SimpleHTTPRequestHandler):
     def send_head(self):
         self.remaining = None
-        if self.path.split("?")[0] != "/chapter.mp3":
+        media = {"/chapter.mp3": ("chapter.mp3", "audio/mpeg"),
+                 "/video.mp4": ("video.mp4", "video/mp4")}
+        entry = media.get(self.path.split("?")[0])
+        if entry is None:
             return super().send_head()
-        path = Path(self.directory) / "chapter.mp3"
+        filename, content_type = entry
+        path = Path(self.directory) / filename
         if not path.is_file():
             self.send_error(404)
             return None
@@ -38,7 +42,7 @@ class PlayerHandler(SimpleHTTPRequestHandler):
                 self.end_headers()
                 return None
         self.send_response(206 if request else 200)
-        self.send_header("Content-Type", "audio/mpeg")
+        self.send_header("Content-Type", content_type)
         self.send_header("Accept-Ranges", "bytes")
         self.send_header("Content-Length", str(end - start + 1))
         if request:
