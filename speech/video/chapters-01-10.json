@@ -1,0 +1,78 @@
+{
+  "title": "Аватар Короля",
+  "background": "assets/background.png",
+  "channel": {
+    "name": "@Pr3D170r_Voice",
+    "image": "assets/channel.png",
+    "mode": "background",
+    "seconds": 1
+  },
+  "characters": [
+    "Е СЮ",
+    "СУ МУЧЕНГ"
+  ],
+  "output": "output/chapters-01-10",
+  "fps": 10,
+  "chapters": [
+    {
+      "number": 1,
+      "title": "Глава 1",
+      "script": "chapters/1.json",
+      "render": "output/audio/1"
+    },
+    {
+      "number": 2,
+      "title": "Глава 2",
+      "script": "chapters/2.json",
+      "render": "output/audio/2"
+    },
+    {
+      "number": 3,
+      "title": "Глава 3",
+      "script": "chapters/3.json",
+      "render": "output/audio/3"
+    },
+    {
+      "number": 4,
+      "title": "Глава 4",
+      "script": "chapters/4.json",
+      "render": "output/audio/4"
+    },
+    {
+      "number": 5,
+      "title": "Глава 5",
+      "script": "chapters/5.json",
+      "render": "output/audio/5"
+    },
+    {
+      "number": 6,
+      "title": "Глава 6",
+      "script": "chapters/6.json",
+      "render": "output/audio/6"
+    },
+    {
+      "number": 7,
+      "title": "Глава 7",
+      "script": "chapters/7.json",
+      "render": "output/audio/7"
+    },
+    {
+      "number": 8,
+      "title": "Глава 8",
+      "script": "chapters/8.json",
+      "render": "output/audio/8"
+    },
+    {
+      "number": 9,
+      "title": "Глава 9",
+      "script": "chapters/9.json",
+      "render": "output/audio/9"
+    },
+    {
+      "number": 10,
+      "title": "Глава 10",
+      "script": "chapters/10.json",
+      "render": "output/audio/10"
+    }
+  ]
+}

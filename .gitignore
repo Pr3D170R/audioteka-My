@@ -6,3 +6,4 @@ public/*.mp3
 public/*.bin
 public/*.partial
 .venv/
+speech/461-600/ru.pt

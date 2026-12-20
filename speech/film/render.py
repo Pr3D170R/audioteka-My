@@ -189,9 +189,9 @@ def render(args, rows):
         subprocess.run(["ffmpeg", "-v", "error", "-xerror", "-i", str(staging / "chapter.mp3"),
                         "-f", "null", "-"], check=True)
         (staging / "chapter.pcm").unlink()
-        (staging / "segments.json").write_text(json.dumps(timings, ensure_ascii=False, indent=2))
+        (staging / "segments.json").write_text(json.dumps(timings, ensure_ascii=False, indent=2), encoding="utf-8")
         (staging / "render.json").write_text(json.dumps({"models": hashes, "voices": rows,
-                                                         "torch": torch.__version__}, ensure_ascii=False, indent=2))
+                                                         "torch": torch.__version__}, ensure_ascii=False, indent=2), encoding="utf-8")
         create_player(staging / "index.html")
         # Refuse an existing destination, including when another renderer finished first.
         staging.rename(args.output)

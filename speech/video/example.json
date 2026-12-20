@@ -1,0 +1,24 @@
+{
+  "title": "Аватар Короля",
+  "background": "assets/background.png",
+  "channel": {
+    "name": "@Pr3D170r_Voice",
+    "image": "assets/channel.png",
+    "mode": "background",
+    "seconds": 1
+  },
+  "characters": [
+    "Е СЮ",
+    "СУ МУЧЕНГ"
+  ],
+  "output": "output/example",
+  "fps": 10,
+  "chapters": [
+    {
+      "number": 1,
+      "title": "Пробная глава",
+      "script": "examples/chapter.json",
+      "render": "output/audio/example"
+    }
+  ]
+}

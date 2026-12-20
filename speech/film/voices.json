@@ -215,6 +215,18 @@
       "reference": "references/Юй Вэньчжоу_film.wav",
       "strength": 0.72,
       "note": "Предварительная идентификация по контексту, требуется проверка"
+    },
+    "extra": {
+      "speaker": "eugene",
+      "reference": null,
+      "strength": 0,
+      "note": "Безымянные игроки и посетители"
+    },
+    "reception": {
+      "speaker": "kseniya",
+      "reference": null,
+      "strength": 0,
+      "note": "Регистратор интернет-кафе"
     }
   },
   "aliases": {
