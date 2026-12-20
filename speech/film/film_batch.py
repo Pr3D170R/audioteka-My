@@ -9,7 +9,7 @@ profiles=config['voices']
 names={
 'E':'Е Сю','ye':'Е Сю','C':'Чень Го','chen':'Чень Го','T':'Танг Ро','tang':'Танг Ро',
 'B':'Булочка','bun':'Булочка','S':'Су Мученг','H':'Хуан Шаотян',
-'A':'Лю Хао','F':'Лазурный Поток','G':'Цзян Ю','I':'Седьмое Поле','J':'Чунь Илао (Поздняя Весна)',
+'D':'Чунь Илао (Поздняя Весна)','A':'Лю Хао','F':'Лазурный Поток','G':'Цзян Ю','I':'Седьмое Поле','J':'Чунь Илао (Поздняя Весна)',
 'K':'Сун Сян','L':'Спящий Месяц','M':'Менеджер клуба','O':'Ван Екси','P':'Цяо Ифань',
 'Q':'Телекомментатор','R':'Цзян Ю — доклад капитану','U':'Юй Вэньчжоу','V':'Седьмое Поле',
 'W':'Чжан Синьцзе','X':'Цзян Ю','Y':'Спящий Месяц','Z':'Хань Вэньцин',
@@ -74,7 +74,10 @@ def timings(n,rows):
 for n in map(int,sys.argv[1:]):
  dest=DEST/f'{n}-film.mp3'
  audit=DEST/f'{n}.json'
- if dest.exists() and audit.exists():continue
+ if dest.exists() and audit.exists():
+  try:previous=json.loads(audit.read_text())
+  except json.JSONDecodeError:previous={}
+  if previous.get('sha256')==hashlib.sha256(dest.read_bytes()).hexdigest():continue
  folder=ROOT/('voices600' if n<=600 else 'trial')
  rows=json.loads((folder/f'{n}.json').read_text())
  chapter_defaults={}
@@ -120,5 +123,7 @@ for n in map(int,sys.argv[1:]):
  pcm=np.round(np.clip(x,-.998,.998)*32767).astype('<i2').tobytes()
  sp.run(['ffmpeg','-v','error','-y','-f','s16le','-ar',str(s),'-ac','1','-i','-','-b:a','96k','-metadata',f'title=Глава {n} · film','-metadata','album=Аватар Короля','-metadata','comment=Синтетические голоса film; диктор из прежней озвучки',str(dest)],input=pcm,check=True)
  sp.run(['ffmpeg','-v','error','-xerror','-i',str(dest),'-f','null','-'],check=True)
- audit.write_text(json.dumps({'chapter':n,'narrator':'original audio','roles':used,'duration':len(x)/s,'sha256':hashlib.sha256(dest.read_bytes()).hexdigest()},ensure_ascii=False,indent=2))
+ temporary_audit=audit.with_suffix('.tmp')
+ temporary_audit.write_text(json.dumps({'chapter':n,'narrator':'original audio','roles':used,'duration':len(x)/s,'sha256':hashlib.sha256(dest.read_bytes()).hexdigest()},ensure_ascii=False,indent=2))
+ temporary_audit.replace(audit)
  print('DONE',n,round(time.time()-start),dest.stat().st_size,flush=True)
