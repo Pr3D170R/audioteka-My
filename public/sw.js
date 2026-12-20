@@ -5,7 +5,7 @@ self.addEventListener('fetch',event=>{
  const req=event.request,url=new URL(req.url)
  if(req.method!=='GET'||url.origin!==location.origin)return
  const page=['/','/chapters.html','/index.html'].includes(url.pathname)
- if(!page&&!['/me','/catalog'].includes(url.pathname))return
+ if(!page&&!['/me','/catalog','/audio-variants'].includes(url.pathname))return
  event.respondWith((async()=>{
   const store=await caches.open(shell)
   const key=page?'/':req

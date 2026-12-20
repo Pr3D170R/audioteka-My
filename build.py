@@ -100,3 +100,7 @@ s=s.replace('</article>', '''<button type="button" id="textToggle" aria-expanded
 s=s.replace('function paint(t){',read('prompter.js')+'\nfunction paint(t){highlightLine(t);')
 s=s.replace('row(old);row(i);if(run)', 'refreshText();row(old);row(i);if(run)')
 Path('public/index.html').write_text(s)
+
+from voice_variants import apply_variant_ui
+player_path = Path('public/index.html')
+player_path.write_text(apply_variant_ui(player_path.read_text()))
