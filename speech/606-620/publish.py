@@ -1,4 +1,4 @@
-"""Validate and append legacy chapters to the existing private GitHub Release."""
+"""Validate and append legacy chapters to the existing GitHub Release."""
 import argparse,hashlib,json,subprocess,os
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[2]
