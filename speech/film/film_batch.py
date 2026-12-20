@@ -57,6 +57,33 @@ def chunks_at_pauses(source):
 for layer in model.m.modules():
  if hasattr(layer,'weight_g'):torch.nn.utils.remove_weight_norm(layer)
 embeddings={}
+tts=None
+def synthetic_line(text,name,length):
+ global tts
+ if tts is None:
+  torch._C._set_graph_executor_optimize(False)
+  tts=torch.package.PackageImporter(str(ROOT/'ru.pt')).load_pickle('tts_models','model')
+ import textwrap
+ pieces=[]
+ for sentence in re.split(r'(?<=[.!?…])\s+',text):
+  for part in textwrap.wrap(sentence,width=240,break_long_words=False,break_on_hyphens=False):
+   try:
+    wave=tts.apply_tts(text=part,speaker=profiles[name]['speaker'],sample_rate=24000,put_accent=True,put_yo=True).numpy()
+   except Exception:
+    wave=tts.apply_tts(text=part.replace('+',''),speaker=profiles[name]['speaker'],sample_rate=24000,put_accent=True,put_yo=True).numpy()
+   pieces.extend([wave,np.zeros(4320,dtype=np.float32)])
+ raw=np.concatenate(pieces).astype('<f4')
+ factor=(len(raw)/24000)/(length/s)
+ filters=[]
+ while factor<.5:
+  filters.append('atempo=0.5');factor/=.5
+ while factor>2:
+  filters.append('atempo=2');factor/=2
+ filters.extend([f'atempo={factor}',f'apad',f'atrim=duration={length/s}'])
+ encoded=sp.check_output(['ffmpeg','-v','error','-f','f32le','-ar','24000','-ac','1','-i','-','-af',','.join(filters),'-ar',str(s),'-f','f32le','-'],input=raw.tobytes())
+ result=np.frombuffer(encoded,'<f4').copy()
+ result=np.pad(result,(0,max(0,length-len(result))))[:length]
+ return clean(result)
 def target_for(name):
  if name not in embeddings:
   ref=ROOT/'film'/profiles[name]['reference']
@@ -99,9 +126,12 @@ for n in map(int,sys.argv[1:]):
   if role=='n':continue
   name=profile_for(rows,j)
   used.append([j,role,name])
-  # Wei Chen has no confirmed film reference. Retain the configured synthetic voice.
-  if not profiles[name].get('reference'):continue
   t,d=times[j];a=round(t*s);b=min(len(x),round((t+d)*s))
+  if not profiles[name].get('reference'):
+   x[a:b]=synthetic_line(text,name,b-a)
+   print(n,j,'SYNTHETIC',name,flush=True)
+   gc.collect();allocator.malloc_trim(0)
+   continue
   segment_key=hashlib.sha256((base_key+str(j)+name).encode()).hexdigest()[:20]
   segment_path=cache_root/(str(j)+'-'+segment_key+'.npy')
   if segment_path.exists():
