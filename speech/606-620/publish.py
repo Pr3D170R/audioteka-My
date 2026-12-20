@@ -13,10 +13,13 @@ for m in chapters:
 if not a.upload:
  print('Проверены все 15 исходных MP3. Для загрузки используйте --upload.');raise SystemExit(0)
 repo='Pr3D170R/audioteka-My';tag='audio-library-old'
-# An optional runtime secret can authorize the uploads host separately from the connector.
+# Explicit release credentials take precedence over the connector's Git token.
 gh_env=os.environ.copy()
-if os.environ.get('AUDIO_GITHUB_UPLOAD_TOKEN'):
- gh_env['GH_TOKEN']=os.environ['AUDIO_GITHUB_UPLOAD_TOKEN']
+token_name=next((name for name in ('AUDIO_GITHUB_UPLOAD_TOKEN','AUDIO_GITHUB_TOKEN','GH_TOKEN','GITHUB_TOKEN') if gh_env.get(name)),None)
+if token_name:
+ gh_env['GH_TOKEN']=gh_env[token_name]
+else:
+ token_name='gh credential store'
 def api(path):return json.loads(subprocess.check_output(['gh','api',path],text=True,env=gh_env))
 release=api(f'repos/{repo}/releases/tags/{tag}')
 def load_assets():
@@ -36,7 +39,18 @@ for m in chapters:
   digest=old.get('digest')
   if digest and digest!='sha256:'+m['sha256']:raise ValueError(f'Не совпадает SHA-256 {name}')
  else:missing.append(str(source/name))
-if missing:subprocess.run(['gh','release','upload',tag,*missing,'--repo',repo],check=True,env=gh_env)
+if missing:
+ result=subprocess.run(['gh','release','upload',tag,*missing,'--repo',repo],env=gh_env,capture_output=True,text=True)
+ if result.returncode:
+  if '401' in result.stderr or 'Bad credentials' in result.stderr:
+   raise SystemExit(
+    f'GitHub Releases отклонил авторизацию через {token_name}. '
+    'В текущем чате добавьте HTTP-секрет AUDIO_GITHUB_UPLOAD_TOKEN или AUDIO_GITHUB_TOKEN '
+    'с разрешёнными доменами api.github.com и uploads.github.com, затем примените среду к этому чату. '
+    'Токену нужен доступ к Pr3D170R/audioteka-My и Contents: Read and write. '
+    'Если заданы оба секрета, используется AUDIO_GITHUB_UPLOAD_TOKEN. '
+    'Значение токена не выводится; манифест не обновлён.')
+  raise SystemExit(result.stderr.strip() or 'Не удалось загрузить MP3 в GitHub Releases.')
 assets=load_assets()
 entries={}
 for m in chapters:
