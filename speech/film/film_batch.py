@@ -57,6 +57,9 @@ def chunks_at_pauses(source):
 for layer in model.m.modules():
  if hasattr(layer,'weight_g'):torch.nn.utils.remove_weight_norm(layer)
 embeddings={}
+reference_hashes={}
+with Path('converter.pth').open('rb') as model_stream:
+ model_hash=hashlib.file_digest(model_stream,'sha256').hexdigest()
 tts=None
 def synthetic_line(text,name,length):
  global tts
@@ -120,7 +123,7 @@ for n in map(int,sys.argv[1:]):
  cache_root=DEST/'segments'/str(n)
  cache_root.mkdir(parents=True,exist_ok=True)
  source_hash=hashlib.sha256(src.read_bytes()).hexdigest()
- base_key=source_hash+json.dumps(config,sort_keys=True,ensure_ascii=False)+'film-v1'
+ base_key=source_hash+model_hash+json.dumps(config,sort_keys=True,ensure_ascii=False)+'film-v1'
  start=time.time()
  for j,(paragraph,role,text) in enumerate(rows):
   if role=='n':continue
@@ -132,7 +135,9 @@ for n in map(int,sys.argv[1:]):
    print(n,j,'SYNTHETIC',name,flush=True)
    gc.collect();allocator.malloc_trim(0)
    continue
-  segment_key=hashlib.sha256((base_key+str(j)+name).encode()).hexdigest()[:20]
+  if name not in reference_hashes:
+   reference_hashes[name]=hashlib.sha256((ROOT/'film'/profiles[name]['reference']).read_bytes()).hexdigest()
+  segment_key=hashlib.sha256((base_key+str(j)+name+repr((t,d))+reference_hashes[name]).encode()).hexdigest()[:20]
   segment_path=cache_root/(str(j)+'-'+segment_key+'.npy')
   if segment_path.exists():
    cached=np.load(segment_path,allow_pickle=False)
