@@ -7,3 +7,6 @@ public/*.bin
 public/*.partial
 .venv/
 speech/461-600/ru.pt
+
+__pycache__/
+speech/606-620/output/

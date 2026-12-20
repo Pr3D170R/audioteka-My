@@ -1,0 +1,996 @@
+[
+  {
+    "paragraph": 0,
+    "role": "n",
+    "mood": "neutral",
+    "question": false,
+    "exclamation": false
+  },
+  {
+    "paragraph": 1,
+    "role": "n",
+    "mood": "neutral",
+    "question": false,
+    "exclamation": false
+  },
+  {
+    "paragraph": 2,
+    "role": "n",
+    "mood": "neutral",
+    "question": false,
+    "exclamation": false
+  },
+  {
+    "paragraph": 3,
+    "role": "n",
+    "mood": "neutral",
+    "question": false,
+    "exclamation": false
+  },
+  {
+    "paragraph": 4,
+    "role": "E",
+    "mood": "neutral",
+    "question": false,
+    "exclamation": false
+  },
+  {
+    "paragraph": 4,
+    "role": "n",
+    "mood": "neutral",
+    "question": false,
+    "exclamation": false
+  },
+  {
+    "paragraph": 5,
+    "role": "n",
+    "mood": "neutral",
+    "question": false,
+    "exclamation": false
+  },
+  {
+    "paragraph": 6,
+    "role": "C",
+    "mood": "neutral",
+    "question": false,
+    "exclamation": true
+  },
+  {
+    "paragraph": 6,
+    "role": "n",
+    "mood": "neutral",
+    "question": false,
+    "exclamation": false
+  },
+  {
+    "paragraph": 7,
+    "role": "Q",
+    "mood": "neutral",
+    "question": false,
+    "exclamation": true
+  },
+  {
+    "paragraph": 7,
+    "role": "n",
+    "mood": "neutral",
+    "question": false,
+    "exclamation": false
+  },
+  {
+    "paragraph": 8,
+    "role": "E",
+    "mood": "neutral",
+    "question": false,
+    "exclamation": false
+  },
+  {
+    "paragraph": 8,
+    "role": "n",
+    "mood": "neutral",
+    "question": false,
+    "exclamation": false
+  },
+  {
+    "paragraph": 9,
+    "role": "n",
+    "mood": "neutral",
+    "question": false,
+    "exclamation": false
+  },
+  {
+    "paragraph": 9,
+    "role": "Q",
+    "mood": "neutral",
+    "question": false,
+    "exclamation": false
+  },
+  {
+    "paragraph": 10,
+    "role": "n",
+    "mood": "neutral",
+    "question": false,
+    "exclamation": false
+  },
+  {
+    "paragraph": 10,
+    "role": "B",
+    "mood": "neutral",
+    "question": true,
+    "exclamation": false
+  },
+  {
+    "paragraph": 11,
+    "role": "Q",
+    "mood": "neutral",
+    "question": false,
+    "exclamation": false
+  },
+  {
+    "paragraph": 11,
+    "role": "n",
+    "mood": "neutral",
+    "question": false,
+    "exclamation": false
+  },
+  {
+    "paragraph": 11,
+    "role": "Q",
+    "mood": "neutral",
+    "question": false,
+    "exclamation": false
+  },
+  {
+    "paragraph": 12,
+    "role": "B",
+    "mood": "neutral",
+    "question": false,
+    "exclamation": true
+  },
+  {
+    "paragraph": 12,
+    "role": "n",
+    "mood": "neutral",
+    "question": false,
+    "exclamation": false
+  },
+  {
+    "paragraph": 12,
+    "role": "B",
+    "mood": "neutral",
+    "question": true,
+    "exclamation": false
+  },
+  {
+    "paragraph": 13,
+    "role": "C",
+    "mood": "neutral",
+    "question": false,
+    "exclamation": true
+  },
+  {
+    "paragraph": 13,
+    "role": "n",
+    "mood": "neutral",
+    "question": false,
+    "exclamation": false
+  },
+  {
+    "paragraph": 13,
+    "role": "E",
+    "mood": "neutral",
+    "question": false,
+    "exclamation": false
+  },
+  {
+    "paragraph": 14,
+    "role": "B",
+    "mood": "neutral",
+    "question": true,
+    "exclamation": false
+  },
+  {
+    "paragraph": 14,
+    "role": "n",
+    "mood": "neutral",
+    "question": false,
+    "exclamation": false
+  },
+  {
+    "paragraph": 15,
+    "role": "E",
+    "mood": "neutral",
+    "question": false,
+    "exclamation": false
+  },
+  {
+    "paragraph": 15,
+    "role": "n",
+    "mood": "neutral",
+    "question": false,
+    "exclamation": false
+  },
+  {
+    "paragraph": 16,
+    "role": "B",
+    "mood": "neutral",
+    "question": true,
+    "exclamation": false
+  },
+  {
+    "paragraph": 16,
+    "role": "n",
+    "mood": "neutral",
+    "question": false,
+    "exclamation": false
+  },
+  {
+    "paragraph": 17,
+    "role": "E",
+    "mood": "neutral",
+    "question": true,
+    "exclamation": false
+  },
+  {
+    "paragraph": 17,
+    "role": "n",
+    "mood": "neutral",
+    "question": false,
+    "exclamation": false
+  },
+  {
+    "paragraph": 18,
+    "role": "B",
+    "mood": "neutral",
+    "question": false,
+    "exclamation": true
+  },
+  {
+    "paragraph": 18,
+    "role": "n",
+    "mood": "neutral",
+    "question": false,
+    "exclamation": false
+  },
+  {
+    "paragraph": 19,
+    "role": "n",
+    "mood": "neutral",
+    "question": false,
+    "exclamation": false
+  },
+  {
+    "paragraph": 19,
+    "role": "E",
+    "mood": "neutral",
+    "question": false,
+    "exclamation": false
+  },
+  {
+    "paragraph": 20,
+    "role": "B",
+    "mood": "neutral",
+    "question": false,
+    "exclamation": true
+  },
+  {
+    "paragraph": 20,
+    "role": "n",
+    "mood": "neutral",
+    "question": true,
+    "exclamation": false
+  },
+  {
+    "paragraph": 21,
+    "role": "n",
+    "mood": "neutral",
+    "question": false,
+    "exclamation": false
+  },
+  {
+    "paragraph": 22,
+    "role": "n",
+    "mood": "neutral",
+    "question": false,
+    "exclamation": false
+  },
+  {
+    "paragraph": 22,
+    "role": "B",
+    "mood": "neutral",
+    "question": false,
+    "exclamation": true
+  },
+  {
+    "paragraph": 23,
+    "role": "n",
+    "mood": "neutral",
+    "question": false,
+    "exclamation": false
+  },
+  {
+    "paragraph": 23,
+    "role": "C",
+    "mood": "neutral",
+    "question": true,
+    "exclamation": false
+  },
+  {
+    "paragraph": 24,
+    "role": "B",
+    "mood": "neutral",
+    "question": true,
+    "exclamation": false
+  },
+  {
+    "paragraph": 24,
+    "role": "n",
+    "mood": "neutral",
+    "question": false,
+    "exclamation": false
+  },
+  {
+    "paragraph": 24,
+    "role": "B",
+    "mood": "neutral",
+    "question": true,
+    "exclamation": false
+  },
+  {
+    "paragraph": 25,
+    "role": "Q",
+    "mood": "neutral",
+    "question": false,
+    "exclamation": true
+  },
+  {
+    "paragraph": 25,
+    "role": "n",
+    "mood": "neutral",
+    "question": false,
+    "exclamation": false
+  },
+  {
+    "paragraph": 26,
+    "role": "n",
+    "mood": "neutral",
+    "question": false,
+    "exclamation": false
+  },
+  {
+    "paragraph": 26,
+    "role": "B",
+    "mood": "neutral",
+    "question": true,
+    "exclamation": false
+  },
+  {
+    "paragraph": 27,
+    "role": "Q",
+    "mood": "neutral",
+    "question": false,
+    "exclamation": false
+  },
+  {
+    "paragraph": 27,
+    "role": "n",
+    "mood": "neutral",
+    "question": false,
+    "exclamation": false
+  },
+  {
+    "paragraph": 28,
+    "role": "C",
+    "mood": "neutral",
+    "question": false,
+    "exclamation": false
+  },
+  {
+    "paragraph": 28,
+    "role": "n",
+    "mood": "neutral",
+    "question": false,
+    "exclamation": false
+  },
+  {
+    "paragraph": 29,
+    "role": "B",
+    "mood": "neutral",
+    "question": false,
+    "exclamation": true
+  },
+  {
+    "paragraph": 29,
+    "role": "n",
+    "mood": "neutral",
+    "question": false,
+    "exclamation": false
+  },
+  {
+    "paragraph": 29,
+    "role": "B",
+    "mood": "neutral",
+    "question": false,
+    "exclamation": true
+  },
+  {
+    "paragraph": 30,
+    "role": "Q",
+    "mood": "neutral",
+    "question": false,
+    "exclamation": false
+  },
+  {
+    "paragraph": 30,
+    "role": "n",
+    "mood": "neutral",
+    "question": false,
+    "exclamation": false
+  },
+  {
+    "paragraph": 31,
+    "role": "E",
+    "mood": "neutral",
+    "question": false,
+    "exclamation": true
+  },
+  {
+    "paragraph": 31,
+    "role": "n",
+    "mood": "neutral",
+    "question": false,
+    "exclamation": false
+  },
+  {
+    "paragraph": 32,
+    "role": "n",
+    "mood": "neutral",
+    "question": false,
+    "exclamation": false
+  },
+  {
+    "paragraph": 32,
+    "role": "B",
+    "mood": "neutral",
+    "question": true,
+    "exclamation": false
+  },
+  {
+    "paragraph": 33,
+    "role": "Q",
+    "mood": "neutral",
+    "question": false,
+    "exclamation": false
+  },
+  {
+    "paragraph": 33,
+    "role": "n",
+    "mood": "neutral",
+    "question": false,
+    "exclamation": false
+  },
+  {
+    "paragraph": 34,
+    "role": "B",
+    "mood": "neutral",
+    "question": false,
+    "exclamation": false
+  },
+  {
+    "paragraph": 34,
+    "role": "n",
+    "mood": "neutral",
+    "question": false,
+    "exclamation": false
+  },
+  {
+    "paragraph": 34,
+    "role": "B",
+    "mood": "neutral",
+    "question": false,
+    "exclamation": true
+  },
+  {
+    "paragraph": 35,
+    "role": "Q",
+    "mood": "neutral",
+    "question": false,
+    "exclamation": true
+  },
+  {
+    "paragraph": 35,
+    "role": "n",
+    "mood": "neutral",
+    "question": false,
+    "exclamation": false
+  },
+  {
+    "paragraph": 36,
+    "role": "n",
+    "mood": "neutral",
+    "question": false,
+    "exclamation": false
+  },
+  {
+    "paragraph": 37,
+    "role": "T",
+    "mood": "neutral",
+    "question": false,
+    "exclamation": true
+  },
+  {
+    "paragraph": 37,
+    "role": "n",
+    "mood": "neutral",
+    "question": false,
+    "exclamation": false
+  },
+  {
+    "paragraph": 38,
+    "role": "B",
+    "mood": "neutral",
+    "question": false,
+    "exclamation": false
+  },
+  {
+    "paragraph": 38,
+    "role": "n",
+    "mood": "neutral",
+    "question": true,
+    "exclamation": false
+  },
+  {
+    "paragraph": 39,
+    "role": "C",
+    "mood": "neutral",
+    "question": true,
+    "exclamation": false
+  },
+  {
+    "paragraph": 39,
+    "role": "n",
+    "mood": "neutral",
+    "question": false,
+    "exclamation": false
+  },
+  {
+    "paragraph": 40,
+    "role": "B",
+    "mood": "neutral",
+    "question": true,
+    "exclamation": false
+  },
+  {
+    "paragraph": 40,
+    "role": "n",
+    "mood": "neutral",
+    "question": false,
+    "exclamation": false
+  },
+  {
+    "paragraph": 41,
+    "role": "C",
+    "mood": "neutral",
+    "question": false,
+    "exclamation": false
+  },
+  {
+    "paragraph": 41,
+    "role": "n",
+    "mood": "neutral",
+    "question": false,
+    "exclamation": false
+  },
+  {
+    "paragraph": 42,
+    "role": "B",
+    "mood": "neutral",
+    "question": false,
+    "exclamation": false
+  },
+  {
+    "paragraph": 42,
+    "role": "n",
+    "mood": "neutral",
+    "question": false,
+    "exclamation": false
+  },
+  {
+    "paragraph": 43,
+    "role": "C",
+    "mood": "neutral",
+    "question": false,
+    "exclamation": true
+  },
+  {
+    "paragraph": 43,
+    "role": "n",
+    "mood": "neutral",
+    "question": false,
+    "exclamation": false
+  },
+  {
+    "paragraph": 44,
+    "role": "M",
+    "mood": "neutral",
+    "question": false,
+    "exclamation": false
+  },
+  {
+    "paragraph": 44,
+    "role": "n",
+    "mood": "neutral",
+    "question": false,
+    "exclamation": false
+  },
+  {
+    "paragraph": 45,
+    "role": "B",
+    "mood": "neutral",
+    "question": false,
+    "exclamation": true
+  },
+  {
+    "paragraph": 45,
+    "role": "n",
+    "mood": "neutral",
+    "question": false,
+    "exclamation": false
+  },
+  {
+    "paragraph": 46,
+    "role": "n",
+    "mood": "neutral",
+    "question": false,
+    "exclamation": false
+  },
+  {
+    "paragraph": 46,
+    "role": "C",
+    "mood": "neutral",
+    "question": true,
+    "exclamation": false
+  },
+  {
+    "paragraph": 46,
+    "role": "n",
+    "mood": "neutral",
+    "question": false,
+    "exclamation": false
+  },
+  {
+    "paragraph": 47,
+    "role": "E",
+    "mood": "neutral",
+    "question": false,
+    "exclamation": false
+  },
+  {
+    "paragraph": 47,
+    "role": "n",
+    "mood": "neutral",
+    "question": false,
+    "exclamation": false
+  },
+  {
+    "paragraph": 48,
+    "role": "n",
+    "mood": "neutral",
+    "question": false,
+    "exclamation": false
+  },
+  {
+    "paragraph": 49,
+    "role": "n",
+    "mood": "neutral",
+    "question": false,
+    "exclamation": false
+  },
+  {
+    "paragraph": 50,
+    "role": "n",
+    "mood": "neutral",
+    "question": true,
+    "exclamation": false
+  },
+  {
+    "paragraph": 51,
+    "role": "n",
+    "mood": "neutral",
+    "question": false,
+    "exclamation": false
+  },
+  {
+    "paragraph": 52,
+    "role": "C",
+    "mood": "neutral",
+    "question": true,
+    "exclamation": false
+  },
+  {
+    "paragraph": 52,
+    "role": "n",
+    "mood": "neutral",
+    "question": false,
+    "exclamation": false
+  },
+  {
+    "paragraph": 53,
+    "role": "E",
+    "mood": "neutral",
+    "question": true,
+    "exclamation": false
+  },
+  {
+    "paragraph": 53,
+    "role": "n",
+    "mood": "neutral",
+    "question": false,
+    "exclamation": false
+  },
+  {
+    "paragraph": 54,
+    "role": "E",
+    "mood": "neutral",
+    "question": false,
+    "exclamation": false
+  },
+  {
+    "paragraph": 54,
+    "role": "n",
+    "mood": "neutral",
+    "question": false,
+    "exclamation": false
+  },
+  {
+    "paragraph": 55,
+    "role": "C",
+    "mood": "neutral",
+    "question": true,
+    "exclamation": false
+  },
+  {
+    "paragraph": 55,
+    "role": "n",
+    "mood": "neutral",
+    "question": false,
+    "exclamation": false
+  },
+  {
+    "paragraph": 56,
+    "role": "E",
+    "mood": "neutral",
+    "question": false,
+    "exclamation": false
+  },
+  {
+    "paragraph": 56,
+    "role": "n",
+    "mood": "neutral",
+    "question": false,
+    "exclamation": false
+  },
+  {
+    "paragraph": 57,
+    "role": "C",
+    "mood": "neutral",
+    "question": true,
+    "exclamation": false
+  },
+  {
+    "paragraph": 57,
+    "role": "n",
+    "mood": "neutral",
+    "question": false,
+    "exclamation": false
+  },
+  {
+    "paragraph": 58,
+    "role": "E",
+    "mood": "neutral",
+    "question": false,
+    "exclamation": true
+  },
+  {
+    "paragraph": 58,
+    "role": "n",
+    "mood": "neutral",
+    "question": false,
+    "exclamation": false
+  },
+  {
+    "paragraph": 59,
+    "role": "n",
+    "mood": "neutral",
+    "question": false,
+    "exclamation": false
+  },
+  {
+    "paragraph": 60,
+    "role": "n",
+    "mood": "neutral",
+    "question": false,
+    "exclamation": false
+  },
+  {
+    "paragraph": 61,
+    "role": "n",
+    "mood": "neutral",
+    "question": false,
+    "exclamation": false
+  },
+  {
+    "paragraph": 61,
+    "role": "Q",
+    "mood": "neutral",
+    "question": true,
+    "exclamation": false
+  },
+  {
+    "paragraph": 62,
+    "role": "n",
+    "mood": "neutral",
+    "question": false,
+    "exclamation": false
+  },
+  {
+    "paragraph": 62,
+    "role": "M",
+    "mood": "neutral",
+    "question": false,
+    "exclamation": false
+  },
+  {
+    "paragraph": 63,
+    "role": "Q",
+    "mood": "neutral",
+    "question": true,
+    "exclamation": false
+  },
+  {
+    "paragraph": 63,
+    "role": "n",
+    "mood": "neutral",
+    "question": false,
+    "exclamation": false
+  },
+  {
+    "paragraph": 64,
+    "role": "M",
+    "mood": "neutral",
+    "question": false,
+    "exclamation": false
+  },
+  {
+    "paragraph": 64,
+    "role": "n",
+    "mood": "neutral",
+    "question": false,
+    "exclamation": false
+  },
+  {
+    "paragraph": 65,
+    "role": "Q",
+    "mood": "neutral",
+    "question": false,
+    "exclamation": false
+  },
+  {
+    "paragraph": 65,
+    "role": "n",
+    "mood": "neutral",
+    "question": false,
+    "exclamation": false
+  },
+  {
+    "paragraph": 66,
+    "role": "M",
+    "mood": "neutral",
+    "question": true,
+    "exclamation": false
+  },
+  {
+    "paragraph": 66,
+    "role": "n",
+    "mood": "neutral",
+    "question": false,
+    "exclamation": false
+  },
+  {
+    "paragraph": 67,
+    "role": "Q",
+    "mood": "neutral",
+    "question": false,
+    "exclamation": false
+  },
+  {
+    "paragraph": 68,
+    "role": "M",
+    "mood": "neutral",
+    "question": false,
+    "exclamation": false
+  },
+  {
+    "paragraph": 68,
+    "role": "n",
+    "mood": "neutral",
+    "question": false,
+    "exclamation": false
+  },
+  {
+    "paragraph": 69,
+    "role": "Q",
+    "mood": "neutral",
+    "question": true,
+    "exclamation": false
+  },
+  {
+    "paragraph": 69,
+    "role": "n",
+    "mood": "neutral",
+    "question": false,
+    "exclamation": false
+  },
+  {
+    "paragraph": 70,
+    "role": "M",
+    "mood": "neutral",
+    "question": false,
+    "exclamation": false
+  },
+  {
+    "paragraph": 70,
+    "role": "n",
+    "mood": "neutral",
+    "question": false,
+    "exclamation": false
+  },
+  {
+    "paragraph": 71,
+    "role": "Q",
+    "mood": "neutral",
+    "question": false,
+    "exclamation": false
+  },
+  {
+    "paragraph": 71,
+    "role": "n",
+    "mood": "neutral",
+    "question": false,
+    "exclamation": false
+  },
+  {
+    "paragraph": 72,
+    "role": "Q",
+    "mood": "neutral",
+    "question": false,
+    "exclamation": false
+  },
+  {
+    "paragraph": 72,
+    "role": "n",
+    "mood": "neutral",
+    "question": false,
+    "exclamation": false
+  },
+  {
+    "paragraph": 73,
+    "role": "M",
+    "mood": "neutral",
+    "question": false,
+    "exclamation": true
+  },
+  {
+    "paragraph": 73,
+    "role": "n",
+    "mood": "neutral",
+    "question": false,
+    "exclamation": false
+  },
+  {
+    "paragraph": 73,
+    "role": "M",
+    "mood": "neutral",
+    "question": false,
+    "exclamation": true
+  }
+]
