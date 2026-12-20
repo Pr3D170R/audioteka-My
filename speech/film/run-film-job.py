@@ -31,7 +31,7 @@ for n in range(500,606):
      if attempt==3:raise RuntimeError(f'Rendering failed: {n}')
      continue
    state(chapter=n,attempt=attempt,status='publishing',completed=len(list((root/'film-output').glob('*.published'))))
-   result=subprocess.run(['python','-u',str(root/'publish-film.py'),str(n)],cwd=root,env=env,stdout=log,stderr=subprocess.STDOUT)
+   result=subprocess.run(['python','-u',str(Path(__file__).with_name('publish-film.py')),str(n)],cwd=root,env=env,stdout=log,stderr=subprocess.STDOUT)
   if result.returncode==0:break
   if attempt==3:raise RuntimeError(f'Publishing failed: {n}')
   time.sleep(5)
