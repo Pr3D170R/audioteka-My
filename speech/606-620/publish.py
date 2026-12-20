@@ -1,5 +1,5 @@
 """Validate and append legacy chapters to the existing private GitHub Release."""
-import argparse,hashlib,json,subprocess
+import argparse,hashlib,json,subprocess,os
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[2]
 p=argparse.ArgumentParser(description=__doc__)
@@ -13,11 +13,19 @@ for m in chapters:
 if not a.upload:
  print('Проверены все 15 исходных MP3. Для загрузки используйте --upload.');raise SystemExit(0)
 repo='Pr3D170R/audioteka-My';tag='audio-library-old'
-def api(path):return json.loads(subprocess.check_output(['gh','api',path],text=True))
+# An optional runtime secret can authorize the uploads host separately from the connector.
+gh_env=os.environ.copy()
+if os.environ.get('AUDIO_GITHUB_UPLOAD_TOKEN'):
+ gh_env['GH_TOKEN']=os.environ['AUDIO_GITHUB_UPLOAD_TOKEN']
+def api(path):return json.loads(subprocess.check_output(['gh','api',path],text=True,env=gh_env))
 release=api(f'repos/{repo}/releases/tags/{tag}')
 def load_assets():
- pages=json.loads(subprocess.check_output(['gh','api','--paginate','--slurp',f'repos/{repo}/releases/{release["id"]}/assets?per_page=100'],text=True))
- return {item['name']:item for page in pages for item in page}
+ result={};page=1
+ while True:
+  items=api(f'repos/{repo}/releases/{release["id"]}/assets?per_page=100&page={page}')
+  result.update({item['name']:item for item in items})
+  if len(items)<100:return result
+  page+=1
 assets=load_assets()
 missing=[]
 for m in chapters:
@@ -28,7 +36,7 @@ for m in chapters:
   digest=old.get('digest')
   if digest and digest!='sha256:'+m['sha256']:raise ValueError(f'Не совпадает SHA-256 {name}')
  else:missing.append(str(source/name))
-if missing:subprocess.run(['gh','release','upload',tag,*missing,'--repo',repo],check=True)
+if missing:subprocess.run(['gh','release','upload',tag,*missing,'--repo',repo],check=True,env=gh_env)
 assets=load_assets()
 entries={}
 for m in chapters:
@@ -39,7 +47,7 @@ for m in chapters:
   if digest!='sha256:'+m['sha256']:raise ValueError(f'Не совпадает удалённый SHA-256 {name}')
  else:
   # Older API responses omit digest. Validate the downloaded bytes before recording an ID.
-  data=subprocess.check_output(['gh','api',f'repos/{repo}/releases/assets/{asset["id"]}','-H','Accept: application/octet-stream'])
+  data=subprocess.check_output(['gh','api',f'repos/{repo}/releases/assets/{asset["id"]}','-H','Accept: application/octet-stream'],env=gh_env)
   if hashlib.sha256(data).hexdigest()!=m['sha256']:raise ValueError(f'Не совпадает удалённый SHA-256 {name}')
  entries[name]={'id':asset['id'],'size':m['bytes'],'sha256':m['sha256']}
 manifest=ROOT/'release-assets.json';data=json.loads(manifest.read_text());data.update(entries)
