@@ -1,0 +1,173 @@
+{
+  "606": {
+    "paragraphs": 43,
+    "segments": 60,
+    "roles": [
+      "B",
+      "C",
+      "E",
+      "n",
+      "w"
+    ]
+  },
+  "607": {
+    "paragraphs": 49,
+    "segments": 63,
+    "roles": [
+      "B",
+      "C",
+      "E",
+      "n"
+    ]
+  },
+  "608": {
+    "paragraphs": 60,
+    "segments": 108,
+    "roles": [
+      "B",
+      "C",
+      "E",
+      "T",
+      "n"
+    ]
+  },
+  "609": {
+    "paragraphs": 74,
+    "segments": 142,
+    "roles": [
+      "B",
+      "C",
+      "E",
+      "M",
+      "Q",
+      "T",
+      "n"
+    ]
+  },
+  "610": {
+    "paragraphs": 58,
+    "segments": 95,
+    "roles": [
+      "B",
+      "C",
+      "E",
+      "Q",
+      "n",
+      "w"
+    ]
+  },
+  "611": {
+    "paragraphs": 78,
+    "segments": 143,
+    "roles": [
+      "B",
+      "C",
+      "E",
+      "n",
+      "w"
+    ]
+  },
+  "612": {
+    "paragraphs": 51,
+    "segments": 90,
+    "roles": [
+      "B",
+      "C",
+      "E",
+      "n",
+      "w"
+    ]
+  },
+  "613": {
+    "paragraphs": 56,
+    "segments": 101,
+    "roles": [
+      "B",
+      "C",
+      "E",
+      "T",
+      "n",
+      "w"
+    ]
+  },
+  "614": {
+    "paragraphs": 95,
+    "segments": 178,
+    "roles": [
+      "B",
+      "C",
+      "E",
+      "T",
+      "n",
+      "w"
+    ]
+  },
+  "615": {
+    "paragraphs": 61,
+    "segments": 96,
+    "roles": [
+      "C",
+      "E",
+      "L",
+      "S",
+      "n"
+    ]
+  },
+  "616": {
+    "paragraphs": 47,
+    "segments": 82,
+    "roles": [
+      "C",
+      "E",
+      "S",
+      "n"
+    ]
+  },
+  "617": {
+    "paragraphs": 60,
+    "segments": 106,
+    "roles": [
+      "B",
+      "C",
+      "E",
+      "S",
+      "T",
+      "n",
+      "w"
+    ]
+  },
+  "618": {
+    "paragraphs": 59,
+    "segments": 87,
+    "roles": [
+      "B",
+      "C",
+      "E",
+      "L",
+      "T",
+      "n",
+      "w"
+    ]
+  },
+  "619": {
+    "paragraphs": 57,
+    "segments": 99,
+    "roles": [
+      "C",
+      "E",
+      "n",
+      "w"
+    ]
+  },
+  "620": {
+    "paragraphs": 41,
+    "segments": 52,
+    "roles": [
+      "C",
+      "E",
+      "K",
+      "n",
+      "w"
+    ]
+  }
+}
