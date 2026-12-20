@@ -37,7 +37,7 @@ python -m pip install -r speech/video/requirements.txt
 ## Первая проба
 
 `example.json` содержит короткий разговор рассказчика, Е Сю, Чень Го и Булочки.
-Он использует сохранённый фон и заставку канала `@Pr3D170r_Voice`.
+Рассказчик использует `man10.pt` из глав 461–600. Пример использует сохранённый фон и заставку канала `@Pr3D170r_Voice`.
 
 ```sh
 python speech/video/build.py speech/video/example.json --check

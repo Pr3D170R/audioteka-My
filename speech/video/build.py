@@ -126,6 +126,8 @@ def prepare_chapters(config, args):
         for _, _, _, voice in rows:
             if voice.get("reference"):
                 dependencies[voice["reference"]] = file_hash(voice["reference"])
+            if voice.get("voice_path"):
+                dependencies[voice["voice_path"]] = file_hash(voice["voice_path"])
         defaults = {"tts": FILM.parent / "461-600" / "ru.pt",
                     "converter": FILM / "models" / "checkpoint.pth",
                     "converter_config": FILM / "converter.json"}

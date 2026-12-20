@@ -33,6 +33,13 @@ class ScriptValidationTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "неизвестный голос"):
             load_inputs(self.script, self.config)
 
+    def test_narrator_uses_saved_voice_from_previous_chapters(self):
+        self.script.write_text(json.dumps([[0, "n", "Пробная озвучка."]]))
+        voice = load_inputs(self.script, self.config)[0][3]
+        self.assertEqual(voice["speaker"], "random")
+        self.assertEqual(Path(voice["voice_path"]).name, "man10.pt")
+        self.assertTrue(Path(voice["voice_path"]).is_file())
+
     def test_reference_paths_follow_custom_config_directory(self):
         config = self.root / "voices.json"
         config.write_text(json.dumps({"voices": {"test": {"speaker": "aidar",

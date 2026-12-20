@@ -1,10 +1,11 @@
 {
   "voices": {
     "n": {
-      "speaker": "aidar",
+      "speaker": "random",
       "reference": null,
       "strength": 0,
-      "note": "Синтетический рассказчик"
+      "note": "Рассказчик глав 461–600, man10.pt",
+      "voice_path": "../461-600/man10.pt"
     },
     "w": {
       "speaker": "aidar",
