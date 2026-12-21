@@ -78,20 +78,23 @@ class BrowserPlayerTests(unittest.TestCase):
   self.assertIn('/film/500.mp3',self.page.locator('#audio').get_attribute('src'))
   self.assertEqual(self.errors,[])
  def test_sparse_chapters_keep_paths_prompter_and_stable_progress(self):
-  self.tracks=[{'id':'gap','book':'king','num':701,'title':'Existing upload','duration':600,'size':4}]
+  last=json.loads((ROOT/'additional-chapters.json').read_text())[-1]
+  gap=last['number']+1
+  self.tracks=[{'id':'gap','book':'king','num':gap,'title':'Existing upload','duration':600,'size':4}]
   self.open(632)
   self.assertIn('/632.mp3',self.page.locator('#audio').get_attribute('src'))
   self.page.click('#textToggle');self.page.wait_for_selector('#textLines [aria-current]')
   self.assertIn('/cues/632.json',self.requests)
   self.page.evaluate("window.dispatchEvent(new PageTransitionEvent('pagehide'))")
   self.page.wait_for_function("JSON.parse(localStorage.getItem('shelf:fixture')).state.i===632-344")
-  self.page.locator('#jumpchapter').select_option(label='701 · Existing upload')
+  self.page.locator('#jumpchapter').select_option(label=f'{gap} · Existing upload')
   self.assertIn('/track/gap',self.page.locator('#audio').get_attribute('src'))
-  self.page.locator('#jumpchapter').select_option(label='700 · '+json.loads((ROOT/'additional-chapters.json').read_text())[-1]['title'])
-  self.assertIn('/700.mp3',self.page.locator('#audio').get_attribute('src'))
+  self.page.locator('#jumpchapter').select_option(label=f'{last["number"]} · '+last['title'])
+  self.assertIn(f'/{last["number"]}.mp3',self.page.locator('#audio').get_attribute('src'))
   self.assertEqual(self.errors,[])
  def test_owner_upload_uses_last_number_and_allows_gaps_without_overwriting_static(self):
   import subprocess
+  last=json.loads((ROOT/'additional-chapters.json').read_text())[-1]['number']
   self.owner=True;self.open(632);uploads=[]
   audio=subprocess.check_output(['ffmpeg','-v','error','-f','lavfi','-i','sine=frequency=440:duration=0.1','-f','mp3','pipe:1'])
   def block_upload(route):
@@ -101,9 +104,10 @@ class BrowserPlayerTests(unittest.TestCase):
   select('700.mp3');self.page.wait_for_function("document.querySelector('#result').textContent.includes('занят')")
   self.assertEqual(uploads,[])
   select('sample.mp3');self.page.wait_for_function("document.querySelector('#result').textContent.includes('не загружена')")
-  self.assertIn('num=701',uploads[-1])
-  select('801.mp3');self.page.wait_for_function("document.querySelector('#result').textContent.includes('801 не загружена')")
-  self.assertIn('num=801',uploads[-1]);self.assertEqual(self.errors,[])
+  self.assertIn(f'num={last+1}',uploads[-1])
+  gap=last+101
+  select(f'{gap}.mp3');self.page.wait_for_function("n=>document.querySelector('#result').textContent.includes(n+' не загружена')",arg=gap)
+  self.assertIn(f'num={gap}',uploads[-1]);self.assertEqual(self.errors,[])
  def test_throttled_progress_and_immediate_seek_snapshot(self):
   self.open(500)
   result=self.page.evaluate('''()=>{

@@ -9,17 +9,23 @@
       "chapter": 701,
       "title": "Глава 701. Рывок Элементалиста",
       "source": "701/source.txt",
-      "status": "prepared",
+      "status": "uploaded_verified",
       "text_checked": true,
-      "listening_review": "not_rendered"
+      "listening_review": "pending_user",
+      "duration_seconds": 558.6240833333334,
+      "audio_sha256": "d331f981ce03b347eb96458537e1c57b1ae32eaec1bc4c66ef947cb13e4b7f74",
+      "full_decode_checked": true
     },
     {
       "chapter": 702,
       "title": "Глава 702. Только эта гильдия?",
       "source": "702/source.txt",
-      "status": "prepared",
+      "status": "uploaded_verified",
       "text_checked": true,
-      "listening_review": "not_rendered"
+      "listening_review": "pending_user",
+      "duration_seconds": 627.5678333333333,
+      "audio_sha256": "f50c0c939ca1f321bcb26c1032170566c8bb285e39a6c87996a8a9f7042e0aeb",
+      "full_decode_checked": true
     },
     {
       "chapter": 703,
