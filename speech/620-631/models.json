@@ -1,0 +1,19 @@
+{
+  "sha256": {
+    "redo/luo.pt": "0c3126c4e3bd8cf4ebdb61f78ca3a986b381f657143043e069ce37b17b22355c",
+    "man10.pt": "3511178352a94ab98d8feaf6700e6984f4b3696c04bfdb854b568c852049cae0",
+    "man9.pt": "f1d28fd59b9adbda26f749a50f6447d74cb8e5f408dc073592d2883cabd87d42",
+    "trial/bun.pt": "c0e80d1a0b871aeccf86bce7a53029a5dc7a0e3afebef9ac66be8909650775a9",
+    "trial/luo.pt": "0c3126c4e3bd8cf4ebdb61f78ca3a986b381f657143043e069ce37b17b22355c",
+    "ru.pt": "896ab96347d5bd781ab97959d4fd6885620e5aab52405d3445626eb7c1414b00"
+  },
+  "adapter_sha256": "ebd39b4d81d5af327e0a76923f9b395038312b34697ec8323163f33ef17ca3ca",
+  "torch": "2.6.0+cpu",
+  "numpy": "2.3.5",
+  "sample_rate": 24000,
+  "put_yo": false,
+  "seed": 0,
+  "silence_policy": "reviewed-punctuation-540ms-v1",
+  "models_in_git": false,
+  "note": "Legacy weights already present in the work environment; preserve these files to reproduce the exact timbres. Chapter 631 uses the unmodified canonical native adapter; 620–630 additionally support punctuation-only replies."
+}

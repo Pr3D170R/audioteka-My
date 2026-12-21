@@ -9,7 +9,7 @@ ROOT=Path(__file__).resolve().parents[2]
 sys.path.insert(0,str(ROOT/'speech/textprep'))
 from performance import fingerprint,validate
 from render import file_hash
-from native_synth import NativeSynth,SAMPLE_RATE
+from native_synth_v1 import NativeSynth,SAMPLE_RATE
 from studio import synthesize,assemble,player
 REPO='Pr3D170R/audioteka-My';PART_SIZE=7_000_000
 
@@ -102,7 +102,8 @@ def main():
   done=report.get('prepared_sha256')==fingerprint(data) and report.get('performance_sha256')==fingerprint(plan) and (output/'chapter.mp3').exists() and report.get('audio_sha256')==file_hash(output/'chapter.mp3')
   if not done:
    print('RENDER',n,len(data['segments']),flush=True)
-   deps={'model':file_hash(a.model_root/'ru.pt'),'adapter':file_hash(ROOT/'speech/textprep/native_synth.py'),'torch':importlib.metadata.version('torch'),'numpy':importlib.metadata.version('numpy'),'sample_rate':SAMPLE_RATE,'put_yo':False,'seed':0,'silence_policy':'reviewed-punctuation-540ms-v1'}
+   deps={'model':file_hash(a.model_root/'ru.pt'),'adapter':file_hash(Path(__file__).with_name('native_synth_v1.py')),'torch':importlib.metadata.version('torch'),'numpy':importlib.metadata.version('numpy'),'sample_rate':SAMPLE_RATE,'put_yo':False,'seed':0,'silence_policy':'reviewed-punctuation-540ms-v1'}
+   if n==631:deps.pop('silence_policy')
    rows,stats=synthesize(data,plan,a.model_root,cache,engine=ReviewedSynth(a.model_root),dependencies=deps)
    report,timings,exports=assemble(rows,cache,output);report.update(stats,prepared_sha256=fingerprint(data),performance_sha256=fingerprint(plan),audio_sha256=file_hash(output/'chapter.mp3'),wall_seconds=time.perf_counter()-before)
    for name,value in [('report',report),('timings',timings),('manifest',rows),('takes',exports)]:write(output/(name+'.json'),value)

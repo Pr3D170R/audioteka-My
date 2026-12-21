@@ -1,0 +1,89 @@
+{
+  "chapter": 629,
+  "audio": {
+    "size": 9986732,
+    "sha256": "631cee94c4757c1cab7c283ddf1e9be655a751e9a5207392f663096e7231a191",
+    "parts": [
+      {
+        "id": 915977202,
+        "size": 7000000,
+        "sha256": "74d856739034e78595b7463ccc470059eb2de0733536525eda400fb9c202b188"
+      },
+      {
+        "id": 915977587,
+        "size": 2986732,
+        "sha256": "cf1d80a8a38123f62110fe6a4771d41fba40408217b6175cb894a10427f52864"
+      }
+    ],
+    "duration": 624.0906666666667
+  },
+  "assets": [
+    {
+      "id": 915977202,
+      "size": 7000000,
+      "sha256": "74d856739034e78595b7463ccc470059eb2de0733536525eda400fb9c202b188",
+      "name": "629-studio-631cee94c475.mp3.part00"
+    },
+    {
+      "id": 915977587,
+      "size": 2986732,
+      "sha256": "cf1d80a8a38123f62110fe6a4771d41fba40408217b6175cb894a10427f52864",
+      "name": "629-studio-631cee94c475.mp3.part01"
+    }
+  ],
+  "verification": "GitHub remote byte size and SHA-256",
+  "prepared_sha256": "ca0b534def80eac2ebe8ff59e051a62632c44bcd8be3d93ad4adfafa938ca2cb",
+  "performance_sha256": "3f53eed2c9db5658939632e0c8f5625ff1145759b197490bcce076171cb15e08",
+  "cache": {
+    "size": 24658097,
+    "sha256": "94e1a2f07c129bac75e0a1935c51e90015d1490935a6a8045b6cfb05123e5d99",
+    "parts": [
+      {
+        "id": 915978115,
+        "size": 7000000,
+        "sha256": "6dfa1f28359439d860931e0d1468ca5b6b7a8414b2fa5576a8a149520c6e8841"
+      },
+      {
+        "id": 915978333,
+        "size": 7000000,
+        "sha256": "a8c39f4b68d206a8451ee78c1dd4d421ce16756ccb7fb7a0db8d0131ba70e523"
+      },
+      {
+        "id": 915978588,
+        "size": 7000000,
+        "sha256": "a646ca4a843fad2250b487d3561aeafd8a605a9c836bc3098e4d4a7389bb4124"
+      },
+      {
+        "id": 915978824,
+        "size": 3658097,
+        "sha256": "4e71ad96d0b7c7aa30c8988cbcf870ad130b89cf4e3aaf7718810932480691c6"
+      }
+    ],
+    "assets": [
+      {
+        "id": 915978115,
+        "size": 7000000,
+        "sha256": "6dfa1f28359439d860931e0d1468ca5b6b7a8414b2fa5576a8a149520c6e8841",
+        "name": "cache-629-94e1a2f07c12.tar.gz.part00"
+      },
+      {
+        "id": 915978333,
+        "size": 7000000,
+        "sha256": "a8c39f4b68d206a8451ee78c1dd4d421ce16756ccb7fb7a0db8d0131ba70e523",
+        "name": "cache-629-94e1a2f07c12.tar.gz.part01"
+      },
+      {
+        "id": 915978588,
+        "size": 7000000,
+        "sha256": "a646ca4a843fad2250b487d3561aeafd8a605a9c836bc3098e4d4a7389bb4124",
+        "name": "cache-629-94e1a2f07c12.tar.gz.part02"
+      },
+      {
+        "id": 915978824,
+        "size": 3658097,
+        "sha256": "4e71ad96d0b7c7aa30c8988cbcf870ad130b89cf4e3aaf7718810932480691c6",
+        "name": "cache-629-94e1a2f07c12.tar.gz.part03"
+      }
+    ]
+  }
+}
