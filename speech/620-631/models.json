@@ -15,5 +15,32 @@
   "seed": 0,
   "silence_policy": "reviewed-punctuation-540ms-v1",
   "models_in_git": false,
-  "note": "Legacy weights already present in the work environment; preserve these files to reproduce the exact timbres. Chapter 631 uses the unmodified canonical native adapter; 620–630 additionally support punctuation-only replies."
+  "note": "Legacy weights already present in the work environment; preserve these files to reproduce the exact timbres. Chapter 631 uses the unmodified canonical native adapter; 620–630 additionally support punctuation-only replies.",
+  "cast_sources": {
+    "W/w": {
+      "character": "Вэй Чэнь",
+      "voice": [
+        "man9.pt",
+        0.92
+      ],
+      "basis": [
+        "speech/textprep/examples/621/ANALYSIS.md",
+        "speech/632-700/640/performance.json"
+      ]
+    },
+    "n": {
+      "character": "Рассказчик",
+      "voice": [
+        "man10.pt",
+        1.0
+      ]
+    },
+    "E": {
+      "character": "Е Сю",
+      "voice": [
+        "eugene",
+        0.965
+      ]
+    }
+  }
 }

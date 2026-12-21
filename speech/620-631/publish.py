@@ -8,7 +8,7 @@ from pathlib import Path
 ROOT=Path(__file__).resolve().parents[2]
 sys.path.insert(0,str(ROOT/'speech/textprep'))
 from performance import fingerprint,validate
-from run import write
+from run import write,validate_legacy_cast
 
 def screen_cues(prepared,manifest,timings):
  if [r['id'] for r in prepared['segments']]!=[r['id'] for r in manifest] or [r['id'] for r in timings]!=[r['id'] for r in manifest]:raise ValueError('Timing/source segment mismatch')
@@ -40,7 +40,7 @@ def screen_cues(prepared,manifest,timings):
 def main():
  batch=Path(__file__).parent;pending=[]
  for n in range(620,632):
-  f=batch/str(n);prepared=json.loads((f/'prepared.json').read_text());performance=json.loads((f/'performance.json').read_text());validate(prepared,performance)
+  f=batch/str(n);prepared=json.loads((f/'prepared.json').read_text());performance=json.loads((f/'performance.json').read_text());validate(prepared,performance);validate_legacy_cast(performance)
   receipt=json.loads((f/'published.json').read_text());report=json.loads((f/'report.json').read_text());timings=json.loads((f/'timings.json').read_text());manifest=json.loads((f/'manifest.json').read_text())
   if receipt['prepared_sha256']!=fingerprint(prepared) or receipt['performance_sha256']!=fingerprint(performance) or report['audio_sha256']!=receipt['audio']['sha256']:raise ValueError('Stale render or receipt: '+str(n))
   if abs(timings[-1]['start']+timings[-1]['duration']+timings[-1]['pause_ms']/1000-report['duration'])>.001:raise ValueError('Incomplete duration')

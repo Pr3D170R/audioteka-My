@@ -107,18 +107,18 @@
         "id": "main",
         "parts": [
           {
-            "key": "dee8a2fca3130082eb16d11389b024195d849ae4700973f5d71b9e2c6ff523f5",
-            "bytes": 19200,
+            "key": "c1c4f815ed8325ee76d03f45e20189aed4d8ae3f3f2b90f64dedf2370e01efb6",
+            "bytes": 18000,
             "break_ms": 220,
             "text": "Да!",
-            "ssml": "<speak><prosody rate=\"113%\" pitch=\"-1%\">Да!</prosody></speak>"
+            "ssml": "<speak><prosody rate=\"95%\" pitch=\"-1%\">Да!</prosody></speak>"
           },
           {
-            "key": "26d49dd0eac62a377ea75d306fc25e5d968ca7f1cc7987ff4a5fc60d14fc29fe",
-            "bytes": 75600,
+            "key": "b0d7a1340908279f1fc703e28f32a610de076cae177d08cea00545618ae59c04",
+            "bytes": 69512,
             "break_ms": 200,
             "text": "Они должны быть побеждены,",
-            "ssml": "<speak><prosody rate=\"113%\" pitch=\"-1%\">Они должны быть побеждены,</prosody></speak>"
+            "ssml": "<speak><prosody rate=\"95%\" pitch=\"-1%\">Они должны быть побеждены,</prosody></speak>"
           }
         ]
       }
@@ -173,18 +173,18 @@
         "id": "main",
         "parts": [
           {
-            "key": "43c631738d32dde71160b7562757633f4d1a1f8152d05f3288cc090ad0a63c3e",
-            "bytes": 155400,
+            "key": "6b5421d4bde1f8fc3096c6ef4d4d25f6a5ed7be13511e4e9ccd9d61e93a0228b",
+            "bytes": 131924,
             "break_ms": 200,
             "text": "Неважно, к каким трюкам прибегнет Великолепная Эра.",
-            "ssml": "<speak><prosody rate=\"113%\" pitch=\"-1%\">Неважно, к каким трюкам прибегнет Великолепная Эра.</prosody></speak>"
+            "ssml": "<speak><prosody rate=\"95%\" pitch=\"-1%\">Неважно, к каким трюкам прибегнет Великолепная Эра.</prosody></speak>"
           },
           {
-            "key": "af57c2e4c39a6add5b2feb345c1b2dcc8a4a073df8ce65efbb11b1e5bf5e54d2",
-            "bytes": 129600,
+            "key": "2c26317b01db24987bfc2de59d2d6e7cbe496ab895985659f19cd497527c92e4",
+            "bytes": 112544,
             "break_ms": 220,
             "text": "Несмотря ни на что мы должны будем их победить!",
-            "ssml": "<speak><prosody rate=\"113%\" pitch=\"-1%\">Несмотря ни на что мы должны будем их победить!</prosody></speak>"
+            "ssml": "<speak><prosody rate=\"95%\" pitch=\"-1%\">Несмотря ни на что мы должны будем их победить!</prosody></speak>"
           }
         ]
       }
@@ -520,11 +520,11 @@
         "id": "main",
         "parts": [
           {
-            "key": "a6fcbf404becd40f539df5b237debb5739e08c6c4511111ad0a87e70778c114c",
-            "bytes": 104400,
+            "key": "bfb3257c3538b6ba120c6f6395a04b99e9afe514e0ac6e20f8f094d4fc4be59d",
+            "bytes": 99000,
             "break_ms": 220,
             "text": "Чёрт, этот панк слишком удивителен!",
-            "ssml": "<speak><prosody rate=\"113%\" pitch=\"-1%\">Чёрт, этот панк слишком удивителен!</prosody></speak>"
+            "ssml": "<speak><prosody rate=\"95%\" pitch=\"-1%\">Чёрт, этот панк слишком удивителен!</prosody></speak>"
           }
         ]
       }
@@ -1030,11 +1030,11 @@
         "id": "main",
         "parts": [
           {
-            "key": "a8ac11152067952dacbe9b60829d63744b00475821c741933c036f270636d5be",
-            "bytes": 34200,
+            "key": "876869a4977ed8fc73f10cedaa026456c01aa588420a145aff0690a37e4a2a87",
+            "bytes": 28200,
             "break_ms": 220,
             "text": "Всё так!",
-            "ssml": "<speak><prosody rate=\"111%\" pitch=\"-1%\">Всё так!</prosody></speak>"
+            "ssml": "<speak><prosody rate=\"94%\" pitch=\"-1%\">Всё так!</prosody></speak>"
           }
         ]
       }
@@ -1134,11 +1134,11 @@
         "id": "main",
         "parts": [
           {
-            "key": "be07e9d838abdb6073358a2f6459a9d554d42f926e07eb9194183d14504ebc40",
-            "bytes": 210600,
+            "key": "bd47066199ffe960371581f74c2189283c70696712221fee705311b3b4f339bf",
+            "bytes": 167102,
             "break_ms": 200,
             "text": "Нельзя рассчитывать на какую-то определённость, используя шансовый метод,",
-            "ssml": "<speak><prosody rate=\"109%\" pitch=\"-2%\">Нельзя рассчитывать на какую-то определённость, используя шансовый метод,</prosody></speak>"
+            "ssml": "<speak><prosody rate=\"92%\" pitch=\"-2%\">Нельзя рассчитывать на какую-то определённость, используя шансовый метод,</prosody></speak>"
           }
         ]
       }
@@ -1245,11 +1245,11 @@
         "id": "main",
         "parts": [
           {
-            "key": "a75a8640e6059c45e264e52734a5960a63c3b347187621f68499fa8ac2fda19f",
-            "bytes": 127200,
+            "key": "5f551aba77eefb7d558101dfff44e3075d7054e50b4e68d1fd0df4eb774362c1",
+            "bytes": 114000,
             "break_ms": 200,
             "text": "Конечно, тысяча шестьсот пятьдесят очк+ов,",
-            "ssml": "<speak><prosody rate=\"109%\" pitch=\"-2%\">Конечно, тысяча шестьсот пятьдесят очк+ов,</prosody></speak>"
+            "ssml": "<speak><prosody rate=\"92%\" pitch=\"-2%\">Конечно, тысяча шестьсот пятьдесят очк+ов,</prosody></speak>"
           }
         ]
       }
@@ -1370,32 +1370,32 @@
         "id": "main",
         "parts": [
           {
-            "key": "782d31c3c2eb7646cb7440698dde06016090de2868673b829dac5f3c65e38cc2",
-            "bytes": 208800,
+            "key": "9ec052b71427cb54f31946a14adddc1e15034c2e21917dd654e41d29d011034c",
+            "bytes": 180818,
             "break_ms": 220,
             "text": "Эй эй, почему всё, что вылетает из твоего рта кажется таким незначительным!",
-            "ssml": "<speak><prosody rate=\"109%\" pitch=\"-2%\">Эй эй, почему всё, что вылетает из твоего рта кажется таким незначительным!</prosody></speak>"
+            "ssml": "<speak><prosody rate=\"92%\" pitch=\"-2%\">Эй эй, почему всё, что вылетает из твоего рта кажется таким незначительным!</prosody></speak>"
           },
           {
-            "key": "11ad099690b241230b07ac96999ad24472bd132d1b893dd0a30e9b4c23b7ed6c",
-            "bytes": 209400,
+            "key": "dc43bcd46e3ebd6121a3086de4925c0e6ea6089406be6cf577c22e02ad091bb4",
+            "bytes": 177018,
             "break_ms": 220,
             "text": "четыре тысячи семьсот очк+ов это всё равно невероятный результат, окей?",
-            "ssml": "<speak><prosody rate=\"109%\" pitch=\"-2%\">четыре тысячи семьсот очк+ов это всё равно невероятный результат, окей?</prosody></speak>"
+            "ssml": "<speak><prosody rate=\"92%\" pitch=\"-2%\">четыре тысячи семьсот очк+ов это всё равно невероятный результат, окей?</prosody></speak>"
           },
           {
-            "key": "dbc6d040bf005eaa293f4981904903637786424971f4a11133a2bfd3b534ea0d",
-            "bytes": 353400,
+            "key": "319b41f2b946a42b82d9ebb35bc15aa164526b087a63acdfefa2ce7b96523b57",
+            "bytes": 308374,
             "break_ms": 220,
             "text": "Помимо аккаунтов профессиональных игроков, думаешь, многие могут похвастаться четырьмя тысячами семьюстами очк+ами навыков?",
-            "ssml": "<speak><prosody rate=\"109%\" pitch=\"-2%\">Помимо аккаунтов профессиональных игроков, думаешь, многие могут похвастаться четырьмя тысячами семьюстами очк+ами навыков?</prosody></speak>"
+            "ssml": "<speak><prosody rate=\"92%\" pitch=\"-2%\">Помимо аккаунтов профессиональных игроков, думаешь, многие могут похвастаться четырьмя тысячами семьюстами очк+ами навыков?</prosody></speak>"
           },
           {
-            "key": "eea5009057c8178b8c340357862f7f322011710e9f59f9b7b9a3b0357f10397b",
-            "bytes": 255000,
+            "key": "179c0bb45a8d06fefec3275c117a50b318566153b91737e9cd45a72c95da0cb0",
+            "bytes": 212400,
             "break_ms": 200,
             "text": "С текущим количеством очк+ов, наши аккаунты уже стоят довольно кругленькую сумму,",
-            "ssml": "<speak><prosody rate=\"109%\" pitch=\"-2%\">С текущим количеством очк+ов, наши аккаунты уже стоят довольно кругленькую сумму,</prosody></speak>"
+            "ssml": "<speak><prosody rate=\"92%\" pitch=\"-2%\">С текущим количеством очк+ов, наши аккаунты уже стоят довольно кругленькую сумму,</prosody></speak>"
           }
         ]
       }
@@ -1502,18 +1502,18 @@
         "id": "main",
         "parts": [
           {
-            "key": "9c76409bd99b9660889c02fe353a0cac43a37066404940795be927499f3a9cdc",
-            "bytes": 84000,
+            "key": "fe8084ebe3e71df2a0d5fc2c134cf44203482bc22b2258e254a9e10c63bca983",
+            "bytes": 74304,
             "break_ms": 200,
             "text": "Тц, это было слишком давно.",
-            "ssml": "<speak><prosody rate=\"109%\" pitch=\"-2%\">Тц, это было слишком давно.</prosody></speak>"
+            "ssml": "<speak><prosody rate=\"92%\" pitch=\"-2%\">Тц, это было слишком давно.</prosody></speak>"
           },
           {
-            "key": "cd63768ded0fb1bce1cd2588dbf891a4ee483fc7764a760543f7cd3146458e66",
-            "bytes": 127200,
+            "key": "c0deae349314687fb9b22f0149ef825bf905e7af725d56ef6caffc3a5ee3ad85",
+            "bytes": 103528,
             "break_ms": 200,
             "text": "Мы уже давно выпали из их поля зрения,",
-            "ssml": "<speak><prosody rate=\"109%\" pitch=\"-2%\">Мы уже давно выпали из их поля зрения,</prosody></speak>"
+            "ssml": "<speak><prosody rate=\"92%\" pitch=\"-2%\">Мы уже давно выпали из их поля зрения,</prosody></speak>"
           }
         ]
       }
@@ -1716,11 +1716,11 @@
         "id": "main",
         "parts": [
           {
-            "key": "f68d1efc9dc7444babd47ac5b1606c40b50a2c8167bf8f94608ccc0b3e8acae6",
-            "bytes": 82800,
+            "key": "608ec8f524804b8e1de587b3fcb23c114cd396beb92bc351ebbdcce724cdf483",
+            "bytes": 70200,
             "break_ms": 200,
             "text": "Этот аккаунт не так плох,",
-            "ssml": "<speak><prosody rate=\"109%\" pitch=\"-2%\">Этот аккаунт не так плох,</prosody></speak>"
+            "ssml": "<speak><prosody rate=\"92%\" pitch=\"-2%\">Этот аккаунт не так плох,</prosody></speak>"
           }
         ]
       }
@@ -1990,11 +1990,11 @@
         "id": "main",
         "parts": [
           {
-            "key": "540cb7afeaed092220b6daf72c11466b186c1a84879efd816f56638090fe0153",
-            "bytes": 26400,
+            "key": "357ec6bf01a9b30fe63954c2e9b9761ce7ed4e3d9a7f58f569590381a5321d2b",
+            "bytes": 24000,
             "break_ms": 200,
             "text": "Хе хе,",
-            "ssml": "<speak><prosody rate=\"109%\" pitch=\"-2%\">Хе хе,</prosody></speak>"
+            "ssml": "<speak><prosody rate=\"92%\" pitch=\"-2%\">Хе хе,</prosody></speak>"
           }
         ]
       }
@@ -2094,11 +2094,11 @@
         "id": "main",
         "parts": [
           {
-            "key": "570616a5cf60b3fbbd34cea8eb3e8ebf2f6d811021b1bc4ddd4218d437f8a15f",
-            "bytes": 217800,
+            "key": "fe9f26669bda26bef371d3456a48a92caa977a2bc21ff76e52c4ebc38aeafda5",
+            "bytes": 190770,
             "break_ms": 220,
             "text": "Хе хе, какой персонаж в Славе имеет самое большое число очк+ов навыков?",
-            "ssml": "<speak><prosody rate=\"108%\" pitch=\"-1%\">Хе хе, какой персонаж в Славе имеет самое большое число очк+ов навыков?</prosody></speak>"
+            "ssml": "<speak><prosody rate=\"91%\" pitch=\"-1%\">Хе хе, какой персонаж в Славе имеет самое большое число очк+ов навыков?</prosody></speak>"
           }
         ]
       }
@@ -2205,18 +2205,18 @@
         "id": "main",
         "parts": [
           {
-            "key": "d1cd15d8b67ad521901defa67c225d7d61caf8998d36d1e7a14700621dff8270",
-            "bytes": 28800,
+            "key": "8f0c209c427a013c6494d8a2a99bd184b68d3183cfc6693302931c6825dfc6e7",
+            "bytes": 33156,
             "break_ms": 200,
             "text": "Верно.",
-            "ssml": "<speak><prosody rate=\"108%\" pitch=\"-1%\">Верно.</prosody></speak>"
+            "ssml": "<speak><prosody rate=\"91%\" pitch=\"-1%\">Верно.</prosody></speak>"
           },
           {
-            "key": "d453f0f18b55679cf03b8eb17746cf22351d958f9707f429cf0ec8dbe8c99035",
-            "bytes": 303600,
+            "key": "3092963b190557b283d710f5426c899cfe6c14ffce6c067edddedd6dac82bc78",
+            "bytes": 263896,
             "break_ms": 220,
             "text": "Если не ошибаюсь, у Пустынного Праха на сорок очк+ов больше, чем у твоего Одного Осеннего Листа, не так ли?",
-            "ssml": "<speak><prosody rate=\"108%\" pitch=\"-1%\">Если не ошибаюсь, у Пустынного Праха на сорок очк+ов больше, чем у твоего Одного Осеннего Листа, не так ли?</prosody></speak>"
+            "ssml": "<speak><prosody rate=\"91%\" pitch=\"-1%\">Если не ошибаюсь, у Пустынного Праха на сорок очк+ов больше, чем у твоего Одного Осеннего Листа, не так ли?</prosody></speak>"
           }
         ]
       }
@@ -2323,32 +2323,32 @@
         "id": "main",
         "parts": [
           {
-            "key": "33e8a7f5ea67773be23964bbd7d5f22087c96824021c74ebb44fdc411f1a5910",
-            "bytes": 82800,
+            "key": "83c1329f02c4d84c1a7ea65f25e2bd5b2bbd06c8f42bfdc64c86318670515360",
+            "bytes": 69020,
             "break_ms": 200,
             "text": "Ха-ха, не особо много.",
-            "ssml": "<speak><prosody rate=\"113%\" pitch=\"-1%\">Ха-ха, не особо много.</prosody></speak>"
+            "ssml": "<speak><prosody rate=\"95%\" pitch=\"-1%\">Ха-ха, не особо много.</prosody></speak>"
           },
           {
-            "key": "bc03ab9e6094bcb8b767ef9adaa09269bb07d71f6d70e14dbadea2fa12700bf5",
-            "bytes": 144600,
+            "key": "6069ec7000cddb03efbd6091d5b1f2a498eb9d24a2e20a5d0c40b06cd64e0a20",
+            "bytes": 123608,
             "break_ms": 200,
             "text": "Всего лишь четыре тысячи девятьсот двадцать очк+ов.",
-            "ssml": "<speak><prosody rate=\"113%\" pitch=\"-1%\">Всего лишь четыре тысячи девятьсот двадцать очк+ов.</prosody></speak>"
+            "ssml": "<speak><prosody rate=\"95%\" pitch=\"-1%\">Всего лишь четыре тысячи девятьсот двадцать очк+ов.</prosody></speak>"
           },
           {
-            "key": "b3f05ecc1247c94a2620fd7ed7f496b5ddd0906f4b448fad2f2850f4e4d0f9fe",
-            "bytes": 417000,
+            "key": "f4f426331b218c763267859c1875148242637f72f128f67ee242e3944f33620d",
+            "bytes": 348794,
             "break_ms": 200,
             "text": "Это на сорок очк+ов больше, чем у Пустынного Праха, на восемьдесят очк+ов больше, чем у Одного Осеннего Листа и на девяносто очк+ов больше Своксаара.",
-            "ssml": "<speak><prosody rate=\"113%\" pitch=\"-1%\">Это на сорок очк+ов больше, чем у Пустынного Праха, на восемьдесят очк+ов больше, чем у Одного Осеннего Листа и на девяносто очк+ов больше Своксаара.</prosody></speak>"
+            "ssml": "<speak><prosody rate=\"95%\" pitch=\"-1%\">Это на сорок очк+ов больше, чем у Пустынного Праха, на восемьдесят очк+ов больше, чем у Одного Осеннего Листа и на девяносто очк+ов больше Своксаара.</prosody></speak>"
           },
           {
-            "key": "ec7a8869e47ffd36ad6e68e6fa649f58ba36b80019d04299d07bab61e44d59bc",
-            "bytes": 298800,
+            "key": "cac08e253d84f68d44ebcd92c4d9aae592c484da79527a7222bf6a101ea21998",
+            "bytes": 248712,
             "break_ms": 220,
             "text": "Таким образом моё Ветреное Создание является персонажем с наибольшим количеством очк+ов навыков в Славе!",
-            "ssml": "<speak><prosody rate=\"113%\" pitch=\"-1%\">Таким образом моё Ветреное Создание является персонажем с наибольшим количеством очк+ов навыков в Славе!</prosody></speak>"
+            "ssml": "<speak><prosody rate=\"95%\" pitch=\"-1%\">Таким образом моё Ветреное Создание является персонажем с наибольшим количеством очк+ов навыков в Славе!</prosody></speak>"
           }
         ]
       }
@@ -2535,18 +2535,18 @@
         "id": "main",
         "parts": [
           {
-            "key": "197c547a5b6bb27bbd0bb5873bc8e183c1659a3cbc1668fa86f185cfba8cf977",
-            "bytes": 75000,
+            "key": "bb9ae27398fbb35664c1691ce7f21b2e1dee0bc687ae70c9c4341aa7d8f10dfd",
+            "bytes": 64800,
             "break_ms": 200,
             "text": "Сначала попробуйте вы.",
-            "ssml": "<speak><prosody rate=\"109%\" pitch=\"-2%\">Сначала попробуйте вы.</prosody></speak>"
+            "ssml": "<speak><prosody rate=\"92%\" pitch=\"-2%\">Сначала попробуйте вы.</prosody></speak>"
           },
           {
-            "key": "1caf13f9e0f71d4bb117cb3f727e1591f1c9f18c5138e10db7b850978e83c831",
-            "bytes": 223800,
+            "key": "a2a5f196ab4069ee84b8829ceb117b000e9caa176569e45f6cb19de19b7981f8",
+            "bytes": 178200,
             "break_ms": 200,
             "text": "Прежде чем начать что-либо делать, я хочу посмотреть на ваш итоговый результат,",
-            "ssml": "<speak><prosody rate=\"109%\" pitch=\"-2%\">Прежде чем начать что-либо делать, я хочу посмотреть на ваш итоговый результат,</prosody></speak>"
+            "ssml": "<speak><prosody rate=\"92%\" pitch=\"-2%\">Прежде чем начать что-либо делать, я хочу посмотреть на ваш итоговый результат,</prosody></speak>"
           }
         ]
       }

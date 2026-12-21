@@ -16,6 +16,13 @@ REPO='Pr3D170R/audioteka-My';PART_SIZE=7_000_000
 def write(path,value):
  path.parent.mkdir(parents=True,exist_ok=True);tmp=path.with_suffix('.tmp');tmp.write_text(json.dumps(value,ensure_ascii=False,indent=2)+'\n');tmp.replace(path)
 
+def validate_legacy_cast(plan):
+ expected={'n':['man10.pt',1.0],'E':['eugene',.965],'W':['man9.pt',.92],'w':['man9.pt',.92]}
+ for role,voice in expected.items():
+  if role in plan['voices'] and plan['voices'][role]!=voice:
+   raise ValueError('Inconsistent legacy voice for '+role)
+
+
 class ReviewedSynth(NativeSynth):
  def generate(self,xml,voice):
   # The book contains a silent reply «…». Preserve it as a pause, not an invented word.
@@ -83,7 +90,7 @@ def main():
  work=a.work.resolve();work.mkdir(parents=True,exist_ok=True);remote=Releases() if a.upload else None
  for n in a.chapters:
   if n not in range(620,632):p.error('Only chapters 620–631 belong to this reviewed batch')
-  folder=Path(__file__).parent/str(n);data=json.loads((folder/'prepared.json').read_text());plan=json.loads((folder/'performance.json').read_text());validate(data,plan)
+  folder=Path(__file__).parent/str(n);data=json.loads((folder/'prepared.json').read_text());plan=json.loads((folder/'performance.json').read_text());validate(data,plan);validate_legacy_cast(plan)
   output=work/'audio'/str(n);reportpath=output/'report.json';cache=work/'cache'/str(n)
   receiptpath=folder/'published.json'
   if a.upload and receiptpath.exists():

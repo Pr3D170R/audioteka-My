@@ -5,6 +5,7 @@ ROOT=Path(__file__).resolve().parents[2];sys.path.insert(0,str(ROOT/'speech/text
 from pipeline import prepare,digest
 from performance import validate,fingerprint
 from publish import screen_cues
+from run import validate_legacy_cast
 
 def main():
  p=argparse.ArgumentParser(description=__doc__);p.add_argument('--published',action='store_true');a=p.parse_args();summary=[]
@@ -13,7 +14,7 @@ def main():
   data=load('prepared');plan=load('plan');lexicon=load('lexicon');performance=load('performance');source=(f/'source.txt').read_text()
   if digest(source)!=plan['source_sha256']:raise ValueError('Changed source '+str(n))
   if prepare(source,plan,lexicon)!=data:raise ValueError('Stale prepared text '+str(n))
-  validate(data,performance)
+  validate(data,performance);validate_legacy_cast(performance)
   if performance['voices']['n']!=['man10.pt',1] or performance['voices'].get('E',['eugene',.965])!=['eugene',.965]:raise ValueError('Legacy narrator/Ye changed')
   row={'chapter':n,**data['stats'],'yo_checked':data['yo']['checked']}
   if a.published:

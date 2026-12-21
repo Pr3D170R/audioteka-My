@@ -24,6 +24,7 @@ jobs:
       - run: git diff --exit-code public/index.html static-catalog.json
       - run: node --test tests/*.test.mjs
       - run: python -m unittest discover -s speech -p test_render_cache.py -v
+      - run: python -m unittest discover -s speech/620-631 -p test_cast.py -v
       - run: python -m unittest discover -s speech/film -p test_publication.py -v
       - run: python -m unittest discover -s speech/film -p test_job.py -v
       - run: python -m unittest discover -s speech/film -p test_render.py -v

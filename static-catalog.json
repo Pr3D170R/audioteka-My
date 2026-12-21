@@ -2762,12 +2762,12 @@
   {
     "number": 620,
     "title": "Исключение Великолепной Эры",
-    "duration": 631.997,
+    "duration": 630.382,
     "path": "/620.mp3",
-    "size": 10113452,
-    "version": "sha256:1d11643faa586d7031b5ccd99807ad8588acd42477888ad6effe8433ae532390",
+    "size": 10087340,
+    "version": "sha256:985589b7c16217ce6b626ee5f29e10d2f3d66cf501ad5b1cef82b1ab2e84fe54",
     "cues": "/cues/620.json",
-    "cueVersion": "92ec7571cc673ab0dd3791224777c44906975a57842624d49c82b7daa71c5244"
+    "cueVersion": "b6e7eb6e96ad4a08db934a2814d5f708d3db5c42687659b80be424ecfd24d99a"
   },
   {
     "number": 621,
@@ -2792,82 +2792,82 @@
   {
     "number": 623,
     "title": "Фундаментальная доктрина",
-    "duration": 631.012,
+    "duration": 624.891,
     "path": "/623.mp3",
-    "size": 10097708,
-    "version": "sha256:4eff0c4f795daca3e21db8866f2021c7f2b3a61496b8963c6e37250e608111a8",
+    "size": 9999788,
+    "version": "sha256:dd6f3e7e4cbfe544a529ab8d017e64b4c7fa205306e5f6d1860e9bec368cc12b",
     "cues": "/cues/623.json",
-    "cueVersion": "cfbe0fb61a543e57513e51253f21bb496b09555d8ac1770eea8a35e14a7d5f24"
+    "cueVersion": "eb4a3101e85bd7b131f6a79673b036a832008ab65681305633772628cfe5c0a0"
   },
   {
     "number": 624,
     "title": "Вершина исследований",
-    "duration": 620.371,
+    "duration": 618.453,
     "path": "/624.mp3",
-    "size": 9927212,
-    "version": "sha256:8a01373810559273792c5ac76a9c0984de3e3e7ad8a1ce5bcee4185eb8b3cd65",
+    "size": 9896492,
+    "version": "sha256:8beb7185a1a93cfdb2a676b55828affa3c412a2fcb708fc14e911dc58742bd5a",
     "cues": "/cues/624.json",
-    "cueVersion": "247791dda40c75994476f54677275dbe5cc169f22e3d8acfed1797399cc7635a"
+    "cueVersion": "e129220bf2d4c0f19a1ad2dcf087cae75fb1ee340dd2b7fbde87923fb5e66226"
   },
   {
     "number": 625,
     "title": "Беспокойство",
-    "duration": 613.184,
+    "duration": 610.346,
     "path": "/625.mp3",
-    "size": 9812396,
-    "version": "sha256:d518b9a80750c779954b87772e347ab26c70e50c81ed6dd2d5b0f72ff34271b8",
+    "size": 9767084,
+    "version": "sha256:3ed876d83db016ee121ecc7894047dd5be175fc29c3adf5e8a0a552dc6ef31b3",
     "cues": "/cues/625.json",
-    "cueVersion": "7116a7b1412fd6ab67c30f0afb0a18868357c760a1cf6dec25a019035402f9ae"
+    "cueVersion": "afd0f5b03d859242ef3cff3abfb02f8f941179325c524d5a2bbe1fb268ca07bf"
   },
   {
     "number": 626,
     "title": "Персонаж с самым большим числом очков навыков",
-    "duration": 649.257,
+    "duration": 637.1,
     "path": "/626.mp3",
-    "size": 10389548,
-    "version": "sha256:9f44549f3158ec338820b192720a5269ea034079cf0642f52f9134f74370bd3e",
+    "size": 10194860,
+    "version": "sha256:3403000ba191097631fdddd7eff3aafa2714656f8bf835e717cbf6cc77374c1d",
     "cues": "/cues/626.json",
-    "cueVersion": "ef73662f638df94c271f48dc9be598a800106aa71211fd018599d67408318095"
+    "cueVersion": "20018bbafca160bd133374b88d7cd41cef87ec545672e4b3dc77f467d77e9b5b"
   },
   {
     "number": 627,
     "title": "Конвейерная линия",
-    "duration": 624.26,
+    "duration": 618.81,
     "path": "/627.mp3",
-    "size": 9989420,
-    "version": "sha256:aec9c9beb588376bf2aa5d8aa032b1680a8551f8826cde59b1efc3a71be39279",
+    "size": 9902252,
+    "version": "sha256:03af9bc814503d3319b8b18177f16a793ce3a22fa46947a49564fae0e4c4ec5e",
     "cues": "/cues/627.json",
-    "cueVersion": "aa131715cc94873f510bd82f8f92ba5c9b8e5c3956e2ea000163973b795c698b"
+    "cueVersion": "55c16c2a1e88b8997dad3aff3d444d9f05d998c34f26b8786ef4869f1c2afd1e"
   },
   {
     "number": 628,
     "title": "Правильная линия мышления",
-    "duration": 616.751,
+    "duration": 605.18,
     "path": "/628.mp3",
-    "size": 9869228,
-    "version": "sha256:cf1000b76340edb4356b6e3ec52a956f24d03cae053d3003c0466ecde32bd7db",
+    "size": 9684140,
+    "version": "sha256:142e72aefcd1c575b5a58d09a80564d6f44cb9890069eedf7c51b217a2166a87",
     "cues": "/cues/628.json",
-    "cueVersion": "11f2ce9c0f016fbe5e8850f95c071dbaeef0c3da4a248c59c405e081f4e87f0f"
+    "cueVersion": "8eabd4d962cf1fa101f28649a4133bf60094876c0b06d0346cddc4faeeb1a77c"
   },
   {
     "number": 629,
     "title": "Почему я должен?",
-    "duration": 624.091,
+    "duration": 620.226,
     "path": "/629.mp3",
-    "size": 9986732,
-    "version": "sha256:631cee94c4757c1cab7c283ddf1e9be655a751e9a5207392f663096e7231a191",
+    "size": 9924908,
+    "version": "sha256:2b362b3dba71c5afafe2b01dd2f9ed1ad598cc07f03670a3be27c3e61f8d3bdd",
     "cues": "/cues/629.json",
-    "cueVersion": "aedcdff30d464cfd6e0726c4588d775978d5ea8e1506b1f5ce16e58e91290ebc"
+    "cueVersion": "1922059d98c6ade4508509b2a1eb073614fe95db408a285e00c78918e136ca70"
   },
   {
     "number": 630,
     "title": "Новая цель",
-    "duration": 612.385,
+    "duration": 608.737,
     "path": "/630.mp3",
-    "size": 9799724,
-    "version": "sha256:31b6e8b93956c4cf3cea1d36c138417d52fd3dc9d1943d270db7ff87e17557fb",
+    "size": 9741356,
+    "version": "sha256:cdfbe94cadd64419c4ecda748dcb6c33085d6aa274174f1dc3666d275f322bd4",
     "cues": "/cues/630.json",
-    "cueVersion": "f77fa0d62734f53773ff6998665b3597726b1408d35d70de537c1382f392728d"
+    "cueVersion": "c4cb6a15b63bfdf2972dfc103d887e3ba7f35ab1c7a8482bcc56b3287e03d834"
   },
   {
     "number": 631,

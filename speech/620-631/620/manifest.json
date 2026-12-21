@@ -1118,18 +1118,18 @@
         "id": "main",
         "parts": [
           {
-            "key": "ae0bfad530c4e2fa5c848d2b7515157645458be53c28b5aa7f9202cf8f7d51d2",
-            "bytes": 88200,
+            "key": "aa51539fe9efb72be52b8bb77bffea153ecb513b22d66f66f6d787d1c4dd44ad",
+            "bytes": 76812,
             "break_ms": 220,
             "text": "Ты говоришь, что это не его вина?",
-            "ssml": "<speak><prosody rate=\"108%\" pitch=\"-1%\">Ты говоришь, что это не его вина?</prosody></speak>"
+            "ssml": "<speak><prosody rate=\"91%\" pitch=\"-1%\">Ты говоришь, что это не его вина?</prosody></speak>"
           },
           {
-            "key": "e50328bb08b6a004eca9d10272f1820e2f7cbb6072116cc0679b01ecc5b1fcd7",
-            "bytes": 344400,
+            "key": "b11ae8764089dc10e1d3351e2dd867601c72c04027293910b0717ce699ef4598",
+            "bytes": 301906,
             "break_ms": 220,
             "text": "Если бы он тогда не убил их команду, даже с ужасной игрой, думаешь, Великолепная Эра смогла бы оказаться на грани вылета?",
-            "ssml": "<speak><prosody rate=\"108%\" pitch=\"-1%\">Если бы он тогда не убил их команду, даже с ужасной игрой, думаешь, Великолепная Эра смогла бы оказаться на грани вылета?</prosody></speak>"
+            "ssml": "<speak><prosody rate=\"91%\" pitch=\"-1%\">Если бы он тогда не убил их команду, даже с ужасной игрой, думаешь, Великолепная Эра смогла бы оказаться на грани вылета?</prosody></speak>"
           }
         ]
       }
@@ -1203,25 +1203,25 @@
         "id": "main",
         "parts": [
           {
-            "key": "e425e4d7c20a3e772af861171a410dc3be42c86b380a22cd3de22de6679cbdd1",
-            "bytes": 34800,
+            "key": "dc06f041164d0403004e2174b17923ad50b08c94393a1038d545cc7f1a204428",
+            "bytes": 42944,
             "break_ms": 220,
             "text": "Женщины!",
-            "ssml": "<speak><prosody rate=\"109%\" pitch=\"-2%\">Женщины!</prosody></speak>"
+            "ssml": "<speak><prosody rate=\"92%\" pitch=\"-2%\">Женщины!</prosody></speak>"
           },
           {
-            "key": "016c1edf72c9ff5c810b37aa2eb5c098230baca71259efff8c33a27ff059e29e",
-            "bytes": 162000,
+            "key": "bc35a8730a80d3615ed4c3fbc85759cf211e3e6884c56a760311fd50e363320a",
+            "bytes": 150600,
             "break_ms": 220,
             "text": "Слабые, мягкосердечные и не слушают голоса разума!",
-            "ssml": "<speak><prosody rate=\"109%\" pitch=\"-2%\">Слабые, мягкосердечные и не слушают голоса разума!</prosody></speak>"
+            "ssml": "<speak><prosody rate=\"92%\" pitch=\"-2%\">Слабые, мягкосердечные и не слушают голоса разума!</prosody></speak>"
           },
           {
-            "key": "086d5f27a02130f1a0d94bd095e2efba91d24d8169379923e1340c2e4c94b804",
-            "bytes": 115200,
+            "key": "02d9a770df745fc03df2fb586a7c12dc6e4d592d5e0754ef72878017fd20e0a2",
+            "bytes": 94852,
             "break_ms": 200,
             "text": "Видимо это ваша врождённая черта,",
-            "ssml": "<speak><prosody rate=\"109%\" pitch=\"-2%\">Видимо это ваша врождённая черта,</prosody></speak>"
+            "ssml": "<speak><prosody rate=\"92%\" pitch=\"-2%\">Видимо это ваша врождённая черта,</prosody></speak>"
           }
         ]
       }
@@ -1561,11 +1561,11 @@
         "id": "main",
         "parts": [
           {
-            "key": "d47ff49535a1af2308c01fd251541037e95c69084ef8aa328b56b803739743b0",
+            "key": "bcfea44dfc81221865d2350d83eedaa9ba1af6555612853d26812ca97e363565",
             "bytes": 25920,
             "break_ms": 200,
             "text": "...",
-            "ssml": "<speak><prosody rate=\"109%\" pitch=\"-2%\">...</prosody></speak>"
+            "ssml": "<speak><prosody rate=\"92%\" pitch=\"-2%\">...</prosody></speak>"
           }
         ]
       }

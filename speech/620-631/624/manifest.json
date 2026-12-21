@@ -48,11 +48,11 @@
         "id": "main",
         "parts": [
           {
-            "key": "1236ffc69e1232b9d4da120d1625fc09475ca79c1d18bb3c9621ace23cd0bce0",
-            "bytes": 30000,
+            "key": "f8a4fba8937bd02474db5209925a890a3e35f38a1369d2acc4bbbf7edb366128",
+            "bytes": 32806,
             "break_ms": 220,
             "text": "Учёный?",
-            "ssml": "<speak><prosody rate=\"108%\" pitch=\"-1%\">Учёный?</prosody></speak>"
+            "ssml": "<speak><prosody rate=\"91%\" pitch=\"-1%\">Учёный?</prosody></speak>"
           }
         ]
       }
@@ -166,11 +166,11 @@
         "id": "main",
         "parts": [
           {
-            "key": "bd8ca11fca2186cca55ad6f07d4c2b79237ab556864983a5880cd114ddcc4d0d",
-            "bytes": 94800,
+            "key": "e56cccb0c80f1e662983281acbc19f5fa5fa9ec8b680b4d40920f2dfe9f7b781",
+            "bytes": 97200,
             "break_ms": 220,
             "text": "Чёрт, разве это не одно и то же?",
-            "ssml": "<speak><prosody rate=\"108%\" pitch=\"-1%\">Чёрт, разве это не одно и то же?</prosody></speak>"
+            "ssml": "<speak><prosody rate=\"91%\" pitch=\"-1%\">Чёрт, разве это не одно и то же?</prosody></speak>"
           }
         ]
       }
@@ -303,18 +303,18 @@
         "id": "main",
         "parts": [
           {
-            "key": "267cb8b2d83b0b794e52241200ad275b44cd45fbe4163582f009d77b5f400cc2",
-            "bytes": 99600,
+            "key": "7ae17ad943131514b56d21dda495607714f5aefd6da4e37614347aece8a681f4",
+            "bytes": 91800,
             "break_ms": 220,
             "text": "В чём смысл спрашивать его об этом?",
-            "ssml": "<speak><prosody rate=\"108%\" pitch=\"-1%\">В чём смысл спрашивать его об этом?</prosody></speak>"
+            "ssml": "<speak><prosody rate=\"91%\" pitch=\"-1%\">В чём смысл спрашивать его об этом?</prosody></speak>"
           },
           {
-            "key": "e04b928d5a93ad4bbde24be5722ae57705f4c0ac03842985d4d8952c4287aeed",
-            "bytes": 136800,
+            "key": "86288888365b73023849487efbbc28885288c9086de6ca725c1df6616e8af7c1",
+            "bytes": 117600,
             "break_ms": 220,
             "text": "Ты вообще знаешь хоть что-нибудь об университетах?",
-            "ssml": "<speak><prosody rate=\"108%\" pitch=\"-1%\">Ты вообще знаешь хоть что-нибудь об университетах?</prosody></speak>"
+            "ssml": "<speak><prosody rate=\"91%\" pitch=\"-1%\">Ты вообще знаешь хоть что-нибудь об университетах?</prosody></speak>"
           }
         ]
       }
@@ -414,11 +414,11 @@
         "id": "main",
         "parts": [
           {
-            "key": "5de4656eaed05c1e66fbede3a2dcd762fc198e9ed3863f83839600029bae8ab2",
-            "bytes": 109200,
+            "key": "3c899a18b2d0b907d9ce0d773332e7cf846324c66ef873d02ddd13b7c886b512",
+            "bytes": 100674,
             "break_ms": 220,
             "text": "Ты видел живую свинью в университете?",
-            "ssml": "<speak><prosody rate=\"108%\" pitch=\"-1%\">Ты видел живую свинью в университете?</prosody></speak>"
+            "ssml": "<speak><prosody rate=\"91%\" pitch=\"-1%\">Ты видел живую свинью в университете?</prosody></speak>"
           }
         ]
       }
@@ -744,11 +744,11 @@
         "id": "main",
         "parts": [
           {
-            "key": "400dd47911f923929ade54f4751ad72635d153b5a55c092bf011408660e46168",
-            "bytes": 239400,
+            "key": "adbaf588ccf9c074f9e536730fd361651ae6df56d83b7de99c30cb037ab1d9c5",
+            "bytes": 210118,
             "break_ms": 220,
             "text": "Не будет ли это потерей для нашей страны, если мы позволим такому таланту попасть в игру?",
-            "ssml": "<speak><prosody rate=\"108%\" pitch=\"-1%\">Не будет ли это потерей для нашей страны, если мы позволим такому таланту попасть в игру?</prosody></speak>"
+            "ssml": "<speak><prosody rate=\"91%\" pitch=\"-1%\">Не будет ли это потерей для нашей страны, если мы позволим такому таланту попасть в игру?</prosody></speak>"
           }
         ]
       }
@@ -1509,11 +1509,11 @@
         "id": "main",
         "parts": [
           {
-            "key": "7ae9505b57e5487e372a73888179d3646766361165e221653bac2814968879fb",
-            "bytes": 97200,
+            "key": "796c4591d10fa89d988c64be03e533dea4af6ace0e38014ade1d30deadae8559",
+            "bytes": 86400,
             "break_ms": 220,
             "text": "Почему бы нам не купить парочку книг?",
-            "ssml": "<speak><prosody rate=\"108%\" pitch=\"-1%\">Почему бы нам не купить парочку книг?</prosody></speak>"
+            "ssml": "<speak><prosody rate=\"91%\" pitch=\"-1%\">Почему бы нам не купить парочку книг?</prosody></speak>"
           }
         ]
       }
@@ -1613,18 +1613,18 @@
         "id": "main",
         "parts": [
           {
-            "key": "3e594659416c00afe78b17ba94c752900397381febf353c6f209823d62eb39b1",
-            "bytes": 53400,
+            "key": "0b3aa9f3571c059aec814ac0e733956cba63e6c6a74b46b1f363d17581742389",
+            "bytes": 47760,
             "break_ms": 220,
             "text": "А каких же ещё?",
-            "ssml": "<speak><prosody rate=\"108%\" pitch=\"-1%\">А каких же ещё?</prosody></speak>"
+            "ssml": "<speak><prosody rate=\"91%\" pitch=\"-1%\">А каких же ещё?</prosody></speak>"
           },
           {
-            "key": "0cd9a7c4c9515825d3ec11d3ba91bd389fb5faebe1ce3dccc859c3c9c4c8bec5",
-            "bytes": 99600,
+            "key": "0493335981f1d37df9fef53d7e7cd246c2f6f4038bf02d0074582f6b96ea586d",
+            "bytes": 90592,
             "break_ms": 220,
             "text": "По изучению иностранных языков?",
-            "ssml": "<speak><prosody rate=\"108%\" pitch=\"-1%\">По изучению иностранных языков?</prosody></speak>"
+            "ssml": "<speak><prosody rate=\"91%\" pitch=\"-1%\">По изучению иностранных языков?</prosody></speak>"
           }
         ]
       }
@@ -3064,11 +3064,11 @@
         "id": "main",
         "parts": [
           {
-            "key": "ee63ffcb138102e524fb3b1a3789a3881f5107928c3fa64275c8da855510495a",
-            "bytes": 64200,
+            "key": "68d02e7227f93e0c413fe8e5d56a8a107298b0bc23497fa06aede5bee2bc6100",
+            "bytes": 57158,
             "break_ms": 220,
             "text": "Не хочешь попробовать?",
-            "ssml": "<speak><prosody rate=\"108%\" pitch=\"-1%\">Не хочешь попробовать?</prosody></speak>"
+            "ssml": "<speak><prosody rate=\"91%\" pitch=\"-1%\">Не хочешь попробовать?</prosody></speak>"
           }
         ]
       }
