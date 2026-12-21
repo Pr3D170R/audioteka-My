@@ -16,6 +16,8 @@ class NativeSynth:
         import torch
         if self.model is None:
             torch.set_num_threads(1);torch.backends.mkldnn.enabled=False;torch.set_grad_enabled(False)
+            # Match the legacy driver: avoid costly profiling of the packaged JIT model.
+            torch._C._set_graph_executor_optimize(False)
             self.model=torch.package.PackageImporter(str(self.root/'ru.pt')).load_pickle('tts_models','model')
         torch.manual_seed(0)
         opts={'speaker':'random','voice_path':str(self.root/voice)} if voice.endswith('.pt') else {'speaker':voice}

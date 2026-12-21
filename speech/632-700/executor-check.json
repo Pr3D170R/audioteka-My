@@ -1,0 +1,132 @@
+{
+  "forward_order": [
+    {
+      "optimize": true,
+      "cpu_seconds": 24.246325128000002,
+      "rows": [
+        {
+          "voice": "man10.pt",
+          "sha256": "01c652f90ac9b4e286bfbaf5bdf0aa8e5804f22b4cf54afc1d48311b9e4ead4b",
+          "bytes": 121800
+        },
+        {
+          "voice": "eugene",
+          "sha256": "5b8f5cfed22455bba0b9e1715b5f06bdc07103e114bb4a38f48950c54d6e0883",
+          "bytes": 67464
+        },
+        {
+          "voice": "man9.pt",
+          "sha256": "52e445fb3ae614029549e0c314adad41a83f6fe2092ac1830ab3e5f801f634d8",
+          "bytes": 98854
+        },
+        {
+          "voice": "trial/bun.pt",
+          "sha256": "36f54676f81fc489a5375eb43803f3406e0f4c30e8311bacdb9d9cc4dda6a03e",
+          "bytes": 95564
+        },
+        {
+          "voice": "trial/luo.pt",
+          "sha256": "d14155e95cba593e0a80b8ab81f04b3f1f61479abc73ff878d31cca15437320f",
+          "bytes": 118800
+        }
+      ]
+    },
+    {
+      "optimize": false,
+      "cpu_seconds": 4.820434811000002,
+      "rows": [
+        {
+          "voice": "man10.pt",
+          "sha256": "01c652f90ac9b4e286bfbaf5bdf0aa8e5804f22b4cf54afc1d48311b9e4ead4b",
+          "bytes": 121800
+        },
+        {
+          "voice": "eugene",
+          "sha256": "5b8f5cfed22455bba0b9e1715b5f06bdc07103e114bb4a38f48950c54d6e0883",
+          "bytes": 67464
+        },
+        {
+          "voice": "man9.pt",
+          "sha256": "52e445fb3ae614029549e0c314adad41a83f6fe2092ac1830ab3e5f801f634d8",
+          "bytes": 98854
+        },
+        {
+          "voice": "trial/bun.pt",
+          "sha256": "36f54676f81fc489a5375eb43803f3406e0f4c30e8311bacdb9d9cc4dda6a03e",
+          "bytes": 95564
+        },
+        {
+          "voice": "trial/luo.pt",
+          "sha256": "d14155e95cba593e0a80b8ab81f04b3f1f61479abc73ff878d31cca15437320f",
+          "bytes": 118800
+        }
+      ]
+    }
+  ],
+  "reverse_order": [
+    {
+      "optimize": false,
+      "cpu_seconds": 6.460759079000001,
+      "rows": [
+        {
+          "voice": "man10.pt",
+          "sha256": "01c652f90ac9b4e286bfbaf5bdf0aa8e5804f22b4cf54afc1d48311b9e4ead4b",
+          "bytes": 121800
+        },
+        {
+          "voice": "eugene",
+          "sha256": "5b8f5cfed22455bba0b9e1715b5f06bdc07103e114bb4a38f48950c54d6e0883",
+          "bytes": 67464
+        },
+        {
+          "voice": "man9.pt",
+          "sha256": "52e445fb3ae614029549e0c314adad41a83f6fe2092ac1830ab3e5f801f634d8",
+          "bytes": 98854
+        },
+        {
+          "voice": "trial/bun.pt",
+          "sha256": "36f54676f81fc489a5375eb43803f3406e0f4c30e8311bacdb9d9cc4dda6a03e",
+          "bytes": 95564
+        },
+        {
+          "voice": "trial/luo.pt",
+          "sha256": "d14155e95cba593e0a80b8ab81f04b3f1f61479abc73ff878d31cca15437320f",
+          "bytes": 118800
+        }
+      ]
+    },
+    {
+      "optimize": true,
+      "cpu_seconds": 27.462144877,
+      "rows": [
+        {
+          "voice": "man10.pt",
+          "sha256": "01c652f90ac9b4e286bfbaf5bdf0aa8e5804f22b4cf54afc1d48311b9e4ead4b",
+          "bytes": 121800
+        },
+        {
+          "voice": "eugene",
+          "sha256": "5b8f5cfed22455bba0b9e1715b5f06bdc07103e114bb4a38f48950c54d6e0883",
+          "bytes": 67464
+        },
+        {
+          "voice": "man9.pt",
+          "sha256": "52e445fb3ae614029549e0c314adad41a83f6fe2092ac1830ab3e5f801f634d8",
+          "bytes": 98854
+        },
+        {
+          "voice": "trial/bun.pt",
+          "sha256": "36f54676f81fc489a5375eb43803f3406e0f4c30e8311bacdb9d9cc4dda6a03e",
+          "bytes": 95564
+        },
+        {
+          "voice": "trial/luo.pt",
+          "sha256": "d14155e95cba593e0a80b8ab81f04b3f1f61479abc73ff878d31cca15437320f",
+          "bytes": 118800
+        }
+      ]
+    }
+  ],
+  "result": "All five PCM outputs match byte-for-byte in both orders.",
+  "scope": "Cold synthetic excerpt test on this environment; not a universal chapter speedup or acting-quality metric."
+}

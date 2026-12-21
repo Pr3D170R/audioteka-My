@@ -134,7 +134,7 @@
   },
   "chapter": 660,
   "source_sha256": "766f7e28e94aeef8555e4cdbfe8095217e2445c1c9c0fe901225d966aae44c74",
-  "plan_sha256": "146d38ce053d3e7dc78f1ed1c36cc32ce1e42f66eb78b7879156c5a464de7f0f",
+  "plan_sha256": "8d5d389412c95ef9af390c0af0d0db60899fe83ecb7d35257a67bf8a1f0364d1",
   "lexicon_sha256": "715f165b2081ed65e909bab3bd540c0785550a0d5c37b09cc042f5cef88d8175",
   "paragraphs": [
     {
@@ -1033,7 +1033,7 @@
       "paragraph": 24,
       "start": 0,
       "end": 7,
-      "role": "E",
+      "role": "u",
       "display": "Сюда!",
       "kind": "speech",
       "tts": "Сюда!",
@@ -1159,7 +1159,7 @@
       "paragraph": 32,
       "start": 0,
       "end": 19,
-      "role": "luo",
+      "role": "E",
       "display": "Берегитесь шипов!",
       "kind": "speech",
       "tts": "Берегитесь шипов!",

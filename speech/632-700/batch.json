@@ -83,8 +83,8 @@
       "status": "audio_generated",
       "source": "638/source.txt",
       "source_sha256": "bda3ab2c65195f756cf331e4004104c9cc41da5f8e5a0fff097eb6e18eb649f7",
-      "duration_seconds": 656.77425,
-      "audio_sha256": "219a5c2f133c072744899c5f5ec8abefc4aec51a7df5cac77d18a0d44cf3138d",
+      "duration_seconds": 656.36175,
+      "audio_sha256": "a286cd3c08374c6ca13eef4f4874c10238ce9158c9601a7ae2bd38e1031f1d77",
       "text_checked": true,
       "full_decode_checked": true,
       "listening_review": "pending_user"
@@ -95,8 +95,8 @@
       "status": "audio_generated",
       "source": "639/source.txt",
       "source_sha256": "73c5802c55e450fdd449033f61489aebcfb8ae7a9d8a724615a20a1c554efec8",
-      "duration_seconds": 590.1979583333333,
-      "audio_sha256": "058c2a84ca2ceb06c744cba82d36c6a8aefcea06ed48d4779d30deda39980399",
+      "duration_seconds": 590.0604583333334,
+      "audio_sha256": "c3de75beaf2686dde6d80451758c179a90d3aa4a506d2c7088854fb93d5913f7",
       "text_checked": true,
       "full_decode_checked": true,
       "listening_review": "pending_user"
@@ -155,8 +155,8 @@
       "status": "audio_generated",
       "source": "644/source.txt",
       "source_sha256": "7b42367a1be7ea63e92dcc92da53d26bb0e533c19250e5b82ec44de7b7459fcc",
-      "duration_seconds": 605.1791666666667,
-      "audio_sha256": "0510c9f132daa61f8d038cdaa6c7e80a26022118c8103079c9c4a16cd737d740",
+      "duration_seconds": 604.9166666666666,
+      "audio_sha256": "e0a4e68507ab3700fec20742b72568b69cd3d22a161cab9c83b055d8fbe117cb",
       "text_checked": true,
       "full_decode_checked": true,
       "listening_review": "pending_user"
@@ -347,8 +347,8 @@
       "status": "audio_generated",
       "source": "660/source.txt",
       "source_sha256": "766f7e28e94aeef8555e4cdbfe8095217e2445c1c9c0fe901225d966aae44c74",
-      "duration_seconds": 604.4415416666667,
-      "audio_sha256": "fdee17dbaf385d4852bb37af99db2a74f43b5187714405f8632b2b73200b7717",
+      "duration_seconds": 604.4212916666667,
+      "audio_sha256": "0b96efb58ce59198ad4f488915505b0691bd37d37fc18ff9c139c249c9394227",
       "text_checked": true,
       "full_decode_checked": true,
       "listening_review": "pending_user"
@@ -380,198 +380,338 @@
     {
       "chapter": 663,
       "title": "Глава 663. Нельзя позволить ему ускользнуть",
-      "status": "prepared",
+      "status": "audio_generated",
       "source": "663/source.txt",
-      "source_sha256": "57ca5ce0f22913082cff1ef55d1976b172084416d6582e874fc8408b4e10f100"
+      "source_sha256": "57ca5ce0f22913082cff1ef55d1976b172084416d6582e874fc8408b4e10f100",
+      "duration_seconds": 579.2335416666666,
+      "audio_sha256": "0166d2267d50b9c3fa4b5099fd99f18273720822a3480ad6b9a0596013b78847",
+      "text_checked": true,
+      "full_decode_checked": true,
+      "listening_review": "pending_user"
     },
     {
       "chapter": 664,
       "title": "Глава 664. Немного подхалимства",
-      "status": "prepared",
+      "status": "audio_generated",
       "source": "664/source.txt",
-      "source_sha256": "6b16c68f73d4e3fa4430898d86b9da8b2641225d928c2db6d2ed02f01f0e4435"
+      "source_sha256": "6b16c68f73d4e3fa4430898d86b9da8b2641225d928c2db6d2ed02f01f0e4435",
+      "duration_seconds": 608.706625,
+      "audio_sha256": "ef82342ef1cb891450b01a528e7b2dbc01c57164eaa194e25b2389ae9267cf64",
+      "text_checked": true,
+      "full_decode_checked": true,
+      "listening_review": "pending_user"
     },
     {
       "chapter": 665,
       "title": "Глава 665. Неудовлетворительное снаряжение",
-      "status": "prepared",
+      "status": "audio_generated",
       "source": "665/source.txt",
-      "source_sha256": "8f8318e522738067820a40941dfd8deb22915bc881a7e9d62ad8262c55532f82"
+      "source_sha256": "8f8318e522738067820a40941dfd8deb22915bc881a7e9d62ad8262c55532f82",
+      "duration_seconds": 654.925375,
+      "audio_sha256": "00bf7c210e07dfb65aa81f69cd6fa91dc2c4c545b2fd00bcec3dacaafeb74b77",
+      "text_checked": true,
+      "full_decode_checked": true,
+      "listening_review": "pending_user"
     },
     {
       "chapter": 666,
       "title": "Глава 666. Неэффективный высокоуровневый навык",
-      "status": "prepared",
+      "status": "audio_generated",
       "source": "666/source.txt",
-      "source_sha256": "930cab46bff6dbab4356458f96aad92ec21b11d325511f9a14a76bf7b682c01e"
+      "source_sha256": "930cab46bff6dbab4356458f96aad92ec21b11d325511f9a14a76bf7b682c01e",
+      "duration_seconds": 581.9275416666667,
+      "audio_sha256": "eeda78bea3c2cdb4c35bf15e869b8b429bf5d4f7e71fb2c89e2f7f51e4555385",
+      "text_checked": true,
+      "full_decode_checked": true,
+      "listening_review": "pending_user"
     },
     {
       "chapter": 667,
       "title": "Глава 667. Разговор во время битвы",
-      "status": "prepared",
+      "status": "audio_generated",
       "source": "667/source.txt",
-      "source_sha256": "3f800f860e647bddddc72b84b46f3c74862a91831226c032d31582c795781154"
+      "source_sha256": "3f800f860e647bddddc72b84b46f3c74862a91831226c032d31582c795781154",
+      "duration_seconds": 620.0312083333333,
+      "audio_sha256": "46aa84e4554b21ecc6a360a9bb05c94794322e03a5c347078e23f2f7f5ae4c94",
+      "text_checked": true,
+      "full_decode_checked": true,
+      "listening_review": "pending_user"
     },
     {
       "chapter": 668,
       "title": "Глава 668. Точка возрождения",
-      "status": "prepared",
+      "status": "audio_generated",
       "source": "668/source.txt",
-      "source_sha256": "f533435f61d75192cff6ca01bf61a4c2c54563f5c07519770841d6ff6c95de0f"
+      "source_sha256": "f533435f61d75192cff6ca01bf61a4c2c54563f5c07519770841d6ff6c95de0f",
+      "duration_seconds": 607.4427083333334,
+      "audio_sha256": "cf3756c2bb05afee4b53b6aa94f25e1526c295645a62964545c938752027a054",
+      "text_checked": true,
+      "full_decode_checked": true,
+      "listening_review": "pending_user"
     },
     {
       "chapter": 669,
       "title": "Глава 669. Три задачи",
-      "status": "prepared",
+      "status": "audio_generated",
       "source": "669/source.txt",
-      "source_sha256": "2101a4dcc6dd261907ef0488452e8a8bf633c233b81de7707f7e2c13c0fe6349"
+      "source_sha256": "2101a4dcc6dd261907ef0488452e8a8bf633c233b81de7707f7e2c13c0fe6349",
+      "duration_seconds": 622.880375,
+      "audio_sha256": "128dfb6e94ab749484b032564eae1c777827fb503895cc83bb82047b00ea61dc",
+      "text_checked": true,
+      "full_decode_checked": true,
+      "listening_review": "pending_user"
     },
     {
       "chapter": 670,
       "title": "Глава 670. Новое начало",
-      "status": "prepared",
+      "status": "audio_generated",
       "source": "670/source.txt",
-      "source_sha256": "5ca90db210ae17a64522c6c284b8f130ae435c55ef7d6b1678c464297a3c61e0"
+      "source_sha256": "5ca90db210ae17a64522c6c284b8f130ae435c55ef7d6b1678c464297a3c61e0",
+      "duration_seconds": 599.4580833333333,
+      "audio_sha256": "5ae9d0e0b9d121c90f5383de7d77ec4875904986795e4b8108247225b57c039e",
+      "text_checked": true,
+      "full_decode_checked": true,
+      "listening_review": "pending_user"
     },
     {
       "chapter": 671,
       "title": "Глава 671. Правильный способ кражи босса",
-      "status": "prepared",
+      "status": "audio_generated",
       "source": "671/source.txt",
-      "source_sha256": "ac55dc141bcefa6b4b8f18bfc00fe3e4aa56dd2bffc7b2c60cfb824f1f0b7143"
+      "source_sha256": "ac55dc141bcefa6b4b8f18bfc00fe3e4aa56dd2bffc7b2c60cfb824f1f0b7143",
+      "duration_seconds": 608.4091666666667,
+      "audio_sha256": "3bf2c421d80dad11fa57482995701e5fce240cec3603270086ac6d941d77d5ec",
+      "text_checked": true,
+      "full_decode_checked": true,
+      "listening_review": "pending_user"
     },
     {
       "chapter": 672,
       "title": "Глава 672. Спокойствие слабой команды",
-      "status": "prepared",
+      "status": "audio_generated",
       "source": "672/source.txt",
-      "source_sha256": "754b6e12c64ac9e0bf396d599f6886c2e19fdb75160e22514c0128c80098d7e7"
+      "source_sha256": "754b6e12c64ac9e0bf396d599f6886c2e19fdb75160e22514c0128c80098d7e7",
+      "duration_seconds": 629.0782083333334,
+      "audio_sha256": "9daa0be1fae34305a62acbe0bef3d4f2585a4951f7a476e5fd45781027f4ab13",
+      "text_checked": true,
+      "full_decode_checked": true,
+      "listening_review": "pending_user"
     },
     {
       "chapter": 673,
       "title": "Глава 673. Это недоразумение",
-      "status": "prepared",
+      "status": "audio_generated",
       "source": "673/source.txt",
-      "source_sha256": "1120f66bfa6a7294613fe390cc1bee6154313ff919b2791b6cfaffebb92db3c0"
+      "source_sha256": "1120f66bfa6a7294613fe390cc1bee6154313ff919b2791b6cfaffebb92db3c0",
+      "duration_seconds": 592.3064166666667,
+      "audio_sha256": "89deeb7315f9dd64713fc6718b7282286a54bfbf6304e1788ee8da191c5ed0e6",
+      "text_checked": true,
+      "full_decode_checked": true,
+      "listening_review": "pending_user"
     },
     {
       "chapter": 674,
       "title": "Глава 674. Это неправильно!",
-      "status": "prepared",
+      "status": "audio_generated",
       "source": "674/source.txt",
-      "source_sha256": "10995010eefdddb013d85ceb092a14da589c6d1b25aea92aab460718fbc8b825"
+      "source_sha256": "10995010eefdddb013d85ceb092a14da589c6d1b25aea92aab460718fbc8b825",
+      "duration_seconds": 624.6824583333333,
+      "audio_sha256": "a038840bd1814634b730025a8baa9e8832437a151018f5d07ee6f3902745bd1b",
+      "text_checked": true,
+      "full_decode_checked": true,
+      "listening_review": "pending_user"
     },
     {
       "chapter": 675,
       "title": "Глава 675. Давайте объединимся!",
-      "status": "prepared",
+      "status": "audio_generated",
       "source": "675/source.txt",
-      "source_sha256": "a2efd471c9719beef6b588a9a0a991bb6c483224bf7d5a2b1f9063ef329d2866"
+      "source_sha256": "a2efd471c9719beef6b588a9a0a991bb6c483224bf7d5a2b1f9063ef329d2866",
+      "duration_seconds": 588.868875,
+      "audio_sha256": "5b0adffb2109f7c9d53405db7327506786051cf3f581459ebc5f31c41b130c52",
+      "text_checked": true,
+      "full_decode_checked": true,
+      "listening_review": "pending_user"
     },
     {
       "chapter": 676,
       "title": "Глава 676. Кинжальная команда",
-      "status": "prepared",
+      "status": "audio_generated",
       "source": "676/source.txt",
-      "source_sha256": "61ec773b5e6822afa7ce6fec2bbccc0641122b9638e9230a009f6d3970603a36"
+      "source_sha256": "61ec773b5e6822afa7ce6fec2bbccc0641122b9638e9230a009f6d3970603a36",
+      "duration_seconds": 646.7616666666667,
+      "audio_sha256": "6cfeec7343860392c1f1eff8afe9f7040806562752c7ff82ab931c78bd6ed38a",
+      "text_checked": true,
+      "full_decode_checked": true,
+      "listening_review": "pending_user"
     },
     {
       "chapter": 677,
       "title": "Глава 677. Просто убьём больше",
-      "status": "prepared",
+      "status": "audio_generated",
       "source": "677/source.txt",
-      "source_sha256": "f5fc327122ccd040cb89d49b8a3208fb558054a5817a54b57ee52498f8198431"
+      "source_sha256": "f5fc327122ccd040cb89d49b8a3208fb558054a5817a54b57ee52498f8198431",
+      "duration_seconds": 585.1357916666667,
+      "audio_sha256": "307c85161ddc47d54be367e0f50f881c93771a4c6e562936b08459d5cc97a4dd",
+      "text_checked": true,
+      "full_decode_checked": true,
+      "listening_review": "pending_user"
     },
     {
       "chapter": 678,
       "title": "Глава 678. Картина в багровых тонах",
-      "status": "prepared",
+      "status": "audio_generated",
       "source": "678/source.txt",
-      "source_sha256": "bdfcbd57856e3e57c89361dd510506c129fd1a2b58c635c2bc1e7a1df7da0d9b"
+      "source_sha256": "bdfcbd57856e3e57c89361dd510506c129fd1a2b58c635c2bc1e7a1df7da0d9b",
+      "duration_seconds": 634.7637916666666,
+      "audio_sha256": "6c0e0a86099c524069f26f54d080459ebfdd17e0f73e9b1786801181fcae4484",
+      "text_checked": true,
+      "full_decode_checked": true,
+      "listening_review": "pending_user"
     },
     {
       "chapter": 679,
       "title": "Глава 679. Это всего лишь дикий босс 60 уровня",
-      "status": "prepared",
+      "status": "audio_generated",
       "source": "679/source.txt",
-      "source_sha256": "ef07f7372d1002de366e490f1a8ade6fd62b8f78a6f12941137695848728c522"
+      "source_sha256": "ef07f7372d1002de366e490f1a8ade6fd62b8f78a6f12941137695848728c522",
+      "duration_seconds": 655.1545,
+      "audio_sha256": "d4ec7f3a2adab895c50292acfd3d10ae1cd675358ee289dc710044f44a102fd9",
+      "text_checked": true,
+      "full_decode_checked": true,
+      "listening_review": "pending_user"
     },
     {
       "chapter": 680,
       "title": "Глава 680. Фактические помощники",
-      "status": "prepared",
+      "status": "audio_generated",
       "source": "680/source.txt",
-      "source_sha256": "bf5cdef014cee86e60b96fd41667a003188fb40e964cfdb656570eac6231c9f9"
+      "source_sha256": "bf5cdef014cee86e60b96fd41667a003188fb40e964cfdb656570eac6231c9f9",
+      "duration_seconds": 648.9249166666667,
+      "audio_sha256": "f87d95746f8c53f4c530ecce37498c1a9b98127396ce10d17506d6b195cd65be",
+      "text_checked": true,
+      "full_decode_checked": true,
+      "listening_review": "pending_user"
     },
     {
       "chapter": 681,
       "title": "Глава 681. Урожайный день",
-      "status": "prepared",
+      "status": "audio_generated",
       "source": "681/source.txt",
-      "source_sha256": "be2c8071542c84bebdd4e739b28a8630ed88d05c81c3864818850717f8e02221"
+      "source_sha256": "be2c8071542c84bebdd4e739b28a8630ed88d05c81c3864818850717f8e02221",
+      "duration_seconds": 569.87425,
+      "audio_sha256": "6b2b26e28bf0ebb9630c3257ed0172b474526ab78a4e5fef88c0f22b6b2236aa",
+      "text_checked": true,
+      "full_decode_checked": true,
+      "listening_review": "pending_user"
     },
     {
       "chapter": 682,
       "title": "Глава 682. Группа смерти",
-      "status": "prepared",
+      "status": "audio_generated",
       "source": "682/source.txt",
-      "source_sha256": "cb8b3760ce16f5560884c9a80c869700a698bda97d04b0e88c2a85b43377d899"
+      "source_sha256": "cb8b3760ce16f5560884c9a80c869700a698bda97d04b0e88c2a85b43377d899",
+      "duration_seconds": 541.488625,
+      "audio_sha256": "dbb9c513da1845756f1ca502416f4af368974ac5bab14bea45f255dfeb32b8d1",
+      "text_checked": true,
+      "full_decode_checked": true,
+      "listening_review": "pending_user"
     },
     {
       "chapter": 683,
       "title": "Глава 683. Сокрушён",
-      "status": "prepared",
+      "status": "audio_generated",
       "source": "683/source.txt",
-      "source_sha256": "4536eace0e320aba48a8c5511f50dfa0d5cab868f698428378d6eee5d87a5621"
+      "source_sha256": "4536eace0e320aba48a8c5511f50dfa0d5cab868f698428378d6eee5d87a5621",
+      "duration_seconds": 537.6587916666666,
+      "audio_sha256": "39a2cab2c426303ab750e63455e97ccdec0ef9f59a003c5188096e56d2e55a87",
+      "text_checked": true,
+      "full_decode_checked": true,
+      "listening_review": "pending_user"
     },
     {
       "chapter": 684,
       "title": "Глава 684. Чемпионы",
-      "status": "prepared",
+      "status": "audio_generated",
       "source": "684/source.txt",
-      "source_sha256": "7841377316b151c98d2b622984d2f2bdb8e906621e4b062fc7c47b77622aeabf"
+      "source_sha256": "7841377316b151c98d2b622984d2f2bdb8e906621e4b062fc7c47b77622aeabf",
+      "duration_seconds": 588.54175,
+      "audio_sha256": "23301493f2e30d9bd426c9ba469382993b3e800679d4dd45c04097756e3feb41",
+      "text_checked": true,
+      "full_decode_checked": true,
+      "listening_review": "pending_user"
     },
     {
       "chapter": 685,
       "title": "Глава 685. Празднование победы",
-      "status": "prepared",
+      "status": "audio_generated",
       "source": "685/source.txt",
-      "source_sha256": "f75c1bde57cac72073838d0f48d8de292c0b61ce928bec249e9975dc5b52819b"
+      "source_sha256": "f75c1bde57cac72073838d0f48d8de292c0b61ce928bec249e9975dc5b52819b",
+      "duration_seconds": 564.3184166666666,
+      "audio_sha256": "b656e933f6f3efce907fcc482aeefd7da5b7552605798de082bd37db2956279b",
+      "text_checked": true,
+      "full_decode_checked": true,
+      "listening_review": "pending_user"
     },
     {
       "chapter": 686,
       "title": "Глава 686. Радость в страдании",
-      "status": "prepared",
+      "status": "audio_generated",
       "source": "686/source.txt",
-      "source_sha256": "fd5b50cc730460b8f61d04249517897a356a8218a71776a5218b940d1c56ca73"
+      "source_sha256": "fd5b50cc730460b8f61d04249517897a356a8218a71776a5218b940d1c56ca73",
+      "duration_seconds": 635.3751666666667,
+      "audio_sha256": "709af761f59ec04236e3e389684ef11fa5e6980fe2ea789de069d97db6cfc85e",
+      "text_checked": true,
+      "full_decode_checked": true,
+      "listening_review": "pending_user"
     },
     {
       "chapter": 687,
       "title": "Глава 687. Переносчики сбора остатков",
-      "status": "prepared",
+      "status": "audio_generated",
       "source": "687/source.txt",
-      "source_sha256": "947e9269f3d0ef325a65429c365970a3a143cbf9be997cce5b2fb9eccfd4cb45"
+      "source_sha256": "947e9269f3d0ef325a65429c365970a3a143cbf9be997cce5b2fb9eccfd4cb45",
+      "duration_seconds": 647.858,
+      "audio_sha256": "9bd24c8e2e2e2fe5a35758d866df3bf69ec35ab5f5d920b6fd8336e17e6b3bb0",
+      "text_checked": true,
+      "full_decode_checked": true,
+      "listening_review": "pending_user"
     },
     {
       "chapter": 688,
       "title": "Глава 688. Приход и уход",
-      "status": "prepared",
+      "status": "audio_generated",
       "source": "688/source.txt",
-      "source_sha256": "f365ca157fe714a2adb24d18fa56e3b2bdce66425eda4a4524cb8b8339e3e5ba"
+      "source_sha256": "f365ca157fe714a2adb24d18fa56e3b2bdce66425eda4a4524cb8b8339e3e5ba",
+      "duration_seconds": 615.25475,
+      "audio_sha256": "bd9d882343986fb0c30742b9f93bc24cd2706da764aea5d1ecdc17187a0dd4b2",
+      "text_checked": true,
+      "full_decode_checked": true,
+      "listening_review": "pending_user"
     },
     {
       "chapter": 689,
       "title": "Глава 689. Здесь, чтобы устроить засаду",
-      "status": "prepared",
+      "status": "audio_generated",
       "source": "689/source.txt",
-      "source_sha256": "195ed36f4eefa4a2962ae5b20640f063c5cc39fabb3ab3b924d95776d0989078"
+      "source_sha256": "195ed36f4eefa4a2962ae5b20640f063c5cc39fabb3ab3b924d95776d0989078",
+      "duration_seconds": 582.4838333333333,
+      "audio_sha256": "cd4109c4e7afd733380841339b3986cfa8d5ddea602f8fc95298de1fffbdab46",
+      "text_checked": true,
+      "full_decode_checked": true,
+      "listening_review": "pending_user"
     },
     {
       "chapter": 690,
       "title": "Глава 690. У тебя есть хоть какая-то сила воли?",
-      "status": "prepared",
+      "status": "audio_generated",
       "source": "690/source.txt",
-      "source_sha256": "6b8b08e6724cd86b0dd6caea7f3b688bc8fb512ebe147a09bc30ca66f8294a1a"
+      "source_sha256": "6b8b08e6724cd86b0dd6caea7f3b688bc8fb512ebe147a09bc30ca66f8294a1a",
+      "duration_seconds": 604.73125,
+      "audio_sha256": "ad68397df3e1f1f1d6d5fa3b3d7bfe0230e2915d43e18bf8d53103cc9c7fd84e",
+      "text_checked": true,
+      "full_decode_checked": true,
+      "listening_review": "pending_user"
     },
     {
       "chapter": 691,

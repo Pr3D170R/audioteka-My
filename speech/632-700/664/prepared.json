@@ -174,7 +174,7 @@
   },
   "chapter": 664,
   "source_sha256": "6b16c68f73d4e3fa4430898d86b9da8b2641225d928c2db6d2ed02f01f0e4435",
-  "plan_sha256": "b9e659461be50334b0b76df1d67c90b1be1d9ac065bc9600965e73dbdc006f28",
+  "plan_sha256": "0c912796a883b91cad415170c93b5222ba700686101c3598d3658f48c87753f4",
   "lexicon_sha256": "715f165b2081ed65e909bab3bd540c0785550a0d5c37b09cc042f5cef88d8175",
   "paragraphs": [
     {
@@ -1183,7 +1183,7 @@
       "paragraph": 30,
       "start": 337,
       "end": 387,
-      "role": "luo",
+      "role": "B",
       "display": "Когда ты сказал «Ты прав!», кто именно это сказал?",
       "kind": "speech",
       "tts": "Когда ты сказал Ты прав!, кто именно это сказал?",
