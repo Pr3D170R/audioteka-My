@@ -229,81 +229,111 @@
       "chapter": 721,
       "title": "Глава 721. Привет",
       "source": "721/source.txt",
-      "status": "prepared",
+      "status": "uploaded_verified",
       "text_checked": true,
-      "listening_review": "not_rendered"
+      "listening_review": "pending_user",
+      "duration_seconds": 587.567875,
+      "audio_sha256": "a1335d5356413aa6c2db6159b9258147c254ab3c1e57a226a18b83e73a7b89b1",
+      "full_decode_checked": true
     },
     {
       "chapter": 722,
       "title": "Глава 722. Ранее невидимый",
       "source": "722/source.txt",
-      "status": "prepared",
+      "status": "uploaded_verified",
       "text_checked": true,
-      "listening_review": "not_rendered"
+      "listening_review": "pending_user",
+      "duration_seconds": 609.7457916666667,
+      "audio_sha256": "0e931ee8a4296be5cff68150b082f79a608e4b815ec2c22ef055953ca70b17af",
+      "full_decode_checked": true
     },
     {
       "chapter": 723,
       "title": "Глава 723. Улучшения на поздних этапах",
       "source": "723/source.txt",
-      "status": "prepared",
+      "status": "uploaded_verified",
       "text_checked": true,
-      "listening_review": "not_rendered"
+      "listening_review": "pending_user",
+      "duration_seconds": 599.7985833333333,
+      "audio_sha256": "12bfb58825f035419cbcbf64fa5fe12c4200096a3d63a81bd954f1618dd9b523",
+      "full_decode_checked": true
     },
     {
       "chapter": 724,
       "title": "Глава 724. Идеальное улучшение",
       "source": "724/source.txt",
-      "status": "prepared",
+      "status": "uploaded_verified",
       "text_checked": true,
-      "listening_review": "not_rendered"
+      "listening_review": "pending_user",
+      "duration_seconds": 629.8837083333333,
+      "audio_sha256": "9394e2a2a3de0bb7f7c719ac8e5b74a2b43899fb62dd6f4b04f5a3793da4d167",
+      "full_decode_checked": true
     },
     {
       "chapter": 725,
       "title": "Глава 725. Одновременное появление двух боссов",
       "source": "725/source.txt",
-      "status": "prepared",
+      "status": "uploaded_verified",
       "text_checked": true,
-      "listening_review": "not_rendered"
+      "listening_review": "pending_user",
+      "duration_seconds": 590.2195416666667,
+      "audio_sha256": "a2a3345e9dbfe8fc53e9845fc5475f164c2478e4f9dcf3ed4f1580af1351a637",
+      "full_decode_checked": true
     },
     {
       "chapter": 726,
       "title": "Глава 726. Новый талант команды Синего Дождя",
       "source": "726/source.txt",
-      "status": "prepared",
+      "status": "uploaded_verified",
       "text_checked": true,
-      "listening_review": "not_rendered"
+      "listening_review": "pending_user",
+      "duration_seconds": 621.9675,
+      "audio_sha256": "c51ddde6d3bd2f409aad5de2ca2d7bfcbd14db8458936b3b754d5e401334256b",
+      "full_decode_checked": true
     },
     {
       "chapter": 727,
       "title": "Глава 727. Засада",
       "source": "727/source.txt",
-      "status": "prepared",
+      "status": "uploaded_verified",
       "text_checked": true,
-      "listening_review": "not_rendered"
+      "listening_review": "pending_user",
+      "duration_seconds": 598.6555,
+      "audio_sha256": "9805d00fb50d5478c1e59b9d209f38a63f041c3ed3f813b386fce498b0737818",
+      "full_decode_checked": true
     },
     {
       "chapter": 728,
       "title": "Глава 728. С тобой и правда трудно иметь дело",
       "source": "728/source.txt",
-      "status": "prepared",
+      "status": "uploaded_verified",
       "text_checked": true,
-      "listening_review": "not_rendered"
+      "listening_review": "pending_user",
+      "duration_seconds": 572.8807916666667,
+      "audio_sha256": "728a479be263f20a9cdb6b8726ebe65e97bdaa1a8cab443cbd677521211a8b3c",
+      "full_decode_checked": true
     },
     {
       "chapter": 729,
       "title": "Глава 729. Высокоуровневое противостояние",
       "source": "729/source.txt",
-      "status": "prepared",
+      "status": "uploaded_verified",
       "text_checked": true,
-      "listening_review": "not_rendered"
+      "listening_review": "pending_user",
+      "duration_seconds": 627.99825,
+      "audio_sha256": "51fc6241bd37b7e95a4988ccfe1c190bd390d2c1886d022b16db4287d6ce6989",
+      "full_decode_checked": true
     },
     {
       "chapter": 730,
       "title": "Глава 730. Отряд самоубийц Лазурного Потока",
       "source": "730/source.txt",
-      "status": "prepared",
+      "status": "uploaded_verified",
       "text_checked": true,
-      "listening_review": "not_rendered"
+      "listening_review": "pending_user",
+      "duration_seconds": 703.3494166666667,
+      "audio_sha256": "89b59151027bf4687c3269851a9daefc2a414656937502eedafad252b90674d9",
+      "full_decode_checked": true
     },
     {
       "chapter": 731,
@@ -689,73 +719,100 @@
       "chapter": 771,
       "title": "Глава 771. Официальная регистрация",
       "source": "771/source.txt",
-      "status": "prepared",
+      "status": "uploaded_verified",
       "text_checked": true,
-      "listening_review": "not_rendered"
+      "listening_review": "pending_user",
+      "duration_seconds": 634.4746666666666,
+      "audio_sha256": "7847031b25945c6765af9f1e80bd4bc81e1b75e699421fa7f2749e07dc6c870e",
+      "full_decode_checked": true
     },
     {
       "chapter": 772,
       "title": "Глава 772. Повторяющиеся имена",
       "source": "772/source.txt",
-      "status": "prepared",
+      "status": "uploaded_verified",
       "text_checked": true,
-      "listening_review": "not_rendered"
+      "listening_review": "pending_user",
+      "duration_seconds": 638.0998333333333,
+      "audio_sha256": "ae61c3b2a095c72740e59b37516018c59e9ff9f590d4d9bb552fc93915e0189f",
+      "full_decode_checked": true
     },
     {
       "chapter": 773,
       "title": "Глава 773. Выразить уважение",
       "source": "773/source.txt",
-      "status": "prepared",
+      "status": "uploaded_verified",
       "text_checked": true,
-      "listening_review": "not_rendered"
+      "listening_review": "pending_user",
+      "duration_seconds": 630.6515416666666,
+      "audio_sha256": "ceb874f2ea5e58b5659edd6e2982c05c5ace1de2cca92fd9a35a1a0c63209a84",
+      "full_decode_checked": true
     },
     {
       "chapter": 774,
       "title": "Глава 774. Никто не поймет",
       "source": "774/source.txt",
-      "status": "prepared",
+      "status": "uploaded_verified",
       "text_checked": true,
-      "listening_review": "not_rendered"
+      "listening_review": "pending_user",
+      "duration_seconds": 589.286,
+      "audio_sha256": "5dcee7190a87f5f7a39696d7fed03f62601d40775dba07b29e60f5571b029404",
+      "full_decode_checked": true
     },
     {
       "chapter": 775,
       "title": "Глава 775. Почему мы боремся?",
       "source": "775/source.txt",
-      "status": "prepared",
+      "status": "uploaded_verified",
       "text_checked": true,
-      "listening_review": "not_rendered"
+      "listening_review": "pending_user",
+      "duration_seconds": 542.855,
+      "audio_sha256": "f9c69363192013ea8e3a6ae32517419b5dbca0a3feb004117f7b9bde15ecf169",
+      "full_decode_checked": true
     },
     {
       "chapter": 776,
       "title": "Глава 776. Невозможно быть серьёзной",
       "source": "776/source.txt",
-      "status": "prepared",
+      "status": "uploaded_verified",
       "text_checked": true,
-      "listening_review": "not_rendered"
+      "listening_review": "pending_user",
+      "duration_seconds": 609.63375,
+      "audio_sha256": "845d7e730456a98ecfb7ffc2e6eb4fd01039a85b61c5d06592375eed939901b1",
+      "full_decode_checked": true
     },
     {
       "chapter": 777,
       "title": "Глава 777. Прямой вызов",
       "source": "777/source.txt",
-      "status": "prepared",
+      "status": "uploaded_verified",
       "text_checked": true,
-      "listening_review": "not_rendered"
+      "listening_review": "pending_user",
+      "duration_seconds": 626.96775,
+      "audio_sha256": "74afc257cb55925a8a98857ae2709e3f61dfd6f7c544df01bf7b8c8e4385eff3",
+      "full_decode_checked": true
     },
     {
       "chapter": 778,
       "title": "Глава 778. Непостижимое событие",
       "source": "778/source.txt",
-      "status": "prepared",
+      "status": "uploaded_verified",
       "text_checked": true,
-      "listening_review": "not_rendered"
+      "listening_review": "pending_user",
+      "duration_seconds": 624.6212083333334,
+      "audio_sha256": "05fb904356c6f4f4481d5361a372ce6a4a1baf03d2b79c7dc9b9d9b11ac076df",
+      "full_decode_checked": true
     },
     {
       "chapter": 779,
       "title": "Глава 779. Кто жаждет пощёчины? Подставляй лицо!",
       "source": "779/source.txt",
-      "status": "prepared",
+      "status": "uploaded_verified",
       "text_checked": true,
-      "listening_review": "not_rendered"
+      "listening_review": "pending_user",
+      "duration_seconds": 642.5680416666667,
+      "audio_sha256": "56382172c2da91d2d345821c1d245baf12b8f4234ccd0aa257bed4af36d5e16d",
+      "full_decode_checked": true
     },
     {
       "chapter": 780,
