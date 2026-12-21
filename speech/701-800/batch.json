@@ -31,65 +31,89 @@
       "chapter": 703,
       "title": "Глава 703. Поддержка",
       "source": "703/source.txt",
-      "status": "prepared",
+      "status": "uploaded_verified",
       "text_checked": true,
-      "listening_review": "not_rendered"
+      "listening_review": "pending_user",
+      "duration_seconds": 637.457875,
+      "audio_sha256": "e16fd7afdf4e07c74d00b6123ca2e1bf77517e9ba0a7092c110d8c0c75e9522f",
+      "full_decode_checked": true
     },
     {
       "chapter": 704,
       "title": "Глава 704. Не испугавшись десяти",
       "source": "704/source.txt",
-      "status": "prepared",
+      "status": "uploaded_verified",
       "text_checked": true,
-      "listening_review": "not_rendered"
+      "listening_review": "pending_user",
+      "duration_seconds": 642.399,
+      "audio_sha256": "bbea0bc6bf16f9d87bebbd5531fe4e8cd34241394c669fa935da52d8830fb15f",
+      "full_decode_checked": true
     },
     {
       "chapter": 705,
       "title": "Глава 705. Так много высокоуровневых навыков",
       "source": "705/source.txt",
-      "status": "prepared",
+      "status": "uploaded_verified",
       "text_checked": true,
-      "listening_review": "not_rendered"
+      "listening_review": "pending_user",
+      "duration_seconds": 636.201125,
+      "audio_sha256": "ab3b56b51a625ef79fe9941958e76bdfe2237dd3ace1543e319cd60e496b8af9",
+      "full_decode_checked": true
     },
     {
       "chapter": 706,
       "title": "Глава 706. Приходи снова",
       "source": "706/source.txt",
-      "status": "prepared",
+      "status": "uploaded_verified",
       "text_checked": true,
-      "listening_review": "not_rendered"
+      "listening_review": "pending_user",
+      "duration_seconds": 586.5315416666666,
+      "audio_sha256": "ec4a9f8719bb359e04db1723e92e3331d218499a7c52956a175028c1323e0633",
+      "full_decode_checked": true
     },
     {
       "chapter": 707,
       "title": "Глава 707. Босс ни при чём",
       "source": "707/source.txt",
-      "status": "prepared",
+      "status": "uploaded_verified",
       "text_checked": true,
-      "listening_review": "not_rendered"
+      "listening_review": "pending_user",
+      "duration_seconds": 658.5390416666667,
+      "audio_sha256": "3d53a7cb4117a7f365c46bbc3f96aff3ee6ab0f0d3eabe7a6277e1be58b83d91",
+      "full_decode_checked": true
     },
     {
       "chapter": 708,
       "title": "Глава 708. Ангельские крылья",
       "source": "708/source.txt",
-      "status": "prepared",
+      "status": "uploaded_verified",
       "text_checked": true,
-      "listening_review": "not_rendered"
+      "listening_review": "pending_user",
+      "duration_seconds": 581.451625,
+      "audio_sha256": "496741c3a5f33385991cf6e24ab03a6c934ea2d1f981f52ed19d8fb3da9a369e",
+      "full_decode_checked": true
     },
     {
       "chapter": 709,
       "title": "Глава 709. Небольшая разница",
       "source": "709/source.txt",
-      "status": "prepared",
+      "status": "uploaded_verified",
       "text_checked": true,
-      "listening_review": "not_rendered"
+      "listening_review": "pending_user",
+      "duration_seconds": 652.7321666666667,
+      "audio_sha256": "d05bf872e93fe6b7aba56b320732babb2f33af3fac3954ae00f84669452ee7e9",
+      "full_decode_checked": true
     },
     {
       "chapter": 710,
       "title": "Глава 710. Сэр, пожалуйте в кипящий котёл",
       "source": "710/source.txt",
-      "status": "prepared",
+      "status": "uploaded_verified",
       "text_checked": true,
-      "listening_review": "not_rendered"
+      "listening_review": "pending_user",
+      "duration_seconds": 665.1759166666667,
+      "audio_sha256": "dcf071acb3e59479cbcbe4251dfb7ca3f486b0b4be184703203e22a43fb93717",
+      "full_decode_checked": true
     },
     {
       "chapter": 711,
@@ -415,7 +439,7 @@
       "chapter": 751,
       "title": "Глава 751. Новый солдат Линь Цзиньгуань",
       "source": "751/source.txt",
-      "status": "audio_generated",
+      "status": "uploaded_verified",
       "duration_seconds": 556.58825,
       "audio_sha256": "033d1c5ea6ea3420c109b0be777a8986d919b7423e9a087cdae004149976c6ba",
       "text_checked": true,
@@ -426,57 +450,78 @@
       "chapter": 752,
       "title": "Глава 752. Рекордный трансфер",
       "source": "752/source.txt",
-      "status": "prepared",
+      "status": "uploaded_verified",
       "text_checked": true,
-      "listening_review": "not_rendered"
+      "listening_review": "pending_user",
+      "duration_seconds": 564.967625,
+      "audio_sha256": "64437deeac39ff58910f9ed3f0e40046a683017531c001067895b09377d5044b",
+      "full_decode_checked": true
     },
     {
       "chapter": 753,
       "title": "Глава 753. Борись и усердно работай",
       "source": "753/source.txt",
-      "status": "prepared",
+      "status": "uploaded_verified",
       "text_checked": true,
-      "listening_review": "not_rendered"
+      "listening_review": "pending_user",
+      "duration_seconds": 641.210125,
+      "audio_sha256": "9799107e03da2342767b1dd49ab37c51d6e0f9b0058864a905f43f3b4fe79ad4",
+      "full_decode_checked": true
     },
     {
       "chapter": 754,
       "title": "Глава 754. Важный трансфер команды Синего Дождя",
       "source": "754/source.txt",
-      "status": "prepared",
+      "status": "uploaded_verified",
       "text_checked": true,
-      "listening_review": "not_rendered"
+      "listening_review": "pending_user",
+      "duration_seconds": 618.3571666666667,
+      "audio_sha256": "3cfa67c8c844c4889a3373f6c1833064474f1909db81e27382a3af22036058c5",
+      "full_decode_checked": true
     },
     {
       "chapter": 755,
       "title": "Глава 755. Невероятный новичок",
       "source": "755/source.txt",
-      "status": "prepared",
+      "status": "uploaded_verified",
       "text_checked": true,
-      "listening_review": "not_rendered"
+      "listening_review": "pending_user",
+      "duration_seconds": 568.8154583333334,
+      "audio_sha256": "a7109a72c012669d2a20015b666a517cb4da5d9912280884a8451eae684a0939",
+      "full_decode_checked": true
     },
     {
       "chapter": 756,
       "title": "Глава 756. Неистовый юноша",
       "source": "756/source.txt",
-      "status": "prepared",
+      "status": "uploaded_verified",
       "text_checked": true,
-      "listening_review": "not_rendered"
+      "listening_review": "pending_user",
+      "duration_seconds": 670.71625,
+      "audio_sha256": "2ce9da68e3bd4c13ff773ff0d543bceb4a843920456e3154e5a96c9f5cabea7d",
+      "full_decode_checked": true
     },
     {
       "chapter": 757,
       "title": "Глава 757. Ас – седьмой заменяющий игрок",
       "source": "757/source.txt",
-      "status": "prepared",
+      "status": "uploaded_verified",
       "text_checked": true,
-      "listening_review": "not_rendered"
+      "listening_review": "pending_user",
+      "duration_seconds": 569.5632916666667,
+      "audio_sha256": "b90ba5e01fae8fd6f49c790b951f4c0b1f4027e0e70dd236304d66a7bbd26c19",
+      "full_decode_checked": true
     },
     {
       "chapter": 758,
       "title": "Глава 758. Невообразимый трансфер",
       "source": "758/source.txt",
-      "status": "prepared",
+      "status": "uploaded_verified",
       "text_checked": true,
-      "listening_review": "not_rendered"
+      "listening_review": "pending_user",
+      "duration_seconds": 594.3655833333333,
+      "audio_sha256": "6f4f93ee6bc19eaacca589db431c24957f2d6ff4561ed86dfb20d0a1d46f1e3a",
+      "full_decode_checked": true
     },
     {
       "chapter": 759,

@@ -36,6 +36,9 @@ def main():
   context.route('http://localhost:9827/**',route)
   cases=0
   for n in a.chapters:
+   # Changing only the fragment is a same-document navigation; it does not
+   # rerun the player's startup code. Load a fresh document for each fixture.
+   page.goto('about:blank')
    page.goto(f'http://localhost:9827/?book=king#{n}');page.wait_for_function("n=>document.querySelector('#num').textContent==='ГЛАВА '+n",arg=n)
    page.evaluate("duration=>{const a=document.querySelector('#audio');for(const [k,v] of Object.entries({duration,currentTime:0,paused:true,ended:false,seeking:false}))Object.defineProperty(a,k,{value:v,writable:true,configurable:true});a.dispatchEvent(new Event('loadedmetadata'))}",durations[n])
    page.click('#textToggle');page.wait_for_selector('#textLines [aria-current]')
