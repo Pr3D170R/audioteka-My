@@ -1,0 +1,21 @@
+{
+  "audio_part_lookup": [
+    [
+      3,
+      0,
+      39,
+      "SEARCH audio_parts USING INDEX sqlite_autoindex_audio_parts_1 (track=? AND part=?)"
+    ]
+  ],
+  "track_lookup": [
+    [
+      3,
+      0,
+      39,
+      "SEARCH tracks USING INDEX sqlite_autoindex_tracks_1 (id=?)"
+    ]
+  ],
+  "upload_bytes": 20000000,
+  "old_base64_bytes": 26666668,
+  "new_blob_bytes": 20000000
+}

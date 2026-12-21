@@ -1,0 +1,54 @@
+{
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "python": "3.12.14",
+  "cpu": "",
+  "audio": {
+    "full": {
+      "seconds": 180,
+      "samples": 3969000,
+      "elapsed": 0.07565887700184248,
+      "conversion_rtf": 0.0004203270944546805,
+      "peak_rss_kib": 118540,
+      "pcm_sha256": "5ee24d9ea365f37c5e9d12afee71c8e31da7a83c85476a2a9e47cb82567e83fa"
+    },
+    "chunks": {
+      "seconds": 180,
+      "samples": 3969000,
+      "elapsed": 0.04675543500343338,
+      "conversion_rtf": 0.00025975241668574095,
+      "peak_rss_kib": 61280,
+      "pcm_sha256": "5ee24d9ea365f37c5e9d12afee71c8e31da7a83c85476a2a9e47cb82567e83fa"
+    },
+    "float32": {
+      "seconds": 180,
+      "samples": 3969000,
+      "elapsed": 0.017445435019908473,
+      "conversion_rtf": 9.691908344393596e-05,
+      "peak_rss_kib": 71732,
+      "pcm_sha256": "5149d86ccd49f7bb2d5de1c8746d39e83f439da4d2705b12b1b3b2a4345ae948"
+    }
+  },
+  "video": {
+    "ultrafast": {
+      "elapsed": 0.30246264397283085,
+      "bytes": 1795688,
+      "peak_rss_kib": 112992,
+      "seconds": 2,
+      "fps": 10
+    },
+    "veryfast": {
+      "elapsed": 0.5394938430108596,
+      "bytes": 798371,
+      "peak_rss_kib": 272728,
+      "seconds": 2,
+      "fps": 10
+    }
+  },
+  "scope": "Synthetic PCM conversion and 2-second Full HD encode, not neural synthesis",
+  "environment": {
+    "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+    "logical_cpus": 3,
+    "architecture": "x86_64",
+    "render_threads": 2
+  }
+}

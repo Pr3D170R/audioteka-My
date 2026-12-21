@@ -1,13 +1,9 @@
+import staticCatalogue from './static-catalog.json'
+import { readLimitedAudio } from './audio-storage.js'
 import { audioVersion } from './audio-version.js'
 import filmAssets from './film-assets.json'
 import { releaseAudio } from './release-audio.js'
 import releaseAssets from './release-assets.json'
-function encodePart(bytes){
- if(bytes.toBase64)return bytes.toBase64()
- let raw=''
- for(let i=0;i<bytes.length;i+=16384)raw+=String.fromCharCode(...bytes.subarray(i,i+16384))
- return btoa(raw)
-}
 function decodePart(data){
  if(typeof data!=='string')return new Uint8Array(data)
  if(Uint8Array.fromBase64)return Uint8Array.fromBase64(data)
@@ -15,7 +11,7 @@ function decodePart(data){
  for(let i=0;i<raw.length;i++)bytes[i]=raw.charCodeAt(i)
  return bytes
 }
-const STATIC_END=620
+const STATIC_END=staticCatalogue.at(-1).number
 import bundles from './zips.json'
 const headers={'Strict-Transport-Security':'max-age=31536000','cache-control':'private, no-store','X-Content-Type-Options':'nosniff','referrer-policy':'no-referrer','X-Frame-Options':'DENY'}
 const json=(value,status=200,extra={})=>Response.json(value,{status,headers:{...headers,...extra}})
@@ -32,7 +28,7 @@ export default {async fetch(req,env){
  const db=(q,...args)=>env.DB.prepare(q).bind(...args)
  if(['/sw.js','/app.webmanifest','/crown192.png','/crown512.png'].includes(p))return env.ASSETS.fetch(req)
  const post=req.method==='POST'
- const upload=post&&p==='/upload'&&req.headers.get('content-type')==='audio/mpeg'&&req.headers.get('origin')===url.origin&&Number(req.headers.get('content-length'))<=20000000
+ const upload=post&&p==='/upload'&&req.headers.get('content-type')==='audio/mpeg'&&req.headers.get('origin')===url.origin
  if(post && !upload && (req.headers.get('origin')!==url.origin||req.headers.get('content-type')!=='application/json'||Number(req.headers.get('content-length'))>20000))return json({},403)
  if(!post&&!['GET','HEAD'].includes(req.method))return json({},405)
  const body=post&&!upload?await req.json().catch(()=>null):{}
@@ -86,8 +82,10 @@ export default {async fetch(req,env){
   return result.meta.changes?json({id}):json({},409)
  }
  if(upload && user.owner){
-  const bytes=await req.arrayBuffer()
-  const signature=new Uint8Array(bytes,0,Math.min(3,bytes.byteLength))
+  let raw
+  try{raw=await readLimitedAudio(req)}catch{return json({error:'Максимум 20 МБ'},413)}
+  const bytes=raw.buffer
+  const signature=raw.subarray(0,3)
   if(!(signature[0]===73&&signature[1]===68&&signature[2]===51||signature[0]===255&&(signature[1]&224)===224))return json({},400)
   const num=Number(url.searchParams.get('num'))
   const duration=Number(url.searchParams.get('duration'))
@@ -98,7 +96,7 @@ export default {async fetch(req,env){
   const id=random()
   const writes=[db('INSERT INTO tracks VALUES(?,?,?,?,?,?)',id,book,num,title,duration,bytes.byteLength)]
   for(let offset=0;offset<bytes.byteLength;offset+=500000){
-   writes.push(db('INSERT INTO audio_parts VALUES(?,?,?)',id,offset/500000,encodePart(new Uint8Array(bytes,offset,Math.min(500000,bytes.byteLength-offset)))))
+   writes.push(db('INSERT INTO audio_parts VALUES(?,?,?)',id,offset/500000,bytes.slice(offset,offset+500000)))
   }
   try{await env.DB.batch(writes)}catch(e){return json({},String(e).includes('UNIQUE')?409:503)}
   return json({id})
@@ -111,9 +109,10 @@ export default {async fetch(req,env){
   const match=/^bytes=(\d*)-(\d*)$/.exec(req.headers.get('range')||'')
   const start=!match?0:match[1]?Number(match[1]):Math.max(0,size-Number(match[2]))
   const end=match?.[1]&&match[2]?Math.min(size-1,Number(match[2])):size-1
-  if(start>end)return new Response(null,{status:416,headers:{'Content-Range':'bytes */'+size}})
+  if(!Number.isSafeInteger(start)||!Number.isSafeInteger(end)||start>end)return new Response(null,{status:416,headers:{'Content-Range':'bytes */'+size}})
   const meta={...headers,'Content-Type':'audio/mpeg','Content-Length':String(end-start+1),'Accept-Ranges':'bytes'}
   if(match)meta['Content-Range']='bytes '+start+'-'+end+'/'+size
+  if(req.method==='HEAD')return new Response(null,{headers:meta,status:match?206:200})
   let part=Math.floor(start/500000)
   const stream=new ReadableStream({async pull(controller){
    const offset=part*500000
@@ -189,7 +188,7 @@ export default {async fetch(req,env){
   const buffer=await r.arrayBuffer(),size=buffer.byteLength
   const start=range[1]?Number(range[1]):Math.max(0,size-Number(range[2]))
   const end=range[1]&&range[2]?Math.min(size-1,Number(range[2])):size-1
-  if(start>end)return new Response(null,{status:416,headers:{...headers,'Content-Range':'bytes */'+size}})
+  if(!Number.isSafeInteger(start)||!Number.isSafeInteger(end)||start>end)return new Response(null,{status:416,headers:{...headers,'Content-Range':'bytes */'+size}})
   return new Response(new Uint8Array(buffer,start,end-start+1),{status:206,headers:{...headers,'Content-Type':'audio/mpeg','Accept-Ranges':'bytes','Content-Range':'bytes '+start+'-'+end+'/'+size}})
  }
  const out=new Response(r.body,r)

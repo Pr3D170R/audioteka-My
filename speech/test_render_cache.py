@@ -9,7 +9,7 @@ import unittest
 from unittest.mock import patch
 
 from render_cache import (inputs_hash, file_hash, FileHashes, load_segment,
-                          save_segment, valid_artifacts, write_manifest)
+                          save_segment, valid_artifacts, write_manifest, pcm16_chunks)
 
 
 class CacheTests(unittest.TestCase):
@@ -37,6 +37,14 @@ class CacheTests(unittest.TestCase):
         self.assertIsNone(load_segment(path, 'inputs'))
         Path(str(path) + '.json').write_text('[]')
         self.assertIsNone(load_segment(path, 'inputs'))
+
+    def test_chunked_pcm_is_byte_identical_at_clipping_and_rounding_boundaries(self):
+        import numpy as np
+        samples=np.concatenate([np.linspace(-1,1,10001),np.array([0,.5/32767,1.5/32767,-.5/32767])])
+        for dtype in (np.float32,np.float64):
+            values=samples.astype(dtype)
+            baseline=np.round(np.clip(values,-.998,.998)*32767).astype('<i2').tobytes()
+            self.assertEqual(b''.join(pcm16_chunks(values,103)),baseline)
 
     def test_final_manifest_checks_every_artifact(self):
         artifacts = {name: self.root / name for name in ('mp3', 'times', 'cues')}
@@ -309,12 +317,7 @@ class FilmRendererTests(unittest.TestCase):
         previous_audit=audit.read_bytes()
         self.rows[1][2]='Другая реплика'
         self.save_rows()
-        run=subprocess.run
-        def fail_encode(command,*args,**kwargs):
-            if str(command[-1]).endswith('partial.mp3'):
-                raise subprocess.CalledProcessError(1,command)
-            return run(command,*args,**kwargs)
-        with patch('subprocess.run',side_effect=fail_encode):
+        with patch('render_cache.encode_pcm16',side_effect=subprocess.CalledProcessError(1,['ffmpeg'])):
             with self.assertRaises(subprocess.CalledProcessError):
                 self.render()
         self.assertEqual(dest.read_bytes(),previous_audio)

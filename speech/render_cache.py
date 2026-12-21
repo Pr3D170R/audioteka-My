@@ -88,3 +88,27 @@ class FileHashes:
         if cached is None or cached[0] != signature:
             self.cache[path] = (signature, file_hash(path))
         return self.cache[path][1]
+
+
+def pcm16_chunks(samples,block_samples=220500):
+    """Bit-identical PCM16 conversion with bounded temporary arrays."""
+    import numpy as np
+    if block_samples<1:raise ValueError('block_samples must be positive')
+    for start in range(0,len(samples),block_samples):
+        yield np.round(np.clip(samples[start:start+block_samples],-.998,.998)*32767).astype('<i2').tobytes()
+
+
+def encode_pcm16(samples,sample_rate,arguments):
+    import subprocess
+    with tempfile.TemporaryFile() as errors:
+        process=subprocess.Popen(['ffmpeg','-v','error','-y','-f','s16le','-ar',str(sample_rate),'-ac','1','-i','-',*arguments],stdin=subprocess.PIPE,stderr=errors)
+        try:
+            for block in pcm16_chunks(samples,sample_rate*10):process.stdin.write(block)
+            process.stdin.close()
+            code=process.wait()
+            if code:
+                errors.seek(0)
+                raise subprocess.CalledProcessError(code,process.args,stderr=errors.read().decode(errors='replace'))
+        except BaseException:
+            if process.poll() is None:process.terminate();process.wait()
+            raise

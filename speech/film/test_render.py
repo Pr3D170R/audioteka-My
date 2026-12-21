@@ -13,7 +13,17 @@ class ScriptValidationTests(unittest.TestCase):
         self.temporary = tempfile.TemporaryDirectory()
         self.root = Path(self.temporary.name)
         self.script = self.root / "chapter.json"
-        self.config = Path(__file__).with_name("voices.json")
+        original = Path(__file__).with_name("voices.json")
+        config = json.loads(original.read_text())
+        for voice in config['voices'].values():
+            if voice.get('reference'):
+                voice['reference']=str((original.parent/voice['reference']).resolve())
+            if voice.get('voice_path'):
+                fixture=self.root/Path(voice['voice_path']).name
+                fixture.write_bytes(b'voice parameter fixture, no synthesis')
+                voice['voice_path']=str(fixture)
+        self.config=self.root/'voices.json'
+        self.config.write_text(json.dumps(config))
 
     def tearDown(self):
         self.temporary.cleanup()

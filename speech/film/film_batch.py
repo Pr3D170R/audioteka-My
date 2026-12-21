@@ -1,10 +1,10 @@
 from voices import *
 import hashlib,time,sys,gc,ctypes,io
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
-from render_cache import inputs_hash,file_hash,runtime_versions,valid_artifacts,write_manifest,load_segment,save_segment,FileHashes
+from render_cache import inputs_hash,file_hash,runtime_versions,valid_artifacts,write_manifest,load_segment,save_segment,FileHashes,encode_pcm16
 from collections import defaultdict,Counter
 ROOT=Path(os.environ.get('AUDIO_WORKSPACE','/workspace/work'))
-DEST=ROOT/'film-output'
+DEST=Path(os.environ.get('AUDIO_OUTPUT',str(ROOT/'film-output')))
 DEST.mkdir(exist_ok=True)
 config=json.loads((ROOT/'film/voices.json').read_text())
 profiles=config['voices']
@@ -197,8 +197,7 @@ for n in map(int,sys.argv[1:]):
   allocator.malloc_trim(0)
   print(n,j,len(rows),round(time.time()-start),flush=True)
  partial=dest.with_name(f'{n}-film.partial.mp3')
- pcm=np.round(np.clip(x,-.998,.998)*32767).astype('<i2').tobytes()
- sp.run(['ffmpeg','-v','error','-y','-f','s16le','-ar',str(s),'-ac','1','-i','-','-b:a','96k','-metadata',f'title=Глава {n} · film','-metadata','album=Аватар Короля','-metadata','comment=Синтетические голоса film; диктор из прежней озвучки',str(partial)],input=pcm,check=True)
+ encode_pcm16(x,s,['-b:a','96k','-metadata',f'title=Глава {n} · film','-metadata','album=Аватар Короля','-metadata','comment=Синтетические голоса film; диктор из прежней озвучки',str(partial)])
  sp.run(['ffmpeg','-v','error','-xerror','-i',str(partial),'-f','null','-'],check=True)
  os.replace(partial,dest)
  write_manifest(audit,fingerprint,{'mp3':dest},chapter=n,narrator='original audio',roles=used,

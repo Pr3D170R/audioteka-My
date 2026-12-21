@@ -1,0 +1,15 @@
+{
+  "initial_request_start_spread_ms": 1.699999988079071,
+  "chapter_rows": 50,
+  "text_rows": 11,
+  "1000_highlights_ms": 133.5,
+  "snapshot_writes_for_40_events": 0,
+  "writes_after_seek": 1,
+  "zip_renderer_js_heap_before_bytes": 3072197,
+  "zip_renderer_js_heap_peak_bytes": 10989592,
+  "zip_event_loop_ticks": 100,
+  "zip_max_tick_gap_ms": 38.80000001192093,
+  "zip_fixture_bytes": 7788859,
+  "zip_browser_driver_pss_before_kib": null,
+  "zip_browser_driver_pss_peak_kib": null
+}

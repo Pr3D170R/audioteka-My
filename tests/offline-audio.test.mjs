@@ -109,7 +109,7 @@ test('authenticated Worker catalogue exposes film content versions',async()=>{
  const assets={'500':{size:4,duration:12,sha256:'film-content'}}
  const context=vm.createContext({
   Request,Response,URL,TextEncoder,Uint8Array,Date,JSON,Number,Array,Object,crypto:webcrypto,
-  filmAssets:assets,releaseAssets:{},bundles:{},audioVersion,
+  staticCatalogue:[{number:620}],filmAssets:assets,releaseAssets:{},bundles:{},audioVersion,
  })
  vm.runInContext(source,context)
  const req=new Request('https://example.test/audio-variants',{headers:{cookie:'__Host-shelf='+'a'.repeat(48)}})
