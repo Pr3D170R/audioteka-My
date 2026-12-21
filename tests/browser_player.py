@@ -213,4 +213,34 @@ class BrowserPlayerTests(unittest.TestCase):
   self.assertEqual(self.page.locator('#list .row').count(),1)
   self.assertEqual(self.errors,[])
 
+ def test_prompter_keeps_context_at_chapter_572_screenshot_position(self):
+  rows=json.loads((ROOT/'public/cues/572.json').read_text())
+  self.page.set_viewport_size({'width':353,'height':809})
+  self.page.route('**/cues/572.json',lambda route:route.fulfill(status=200,content_type='application/json',body=json.dumps(rows)))
+  self.open(572);self.page.click('#textToggle');self.page.wait_for_selector('#textLines [aria-current]')
+  def seek(seconds):
+   self.page.evaluate("seconds=>{const seek=document.querySelector('#seek');seek.value=seconds;seek.dispatchEvent(new Event('input'))}",seconds)
+   self.page.wait_for_function("""()=>{const panel=document.querySelector('#textPanel').getBoundingClientRect(),line=document.querySelector('#textLines [aria-current]').getBoundingClientRect();return Math.abs((line.top+line.bottom-panel.top-panel.bottom)/2)<2}""")
+  seek(rows[18][0]+.01)
+  for index in range(19,31):
+   seek(54 if index==23 else rows[index][0]+.01)
+   current=self.page.locator('#textLines [aria-current]')
+   self.assertEqual(int(current.get_attribute('data-index')),index)
+   visible=self.page.evaluate("""()=>{const panel=document.querySelector('#textPanel').getBoundingClientRect(),line=document.querySelector('#textLines [aria-current]');const height=node=>{if(!node)return 0;const r=node.getBoundingClientRect();return Math.max(0,Math.min(panel.bottom,r.bottom)-Math.max(panel.top,r.top))};return {before:height(line.previousElementSibling),after:height(line.nextElementSibling)}}""")
+   self.assertGreater(visible['before'],8)
+   self.assertGreater(visible['after'],8)
+   self.assertEqual(self.page.locator('#textLines p').count(),11)
+   self.assertEqual(int(self.page.locator('#textLines p').first.get_attribute('data-index')),index-5)
+  seek(54)
+  self.assertIn('ответ на вопрос',self.page.locator('#textLines [aria-current]').text_content())
+  if os.environ.get('AUDIO_SCREENSHOT'):
+   self.page.locator('#textPanel').screenshot(path=os.environ['AUDIO_SCREENSHOT'])
+  self.page.set_viewport_size({'width':1365,'height':900});seek(54)
+  self.assertEqual(self.page.locator('#textLines [aria-current] + p').text_content(),rows[24][1])
+  seek(0)
+  self.assertEqual(self.page.locator('#textLines p').first.get_attribute('data-index'),'0')
+  seek(rows[-1][0]+.01)
+  self.assertEqual(self.page.locator('#textLines p').last.get_attribute('data-index'),str(len(rows)-1))
+  self.assertEqual(self.errors,[])
+
 if __name__=='__main__':unittest.main()

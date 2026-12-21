@@ -785,17 +785,38 @@ function centerLine(){
  if(!line||textPanel.hidden)return
  textLines.style.transform='translateY('+((textPanel.clientHeight-line.offsetHeight)/2-line.offsetTop)+'px)'
 }
+function textWindowStart(){
+ return Math.max(0,Math.min(activeLine-5,cues.length-11))
+}
 function renderTextWindow(){
- windowStart=Math.max(0,activeLine-5)
+ const anchor=textLines.querySelector('[data-index="'+activeLine+'"]')
+ const oldOffset=anchor?.offsetTop
+ const transform=anchor?getComputedStyle(textLines).transform:'none'
+ const oldY=transform==='none'?0:new DOMMatrixReadOnly(transform).m42
+ const transition=textLines.style.transition
+ const existing=new Map(Array.from(textLines.children,line=>[Number(line.dataset.index),line]))
+ windowStart=textWindowStart()
  const fragment=document.createDocumentFragment()
  for(let index=windowStart;index<Math.min(cues.length,windowStart+11);index++){
-  const line=document.createElement('p')
-  line.textContent=cues[index][1];line.dataset.index=index
-  line.onclick=()=>move(cues[index][0])
+  let line=existing.get(index)
+  if(!line){
+   line=document.createElement('p')
+   line.textContent=cues[index][1];line.dataset.index=index
+   line.onclick=()=>move(cues[index][0])
+  }
   fragment.append(line)
  }
  textLines.replaceChildren(fragment)
+ const current=textLines.querySelector('[data-index="'+activeLine+'"]')
+ // Rebase the moving window without moving its existing text on screen.
+ // The following centerLine call then animates only the actual line change.
+ textLines.style.transition='none'
+ const y=anchor?oldY+oldOffset-current.offsetTop:(textPanel.clientHeight-current.offsetHeight)/2-current.offsetTop
+ textLines.style.transform='translateY('+y+'px)'
+ void textLines.offsetHeight
+ textLines.style.transition=transition
 }
+
 function highlightLine(seconds){
  if(textPanel.hidden||!cues.length)return
  let left=0,right=cues.length
@@ -803,7 +824,7 @@ function highlightLine(seconds){
  if(left===activeLine)return
  textLines.querySelector('[aria-current]')?.removeAttribute('aria-current')
  activeLine=left
- if(windowStart<0||left<windowStart||left>=windowStart+11)renderTextWindow()
+ if(windowStart!==textWindowStart())renderTextWindow()
  textLines.querySelector('[data-index="'+left+'"]')?.setAttribute('aria-current','true')
  centerLine()
 }
