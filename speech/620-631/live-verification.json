@@ -1,0 +1,126 @@
+{
+  "chapters": [
+    {
+      "chapter": 620,
+      "size": 10087340,
+      "sha256": "985589b7c16217ce6b626ee5f29e10d2f3d66cf501ad5b1cef82b1ab2e84fe54",
+      "duration": 630.382375,
+      "range_cases": 4,
+      "full_decode": true,
+      "cue_lines": 325
+    },
+    {
+      "chapter": 621,
+      "size": 9818924,
+      "sha256": "b7b9b95e7b31f0c1d22333a7f9546a49f0dee9133d761be302875de3f0077d14",
+      "duration": 613.585,
+      "range_cases": 4,
+      "full_decode": true,
+      "cue_lines": 321
+    },
+    {
+      "chapter": 622,
+      "size": 10114220,
+      "sha256": "fc9f10e167b1fdf90a210c695632d61d42e194d2deaf37fc664f1e454be3585c",
+      "duration": 632.0407916666667,
+      "range_cases": 4,
+      "full_decode": true,
+      "cue_lines": 347
+    },
+    {
+      "chapter": 623,
+      "size": 9999788,
+      "sha256": "dd6f3e7e4cbfe544a529ab8d017e64b4c7fa205306e5f6d1860e9bec368cc12b",
+      "duration": 624.891,
+      "range_cases": 4,
+      "full_decode": true,
+      "cue_lines": 374
+    },
+    {
+      "chapter": 624,
+      "size": 9896492,
+      "sha256": "8beb7185a1a93cfdb2a676b55828affa3c412a2fcb708fc14e911dc58742bd5a",
+      "duration": 618.4529166666666,
+      "range_cases": 4,
+      "full_decode": true,
+      "cue_lines": 340
+    },
+    {
+      "chapter": 625,
+      "size": 9767084,
+      "sha256": "3ed876d83db016ee121ecc7894047dd5be175fc29c3adf5e8a0a552dc6ef31b3",
+      "duration": 610.3460416666667,
+      "range_cases": 4,
+      "full_decode": true,
+      "cue_lines": 341
+    },
+    {
+      "chapter": 626,
+      "size": 10194860,
+      "sha256": "3403000ba191097631fdddd7eff3aafa2714656f8bf835e717cbf6cc77374c1d",
+      "duration": 637.1003333333333,
+      "range_cases": 4,
+      "full_decode": true,
+      "cue_lines": 338
+    },
+    {
+      "chapter": 627,
+      "size": 9902252,
+      "sha256": "03af9bc814503d3319b8b18177f16a793ce3a22fa46947a49564fae0e4c4ec5e",
+      "duration": 618.8101666666666,
+      "range_cases": 4,
+      "full_decode": true,
+      "cue_lines": 312
+    },
+    {
+      "chapter": 628,
+      "size": 9684140,
+      "sha256": "142e72aefcd1c575b5a58d09a80564d6f44cb9890069eedf7c51b217a2166a87",
+      "duration": 605.179875,
+      "range_cases": 4,
+      "full_decode": true,
+      "cue_lines": 345
+    },
+    {
+      "chapter": 629,
+      "size": 9924908,
+      "sha256": "2b362b3dba71c5afafe2b01dd2f9ed1ad598cc07f03670a3be27c3e61f8d3bdd",
+      "duration": 620.2263333333333,
+      "range_cases": 4,
+      "full_decode": true,
+      "cue_lines": 339
+    },
+    {
+      "chapter": 630,
+      "size": 9741356,
+      "sha256": "cdfbe94cadd64419c4ecda748dcb6c33085d6aa274174f1dc3666d275f322bd4",
+      "duration": 608.7374166666667,
+      "range_cases": 4,
+      "full_decode": true,
+      "cue_lines": 333
+    },
+    {
+      "chapter": 631,
+      "size": 13450028,
+      "sha256": "4e06f2bf3b9a591aff360be45c0864761c618f6b25452f9e8a15693401f140c6",
+      "duration": 840.5485416666667,
+      "range_cases": 4,
+      "full_decode": true,
+      "cue_lines": 473
+    }
+  ],
+  "browser": {
+    "transport": "Production responses relayed through certificate-verified httpx; browser TLS checks were not disabled",
+    "chapter": 631,
+    "playback": true,
+    "seek_seconds": 120,
+    "javascript_errors": [],
+    "bounded_cue_rows": 11
+  },
+  "owner_progress_unchanged": false,
+  "owner_progress_writes": 0,
+  "existing_later_chapters": [
+    632,
+    700
+  ]
+}
