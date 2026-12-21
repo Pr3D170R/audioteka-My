@@ -1,0 +1,372 @@
+{
+  "chapter": 740,
+  "source_sha256": "1ed1ac054d96118c19720bc96e8dcfbbb97800f6c6aae7b4281dbdd77ae2ccb6",
+  "paragraphs": {
+    "p-da46263d1dd479de-1": {
+      "yo_decisions": []
+    },
+    "p-ff40e5750224397c-1": {
+      "yo_decisions": [
+        {
+          "start": 143,
+          "from": "небом",
+          "to": "небом",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        },
+        {
+          "start": 150,
+          "from": "тем",
+          "to": "тем",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-ac2fafb170b6be9d-1": {
+      "speakers": [
+        "u"
+      ],
+      "yo_decisions": []
+    },
+    "p-8029d0fad47d5049-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-c225d3d9b00b3b2a-1": {
+      "yo_decisions": []
+    },
+    "p-32cf7bb3e86d0ad7-1": {
+      "speakers": [
+        "xiao"
+      ],
+      "yo_decisions": [
+        {
+          "start": 144,
+          "from": "перед",
+          "to": "перед",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-e2ad08ee18f758bc-1": {
+      "yo_decisions": []
+    },
+    "p-16dba5919c062442-1": {
+      "yo_decisions": [
+        {
+          "start": 103,
+          "from": "все",
+          "to": "все",
+          "reason": "Контекстная проверка: собирательное всё / множественное все; падеж всем/всём"
+        }
+      ]
+    },
+    "p-907c40c28e239eff-1": {
+      "speakers": [
+        "white"
+      ],
+      "yo_decisions": []
+    },
+    "p-817eac320c8e2fae-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-f17985ed565620dc-1": {
+      "speakers": [
+        "white"
+      ],
+      "yo_decisions": [
+        {
+          "start": 114,
+          "from": "самое",
+          "to": "самое",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-06c2dbfa87522757-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-7700e7d155196f99-1": {
+      "speakers": [
+        "u"
+      ],
+      "yo_decisions": [
+        {
+          "start": 141,
+          "from": "неба",
+          "to": "неба",
+          "reason": "Смысл и грамматическая форма в данном предложении требуют е"
+        }
+      ]
+    },
+    "p-5690200773e41ab0-1": {
+      "yo_decisions": []
+    },
+    "p-4f874de99273b561-1": {
+      "speakers": [
+        "luo"
+      ],
+      "yo_decisions": []
+    },
+    "p-c2f9d081960d9bb2-1": {
+      "yo_decisions": []
+    },
+    "p-81c774309235f38e-1": {
+      "speakers": [
+        "xiao"
+      ],
+      "yo_decisions": [
+        {
+          "start": 97,
+          "from": "тему",
+          "to": "тему",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-6564366215b77d7e-1": {
+      "yo_decisions": []
+    },
+    "p-98281be4dcf63988-1": {
+      "yo_decisions": []
+    },
+    "p-8ec3ef1d9d6d5cfa-1": {
+      "speakers": [
+        "xiao"
+      ],
+      "yo_decisions": []
+    },
+    "p-4f60654c7a146193-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-d786919817e49910-1": {
+      "segments": [
+        {
+          "start": 0,
+          "end": 494,
+          "role": "n",
+          "kind": "narration"
+        }
+      ],
+      "yo_decisions": [
+        {
+          "start": 277,
+          "from": "Тем",
+          "to": "Тем",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        },
+        {
+          "start": 425,
+          "from": "лет",
+          "to": "лет",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-41b8c9a6d61f4d2e-1": {
+      "yo_decisions": [
+        {
+          "start": 44,
+          "from": "лет",
+          "to": "лет",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        },
+        {
+          "start": 98,
+          "from": "чем",
+          "to": "чем",
+          "reason": "Предложный чём после предлога / сравнительный или творительный чем"
+        }
+      ]
+    },
+    "p-c6239a414beb769c-1": {
+      "yo_decisions": []
+    },
+    "p-340a4dc465026541-1": {
+      "yo_decisions": []
+    },
+    "p-8abac5ce2ac8cca4-1": {
+      "yo_decisions": []
+    },
+    "p-d627ec244a11a90f-1": {
+      "yo_decisions": []
+    },
+    "p-58ecd09d9a58be6d-1": {
+      "yo_decisions": [
+        {
+          "start": 366,
+          "from": "все",
+          "to": "все",
+          "reason": "Контекстная проверка: собирательное всё / множественное все; падеж всем/всём"
+        }
+      ]
+    },
+    "p-0deaf97ef1754179-1": {
+      "speakers": [
+        "salt"
+      ],
+      "yo_decisions": []
+    },
+    "p-82a812db2fabef20-1": {
+      "yo_decisions": []
+    },
+    "p-f4a941e15235c5a4-1": {
+      "speakers": [
+        "jiang"
+      ],
+      "yo_decisions": []
+    },
+    "p-86e5152f3c742b4c-1": {
+      "yo_decisions": []
+    },
+    "p-dcdabddd03d5115f-1": {
+      "yo_decisions": []
+    },
+    "p-0026cdc5a65a2df0-1": {
+      "yo_decisions": []
+    },
+    "p-a3c0a69d54ad6a1e-1": {
+      "segments": [
+        {
+          "start": 0,
+          "end": 163,
+          "role": "n",
+          "kind": "narration"
+        }
+      ],
+      "yo_decisions": []
+    },
+    "p-37f97892a958d084-1": {
+      "speakers": [
+        "salt"
+      ],
+      "yo_decisions": []
+    },
+    "p-ef65491adfe9c3b0-1": {
+      "speakers": [
+        "jiang"
+      ],
+      "yo_decisions": []
+    },
+    "p-c7671632205850aa-1": {
+      "segments": [
+        {
+          "start": 0,
+          "end": 87,
+          "role": "n",
+          "kind": "narration"
+        }
+      ],
+      "yo_decisions": []
+    },
+    "p-a40c370032fa83e5-1": {
+      "yo_decisions": []
+    },
+    "p-b8a3c6132de0fb56-1": {
+      "yo_decisions": [
+        {
+          "start": 80,
+          "from": "перед",
+          "to": "перед",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-17b0f6deaba355d0-1": {
+      "yo_decisions": [
+        {
+          "start": 45,
+          "from": "Тем",
+          "to": "Тем",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-4f7aee8cf093c1cb-1": {
+      "yo_decisions": []
+    },
+    "p-e287531d5569051b-1": {
+      "speakers": [
+        "salt"
+      ],
+      "yo_decisions": []
+    },
+    "p-f42d71e6c250608f-1": {
+      "speakers": [
+        "zhangxin"
+      ],
+      "yo_decisions": []
+    },
+    "p-70e4fbf62dd2b2e5-1": {
+      "speakers": [
+        "salt"
+      ],
+      "yo_decisions": []
+    },
+    "p-de75eb69d4b56976-1": {
+      "yo_decisions": []
+    },
+    "p-d2227d4d6cb48b2c-1": {
+      "speakers": [
+        "jiang"
+      ],
+      "yo_decisions": []
+    },
+    "p-f9a870378757ec87-1": {
+      "speakers": [
+        "zhangxin"
+      ],
+      "yo_decisions": [
+        {
+          "start": 345,
+          "from": "острие",
+          "to": "острие",
+          "reason": "Смысл и грамматическая форма в данном предложении требуют е"
+        },
+        {
+          "start": 912,
+          "from": "заточенного",
+          "to": "заточенного",
+          "reason": "Смысл и грамматическая форма в данном предложении требуют е"
+        }
+      ]
+    },
+    "p-8dc743c9d324fc01-1": {
+      "speakers": [
+        "jiang"
+      ],
+      "yo_decisions": []
+    },
+    "p-ae44ceaaf65938f3-1": {
+      "speakers": [
+        "zhangxin"
+      ],
+      "yo_decisions": []
+    },
+    "p-0be7bbbbc285bcd5-1": {
+      "speakers": [
+        "jiang"
+      ],
+      "yo_decisions": []
+    },
+    "p-b7b917e064e9f89b-1": {
+      "speakers": [
+        "zhangxin"
+      ],
+      "yo_decisions": []
+    },
+    "p-036fb4c329d97258-1": {
+      "yo_decisions": []
+    }
+  }
+}

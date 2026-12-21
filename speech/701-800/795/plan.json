@@ -1,0 +1,259 @@
+{
+  "chapter": 795,
+  "source_sha256": "8cb39cb9548d21c00f7e773c338311f6c36e50ebd116895f27337ea9225cc6ce",
+  "paragraphs": {
+    "p-eb2ba04d141891cc-1": {
+      "yo_decisions": []
+    },
+    "p-f447f29294a7c262-1": {
+      "speakers": [
+        "qiufei"
+      ],
+      "yo_decisions": []
+    },
+    "p-e55441f392c9ad45-1": {
+      "yo_decisions": []
+    },
+    "p-526ea70250fd3798-1": {
+      "yo_decisions": []
+    },
+    "p-e0037ad3fd77e91d-1": {
+      "yo_decisions": []
+    },
+    "p-e27733441499b322-1": {
+      "yo_decisions": []
+    },
+    "p-76e0e8be55eb4734-1": {
+      "yo_decisions": [
+        {
+          "start": 323,
+          "from": "все",
+          "to": "все",
+          "reason": "Контекстная проверка: собирательное всё / множественное все; падеж всем/всём"
+        }
+      ]
+    },
+    "p-cae07f3428ab8660-1": {
+      "yo_decisions": []
+    },
+    "p-a19cb4b5af8ae9fe-1": {
+      "yo_decisions": []
+    },
+    "p-8bee281973eb8f53-1": {
+      "yo_decisions": []
+    },
+    "p-afcfd730c7bc1a22-1": {
+      "yo_decisions": [
+        {
+          "start": 9,
+          "from": "все",
+          "to": "все",
+          "reason": "Контекстная проверка: собирательное всё / множественное все; падеж всем/всём"
+        }
+      ]
+    },
+    "p-136a2196e8183e7a-1": {
+      "yo_decisions": []
+    },
+    "p-b42480ad1af10a8d-1": {
+      "yo_decisions": []
+    },
+    "p-d5631ee05decf4b1-1": {
+      "yo_decisions": []
+    },
+    "p-79f98ff98a2fea4f-1": {
+      "yo_decisions": [
+        {
+          "start": 178,
+          "from": "чем",
+          "to": "чем",
+          "reason": "Предложный чём после предлога / сравнительный или творительный чем"
+        }
+      ]
+    },
+    "p-f0575455c4cae8fd-1": {
+      "yo_decisions": []
+    },
+    "p-3193aed27a8bd734-1": {
+      "yo_decisions": []
+    },
+    "p-e71f11fa6fb9b5c7-1": {
+      "yo_decisions": []
+    },
+    "p-de3a3e196f475500-1": {
+      "yo_decisions": []
+    },
+    "p-7eda76dcd6dda40b-1": {
+      "yo_decisions": []
+    },
+    "p-8a81838ca10db47f-1": {
+      "yo_decisions": []
+    },
+    "p-630d2f334e9945d1-1": {
+      "segments": [
+        {
+          "start": 0,
+          "end": 200,
+          "role": "n",
+          "kind": "narration"
+        }
+      ],
+      "yo_decisions": [
+        {
+          "start": 61,
+          "from": "Все",
+          "to": "Все",
+          "reason": "Контекстная проверка: собирательное всё / множественное все; падеж всем/всём"
+        }
+      ]
+    },
+    "p-dab277221f0b135a-1": {
+      "yo_decisions": []
+    },
+    "p-bf9779966ccdbcff-1": {
+      "yo_decisions": []
+    },
+    "p-a3d0632d25d24c73-1": {
+      "yo_decisions": [
+        {
+          "start": 36,
+          "from": "тем",
+          "to": "тем",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        },
+        {
+          "start": 143,
+          "from": "чем",
+          "to": "чем",
+          "reason": "Предложный чём после предлога / сравнительный или творительный чем"
+        }
+      ]
+    },
+    "p-126902c2d5db486e-1": {
+      "yo_decisions": [
+        {
+          "start": 40,
+          "from": "Все",
+          "to": "Все",
+          "reason": "Контекстная проверка: собирательное всё / множественное все; падеж всем/всём"
+        }
+      ]
+    },
+    "p-a27e6e0abddbf304-1": {
+      "yo_decisions": []
+    },
+    "p-efd6a655f4ac5453-1": {
+      "yo_decisions": []
+    },
+    "p-412667462c9795e2-1": {
+      "yo_decisions": [
+        {
+          "start": 45,
+          "from": "Все",
+          "to": "Все",
+          "reason": "Контекстная проверка: собирательное всё / множественное все; падеж всем/всём"
+        }
+      ]
+    },
+    "p-ad317211b19a291f-1": {
+      "yo_decisions": []
+    },
+    "p-ae19809991cb76de-1": {
+      "yo_decisions": []
+    },
+    "p-cae3aa13d564cc19-1": {
+      "yo_decisions": []
+    },
+    "p-c5f208eee8d0d0c8-1": {
+      "segments": [
+        {
+          "start": 0,
+          "end": 259,
+          "role": "n",
+          "kind": "narration"
+        }
+      ],
+      "yo_decisions": [
+        {
+          "start": 78,
+          "from": "Тем",
+          "to": "Тем",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-b49424b7bca3587d-1": {
+      "yo_decisions": []
+    },
+    "p-08d747c798bdb7ab-1": {
+      "yo_decisions": [
+        {
+          "start": 551,
+          "from": "все",
+          "to": "все",
+          "reason": "Контекстная проверка: собирательное всё / множественное все; падеж всем/всём"
+        }
+      ]
+    },
+    "p-cb5546a1432609cb-1": {
+      "yo_decisions": []
+    },
+    "p-5945c153971fe7f4-1": {
+      "yo_decisions": [
+        {
+          "start": 23,
+          "from": "перед",
+          "to": "перед",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-bf8448d22a09b936-1": {
+      "yo_decisions": []
+    },
+    "p-3e0cf4d15aad0d2b-1": {
+      "yo_decisions": []
+    },
+    "p-14c4474a5f188651-1": {
+      "yo_decisions": [
+        {
+          "start": 77,
+          "from": "Перед",
+          "to": "Перед",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-96530c8954bc226a-1": {
+      "yo_decisions": []
+    },
+    "p-0b27f61a044f2a77-1": {
+      "yo_decisions": []
+    },
+    "p-24b35a9aff4e9787-1": {
+      "yo_decisions": [
+        {
+          "start": 95,
+          "from": "чем",
+          "to": "чем",
+          "reason": "Предложный чём после предлога / сравнительный или творительный чем"
+        }
+      ]
+    },
+    "p-8172e13583fb4ec6-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-b46d243e51becbd8-1": {
+      "yo_decisions": []
+    },
+    "p-9f99c846fd57e062-1": {
+      "yo_decisions": []
+    },
+    "p-c14139fcc769cf1e-1": {
+      "yo_decisions": []
+    }
+  }
+}

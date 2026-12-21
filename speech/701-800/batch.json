@@ -1,0 +1,816 @@
+{
+  "start": 701,
+  "end": 800,
+  "voice_family": "legacy",
+  "narrator": "man10.pt",
+  "template": "speech/textprep/STUDIO.md",
+  "chapters": [
+    {
+      "chapter": 701,
+      "title": "Глава 701. Рывок Элементалиста",
+      "source": "701/source.txt",
+      "status": "prepared",
+      "text_checked": true,
+      "listening_review": "not_rendered"
+    },
+    {
+      "chapter": 702,
+      "title": "Глава 702. Только эта гильдия?",
+      "source": "702/source.txt",
+      "status": "prepared",
+      "text_checked": true,
+      "listening_review": "not_rendered"
+    },
+    {
+      "chapter": 703,
+      "title": "Глава 703. Поддержка",
+      "source": "703/source.txt",
+      "status": "prepared",
+      "text_checked": true,
+      "listening_review": "not_rendered"
+    },
+    {
+      "chapter": 704,
+      "title": "Глава 704. Не испугавшись десяти",
+      "source": "704/source.txt",
+      "status": "prepared",
+      "text_checked": true,
+      "listening_review": "not_rendered"
+    },
+    {
+      "chapter": 705,
+      "title": "Глава 705. Так много высокоуровневых навыков",
+      "source": "705/source.txt",
+      "status": "prepared",
+      "text_checked": true,
+      "listening_review": "not_rendered"
+    },
+    {
+      "chapter": 706,
+      "title": "Глава 706. Приходи снова",
+      "source": "706/source.txt",
+      "status": "prepared",
+      "text_checked": true,
+      "listening_review": "not_rendered"
+    },
+    {
+      "chapter": 707,
+      "title": "Глава 707. Босс ни при чём",
+      "source": "707/source.txt",
+      "status": "prepared",
+      "text_checked": true,
+      "listening_review": "not_rendered"
+    },
+    {
+      "chapter": 708,
+      "title": "Глава 708. Ангельские крылья",
+      "source": "708/source.txt",
+      "status": "prepared",
+      "text_checked": true,
+      "listening_review": "not_rendered"
+    },
+    {
+      "chapter": 709,
+      "title": "Глава 709. Небольшая разница",
+      "source": "709/source.txt",
+      "status": "prepared",
+      "text_checked": true,
+      "listening_review": "not_rendered"
+    },
+    {
+      "chapter": 710,
+      "title": "Глава 710. Сэр, пожалуйте в кипящий котёл",
+      "source": "710/source.txt",
+      "status": "prepared",
+      "text_checked": true,
+      "listening_review": "not_rendered"
+    },
+    {
+      "chapter": 711,
+      "title": "Глава 711. Все силы уничтожены",
+      "source": "711/source.txt",
+      "status": "prepared",
+      "text_checked": true,
+      "listening_review": "not_rendered"
+    },
+    {
+      "chapter": 712,
+      "title": "Глава 712. Беспокойство альянса",
+      "source": "712/source.txt",
+      "status": "prepared",
+      "text_checked": true,
+      "listening_review": "not_rendered"
+    },
+    {
+      "chapter": 713,
+      "title": "Глава 713. Тасование карт Великолепной Эры",
+      "source": "713/source.txt",
+      "status": "prepared",
+      "text_checked": true,
+      "listening_review": "not_rendered"
+    },
+    {
+      "chapter": 714,
+      "title": "Глава 714. Сделка",
+      "source": "714/source.txt",
+      "status": "prepared",
+      "text_checked": true,
+      "listening_review": "not_rendered"
+    },
+    {
+      "chapter": 715,
+      "title": "Глава 715. Тебе повезло",
+      "source": "715/source.txt",
+      "status": "prepared",
+      "text_checked": true,
+      "listening_review": "not_rendered"
+    },
+    {
+      "chapter": 716,
+      "title": "Глава 716. Приезд Сяо Шициня",
+      "source": "716/source.txt",
+      "status": "prepared",
+      "text_checked": true,
+      "listening_review": "not_rendered"
+    },
+    {
+      "chapter": 717,
+      "title": "Глава 717. Кто-то радуется, а кто-то переживает",
+      "source": "717/source.txt",
+      "status": "prepared",
+      "text_checked": true,
+      "listening_review": "not_rendered"
+    },
+    {
+      "chapter": 718,
+      "title": "Глава 718. Золотое поколение",
+      "source": "718/source.txt",
+      "status": "prepared",
+      "text_checked": true,
+      "listening_review": "not_rendered"
+    },
+    {
+      "chapter": 719,
+      "title": "Глава 719. Визит",
+      "source": "719/source.txt",
+      "status": "prepared",
+      "text_checked": true,
+      "listening_review": "not_rendered"
+    },
+    {
+      "chapter": 720,
+      "title": "Глава 720. Сердце пьяницы не в чаше",
+      "source": "720/source.txt",
+      "status": "prepared",
+      "text_checked": true,
+      "listening_review": "not_rendered"
+    },
+    {
+      "chapter": 721,
+      "title": "Глава 721. Привет",
+      "source": "721/source.txt",
+      "status": "prepared",
+      "text_checked": true,
+      "listening_review": "not_rendered"
+    },
+    {
+      "chapter": 722,
+      "title": "Глава 722. Ранее невидимый",
+      "source": "722/source.txt",
+      "status": "prepared",
+      "text_checked": true,
+      "listening_review": "not_rendered"
+    },
+    {
+      "chapter": 723,
+      "title": "Глава 723. Улучшения на поздних этапах",
+      "source": "723/source.txt",
+      "status": "prepared",
+      "text_checked": true,
+      "listening_review": "not_rendered"
+    },
+    {
+      "chapter": 724,
+      "title": "Глава 724. Идеальное улучшение",
+      "source": "724/source.txt",
+      "status": "prepared",
+      "text_checked": true,
+      "listening_review": "not_rendered"
+    },
+    {
+      "chapter": 725,
+      "title": "Глава 725. Одновременное появление двух боссов",
+      "source": "725/source.txt",
+      "status": "prepared",
+      "text_checked": true,
+      "listening_review": "not_rendered"
+    },
+    {
+      "chapter": 726,
+      "title": "Глава 726. Новый талант команды Синего Дождя",
+      "source": "726/source.txt",
+      "status": "prepared",
+      "text_checked": true,
+      "listening_review": "not_rendered"
+    },
+    {
+      "chapter": 727,
+      "title": "Глава 727. Засада",
+      "source": "727/source.txt",
+      "status": "prepared",
+      "text_checked": true,
+      "listening_review": "not_rendered"
+    },
+    {
+      "chapter": 728,
+      "title": "Глава 728. С тобой и правда трудно иметь дело",
+      "source": "728/source.txt",
+      "status": "prepared",
+      "text_checked": true,
+      "listening_review": "not_rendered"
+    },
+    {
+      "chapter": 729,
+      "title": "Глава 729. Высокоуровневое противостояние",
+      "source": "729/source.txt",
+      "status": "prepared",
+      "text_checked": true,
+      "listening_review": "not_rendered"
+    },
+    {
+      "chapter": 730,
+      "title": "Глава 730. Отряд самоубийц Лазурного Потока",
+      "source": "730/source.txt",
+      "status": "prepared",
+      "text_checked": true,
+      "listening_review": "not_rendered"
+    },
+    {
+      "chapter": 731,
+      "title": "Глава 731. Не собираясь прорываться",
+      "source": "731/source.txt",
+      "status": "prepared",
+      "text_checked": true,
+      "listening_review": "not_rendered"
+    },
+    {
+      "chapter": 732,
+      "title": "Глава 732. Именно так сражаются Боги",
+      "source": "732/source.txt",
+      "status": "prepared",
+      "text_checked": true,
+      "listening_review": "not_rendered"
+    },
+    {
+      "chapter": 733,
+      "title": "Глава 733. Больше урона",
+      "source": "733/source.txt",
+      "status": "prepared",
+      "text_checked": true,
+      "listening_review": "not_rendered"
+    },
+    {
+      "chapter": 734,
+      "title": "Глава 734. Привлечение внимания разгневанного босса",
+      "source": "734/source.txt",
+      "status": "prepared",
+      "text_checked": true,
+      "listening_review": "not_rendered"
+    },
+    {
+      "chapter": 735,
+      "title": "Глава 735. Он вернулся",
+      "source": "735/source.txt",
+      "status": "prepared",
+      "text_checked": true,
+      "listening_review": "not_rendered"
+    },
+    {
+      "chapter": 736,
+      "title": "Глава 736. Человеческая гекатомба",
+      "source": "736/source.txt",
+      "status": "prepared",
+      "text_checked": true,
+      "listening_review": "not_rendered"
+    },
+    {
+      "chapter": 737,
+      "title": "Глава 737. Разведка в стане врага",
+      "source": "737/source.txt",
+      "status": "prepared",
+      "text_checked": true,
+      "listening_review": "not_rendered"
+    },
+    {
+      "chapter": 738,
+      "title": "Глава 738. Зонт тысячи вероятностей, улучшение завершено!",
+      "source": "738/source.txt",
+      "status": "prepared",
+      "text_checked": true,
+      "listening_review": "not_rendered"
+    },
+    {
+      "chapter": 739,
+      "title": "Глава 739. Протяни нам руку помощи",
+      "source": "739/source.txt",
+      "status": "prepared",
+      "text_checked": true,
+      "listening_review": "not_rendered"
+    },
+    {
+      "chapter": 740,
+      "title": "Глава 740. Первый пришедший, первым обслуживается",
+      "source": "740/source.txt",
+      "status": "prepared",
+      "text_checked": true,
+      "listening_review": "not_rendered"
+    },
+    {
+      "chapter": 741,
+      "title": "Глава 741. Осада с двух сторон",
+      "source": "741/source.txt",
+      "status": "prepared",
+      "text_checked": true,
+      "listening_review": "not_rendered"
+    },
+    {
+      "chapter": 742,
+      "title": "Глава 742. Левый фланг, правый фланг",
+      "source": "742/source.txt",
+      "status": "prepared",
+      "text_checked": true,
+      "listening_review": "not_rendered"
+    },
+    {
+      "chapter": 743,
+      "title": "Глава 743. Завершённая защита",
+      "source": "743/source.txt",
+      "status": "prepared",
+      "text_checked": true,
+      "listening_review": "not_rendered"
+    },
+    {
+      "chapter": 744,
+      "title": "Глава 744. Три оппонента",
+      "source": "744/source.txt",
+      "status": "prepared",
+      "text_checked": true,
+      "listening_review": "not_rendered"
+    },
+    {
+      "chapter": 745,
+      "title": "Глава 745. Разница в отношении",
+      "source": "745/source.txt",
+      "status": "prepared",
+      "text_checked": true,
+      "listening_review": "not_rendered"
+    },
+    {
+      "chapter": 746,
+      "title": "Глава 746. Выбросить тебя из битвы",
+      "source": "746/source.txt",
+      "status": "prepared",
+      "text_checked": true,
+      "listening_review": "not_rendered"
+    },
+    {
+      "chapter": 747,
+      "title": "Глава 747. Большой успех",
+      "source": "747/source.txt",
+      "status": "prepared",
+      "text_checked": true,
+      "listening_review": "not_rendered"
+    },
+    {
+      "chapter": 748,
+      "title": "Глава 748. Информацию получить не просто",
+      "source": "748/source.txt",
+      "status": "prepared",
+      "text_checked": true,
+      "listening_review": "not_rendered"
+    },
+    {
+      "chapter": 749,
+      "title": "Глава 749. Всё включено",
+      "source": "749/source.txt",
+      "status": "prepared",
+      "text_checked": true,
+      "listening_review": "not_rendered"
+    },
+    {
+      "chapter": 750,
+      "title": "Глава 750. Стать чемпионом!",
+      "source": "750/source.txt",
+      "status": "prepared",
+      "text_checked": true,
+      "listening_review": "not_rendered"
+    },
+    {
+      "chapter": 751,
+      "title": "Глава 751. Новый солдат Линь Цзиньгуань",
+      "source": "751/source.txt",
+      "status": "audio_generated",
+      "duration_seconds": 556.58825,
+      "audio_sha256": "033d1c5ea6ea3420c109b0be777a8986d919b7423e9a087cdae004149976c6ba",
+      "text_checked": true,
+      "listening_review": "pending_user",
+      "full_decode_checked": true
+    },
+    {
+      "chapter": 752,
+      "title": "Глава 752. Рекордный трансфер",
+      "source": "752/source.txt",
+      "status": "prepared",
+      "text_checked": true,
+      "listening_review": "not_rendered"
+    },
+    {
+      "chapter": 753,
+      "title": "Глава 753. Борись и усердно работай",
+      "source": "753/source.txt",
+      "status": "prepared",
+      "text_checked": true,
+      "listening_review": "not_rendered"
+    },
+    {
+      "chapter": 754,
+      "title": "Глава 754. Важный трансфер команды Синего Дождя",
+      "source": "754/source.txt",
+      "status": "prepared",
+      "text_checked": true,
+      "listening_review": "not_rendered"
+    },
+    {
+      "chapter": 755,
+      "title": "Глава 755. Невероятный новичок",
+      "source": "755/source.txt",
+      "status": "prepared",
+      "text_checked": true,
+      "listening_review": "not_rendered"
+    },
+    {
+      "chapter": 756,
+      "title": "Глава 756. Неистовый юноша",
+      "source": "756/source.txt",
+      "status": "prepared",
+      "text_checked": true,
+      "listening_review": "not_rendered"
+    },
+    {
+      "chapter": 757,
+      "title": "Глава 757. Ас – седьмой заменяющий игрок",
+      "source": "757/source.txt",
+      "status": "prepared",
+      "text_checked": true,
+      "listening_review": "not_rendered"
+    },
+    {
+      "chapter": 758,
+      "title": "Глава 758. Невообразимый трансфер",
+      "source": "758/source.txt",
+      "status": "prepared",
+      "text_checked": true,
+      "listening_review": "not_rendered"
+    },
+    {
+      "chapter": 759,
+      "title": "Глава 759. Обескураживающий день для команды Сотни Цветов",
+      "source": "759/source.txt",
+      "status": "prepared",
+      "text_checked": true,
+      "listening_review": "not_rendered"
+    },
+    {
+      "chapter": 760,
+      "title": "Глава 760. Основная позиция",
+      "source": "760/source.txt",
+      "status": "prepared",
+      "text_checked": true,
+      "listening_review": "not_rendered"
+    },
+    {
+      "chapter": 761,
+      "title": "Глава 761. Кто-то остаётся, а кто-то уходит",
+      "source": "761/source.txt",
+      "status": "prepared",
+      "text_checked": true,
+      "listening_review": "not_rendered"
+    },
+    {
+      "chapter": 762,
+      "title": "Глава 762. Месть",
+      "source": "762/source.txt",
+      "status": "prepared",
+      "text_checked": true,
+      "listening_review": "not_rendered"
+    },
+    {
+      "chapter": 763,
+      "title": "Глава 763. Сговор",
+      "source": "763/source.txt",
+      "status": "prepared",
+      "text_checked": true,
+      "listening_review": "not_rendered"
+    },
+    {
+      "chapter": 764,
+      "title": "Глава 764. По-прежнему не интересно",
+      "source": "764/source.txt",
+      "status": "prepared",
+      "text_checked": true,
+      "listening_review": "not_rendered"
+    },
+    {
+      "chapter": 765,
+      "title": "Глава 765. Нечего делать",
+      "source": "765/source.txt",
+      "status": "prepared",
+      "text_checked": true,
+      "listening_review": "not_rendered"
+    },
+    {
+      "chapter": 766,
+      "title": "Глава 766. Студент Ло Цзи",
+      "source": "766/source.txt",
+      "status": "prepared",
+      "text_checked": true,
+      "listening_review": "not_rendered"
+    },
+    {
+      "chapter": 767,
+      "title": "Глава 767. Сбор (часть 1)",
+      "source": "767/source.txt",
+      "status": "prepared",
+      "text_checked": true,
+      "listening_review": "not_rendered"
+    },
+    {
+      "chapter": 768,
+      "title": "Глава 768. Сбор (часть 2)",
+      "source": "768/source.txt",
+      "status": "prepared",
+      "text_checked": true,
+      "listening_review": "not_rendered"
+    },
+    {
+      "chapter": 769,
+      "title": "Глава 769. Инвентаризация",
+      "source": "769/source.txt",
+      "status": "prepared",
+      "text_checked": true,
+      "listening_review": "not_rendered"
+    },
+    {
+      "chapter": 770,
+      "title": "Глава 770. Тренировочная программа",
+      "source": "770/source.txt",
+      "status": "prepared",
+      "text_checked": true,
+      "listening_review": "not_rendered"
+    },
+    {
+      "chapter": 771,
+      "title": "Глава 771. Официальная регистрация",
+      "source": "771/source.txt",
+      "status": "prepared",
+      "text_checked": true,
+      "listening_review": "not_rendered"
+    },
+    {
+      "chapter": 772,
+      "title": "Глава 772. Повторяющиеся имена",
+      "source": "772/source.txt",
+      "status": "prepared",
+      "text_checked": true,
+      "listening_review": "not_rendered"
+    },
+    {
+      "chapter": 773,
+      "title": "Глава 773. Выразить уважение",
+      "source": "773/source.txt",
+      "status": "prepared",
+      "text_checked": true,
+      "listening_review": "not_rendered"
+    },
+    {
+      "chapter": 774,
+      "title": "Глава 774. Никто не поймет",
+      "source": "774/source.txt",
+      "status": "prepared",
+      "text_checked": true,
+      "listening_review": "not_rendered"
+    },
+    {
+      "chapter": 775,
+      "title": "Глава 775. Почему мы боремся?",
+      "source": "775/source.txt",
+      "status": "prepared",
+      "text_checked": true,
+      "listening_review": "not_rendered"
+    },
+    {
+      "chapter": 776,
+      "title": "Глава 776. Невозможно быть серьёзной",
+      "source": "776/source.txt",
+      "status": "prepared",
+      "text_checked": true,
+      "listening_review": "not_rendered"
+    },
+    {
+      "chapter": 777,
+      "title": "Глава 777. Прямой вызов",
+      "source": "777/source.txt",
+      "status": "prepared",
+      "text_checked": true,
+      "listening_review": "not_rendered"
+    },
+    {
+      "chapter": 778,
+      "title": "Глава 778. Непостижимое событие",
+      "source": "778/source.txt",
+      "status": "prepared",
+      "text_checked": true,
+      "listening_review": "not_rendered"
+    },
+    {
+      "chapter": 779,
+      "title": "Глава 779. Кто жаждет пощёчины? Подставляй лицо!",
+      "source": "779/source.txt",
+      "status": "prepared",
+      "text_checked": true,
+      "listening_review": "not_rendered"
+    },
+    {
+      "chapter": 780,
+      "title": "Глава 780. Ищем ищем ищем эксперта!",
+      "source": "780/source.txt",
+      "status": "prepared",
+      "text_checked": true,
+      "listening_review": "not_rendered"
+    },
+    {
+      "chapter": 781,
+      "title": "Глава 781. Изи Бро",
+      "source": "781/source.txt",
+      "status": "prepared",
+      "text_checked": true,
+      "listening_review": "not_rendered"
+    },
+    {
+      "chapter": 782,
+      "title": "Глава 782. Отраднее разделить вместе потерю лица, чем переживать её в одиночестве!",
+      "source": "782/source.txt",
+      "status": "prepared",
+      "text_checked": true,
+      "listening_review": "not_rendered"
+    },
+    {
+      "chapter": 783,
+      "title": "Глава 783. Не на том же уровне",
+      "source": "783/source.txt",
+      "status": "prepared",
+      "text_checked": true,
+      "listening_review": "not_rendered"
+    },
+    {
+      "chapter": 784,
+      "title": "Глава 784. Новые высоты",
+      "source": "784/source.txt",
+      "status": "prepared",
+      "text_checked": true,
+      "listening_review": "not_rendered"
+    },
+    {
+      "chapter": 785,
+      "title": "Глава 785. Не Е Цю",
+      "source": "785/source.txt",
+      "status": "prepared",
+      "text_checked": true,
+      "listening_review": "not_rendered"
+    },
+    {
+      "chapter": 786,
+      "title": "Глава 786. Унылое завершение",
+      "source": "786/source.txt",
+      "status": "prepared",
+      "text_checked": true,
+      "listening_review": "not_rendered"
+    },
+    {
+      "chapter": 787,
+      "title": "Глава 787. Сделав полный оборот",
+      "source": "787/source.txt",
+      "status": "prepared",
+      "text_checked": true,
+      "listening_review": "not_rendered"
+    },
+    {
+      "chapter": 788,
+      "title": "Глава 788. Стажёры Великолепной Эры",
+      "source": "788/source.txt",
+      "status": "prepared",
+      "text_checked": true,
+      "listening_review": "not_rendered"
+    },
+    {
+      "chapter": 789,
+      "title": "Глава 789. Дарованная небесами возможность",
+      "source": "789/source.txt",
+      "status": "prepared",
+      "text_checked": true,
+      "listening_review": "not_rendered"
+    },
+    {
+      "chapter": 790,
+      "title": "Глава 790. Узкомыслящий",
+      "source": "790/source.txt",
+      "status": "prepared",
+      "text_checked": true,
+      "listening_review": "not_rendered"
+    },
+    {
+      "chapter": 791,
+      "title": "Глава 791. Давление",
+      "source": "791/source.txt",
+      "status": "prepared",
+      "text_checked": true,
+      "listening_review": "not_rendered"
+    },
+    {
+      "chapter": 792,
+      "title": "Глава 792. Слишком много думаешь",
+      "source": "792/source.txt",
+      "status": "prepared",
+      "text_checked": true,
+      "listening_review": "not_rendered"
+    },
+    {
+      "chapter": 793,
+      "title": "Глава 793. Смена игрока",
+      "source": "793/source.txt",
+      "status": "prepared",
+      "text_checked": true,
+      "listening_review": "not_rendered"
+    },
+    {
+      "chapter": 794,
+      "title": "Глава 794. Ещё одна смена",
+      "source": "794/source.txt",
+      "status": "prepared",
+      "text_checked": true,
+      "listening_review": "not_rendered"
+    },
+    {
+      "chapter": 795,
+      "title": "Глава 795. Несокрушимая вера",
+      "source": "795/source.txt",
+      "status": "prepared",
+      "text_checked": true,
+      "listening_review": "not_rendered"
+    },
+    {
+      "chapter": 796,
+      "title": "Глава 796. Дуэль Боевых Магов",
+      "source": "796/source.txt",
+      "status": "prepared",
+      "text_checked": true,
+      "listening_review": "not_rendered"
+    },
+    {
+      "chapter": 797,
+      "title": "Глава 797. Тренировочный матч",
+      "source": "797/source.txt",
+      "status": "prepared",
+      "text_checked": true,
+      "listening_review": "not_rendered"
+    },
+    {
+      "chapter": 798,
+      "title": "Глава 798. Поражение за поражением",
+      "source": "798/source.txt",
+      "status": "prepared",
+      "text_checked": true,
+      "listening_review": "not_rendered"
+    },
+    {
+      "chapter": 799,
+      "title": "Глава 799. Вздор",
+      "source": "799/source.txt",
+      "status": "prepared",
+      "text_checked": true,
+      "listening_review": "not_rendered"
+    },
+    {
+      "chapter": 800,
+      "title": "Глава 800. Нелегко доложить",
+      "source": "800/source.txt",
+      "status": "prepared",
+      "text_checked": true,
+      "listening_review": "not_rendered"
+    }
+  ],
+  "start_confirmed": 701,
+  "end_confirmed": 800,
+  "execution_stage": "texts_prepared_waiting_for_storage",
+  "audio_generated_count": 1
+}

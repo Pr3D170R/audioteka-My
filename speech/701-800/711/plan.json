@@ -1,0 +1,317 @@
+{
+  "chapter": 711,
+  "source_sha256": "728953185912714aa7e24a3b5d4387a6dca2ac7b55d12495bf24d96af556aac7",
+  "paragraphs": {
+    "p-44ec56c4fcf2bae7-1": {
+      "yo_decisions": [
+        {
+          "start": 11,
+          "from": "Все",
+          "to": "Все",
+          "reason": "Контекстная проверка: собирательное всё / множественное все; падеж всем/всём"
+        }
+      ]
+    },
+    "p-2a5a57cd00aae385-1": {
+      "yo_decisions": [
+        {
+          "start": 0,
+          "from": "Все",
+          "to": "Все",
+          "reason": "Контекстная проверка: собирательное всё / множественное все; падеж всем/всём"
+        }
+      ]
+    },
+    "p-1ef46de144f27b5d-1": {
+      "yo_decisions": []
+    },
+    "p-f3bfee39d08ef25d-1": {
+      "yo_decisions": [
+        {
+          "start": 62,
+          "from": "чем",
+          "to": "чем",
+          "reason": "Союз прежде чем, не предложное чём"
+        }
+      ]
+    },
+    "p-69dcf3715275125c-1": {
+      "yo_decisions": [
+        {
+          "start": 336,
+          "from": "тем",
+          "to": "тем",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-5b033dd3a78287b1-1": {
+      "yo_decisions": []
+    },
+    "p-0ceeb09a2301a2f4-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-b5e03226f3a92eb3-1": {
+      "yo_decisions": []
+    },
+    "p-b042a287559355bc-1": {
+      "yo_decisions": [
+        {
+          "start": 43,
+          "from": "все",
+          "to": "все",
+          "reason": "Контекстная проверка: собирательное всё / множественное все; падеж всем/всём"
+        },
+        {
+          "start": 69,
+          "from": "полете",
+          "to": "полёте",
+          "reason": "Контекст: полёт, счёт, бой, ругательство чёрт или настоящее узнаёшь"
+        }
+      ]
+    },
+    "p-e31f6b339f92c5e4-1": {
+      "yo_decisions": []
+    },
+    "p-ab3e095658645140-1": {
+      "yo_decisions": []
+    },
+    "p-cd94f7dd93939fcd-1": {
+      "yo_decisions": []
+    },
+    "p-ddc47214e1128e76-1": {
+      "yo_decisions": [
+        {
+          "start": 182,
+          "from": "все",
+          "to": "все",
+          "reason": "Контекстная проверка: собирательное всё / множественное все; падеж всем/всём"
+        },
+        {
+          "start": 213,
+          "from": "Перед",
+          "to": "Перед",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-af2b3baccad67a44-1": {
+      "yo_decisions": []
+    },
+    "p-f96fc0110d0cd693-1": {
+      "yo_decisions": []
+    },
+    "p-d99cbafc5e672e59-1": {
+      "yo_decisions": []
+    },
+    "p-30a4c1d660ac5a6a-1": {
+      "yo_decisions": []
+    },
+    "p-99bfab30f81afa12-1": {
+      "yo_decisions": [
+        {
+          "start": 260,
+          "from": "Чем",
+          "to": "Чем",
+          "reason": "Предложный чём после предлога / сравнительный или творительный чем"
+        }
+      ]
+    },
+    "p-c4010322cfce1695-1": {
+      "yo_decisions": []
+    },
+    "p-bd2be9c951120455-1": {
+      "yo_decisions": []
+    },
+    "p-37f570d51c38f3c2-1": {
+      "yo_decisions": [
+        {
+          "start": 124,
+          "from": "униженным",
+          "to": "униженным",
+          "reason": "Смысл и грамматическая форма в данном предложении требуют е"
+        }
+      ]
+    },
+    "p-2e1dfc0221c31273-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-f1f6cdba5a9d2666-1": {
+      "yo_decisions": []
+    },
+    "p-26298fe4be2dabe2-1": {
+      "yo_decisions": []
+    },
+    "p-1da3a957045d5024-1": {
+      "yo_decisions": [
+        {
+          "start": 172,
+          "from": "Все",
+          "to": "Все",
+          "reason": "Контекстная проверка: собирательное всё / множественное все; падеж всем/всём"
+        }
+      ]
+    },
+    "p-a3fbfb575b00dcef-1": {
+      "yo_decisions": []
+    },
+    "p-c7a93a07ad67b331-1": {
+      "speakers": [
+        "wind"
+      ],
+      "yo_decisions": [
+        {
+          "start": 109,
+          "from": "тем",
+          "to": "тем",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-9c35a7dea43fdfa1-1": {
+      "yo_decisions": []
+    },
+    "p-ebdb01e2fb004c52-1": {
+      "yo_decisions": []
+    },
+    "p-a3e7a33a2086e179-1": {
+      "yo_decisions": []
+    },
+    "p-4d5609ba644f45fc-1": {
+      "yo_decisions": []
+    },
+    "p-a18ffdea05d08f12-1": {
+      "yo_decisions": []
+    },
+    "p-4e2e2121e1a46120-1": {
+      "yo_decisions": []
+    },
+    "p-6d0672001d8f1cd0-1": {
+      "yo_decisions": [
+        {
+          "start": 80,
+          "from": "Тем",
+          "to": "Тем",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-98d379ff57fb634b-1": {
+      "yo_decisions": []
+    },
+    "p-7d7f8fe3a3514603-1": {
+      "yo_decisions": [
+        {
+          "start": 526,
+          "from": "недалеко",
+          "to": "недалеко",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        },
+        {
+          "start": 611,
+          "from": "тем",
+          "to": "тем",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-aba8dea7b3236a79-1": {
+      "yo_decisions": []
+    },
+    "p-fec70647fbbe3cfc-1": {
+      "speakers": [
+        "wind"
+      ],
+      "yo_decisions": []
+    },
+    "p-50f0704e29c4ef2b-1": {
+      "speakers": [
+        "zhao"
+      ],
+      "yo_decisions": []
+    },
+    "p-cbe56f60586aa279-1": {
+      "speakers": [
+        "wind"
+      ],
+      "yo_decisions": [
+        {
+          "start": 188,
+          "from": "Тем",
+          "to": "Тем",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-f990c41c7266e73e-1": {
+      "yo_decisions": []
+    },
+    "p-e27f8f14d71b085e-1": {
+      "speakers": [
+        "wind"
+      ],
+      "yo_decisions": [
+        {
+          "start": 43,
+          "from": "тем",
+          "to": "тем",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-6d71326b445263d8-1": {
+      "speakers": [
+        "wind"
+      ],
+      "yo_decisions": []
+    },
+    "p-3c00ce42fe121691-1": {
+      "speakers": [
+        "zhao"
+      ],
+      "yo_decisions": []
+    },
+    "p-c390d91415927e40-1": {
+      "speakers": [
+        "wind"
+      ],
+      "yo_decisions": []
+    },
+    "p-34a6a6a51143b52d-1": {
+      "speakers": [
+        "wind"
+      ],
+      "yo_decisions": []
+    },
+    "p-181cc2795482b027-1": {
+      "speakers": [
+        "zhao"
+      ],
+      "yo_decisions": []
+    },
+    "p-2084f9dd25f2a5ed-1": {
+      "speakers": [
+        "wind"
+      ],
+      "yo_decisions": []
+    },
+    "p-e5a221eac9279693-1": {
+      "speakers": [
+        "zhao"
+      ],
+      "yo_decisions": []
+    },
+    "p-f4ffb0dadedfd3c0-1": {
+      "speakers": [
+        "wind"
+      ],
+      "yo_decisions": []
+    }
+  }
+}

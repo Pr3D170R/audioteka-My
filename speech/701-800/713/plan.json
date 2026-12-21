@@ -1,0 +1,315 @@
+{
+  "chapter": 713,
+  "source_sha256": "58d98000774b46204b4421589b9ed022f71cb246818907bee3d0617da7b31d48",
+  "paragraphs": {
+    "p-a7e56b4209ee77b9-1": {
+      "yo_decisions": []
+    },
+    "p-3ae3ba459bef087b-1": {
+      "yo_decisions": [
+        {
+          "start": 101,
+          "from": "всем",
+          "to": "всем",
+          "reason": "Контекстная проверка: собирательное всё / множественное все; падеж всем/всём"
+        }
+      ]
+    },
+    "p-c8ac683a88d7cb7b-1": {
+      "speakers": [
+        "white"
+      ],
+      "yo_decisions": []
+    },
+    "p-c69f9a5ffcacca22-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-23b0b8f08616503d-1": {
+      "speakers": [
+        "luo"
+      ],
+      "yo_decisions": []
+    },
+    "p-456b7da99d35d95d-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-414ec7801f3fc3c9-1": {
+      "speakers": [
+        "luo"
+      ],
+      "yo_decisions": []
+    },
+    "p-aea961dacd143566-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": [
+        {
+          "start": 2,
+          "from": "Тем",
+          "to": "Тем",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-666a87d46f992511-1": {
+      "speakers": [
+        "luo"
+      ],
+      "yo_decisions": []
+    },
+    "p-82aead9987ce1b74-1": {
+      "speakers": [
+        "guest"
+      ],
+      "yo_decisions": []
+    },
+    "p-65d63e0c1df5a61a-1": {
+      "speakers": [
+        "war"
+      ],
+      "yo_decisions": []
+    },
+    "p-a3fbfb575b00dcef-1": {
+      "yo_decisions": []
+    },
+    "p-ce8b7ce4d3523655-1": {
+      "speakers": [
+        "white"
+      ],
+      "yo_decisions": [
+        {
+          "start": 270,
+          "from": "Тем",
+          "to": "Тем",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-5170172ec2b940c1-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": [
+        {
+          "start": 28,
+          "from": "все",
+          "to": "все",
+          "reason": "Контекстная проверка: собирательное всё / множественное все; падеж всем/всём"
+        }
+      ]
+    },
+    "p-570d8db16b3dff62-1": {
+      "speakers": [
+        "guest"
+      ],
+      "yo_decisions": []
+    },
+    "p-411ec2c04e56b1f5-1": {
+      "yo_decisions": []
+    },
+    "p-f009e31eefa7a286-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-cf40fcea62e1f0c6-1": {
+      "yo_decisions": []
+    },
+    "p-5f17aef565b9d266-1": {
+      "yo_decisions": []
+    },
+    "p-bcf7fd100662764b-1": {
+      "yo_decisions": []
+    },
+    "p-19689e280d9ce89a-1": {
+      "yo_decisions": []
+    },
+    "p-8fbde4b0776260aa-1": {
+      "yo_decisions": []
+    },
+    "p-96696f8a1dcc6e88-1": {
+      "segments": [
+        {
+          "start": 0,
+          "end": 335,
+          "role": "n",
+          "kind": "narration"
+        }
+      ],
+      "yo_decisions": [
+        {
+          "start": 107,
+          "from": "Все",
+          "to": "Все",
+          "reason": "Контекстная проверка: собирательное всё / множественное все; падеж всем/всём"
+        }
+      ]
+    },
+    "p-b9904c446465ee70-1": {
+      "segments": [
+        {
+          "start": 0,
+          "end": 173,
+          "role": "n",
+          "kind": "narration"
+        }
+      ],
+      "yo_decisions": []
+    },
+    "p-721907d3c31dccc0-1": {
+      "yo_decisions": []
+    },
+    "p-8148be78eded1557-1": {
+      "yo_decisions": []
+    },
+    "p-fcad93b0056ad19d-1": {
+      "yo_decisions": []
+    },
+    "p-f6def85391a0cb3c-1": {
+      "yo_decisions": []
+    },
+    "p-4dcb9fd70def71ac-1": {
+      "yo_decisions": []
+    },
+    "p-6c9b4aaf2c8492a8-1": {
+      "yo_decisions": []
+    },
+    "p-d2b11e6ff7fbd5c6-1": {
+      "yo_decisions": []
+    },
+    "p-49119c56824ab578-1": {
+      "yo_decisions": []
+    },
+    "p-ed9b5291778adb84-1": {
+      "yo_decisions": [
+        {
+          "start": 72,
+          "from": "все",
+          "to": "все",
+          "reason": "Контекстная проверка: собирательное всё / множественное все; падеж всем/всём"
+        }
+      ]
+    },
+    "p-6f85d430221bb240-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-4aa7dc6eb50b5aae-1": {
+      "yo_decisions": [
+        {
+          "start": 389,
+          "from": "Всем",
+          "to": "Всем",
+          "reason": "Контекстная проверка: собирательное всё / множественное все; падеж всем/всём"
+        }
+      ]
+    },
+    "p-77eec7cd260ee46d-1": {
+      "speakers": [
+        "C"
+      ],
+      "yo_decisions": [
+        {
+          "start": 149,
+          "from": "все",
+          "to": "все",
+          "reason": "Контекстная проверка: собирательное всё / множественное все; падеж всем/всём"
+        }
+      ]
+    },
+    "p-d000252ed5fb743d-1": {
+      "yo_decisions": []
+    },
+    "p-74d04ad0ef391af3-1": {
+      "yo_decisions": [
+        {
+          "start": 77,
+          "from": "все",
+          "to": "все",
+          "reason": "Контекстная проверка: собирательное всё / множественное все; падеж всем/всём"
+        }
+      ]
+    },
+    "p-cdcf5bcefa7621a3-1": {
+      "yo_decisions": []
+    },
+    "p-908edbc220b8c08d-1": {
+      "yo_decisions": [
+        {
+          "start": 9,
+          "from": "самое",
+          "to": "самое",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-cede16e9df961a0e-1": {
+      "yo_decisions": []
+    },
+    "p-e362a590fefb9fea-1": {
+      "yo_decisions": [
+        {
+          "start": 54,
+          "from": "самое",
+          "to": "самое",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-74fe18e367e648d6-1": {
+      "yo_decisions": []
+    },
+    "p-0b92594094037544-1": {
+      "yo_decisions": [
+        {
+          "start": 172,
+          "from": "Все",
+          "to": "Все",
+          "reason": "Контекстная проверка: собирательное всё / множественное все; падеж всем/всём"
+        }
+      ]
+    },
+    "p-c008fe0080c2c96b-1": {
+      "yo_decisions": [
+        {
+          "start": 287,
+          "from": "всем",
+          "to": "всем",
+          "reason": "Контекстная проверка: собирательное всё / множественное все; падеж всем/всём"
+        }
+      ]
+    },
+    "p-398f6c0e9c80cf00-1": {
+      "yo_decisions": []
+    },
+    "p-fabc4cffeffa4e48-1": {
+      "yo_decisions": []
+    },
+    "p-e80c57a9ac843eab-1": {
+      "yo_decisions": []
+    },
+    "p-515de94ae77c478c-1": {
+      "yo_decisions": []
+    },
+    "p-aed7c04cf5ae901f-1": {
+      "yo_decisions": [
+        {
+          "start": 121,
+          "from": "все",
+          "to": "все",
+          "reason": "Контекстная проверка: собирательное всё / множественное все; падеж всем/всём"
+        }
+      ]
+    }
+  }
+}

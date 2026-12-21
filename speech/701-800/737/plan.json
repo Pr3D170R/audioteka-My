@@ -1,0 +1,349 @@
+{
+  "chapter": 737,
+  "source_sha256": "3ce37a537bdbd4524fff53d67927ffc64dcf9ebdb779d0746cfab1596ccd3754",
+  "paragraphs": {
+    "p-ba03b5a46a02e5cf-1": {
+      "yo_decisions": []
+    },
+    "p-350d0f17ec710be0-1": {
+      "yo_decisions": [
+        {
+          "start": 169,
+          "from": "все",
+          "to": "все",
+          "reason": "Контекстная проверка: собирательное всё / множественное все; падеж всем/всём"
+        }
+      ]
+    },
+    "p-8ec2d51a8d1a8f70-1": {
+      "yo_decisions": []
+    },
+    "p-3cbec1e4b8f045d2-1": {
+      "yo_decisions": [
+        {
+          "start": 0,
+          "from": "Все",
+          "to": "Все",
+          "reason": "Контекстная проверка: собирательное всё / множественное все; падеж всем/всём"
+        }
+      ]
+    },
+    "p-c8e43903e151eeb6-1": {
+      "yo_decisions": []
+    },
+    "p-1bfd2304d95d3108-1": {
+      "speakers": [
+        "staff"
+      ],
+      "yo_decisions": []
+    },
+    "p-15348400abea2a38-1": {
+      "yo_decisions": []
+    },
+    "p-e27c36f3f3ecda0f-1": {
+      "speakers": [
+        "C"
+      ],
+      "yo_decisions": []
+    },
+    "p-55e6d3afeb7381d7-1": {
+      "speakers": [
+        "C"
+      ],
+      "yo_decisions": []
+    },
+    "p-e099e02842b42a1b-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-c422cbe6d337a838-1": {
+      "speakers": [
+        "S"
+      ],
+      "yo_decisions": []
+    },
+    "p-0977912321980699-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-1f3d8c0c4ef0fe39-1": {
+      "speakers": [
+        "xiao"
+      ],
+      "yo_decisions": []
+    },
+    "p-fb51cbf2e6782502-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-ad79c03760533a74-1": {
+      "speakers": [
+        "xiao"
+      ],
+      "yo_decisions": []
+    },
+    "p-f554a44afe2d2423-1": {
+      "yo_decisions": [
+        {
+          "start": 410,
+          "from": "перед",
+          "to": "перед",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-32d46f4b67053d78-1": {
+      "speakers": [
+        "xiao"
+      ],
+      "yo_decisions": [
+        {
+          "start": 9,
+          "from": "все",
+          "to": "все",
+          "reason": "Контекстная проверка: собирательное всё / множественное все; падеж всем/всём"
+        },
+        {
+          "start": 174,
+          "from": "все",
+          "to": "все",
+          "reason": "Контекстная проверка: собирательное всё / множественное все; падеж всем/всём"
+        }
+      ]
+    },
+    "p-c317b8d512f91900-1": {
+      "yo_decisions": []
+    },
+    "p-ae1555d208f5d932-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-ad36d07830ccffa0-1": {
+      "speakers": [
+        "xiao"
+      ],
+      "yo_decisions": []
+    },
+    "p-15da8fad7dcc662c-1": {
+      "speakers": [
+        "S"
+      ],
+      "yo_decisions": [
+        {
+          "start": 2,
+          "from": "Чем",
+          "to": "Чем",
+          "reason": "Предложный чём после предлога / сравнительный или творительный чем"
+        }
+      ]
+    },
+    "p-d684f0a9d985f729-1": {
+      "yo_decisions": []
+    },
+    "p-995d4115c7daa2c1-1": {
+      "edits": [
+        {
+          "from": "- Улучшение зонта тысячи вероятностей до 55 уровня. Хочешь посмотреть? – ответил Е Сю Су Мученг, после чего обратился к Сяо Шициню. – Малыш Сяо, иди сюда, присядь. Я собираюсь улучшить своё серебряное оружие.",
+          "to": "- Улучшение зонта тысячи вероятностей до пятьдесят пятого уровня. Хочешь посмотреть? – ответил Е Сю Су Мученг, после чего обратился к Сяо Шициню. – Малыш Сяо, иди сюда, присядь. Я собираюсь улучшить своё серебряное оружие.",
+          "reason": "Раскрытие числительных/сокращений, проверенные контекстные исправления; исходник сохранён отдельно"
+        }
+      ],
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-61806997affc206b-1": {
+      "yo_decisions": []
+    },
+    "p-8fdf8c8e8bf8e2fe-1": {
+      "yo_decisions": []
+    },
+    "p-944d3889f37d540e-1": {
+      "speakers": [
+        "xiao"
+      ],
+      "yo_decisions": []
+    },
+    "p-be4f42ff9eeee229-1": {
+      "yo_decisions": []
+    },
+    "p-78e69f98b0a069a6-1": {
+      "yo_decisions": [
+        {
+          "start": 161,
+          "from": "чем",
+          "to": "чем",
+          "reason": "Предложный чём после предлога / сравнительный или творительный чем"
+        }
+      ]
+    },
+    "p-68f9a319ae52dbad-1": {
+      "yo_decisions": []
+    },
+    "p-22f72878d6552b3a-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-19ceadd21aa3229d-1": {
+      "yo_decisions": []
+    },
+    "p-dc0a3ee1c9abda4b-1": {
+      "segments": [
+        {
+          "start": 0,
+          "end": 475,
+          "role": "n",
+          "kind": "narration"
+        }
+      ],
+      "yo_decisions": []
+    },
+    "p-d053c99a7d655d45-1": {
+      "segments": [
+        {
+          "start": 0,
+          "end": 352,
+          "role": "n",
+          "kind": "narration"
+        }
+      ],
+      "yo_decisions": []
+    },
+    "p-c3cd4f05d36c962e-1": {
+      "yo_decisions": [
+        {
+          "start": 75,
+          "from": "Перед",
+          "to": "Перед",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-7fe0593653b16d00-1": {
+      "yo_decisions": []
+    },
+    "p-5d6be4ddd48598ba-1": {
+      "yo_decisions": []
+    },
+    "p-5f1a324718eb7847-1": {
+      "speakers": [
+        "B"
+      ],
+      "yo_decisions": []
+    },
+    "p-4061a98d95856099-1": {
+      "speakers": [
+        "xiao"
+      ],
+      "yo_decisions": []
+    },
+    "p-af26d8d205ce292e-1": {
+      "segments": [
+        {
+          "start": 0,
+          "end": 114,
+          "role": "n",
+          "kind": "narration"
+        }
+      ],
+      "yo_decisions": [
+        {
+          "start": 75,
+          "from": "самое",
+          "to": "самое",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-11ccf474c66495c1-1": {
+      "segments": [
+        {
+          "start": 0,
+          "end": 29,
+          "role": "n",
+          "kind": "narration"
+        }
+      ],
+      "yo_decisions": []
+    },
+    "p-9b54f70354565180-1": {
+      "yo_decisions": []
+    },
+    "p-f44082c2fb01e340-1": {
+      "yo_decisions": [
+        {
+          "start": 193,
+          "from": "Все",
+          "to": "Все",
+          "reason": "Контекстная проверка: собирательное всё / множественное все; падеж всем/всём"
+        }
+      ]
+    },
+    "p-103d29a187e3c852-1": {
+      "yo_decisions": []
+    },
+    "p-ef06b164cd90ca7f-1": {
+      "yo_decisions": []
+    },
+    "p-39ad278da7c04d91-1": {
+      "yo_decisions": []
+    },
+    "p-7ee506e5e8190e33-1": {
+      "segments": [
+        {
+          "start": 0,
+          "end": 365,
+          "role": "n",
+          "kind": "narration"
+        }
+      ],
+      "yo_decisions": [
+        {
+          "start": 22,
+          "from": "чем",
+          "to": "чем",
+          "reason": "Союз прежде чем, не предложное чём"
+        }
+      ]
+    },
+    "p-ef438e9a6a9e3c20-1": {
+      "segments": [
+        {
+          "start": 0,
+          "end": 15,
+          "role": "n",
+          "kind": "narration"
+        }
+      ],
+      "yo_decisions": []
+    },
+    "p-3fbfe9a7604c4ba1-1": {
+      "yo_decisions": []
+    },
+    "p-57f17a3024b79730-1": {
+      "segments": [
+        {
+          "start": 0,
+          "end": 266,
+          "role": "n",
+          "kind": "narration"
+        }
+      ],
+      "yo_decisions": []
+    },
+    "p-68464120a1dc6b8c-1": {
+      "yo_decisions": []
+    }
+  }
+}

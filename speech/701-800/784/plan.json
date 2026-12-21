@@ -1,0 +1,311 @@
+{
+  "chapter": 784,
+  "source_sha256": "85b1b176524cb91acc5e15108972b9b5d79e203371690d8a80d46ecbef0fa328",
+  "paragraphs": {
+    "p-b1b66fc9d1c33490-1": {
+      "yo_decisions": []
+    },
+    "p-7eb2e1c267fcc3f0-1": {
+      "yo_decisions": []
+    },
+    "p-90dd05d4b89004dc-1": {
+      "yo_decisions": [
+        {
+          "start": 410,
+          "from": "темой",
+          "to": "темой",
+          "reason": "Смысл и грамматическая форма в данном предложении требуют е"
+        }
+      ]
+    },
+    "p-b3f00cadf6cf937c-1": {
+      "yo_decisions": [
+        {
+          "start": 316,
+          "from": "тем",
+          "to": "тем",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-bbe374dc308c2856-1": {
+      "yo_decisions": []
+    },
+    "p-b6ccf73d6a5662d5-1": {
+      "yo_decisions": []
+    },
+    "p-c0bb1bb19ee4f1ec-1": {
+      "segments": [
+        {
+          "start": 0,
+          "end": 74,
+          "role": "n",
+          "kind": "narration"
+        }
+      ],
+      "yo_decisions": []
+    },
+    "p-9d17baeda0880350-1": {
+      "yo_decisions": []
+    },
+    "p-6583f0d7f368edb0-1": {
+      "yo_decisions": []
+    },
+    "p-b5036afb08dd5544-1": {
+      "segments": [
+        {
+          "start": 0,
+          "end": 815,
+          "role": "n",
+          "kind": "narration"
+        }
+      ],
+      "yo_decisions": []
+    },
+    "p-7a63994a8e2cf080-1": {
+      "yo_decisions": []
+    },
+    "p-2e91ed1e90dded5c-1": {
+      "yo_decisions": []
+    },
+    "p-bd8167f32d097758-1": {
+      "speakers": [
+        "chenye"
+      ],
+      "yo_decisions": []
+    },
+    "p-1b044282f63701b6-1": {
+      "speakers": [
+        "cui"
+      ],
+      "yo_decisions": []
+    },
+    "p-a6c73352255b692e-1": {
+      "speakers": [
+        "chenye"
+      ],
+      "yo_decisions": []
+    },
+    "p-bf333b6e59a700f2-1": {
+      "speakers": [
+        "cui"
+      ],
+      "yo_decisions": []
+    },
+    "p-a81692f5bc4e3efb-1": {
+      "speakers": [
+        "chenye"
+      ],
+      "yo_decisions": []
+    },
+    "p-26783eafc45cfb71-1": {
+      "speakers": [
+        "cui"
+      ],
+      "yo_decisions": [
+        {
+          "start": 787,
+          "from": "Чем",
+          "to": "Чем",
+          "reason": "Предложный чём после предлога / сравнительный или творительный чем"
+        },
+        {
+          "start": 810,
+          "from": "тем",
+          "to": "тем",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-fc0a68eaebe3bcf3-1": {
+      "yo_decisions": [
+        {
+          "start": 50,
+          "from": "темой",
+          "to": "темой",
+          "reason": "Смысл и грамматическая форма в данном предложении требуют е"
+        }
+      ]
+    },
+    "p-4b1314a4e3fe3e5b-1": {
+      "yo_decisions": []
+    },
+    "p-d54e9a1e21ce3cea-1": {
+      "yo_decisions": []
+    },
+    "p-aa531293970375c5-1": {
+      "yo_decisions": [
+        {
+          "start": 94,
+          "from": "перед",
+          "to": "перед",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-b3d102be4ffa2688-1": {
+      "yo_decisions": []
+    },
+    "p-6e833c31393c184f-1": {
+      "segments": [
+        {
+          "start": 0,
+          "end": 217,
+          "role": "n",
+          "kind": "narration"
+        }
+      ],
+      "yo_decisions": [
+        {
+          "start": 81,
+          "from": "самое",
+          "to": "самое",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-e27bf3f1aa4a444b-1": {
+      "speakers": [
+        "S"
+      ],
+      "yo_decisions": []
+    },
+    "p-a896ebf409b8e1a9-1": {
+      "speakers": [
+        "cui"
+      ],
+      "yo_decisions": []
+    },
+    "p-41bfcd84407f59c5-1": {
+      "speakers": [
+        "S"
+      ],
+      "yo_decisions": []
+    },
+    "p-42850b62c4f7e7d0-1": {
+      "yo_decisions": []
+    },
+    "p-b2f9a0e5a40ab95e-1": {
+      "segments": [
+        {
+          "start": 0,
+          "end": 117,
+          "role": "n",
+          "kind": "narration"
+        }
+      ],
+      "yo_decisions": []
+    },
+    "p-fe201941c3309062-1": {
+      "yo_decisions": [
+        {
+          "start": 28,
+          "from": "тем",
+          "to": "тем",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-9c1bba9713bc849e-1": {
+      "speakers": [
+        "cui"
+      ],
+      "yo_decisions": []
+    },
+    "p-2d4c9fa953f378d4-1": {
+      "speakers": [
+        "S"
+      ],
+      "yo_decisions": []
+    },
+    "p-c769494e22718846-1": {
+      "speakers": [
+        "cui"
+      ],
+      "yo_decisions": []
+    },
+    "p-3d38b7bfb5ca2b6d-1": {
+      "speakers": [
+        "S"
+      ],
+      "yo_decisions": []
+    },
+    "p-5e70ca7f9f33fb36-1": {
+      "speakers": [
+        "cui"
+      ],
+      "yo_decisions": []
+    },
+    "p-455b4a6dd047c31a-1": {
+      "speakers": [
+        "S"
+      ],
+      "yo_decisions": []
+    },
+    "p-47176b0a8e61e2fd-1": {
+      "speakers": [
+        "cui"
+      ],
+      "yo_decisions": []
+    },
+    "p-37cc1fe30fe90023-1": {
+      "yo_decisions": []
+    },
+    "p-04a3171919d54a0d-1": {
+      "yo_decisions": []
+    },
+    "p-c1a2972bb2211582-1": {
+      "yo_decisions": []
+    },
+    "p-be0c7288d1575fea-1": {
+      "yo_decisions": []
+    },
+    "p-fc298a9a7c6d7119-1": {
+      "segments": [
+        {
+          "start": 0,
+          "end": 262,
+          "role": "n",
+          "kind": "narration"
+        }
+      ],
+      "yo_decisions": []
+    },
+    "p-25703ca5e68ae84c-1": {
+      "yo_decisions": []
+    },
+    "p-6314037d7ac693f1-1": {
+      "yo_decisions": []
+    },
+    "p-8e77688e6205e47c-1": {
+      "yo_decisions": []
+    },
+    "p-3c1774816c2b3695-1": {
+      "yo_decisions": [
+        {
+          "start": 0,
+          "from": "Все",
+          "to": "Все",
+          "reason": "Контекстная проверка: собирательное всё / множественное все; падеж всем/всём"
+        }
+      ]
+    },
+    "p-5b492937337cbd91-1": {
+      "segments": [
+        {
+          "start": 0,
+          "end": 325,
+          "role": "n",
+          "kind": "narration"
+        }
+      ],
+      "yo_decisions": []
+    },
+    "p-153c7aef18d60e63-1": {
+      "yo_decisions": []
+    },
+    "p-6f962803375ead08-1": {
+      "yo_decisions": []
+    }
+  }
+}

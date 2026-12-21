@@ -1,0 +1,372 @@
+{
+  "chapter": 741,
+  "source_sha256": "b8705846e1a090a08080dd6bc035a2018cd831dcf278e889611d9f9e633b411a",
+  "paragraphs": {
+    "p-f6fff6792edad0cf-1": {
+      "yo_decisions": []
+    },
+    "p-9e7e26563bdeb32f-1": {
+      "yo_decisions": []
+    },
+    "p-c3692edb7579ecc8-1": {
+      "yo_decisions": []
+    },
+    "p-958f99b8ad84c454-1": {
+      "edits": [
+        {
+          "from": "Изменчивая Весна, Синий Мост Весеннего Снега, Ледяной Рассвет, Холодные Сумерки и Летящий Мазок Кистью. Вся пятёрка великих экспертов Синего Ручья собралась вместе ради этой битвы. Такие важные сражения, как соревнования за обладание дикими боссами 70 уровня, представлялись для элитных игровых экспертов самыми топовыми площадками, на которых они могли себя проявить.",
+          "to": "Изменчивая Весна, Синий Мост Весеннего Снега, Ледяной Рассвет, Холодные Сумерки и Летящий Мазок Кистью. Вся пятёрка великих экспертов Синего Ручья собралась вместе ради этой битвы. Такие важные сражения, как соревнования за обладание дикими боссами семидесятого уровня, представлялись для элитных игровых экспертов самыми топовыми площадками, на которых они могли себя проявить.",
+          "reason": "Раскрытие числительных/сокращений, проверенные контекстные исправления; исходник сохранён отдельно"
+        }
+      ],
+      "yo_decisions": []
+    },
+    "p-a6bc9fee7a83cf74-1": {
+      "yo_decisions": [
+        {
+          "start": 75,
+          "from": "звезды",
+          "to": "звезды",
+          "reason": "Смысл и грамматическая форма в данном предложении требуют е"
+        }
+      ]
+    },
+    "p-932f4af54d614757-1": {
+      "yo_decisions": []
+    },
+    "p-5628a33c6f5f5a8f-1": {
+      "yo_decisions": []
+    },
+    "p-b820e62dcbab6aa0-1": {
+      "yo_decisions": []
+    },
+    "p-e0893f41bb6c31cc-1": {
+      "yo_decisions": [
+        {
+          "start": 83,
+          "from": "все",
+          "to": "все",
+          "reason": "Контекстная проверка: собирательное всё / множественное все; падеж всем/всём"
+        }
+      ]
+    },
+    "p-e8c1961936f649ca-1": {
+      "yo_decisions": []
+    },
+    "p-f81c3a45e6238da2-1": {
+      "speakers": [
+        "zhangxin"
+      ],
+      "yo_decisions": [
+        {
+          "start": 332,
+          "from": "Все",
+          "to": "Все",
+          "reason": "Контекстная проверка: собирательное всё / множественное все; падеж всем/всём"
+        }
+      ]
+    },
+    "p-1eb2648157b02b4a-1": {
+      "yo_decisions": []
+    },
+    "p-19c6b10a43f7e74a-1": {
+      "speakers": [
+        "lu"
+      ],
+      "yo_decisions": []
+    },
+    "p-cc0b88b4ca54bdc7-1": {
+      "yo_decisions": []
+    },
+    "p-ba23e2628ef915b1-1": {
+      "speakers": [
+        "spring"
+      ],
+      "yo_decisions": [
+        {
+          "start": 369,
+          "from": "Весны",
+          "to": "Весны",
+          "reason": "Смысл и грамматическая форма в данном предложении требуют е"
+        }
+      ]
+    },
+    "p-bdc934f9edada6c6-1": {
+      "yo_decisions": [
+        {
+          "start": 66,
+          "from": "острие",
+          "to": "острие",
+          "reason": "Смысл и грамматическая форма в данном предложении требуют е"
+        }
+      ]
+    },
+    "p-55c0edca94db6842-1": {
+      "yo_decisions": []
+    },
+    "p-0083d263ec083d47-1": {
+      "segments": [
+        {
+          "start": 0,
+          "end": 294,
+          "role": "n",
+          "kind": "narration"
+        }
+      ],
+      "yo_decisions": []
+    },
+    "p-9a6ea66d04427af4-1": {
+      "yo_decisions": []
+    },
+    "p-947e48300010d50b-1": {
+      "yo_decisions": []
+    },
+    "p-b5ab44b986e1b546-1": {
+      "yo_decisions": []
+    },
+    "p-4bd3a04a18f0f16f-1": {
+      "speakers": [
+        "lu"
+      ],
+      "yo_decisions": []
+    },
+    "p-8a5a6ad2ddfcb901-1": {
+      "speakers": [
+        "spring"
+      ],
+      "yo_decisions": []
+    },
+    "p-4a2edd9ae68fa8b6-1": {
+      "speakers": [
+        "blue"
+      ],
+      "yo_decisions": []
+    },
+    "p-d7efc8e0155fd1bf-1": {
+      "yo_decisions": []
+    },
+    "p-4cfd4aaa79db72ee-1": {
+      "yo_decisions": [
+        {
+          "start": 141,
+          "from": "все",
+          "to": "все",
+          "reason": "Контекстная проверка: собирательное всё / множественное все; падеж всем/всём"
+        }
+      ]
+    },
+    "p-2bede1322f482bfe-1": {
+      "yo_decisions": []
+    },
+    "p-f0cd1d26d74ac334-1": {
+      "speakers": [
+        "lu"
+      ],
+      "yo_decisions": []
+    },
+    "p-d73ed9f0c0041c09-1": {
+      "speakers": [
+        "spring"
+      ],
+      "yo_decisions": []
+    },
+    "p-b4b2aa2501c85bfa-1": {
+      "speakers": [
+        "lu"
+      ],
+      "yo_decisions": []
+    },
+    "p-f0c6999e10785af3-1": {
+      "yo_decisions": []
+    },
+    "p-9b7ab87fa93c7a54-1": {
+      "yo_decisions": []
+    },
+    "p-2f82dbd18f59f0eb-1": {
+      "yo_decisions": []
+    },
+    "p-c68f053575397b2c-1": {
+      "yo_decisions": []
+    },
+    "p-fafa105be4b528a3-1": {
+      "yo_decisions": []
+    },
+    "p-eea17ff190d2cab0-1": {
+      "yo_decisions": []
+    },
+    "p-33c807c025d0cc68-1": {
+      "yo_decisions": []
+    },
+    "p-0f44518358ad4505-1": {
+      "yo_decisions": []
+    },
+    "p-d9a45f7497dc73da-1": {
+      "yo_decisions": []
+    },
+    "p-a6c385b25495220b-1": {
+      "yo_decisions": []
+    },
+    "p-af4708f4017fccc5-1": {
+      "yo_decisions": []
+    },
+    "p-793f62df776f79f6-1": {
+      "segments": [
+        {
+          "start": 0,
+          "end": 84,
+          "role": "n",
+          "kind": "narration"
+        }
+      ],
+      "yo_decisions": []
+    },
+    "p-bf364fbce8051713-1": {
+      "speakers": [
+        "zhangxin"
+      ],
+      "yo_decisions": []
+    },
+    "p-062941c57de20ef0-1": {
+      "speakers": [
+        "u"
+      ],
+      "yo_decisions": []
+    },
+    "p-6c0b7dcaa82aff0c-1": {
+      "yo_decisions": [
+        {
+          "start": 167,
+          "from": "Все",
+          "to": "Все",
+          "reason": "Контекстная проверка: собирательное всё / множественное все; падеж всем/всём"
+        },
+        {
+          "start": 223,
+          "from": "все",
+          "to": "все",
+          "reason": "Контекстная проверка: собирательное всё / множественное все; падеж всем/всём"
+        }
+      ]
+    },
+    "p-db30e9ad7d6c67b0-1": {
+      "speakers": [
+        "zhangxin"
+      ],
+      "yo_decisions": []
+    },
+    "p-7bb8d660c1b3bd7f-1": {
+      "yo_decisions": []
+    },
+    "p-1b2458f0d8320af9-1": {
+      "speakers": [
+        "zhangxin"
+      ],
+      "yo_decisions": [
+        {
+          "start": 57,
+          "from": "все",
+          "to": "все",
+          "reason": "Контекстная проверка: собирательное всё / множественное все; падеж всем/всём"
+        }
+      ]
+    },
+    "p-c63b105324c6afb6-1": {
+      "speakers": [
+        "u"
+      ],
+      "yo_decisions": []
+    },
+    "p-1f3c8f8503f3967d-1": {
+      "yo_decisions": []
+    },
+    "p-ff5b5beabbe874de-1": {
+      "speakers": [
+        "zhangxin"
+      ],
+      "yo_decisions": [
+        {
+          "start": 55,
+          "from": "Чем",
+          "to": "Чем",
+          "reason": "Предложный чём после предлога / сравнительный или творительный чем"
+        },
+        {
+          "start": 112,
+          "from": "тем",
+          "to": "тем",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-7cacbb397add767d-1": {
+      "speakers": [
+        "jiang"
+      ],
+      "yo_decisions": []
+    },
+    "p-19146ab5c8c9c771-1": {
+      "speakers": [
+        "zhangxin"
+      ],
+      "yo_decisions": []
+    },
+    "p-9ff117130593143c-1": {
+      "yo_decisions": []
+    },
+    "p-f59ddf49762a4e84-1": {
+      "yo_decisions": []
+    },
+    "p-bfc3040e843e231c-1": {
+      "yo_decisions": []
+    },
+    "p-499429938b7a4b11-1": {
+      "speakers": [
+        "zhangxin"
+      ],
+      "yo_decisions": []
+    },
+    "p-d9385cf97673ba5e-1": {
+      "speakers": [
+        "u"
+      ],
+      "yo_decisions": []
+    },
+    "p-c88f5720059df0c6-1": {
+      "speakers": [
+        "zhangxin"
+      ],
+      "yo_decisions": []
+    },
+    "p-e4afcbf59340faa4-1": {
+      "yo_decisions": []
+    },
+    "p-d6425ca615e657d5-1": {
+      "yo_decisions": [
+        {
+          "start": 0,
+          "from": "Тем",
+          "to": "Тем",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-10b3122b31601a7c-1": {
+      "speakers": [
+        "u"
+      ],
+      "yo_decisions": []
+    },
+    "p-a5716def711fb300-1": {
+      "speakers": [
+        "zhangxin"
+      ],
+      "yo_decisions": []
+    },
+    "p-9e616e3f2a9b6273-1": {
+      "speakers": [
+        "u"
+      ],
+      "yo_decisions": []
+    }
+  }
+}

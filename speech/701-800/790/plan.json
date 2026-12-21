@@ -1,0 +1,279 @@
+{
+  "chapter": 790,
+  "source_sha256": "bd34a6a4ea4e98a1230b12205f33d9eb3b7cdf29eeb213acc68f070655e1a2b5",
+  "paragraphs": {
+    "p-055721f18ee6a70e-1": {
+      "yo_decisions": []
+    },
+    "p-37a16019412c8b4c-1": {
+      "yo_decisions": []
+    },
+    "p-ab799c4b1488976b-1": {
+      "segments": [
+        {
+          "start": 0,
+          "end": 244,
+          "role": "n",
+          "kind": "narration"
+        }
+      ],
+      "yo_decisions": []
+    },
+    "p-35304521b3989b7b-1": {
+      "yo_decisions": []
+    },
+    "p-186e04f1a4064d6a-1": {
+      "segments": [
+        {
+          "start": 0,
+          "end": 49,
+          "role": "n",
+          "kind": "narration"
+        }
+      ],
+      "yo_decisions": []
+    },
+    "p-ace2e2edbe6ff0b6-1": {
+      "yo_decisions": []
+    },
+    "p-77c3beafc9c65bc5-1": {
+      "segments": [
+        {
+          "start": 0,
+          "end": 35,
+          "role": "n",
+          "kind": "narration"
+        }
+      ],
+      "yo_decisions": []
+    },
+    "p-6e826b480cfdc807-1": {
+      "yo_decisions": [
+        {
+          "start": 213,
+          "from": "самое",
+          "to": "самое",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-37db1055b3eb4c0b-1": {
+      "yo_decisions": [
+        {
+          "start": 371,
+          "from": "все",
+          "to": "все",
+          "reason": "Контекстная проверка: собирательное всё / множественное все; падеж всем/всём"
+        }
+      ]
+    },
+    "p-f6b3422a2ed88710-1": {
+      "speakers": [
+        "chenye"
+      ],
+      "yo_decisions": [
+        {
+          "start": 376,
+          "from": "все",
+          "to": "все",
+          "reason": "Контекстная проверка: собирательное всё / множественное все; падеж всем/всём"
+        }
+      ]
+    },
+    "p-868e4faabc9f885b-1": {
+      "yo_decisions": []
+    },
+    "p-41f987e38945a0fe-1": {
+      "speakers": [
+        "lirui"
+      ],
+      "yo_decisions": []
+    },
+    "p-2bb273a04cb4fa83-1": {
+      "speakers": [
+        "chenye"
+      ],
+      "yo_decisions": []
+    },
+    "p-33e88f847b545297-1": {
+      "yo_decisions": []
+    },
+    "p-d73b4ed4e8d5eeb0-1": {
+      "yo_decisions": []
+    },
+    "p-132b1d5054293ee9-1": {
+      "speakers": [
+        "chenye"
+      ],
+      "yo_decisions": []
+    },
+    "p-668156644c745780-1": {
+      "yo_decisions": [
+        {
+          "start": 197,
+          "from": "самое",
+          "to": "самое",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-a2672bdbd9f3ba91-1": {
+      "yo_decisions": [
+        {
+          "start": 0,
+          "from": "Тем",
+          "to": "Тем",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-13033e0eb4495855-1": {
+      "yo_decisions": [
+        {
+          "start": 215,
+          "from": "тем",
+          "to": "тем",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-c1fc6e8c1a0e562a-1": {
+      "yo_decisions": []
+    },
+    "p-2f890a0593aec34b-1": {
+      "speakers": [
+        "chenye"
+      ],
+      "yo_decisions": []
+    },
+    "p-bc2edd5ba99c105e-1": {
+      "yo_decisions": []
+    },
+    "p-2b794c115bfaecef-1": {
+      "yo_decisions": []
+    },
+    "p-8da7659702aef3c3-1": {
+      "yo_decisions": []
+    },
+    "p-2879723c600ff223-1": {
+      "speakers": [
+        "chenye"
+      ],
+      "yo_decisions": []
+    },
+    "p-3804a9ce9e990e2d-1": {
+      "yo_decisions": []
+    },
+    "p-66501610dec2da24-1": {
+      "segments": [
+        {
+          "start": 0,
+          "end": 494,
+          "role": "n",
+          "kind": "narration"
+        }
+      ],
+      "yo_decisions": []
+    },
+    "p-925b403a96846908-1": {
+      "yo_decisions": []
+    },
+    "p-e4d64d4e03d57d23-1": {
+      "speakers": [
+        "chenye"
+      ],
+      "yo_decisions": []
+    },
+    "p-853cbfe80fbd3b9a-1": {
+      "yo_decisions": []
+    },
+    "p-20a6d21420208b2a-1": {
+      "yo_decisions": []
+    },
+    "p-931a8d9c48f5374e-1": {
+      "yo_decisions": []
+    },
+    "p-57ac9d076fba8b1e-1": {
+      "yo_decisions": []
+    },
+    "p-e18dab0d49a100ac-1": {
+      "segments": [
+        {
+          "start": 0,
+          "end": 238,
+          "role": "n",
+          "kind": "narration"
+        }
+      ],
+      "yo_decisions": []
+    },
+    "p-95932e1395cd7c6c-1": {
+      "yo_decisions": [
+        {
+          "start": 269,
+          "from": "все",
+          "to": "все",
+          "reason": "Контекстная проверка: собирательное всё / множественное все; падеж всем/всём"
+        }
+      ]
+    },
+    "p-dff6f28139234a72-1": {
+      "yo_decisions": [
+        {
+          "start": 64,
+          "from": "тем",
+          "to": "тем",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-d1b2133235116037-1": {
+      "speakers": [
+        "C"
+      ],
+      "yo_decisions": []
+    },
+    "p-9045f7e3a287bfdb-1": {
+      "speakers": [
+        "chenye"
+      ],
+      "yo_decisions": []
+    },
+    "p-ba1842d16cba15ab-1": {
+      "segments": [
+        {
+          "start": 0,
+          "end": 539,
+          "role": "n",
+          "kind": "narration"
+        }
+      ],
+      "yo_decisions": []
+    },
+    "p-bd39f60af18642b4-1": {
+      "speakers": [
+        "C"
+      ],
+      "yo_decisions": []
+    },
+    "p-8d8b90570e67336a-1": {
+      "speakers": [
+        "chenye"
+      ],
+      "yo_decisions": []
+    },
+    "p-ea9f98bd929bac1e-1": {
+      "speakers": [
+        "C"
+      ],
+      "yo_decisions": [
+        {
+          "start": 155,
+          "from": "все",
+          "to": "все",
+          "reason": "Контекстная проверка: собирательное всё / множественное все; падеж всем/всём"
+        }
+      ]
+    }
+  }
+}

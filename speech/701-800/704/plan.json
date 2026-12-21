@@ -1,0 +1,293 @@
+{
+  "chapter": 704,
+  "source_sha256": "6134fcaed9f94d967f23630141aaf7658c6fe9e1b72971d8943d1c1430354b02",
+  "paragraphs": {
+    "p-054d9f4f119c7fb2-1": {
+      "yo_decisions": []
+    },
+    "p-7f2bb7d2ca034f80-1": {
+      "segments": [
+        {
+          "start": 0,
+          "end": 472,
+          "role": "n",
+          "kind": "narration"
+        }
+      ],
+      "yo_decisions": [
+        {
+          "start": 146,
+          "from": "тем",
+          "to": "тем",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-e73c3f209be2b3db-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-4ac3441b6ef8f1bc-1": {
+      "speakers": [
+        "ocean"
+      ],
+      "yo_decisions": []
+    },
+    "p-00094899196c8756-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-0ebf7fccbd1e67e3-1": {
+      "speakers": [
+        "ocean"
+      ],
+      "yo_decisions": []
+    },
+    "p-861731716ecb7b80-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-eb00b7cdae856b19-1": {
+      "speakers": [
+        "ocean"
+      ],
+      "yo_decisions": [
+        {
+          "start": 84,
+          "from": "самое",
+          "to": "самое",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        },
+        {
+          "start": 146,
+          "from": "Все",
+          "to": "Все",
+          "reason": "Контекстная проверка: собирательное всё / множественное все; падеж всем/всём"
+        }
+      ]
+    },
+    "p-82092a945da609ca-1": {
+      "yo_decisions": []
+    },
+    "p-4b22d7085c491adf-1": {
+      "yo_decisions": []
+    },
+    "p-394c44aa9162f896-1": {
+      "segments": [
+        {
+          "start": 0,
+          "end": 255,
+          "role": "n",
+          "kind": "narration"
+        }
+      ],
+      "yo_decisions": []
+    },
+    "p-7eeed7dece3879e8-1": {
+      "yo_decisions": [
+        {
+          "start": 269,
+          "from": "все",
+          "to": "всё",
+          "reason": "Контекстная проверка: собирательное всё / множественное все; падеж всем/всём"
+        },
+        {
+          "start": 556,
+          "from": "Тем",
+          "to": "Тем",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-8dd40d3552562053-1": {
+      "yo_decisions": []
+    },
+    "p-a279df89076c4ebc-1": {
+      "yo_decisions": []
+    },
+    "p-7cac697d51a437cf-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-b7c0b75f930132ab-1": {
+      "yo_decisions": [
+        {
+          "start": 413,
+          "from": "перед",
+          "to": "перед",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-9fceec4888239e84-1": {
+      "yo_decisions": []
+    },
+    "p-38b7746cf78e5d9d-1": {
+      "yo_decisions": []
+    },
+    "p-afdbbeb3be7bb58a-1": {
+      "yo_decisions": []
+    },
+    "p-7ceb9375620ec64e-1": {
+      "yo_decisions": []
+    },
+    "p-38f38e4e8c62035e-1": {
+      "yo_decisions": []
+    },
+    "p-07fbbe2404aae890-1": {
+      "yo_decisions": []
+    },
+    "p-b206aed5f2029769-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-f62e277c37264b9a-1": {
+      "yo_decisions": [
+        {
+          "start": 250,
+          "from": "тем",
+          "to": "тем",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-19fab275d3a13773-1": {
+      "yo_decisions": []
+    },
+    "p-f2678aece97cc35a-1": {
+      "yo_decisions": [
+        {
+          "start": 477,
+          "from": "самое",
+          "to": "самое",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-7f39359a125d30ac-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-c67eb7eb0ec55a48-1": {
+      "yo_decisions": []
+    },
+    "p-88ac8de9e6bb865b-1": {
+      "yo_decisions": []
+    },
+    "p-4473daf79fc3be6a-1": {
+      "segments": [
+        {
+          "start": 0,
+          "end": 287,
+          "role": "n",
+          "kind": "narration"
+        }
+      ],
+      "yo_decisions": []
+    },
+    "p-f9caa1d3f0f36170-1": {
+      "segments": [
+        {
+          "start": 0,
+          "end": 478,
+          "role": "n",
+          "kind": "narration"
+        }
+      ],
+      "yo_decisions": []
+    },
+    "p-83129451ea5f404a-1": {
+      "yo_decisions": []
+    },
+    "p-a29fdcc034f17d05-1": {
+      "yo_decisions": []
+    },
+    "p-fe43e3bf6b77b966-1": {
+      "yo_decisions": []
+    },
+    "p-d55744f62de41d96-1": {
+      "yo_decisions": []
+    },
+    "p-2165b6d304f91bcd-1": {
+      "yo_decisions": []
+    },
+    "p-9a32809032d26f36-1": {
+      "yo_decisions": []
+    },
+    "p-373a26424f9fe73f-1": {
+      "yo_decisions": [
+        {
+          "start": 60,
+          "from": "чем",
+          "to": "чем",
+          "reason": "Союз прежде чем, не предложное чём"
+        }
+      ]
+    },
+    "p-89050df0a9ee4e8e-1": {
+      "yo_decisions": []
+    },
+    "p-a47398685128117d-1": {
+      "yo_decisions": []
+    },
+    "p-db3e5a8f5ed7138b-1": {
+      "yo_decisions": []
+    },
+    "p-cffc2aa9086511bd-1": {
+      "yo_decisions": []
+    },
+    "p-bd6c7a4c98cc48fd-1": {
+      "yo_decisions": []
+    },
+    "p-68f6a77a80e0a4f5-1": {
+      "yo_decisions": [
+        {
+          "start": 213,
+          "from": "тем",
+          "to": "тем",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-925abce6d7ebf56e-1": {
+      "yo_decisions": [
+        {
+          "start": 81,
+          "from": "перед",
+          "to": "перед",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-96ac13c80ca32a6a-1": {
+      "yo_decisions": []
+    },
+    "p-ebf3bc9e7ba6e395-1": {
+      "yo_decisions": []
+    },
+    "p-54a3c7a763150473-1": {
+      "yo_decisions": []
+    },
+    "p-cceace1dd9031cba-1": {
+      "yo_decisions": []
+    },
+    "p-a5d5d3b453447306-1": {
+      "speakers": [
+        "zhao"
+      ],
+      "yo_decisions": []
+    }
+  }
+}

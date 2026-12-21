@@ -16,3 +16,9 @@ speech/textprep/.cache/
 
 # Generated chapter renders and synthesis caches
 /work/
+
+# New chapter renders and lossless caches stay outside source history.
+speech/701-800/output/
+speech/701-800/.cache/
+speech/701-800/**/*.mp3
+speech/701-800/**/*.pcm

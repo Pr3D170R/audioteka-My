@@ -1,0 +1,292 @@
+{
+  "chapter": 753,
+  "source_sha256": "1e1a49f13d94cb94e687af8d601310d797f638ed4dcf1140f613a152cc22cc2c",
+  "paragraphs": {
+    "p-bcaa4fd8abe8fc73-1": {
+      "yo_decisions": []
+    },
+    "p-cac4d17ba05b185c-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-c6367ec16b08d2c0-1": {
+      "yo_decisions": []
+    },
+    "p-1f8620a6737a73cc-1": {
+      "yo_decisions": []
+    },
+    "p-40e7be5dcb7ef2b3-1": {
+      "yo_decisions": [
+        {
+          "start": 13,
+          "from": "лет",
+          "to": "лет",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-0f8e24e1b5a43d82-1": {
+      "yo_decisions": [
+        {
+          "start": 148,
+          "from": "чем",
+          "to": "чем",
+          "reason": "Предложный чём после предлога / сравнительный или творительный чем"
+        }
+      ]
+    },
+    "p-ba786fa9e0f0e89e-1": {
+      "yo_decisions": []
+    },
+    "p-73a22f8193a8ecea-1": {
+      "yo_decisions": []
+    },
+    "p-dca286824262a865-1": {
+      "yo_decisions": []
+    },
+    "p-34c2d396c8763344-1": {
+      "yo_decisions": []
+    },
+    "p-7ec6adbe1dacc1d4-1": {
+      "yo_decisions": []
+    },
+    "p-f319f62ede416dce-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-674832f2637201d5-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-9c2b0b94419908ff-1": {
+      "speakers": [
+        "luo"
+      ],
+      "yo_decisions": []
+    },
+    "p-8e014758056d88bc-1": {
+      "yo_decisions": []
+    },
+    "p-319f32d2fce0aa00-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-7db1108d8754cb2c-1": {
+      "yo_decisions": []
+    },
+    "p-53dba0f028f575df-1": {
+      "speakers": [
+        "u"
+      ],
+      "yo_decisions": []
+    },
+    "p-6d6a90b8cd70b130-1": {
+      "yo_decisions": [
+        {
+          "start": 255,
+          "from": "чем",
+          "to": "чем",
+          "reason": "Предложный чём после предлога / сравнительный или творительный чем"
+        }
+      ]
+    },
+    "p-b7c7ecccfcbc563e-1": {
+      "yo_decisions": []
+    },
+    "p-1271ce97e258a305-1": {
+      "yo_decisions": []
+    },
+    "p-32b7d400843bb670-1": {
+      "yo_decisions": [
+        {
+          "start": 203,
+          "from": "Все",
+          "to": "Все",
+          "reason": "Контекстная проверка: собирательное всё / множественное все; падеж всем/всём"
+        }
+      ]
+    },
+    "p-d2e0dbe546a179d0-1": {
+      "yo_decisions": []
+    },
+    "p-c2b8f996eaf75121-1": {
+      "yo_decisions": []
+    },
+    "p-a5b850a00a767355-1": {
+      "yo_decisions": [
+        {
+          "start": 564,
+          "from": "чем",
+          "to": "чем",
+          "reason": "Предложный чём после предлога / сравнительный или творительный чем"
+        }
+      ]
+    },
+    "p-58855ac1716befec-1": {
+      "yo_decisions": []
+    },
+    "p-4169af28c8736891-1": {
+      "yo_decisions": [
+        {
+          "start": 108,
+          "from": "чем",
+          "to": "чем",
+          "reason": "Союз прежде чем, не предложное чём"
+        }
+      ]
+    },
+    "p-30357bc5ca2a5c77-1": {
+      "yo_decisions": []
+    },
+    "p-5e3eec3a077761dd-1": {
+      "yo_decisions": []
+    },
+    "p-779852ffa113a084-1": {
+      "yo_decisions": [
+        {
+          "start": 187,
+          "from": "перед",
+          "to": "перед",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-6c30b189a11c532f-1": {
+      "yo_decisions": []
+    },
+    "p-955a0475c89882e8-1": {
+      "speakers": [
+        "w"
+      ],
+      "yo_decisions": [
+        {
+          "start": 216,
+          "from": "чем",
+          "to": "чем",
+          "reason": "Предложный чём после предлога / сравнительный или творительный чем"
+        }
+      ]
+    },
+    "p-21e862dbdc49e011-1": {
+      "yo_decisions": [
+        {
+          "start": 365,
+          "from": "Все",
+          "to": "Все",
+          "reason": "Контекстная проверка: собирательное всё / множественное все; падеж всем/всём"
+        }
+      ]
+    },
+    "p-1a777cff076e7def-1": {
+      "yo_decisions": [
+        {
+          "start": 197,
+          "from": "тем",
+          "to": "тем",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-c62f34a9c6f1e4dd-1": {
+      "speakers": [
+        "w"
+      ],
+      "yo_decisions": [
+        {
+          "start": 268,
+          "from": "Все",
+          "to": "Все",
+          "reason": "Контекстная проверка: собирательное всё / множественное все; падеж всем/всём"
+        }
+      ]
+    },
+    "p-788ed630f518c345-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-6b82b705300cff0e-1": {
+      "speakers": [
+        "w"
+      ],
+      "yo_decisions": []
+    },
+    "p-9d2e6a7ca648e49f-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": [
+        {
+          "start": 13,
+          "from": "жесток",
+          "to": "жесток",
+          "reason": "Смысл и грамматическая форма в данном предложении требуют е"
+        }
+      ]
+    },
+    "p-31604918e5b7f9f6-1": {
+      "speakers": [
+        "w"
+      ],
+      "yo_decisions": []
+    },
+    "p-3894bcb963462143-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": [
+        {
+          "start": 166,
+          "from": "чем",
+          "to": "чём",
+          "reason": "Предложный чём после предлога / сравнительный или творительный чем"
+        }
+      ]
+    },
+    "p-62b776acf119c9ed-1": {
+      "speakers": [
+        "w"
+      ],
+      "yo_decisions": []
+    },
+    "p-14db8673eb15bff4-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-86a08681ee091370-1": {
+      "speakers": [
+        "w"
+      ],
+      "yo_decisions": []
+    },
+    "p-2c609abf74e79b90-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-d679aa053ac16926-1": {
+      "speakers": [
+        "w"
+      ],
+      "yo_decisions": []
+    },
+    "p-a993dc8a3e3d9d76-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    }
+  }
+}
