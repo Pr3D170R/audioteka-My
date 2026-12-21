@@ -13,3 +13,6 @@ speech/606-620/output/
 
 speech/textprep/output/
 speech/textprep/.cache/
+
+# Generated chapter renders and synthesis caches
+/work/

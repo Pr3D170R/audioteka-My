@@ -1,0 +1,45 @@
+{
+  "tests_passed": 31,
+  "paragraphs": 105,
+  "speech_segments": 177,
+  "duration_seconds": 840.5485416666667,
+  "alternative_exports": 6,
+  "first_run": {
+    "cache_hits": 17,
+    "synth_calls": 276,
+    "wall_seconds": 122.13159003999317
+  },
+  "unchanged_rebuild": {
+    "cache_hits": 293,
+    "synth_calls": 0,
+    "wall_seconds": 66.01271572700352
+  },
+  "pause_and_take_change_check": {
+    "cache_hits": 293,
+    "synth_calls": 0,
+    "neural_generator_replaced_by_failure": true
+  },
+  "identical_mp3_after_rebuild": true,
+  "audio_sha256": "4e06f2bf3b9a591aff360be45c0864761c618f6b25452f9e8a15693401f140c6",
+  "dependencies": {
+    "model": "896ab96347d5bd781ab97959d4fd6885620e5aab52405d3445626eb7c1414b00",
+    "adapter": "ebd39b4d81d5af327e0a76923f9b395038312b34697ec8323163f33ef17ca3ca",
+    "torch": "2.6.0+cpu",
+    "numpy": "2.3.5",
+    "sample_rate": 24000,
+    "put_yo": false,
+    "seed": 0
+  },
+  "player_checks": [
+    "HTTP byte ranges and download headers",
+    "full chapter and six exported takes",
+    "playback and exclusive playback",
+    "speed and seeking",
+    "mobile layout",
+    "no JavaScript errors"
+  ],
+  "limits": [
+    "Not a measure of acting quality or universal speedup",
+    "Model weights and rendered audio are external runtime files"
+  ]
+}
