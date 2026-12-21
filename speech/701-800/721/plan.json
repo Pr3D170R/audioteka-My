@@ -1,0 +1,304 @@
+{
+  "chapter": 721,
+  "source_sha256": "a26aafc0bc7c9864103e79aa5ecea494e99a14e465a0718f54b8a25dfa648053",
+  "paragraphs": {
+    "p-0350ad347cb419c6-1": {
+      "yo_decisions": []
+    },
+    "p-261326b5bac8d122-1": {
+      "speakers": [
+        "tao"
+      ],
+      "yo_decisions": []
+    },
+    "p-370a4b3094ccd1d6-1": {
+      "yo_decisions": []
+    },
+    "p-cb00d07cb375a860-1": {
+      "yo_decisions": [
+        {
+          "start": 0,
+          "from": "Тем",
+          "to": "Тем",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        },
+        {
+          "start": 408,
+          "from": "чем",
+          "to": "чем",
+          "reason": "Предложный чём после предлога / сравнительный или творительный чем"
+        }
+      ]
+    },
+    "p-b61d063c2b327f41-1": {
+      "speakers": [
+        "tao"
+      ],
+      "yo_decisions": []
+    },
+    "p-3d2fddc8cc18d41f-1": {
+      "speakers": [
+        "xiao"
+      ],
+      "yo_decisions": [
+        {
+          "start": 216,
+          "from": "тем",
+          "to": "тем",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-e5a5b6c5f9c8057c-1": {
+      "yo_decisions": []
+    },
+    "p-d7c5d73b0c3a24cf-1": {
+      "yo_decisions": []
+    },
+    "p-c9d14704daa87540-1": {
+      "yo_decisions": []
+    },
+    "p-a2d09e51c539d28c-1": {
+      "yo_decisions": []
+    },
+    "p-3c1e29d50c2d7263-1": {
+      "yo_decisions": []
+    },
+    "p-b1307ef85f5ae917-1": {
+      "speakers": [
+        "tao"
+      ],
+      "yo_decisions": []
+    },
+    "p-203c929fa77985ef-1": {
+      "speakers": [
+        "staff"
+      ],
+      "yo_decisions": []
+    },
+    "p-dcb968e44d985edd-1": {
+      "speakers": [
+        "tao"
+      ],
+      "yo_decisions": [
+        {
+          "start": 236,
+          "from": "все",
+          "to": "все",
+          "reason": "Контекстная проверка: собирательное всё / множественное все; падеж всем/всём"
+        }
+      ]
+    },
+    "p-fec0af8d2bea3981-1": {
+      "yo_decisions": []
+    },
+    "p-fe72914234b6e038-1": {
+      "yo_decisions": []
+    },
+    "p-2f6fad5fd1f92a8c-1": {
+      "segments": [
+        {
+          "start": 0,
+          "end": 22,
+          "role": "n",
+          "kind": "narration"
+        }
+      ],
+      "yo_decisions": []
+    },
+    "p-806e70d96eab1ec8-1": {
+      "yo_decisions": []
+    },
+    "p-5393c7fa6ca7d006-1": {
+      "yo_decisions": []
+    },
+    "p-b5b8e61b2e7ce24c-1": {
+      "yo_decisions": []
+    },
+    "p-a02ce7d8f8052990-1": {
+      "segments": [
+        {
+          "start": 0,
+          "end": 192,
+          "role": "n",
+          "kind": "narration"
+        }
+      ],
+      "yo_decisions": []
+    },
+    "p-e070ee7d7d7a6808-1": {
+      "speakers": [
+        "qiao"
+      ],
+      "yo_decisions": []
+    },
+    "p-820e29b09b43e554-1": {
+      "speakers": [
+        "w"
+      ],
+      "yo_decisions": [
+        {
+          "start": 166,
+          "from": "лет",
+          "to": "лет",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-ed89a748091a4cfb-1": {
+      "speakers": [
+        "qiao"
+      ],
+      "yo_decisions": []
+    },
+    "p-3382c45ec4c53bcb-1": {
+      "yo_decisions": []
+    },
+    "p-493d80cfbfd9f3bf-1": {
+      "speakers": [
+        "song"
+      ],
+      "yo_decisions": []
+    },
+    "p-aabd4f108127ddda-1": {
+      "speakers": [
+        "w"
+      ],
+      "yo_decisions": []
+    },
+    "p-0f2175887ea5f62c-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-541c6c98d84dffc3-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-70facb83d02eb3b6-1": {
+      "speakers": [
+        "C"
+      ],
+      "yo_decisions": []
+    },
+    "p-129e8924729927cc-1": {
+      "speakers": [
+        "qiao"
+      ],
+      "yo_decisions": []
+    },
+    "p-9adde8dcc701c7af-1": {
+      "yo_decisions": []
+    },
+    "p-f086bf4abea6d6a2-1": {
+      "speakers": [
+        "qiao"
+      ],
+      "yo_decisions": []
+    },
+    "p-4cb8e5a1c1c7bca9-1": {
+      "yo_decisions": []
+    },
+    "p-9b49c2e18825b9a2-1": {
+      "yo_decisions": []
+    },
+    "p-9d4d5cecc735393d-1": {
+      "speakers": [
+        "u"
+      ],
+      "yo_decisions": []
+    },
+    "p-16651fab1631889d-1": {
+      "yo_decisions": [
+        {
+          "start": 3,
+          "from": "все",
+          "to": "все",
+          "reason": "Контекстная проверка: собирательное всё / множественное все; падеж всем/всём"
+        },
+        {
+          "start": 52,
+          "from": "все",
+          "to": "все",
+          "reason": "Контекстная проверка: собирательное всё / множественное все; падеж всем/всём"
+        }
+      ]
+    },
+    "p-e71d6b09ee781f58-1": {
+      "yo_decisions": [
+        {
+          "start": 77,
+          "from": "чем",
+          "to": "чем",
+          "reason": "Предложный чём после предлога / сравнительный или творительный чем"
+        }
+      ]
+    },
+    "p-367f117010aa1d45-1": {
+      "segments": [
+        {
+          "start": 0,
+          "end": 13,
+          "role": "n",
+          "kind": "narration"
+        }
+      ],
+      "yo_decisions": []
+    },
+    "p-3d78ff7a92a96336-1": {
+      "yo_decisions": [
+        {
+          "start": 135,
+          "from": "самое",
+          "to": "самое",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        },
+        {
+          "start": 193,
+          "from": "недалеко",
+          "to": "недалеко",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-e759a2b3a3ff5c48-1": {
+      "speakers": [
+        "T"
+      ],
+      "yo_decisions": []
+    },
+    "p-662fe7f375384316-1": {
+      "speakers": [
+        "B"
+      ],
+      "yo_decisions": []
+    },
+    "p-35bf9c3f197efdeb-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-d533a40498c7006a-1": {
+      "speakers": [
+        "qiao"
+      ],
+      "yo_decisions": []
+    },
+    "p-74186b77d710d040-1": {
+      "speakers": [
+        "w"
+      ],
+      "yo_decisions": []
+    },
+    "p-559de8af8dd5d565-1": {
+      "speakers": [
+        "C"
+      ],
+      "yo_decisions": []
+    }
+  }
+}

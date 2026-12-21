@@ -1,0 +1,317 @@
+{
+  "voice_family": "legacy",
+  "narrator": "man10.pt",
+  "voices": {
+    "jingxi": [
+      "aidar",
+      0.98
+    ],
+    "n": [
+      "man10.pt",
+      1.0
+    ],
+    "E": [
+      "eugene",
+      0.965
+    ],
+    "w": [
+      "man9.pt",
+      0.92
+    ],
+    "C": [
+      "xenia",
+      1.015
+    ],
+    "T": [
+      "kseniya",
+      0.97
+    ],
+    "B": [
+      "trial/bun.pt",
+      1.09
+    ],
+    "luo": [
+      "trial/luo.pt",
+      1.045
+    ],
+    "an": [
+      "aidar",
+      1.035
+    ],
+    "M": [
+      "man9.pt",
+      0.935
+    ],
+    "D": [
+      "eugene",
+      1.08
+    ],
+    "Z": [
+      "aidar",
+      0.94
+    ],
+    "H": [
+      "redo/bun.pt",
+      1.125
+    ],
+    "Y": [
+      "redo/luo.pt",
+      0.955
+    ],
+    "light": [
+      "aidar",
+      0.99
+    ],
+    "blue": [
+      "aidar",
+      1.09
+    ],
+    "spring": [
+      "redo/K.pt",
+      1.045
+    ],
+    "wind": [
+      "redo/O.pt",
+      1.12
+    ],
+    "war": [
+      "redo/G.pt",
+      0.92
+    ],
+    "guest": [
+      "aidar",
+      1.02
+    ],
+    "zhao": [
+      "redo/I.pt",
+      1.08
+    ],
+    "bo": [
+      "man9.pt",
+      1.0
+    ],
+    "pan": [
+      "eugene",
+      1.04
+    ],
+    "com": [
+      "eugene",
+      1.04
+    ],
+    "xiao": [
+      "aidar",
+      0.98
+    ],
+    "liu": [
+      "redo/F.pt",
+      1.02
+    ],
+    "song": [
+      "redo/J.pt",
+      0.97
+    ],
+    "tao": [
+      "man9.pt",
+      0.935
+    ],
+    "white": [
+      "eugene",
+      1.08
+    ],
+    "yu": [
+      "redo/U.pt",
+      1.02
+    ],
+    "sung": [
+      "aidar",
+      1.03
+    ],
+    "fang": [
+      "man9.pt",
+      1.02
+    ],
+    "cloud": [
+      "redo/R.pt",
+      0.96
+    ],
+    "coast": [
+      "aidar",
+      1.02
+    ],
+    "radiant": [
+      "redo/F.pt",
+      1.02
+    ],
+    "deception": [
+      "redo/Z.pt",
+      1.055
+    ],
+    "jiang": [
+      "man9.pt",
+      0.96
+    ],
+    "aris": [
+      "redo/U.pt",
+      1.02
+    ],
+    "u": [
+      "aidar",
+      1.0
+    ],
+    "han": [
+      "man9.pt",
+      0.96
+    ],
+    "wardep": [
+      "aidar",
+      1.03
+    ],
+    "amaranth": [
+      "redo/R.pt",
+      1.02
+    ],
+    "sam": [
+      "redo/J.pt",
+      0.97
+    ],
+    "leaf": [
+      "xenia",
+      1.04
+    ],
+    "interviewer": [
+      "aidar",
+      1.04
+    ],
+    "S": [
+      "baya",
+      1.01
+    ],
+    "qiao": [
+      "aidar",
+      1.07
+    ],
+    "zhangxin": [
+      "redo/luo.pt",
+      1.02
+    ],
+    "lin": [
+      "redo/R.pt",
+      0.96
+    ],
+    "lu": [
+      "aidar",
+      1.12
+    ],
+    "ming": [
+      "eugene",
+      1.06
+    ],
+    "chenye": [
+      "redo/R.pt",
+      0.96
+    ],
+    "cui": [
+      "man9.pt",
+      0.935
+    ],
+    "jiale": [
+      "redo/U.pt",
+      1.02
+    ],
+    "three": [
+      "redo/luo.pt",
+      1.075
+    ],
+    "ocean": [
+      "redo/G.pt",
+      0.92
+    ],
+    "ma": [
+      "man9.pt",
+      1.025
+    ],
+    "lirui": [
+      "redo/J.pt",
+      0.97
+    ],
+    "qiufei": [
+      "redo/bun.pt",
+      1.03
+    ],
+    "gao": [
+      "aidar",
+      0.94
+    ],
+    "easy": [
+      "redo/O.pt",
+      1.12
+    ],
+    "he": [
+      "aidar",
+      1.02
+    ],
+    "guard": [
+      "man9.pt",
+      0.99
+    ],
+    "driver": [
+      "aidar",
+      1.03
+    ],
+    "staff": [
+      "aidar",
+      1.04
+    ],
+    "grassboss": [
+      "man9.pt",
+      0.97
+    ],
+    "salt": [
+      "redo/I.pt",
+      1.06
+    ],
+    "lixu": [
+      "aidar",
+      1.04
+    ],
+    "wangsheng": [
+      "eugene",
+      1.0
+    ],
+    "reporter": [
+      "aidar",
+      1.04
+    ],
+    "trainer": [
+      "man9.pt",
+      1.015
+    ],
+    "wrestler": [
+      "aidar",
+      1.035
+    ],
+    "elementalist": [
+      "redo/I.pt",
+      1.08
+    ],
+    "trainee_a": [
+      "eugene",
+      1.06
+    ],
+    "trainee_b": [
+      "aidar",
+      1.03
+    ],
+    "bai": [
+      "eugene",
+      1.06
+    ],
+    "little_zhao": [
+      "aidar",
+      1.03
+    ]
+  },
+  "basis": "Прежний банк тембров. Для новых говорящих ролей закреплён выбор из этого банка; это не подтверждение индивидуального оригинального голоса актёра.",
+  "anonymous_role": "u — безымянная/коллективная реплика; один представитель, если автор не указал отдельного говорящего.",
+  "assignment_note": "Постоянные роли сохраняют параметры прежнего банка. Дополнительные роли закреплены за существующими голосами этого же банка; новые клоны и film не создаются. Это назначение голоса, а не утверждение об идентичности неизвестному актёру старой записи."
+}

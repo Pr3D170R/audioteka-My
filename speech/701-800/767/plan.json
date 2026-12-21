@@ -1,0 +1,342 @@
+{
+  "chapter": 767,
+  "source_sha256": "7bf343786cb8e9600c9cdacfce7c9bf758e631e2b7bd92bdddc40392837c65f1",
+  "paragraphs": {
+    "p-aeff3a0bf98d748e-1": {
+      "edits": [
+        {
+          "from": "Глава 767. Сбор (часть 1)",
+          "to": "Глава 767. Сбор (часть один)",
+          "reason": "Раскрытие числительных/сокращений, проверенные контекстные исправления; исходник сохранён отдельно"
+        }
+      ],
+      "yo_decisions": []
+    },
+    "p-732488a2a06e3e8f-1": {
+      "yo_decisions": []
+    },
+    "p-31363cd9cf13f2ad-1": {
+      "yo_decisions": []
+    },
+    "p-5923c10d14c71574-1": {
+      "speakers": [
+        "light"
+      ],
+      "yo_decisions": []
+    },
+    "p-961b5a4f40149bf3-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": [
+        {
+          "start": 513,
+          "from": "совершенного",
+          "to": "совершенного",
+          "reason": "Смысл и грамматическая форма в данном предложении требуют е"
+        }
+      ]
+    },
+    "p-db88d8415c2004b8-1": {
+      "yo_decisions": []
+    },
+    "p-70381d342e3d7e33-1": {
+      "yo_decisions": []
+    },
+    "p-91f2b015f62079f0-1": {
+      "yo_decisions": []
+    },
+    "p-0f0d525f7a15a4bd-1": {
+      "yo_decisions": []
+    },
+    "p-b78bf4557625a55e-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": [
+        {
+          "start": 45,
+          "from": "всем",
+          "to": "всем",
+          "reason": "Контекстная проверка: собирательное всё / множественное все; падеж всем/всём"
+        }
+      ]
+    },
+    "p-9bd582459d5afec7-1": {
+      "speakers": [
+        "B"
+      ],
+      "yo_decisions": []
+    },
+    "p-895e2ace856e0a9c-1": {
+      "yo_decisions": [
+        {
+          "start": 332,
+          "from": "Тем",
+          "to": "Тем",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-931c685f6c1a906e-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-ff497c1cdadaf44f-1": {
+      "speakers": [
+        "B"
+      ],
+      "yo_decisions": [
+        {
+          "start": 221,
+          "from": "Тем",
+          "to": "Тем",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-db23c89cf5c8fe5c-1": {
+      "yo_decisions": []
+    },
+    "p-faad525d170b9cb6-1": {
+      "yo_decisions": [
+        {
+          "start": 0,
+          "from": "Тем",
+          "to": "Тем",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        },
+        {
+          "start": 265,
+          "from": "узнает",
+          "to": "узнает",
+          "reason": "Смысл и грамматическая форма в данном предложении требуют е"
+        }
+      ]
+    },
+    "p-380bb36f7e602ad4-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-aeb1cd101a6a2356-1": {
+      "speakers": [
+        "deception"
+      ],
+      "yo_decisions": []
+    },
+    "p-cd25d4b16ba93a91-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-6a4d1bc93bb9b511-1": {
+      "speakers": [
+        "light"
+      ],
+      "yo_decisions": []
+    },
+    "p-a9777a16330002b0-1": {
+      "speakers": [
+        "B"
+      ],
+      "yo_decisions": []
+    },
+    "p-60d4a1acd1dda93a-1": {
+      "yo_decisions": []
+    },
+    "p-ab20ba88964f5e30-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-0e8ef46d5ed9e0e4-1": {
+      "speakers": [
+        "light"
+      ],
+      "yo_decisions": []
+    },
+    "p-ec6117c262cdbed5-1": {
+      "speakers": [
+        "B"
+      ],
+      "yo_decisions": []
+    },
+    "p-c16b40e174aee8fb-1": {
+      "yo_decisions": [
+        {
+          "start": 36,
+          "from": "самое",
+          "to": "самое",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-46f9987baf15efb0-1": {
+      "speakers": [
+        "B"
+      ],
+      "yo_decisions": []
+    },
+    "p-a8a099a29db87ce3-1": {
+      "yo_decisions": []
+    },
+    "p-db1c6c0fba28bebb-1": {
+      "yo_decisions": []
+    },
+    "p-a2967e0b510db59b-1": {
+      "speakers": [
+        "B"
+      ],
+      "yo_decisions": []
+    },
+    "p-77382d13cd64f5f4-1": {
+      "speakers": [
+        "B"
+      ],
+      "yo_decisions": []
+    },
+    "p-75232245b491c93f-1": {
+      "yo_decisions": []
+    },
+    "p-c2047765ec152a0e-1": {
+      "speakers": [
+        "light"
+      ],
+      "yo_decisions": []
+    },
+    "p-a212be730c45fe2a-1": {
+      "speakers": [
+        "B"
+      ],
+      "yo_decisions": []
+    },
+    "p-efb03770274a1e35-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-d6db270acc908035-1": {
+      "yo_decisions": []
+    },
+    "p-589815282a7bc56d-1": {
+      "speakers": [
+        "C"
+      ],
+      "yo_decisions": []
+    },
+    "p-7e9df2aa4d3f02fc-1": {
+      "yo_decisions": []
+    },
+    "p-88c0df1f5d73820b-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-b63cf6bf9e989e03-1": {
+      "speakers": [
+        "C"
+      ],
+      "yo_decisions": []
+    },
+    "p-b7723c36584bf6f8-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-78b4bba97890579b-1": {
+      "segments": [
+        {
+          "start": 0,
+          "end": 401,
+          "role": "n",
+          "kind": "narration"
+        }
+      ],
+      "yo_decisions": []
+    },
+    "p-2fb40c31c16f8a77-1": {
+      "speakers": [
+        "C"
+      ],
+      "yo_decisions": [
+        {
+          "start": 531,
+          "from": "всем",
+          "to": "всем",
+          "reason": "Контекстная проверка: собирательное всё / множественное все; падеж всем/всём"
+        }
+      ]
+    },
+    "p-53d408024cadcbf2-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-2fa3189851be84d8-1": {
+      "speakers": [
+        "C"
+      ],
+      "yo_decisions": []
+    },
+    "p-f3aee602225b090f-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-8600c96045eb510f-1": {
+      "speakers": [
+        "C"
+      ],
+      "yo_decisions": []
+    },
+    "p-3742d5a8bc513cfa-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": [
+        {
+          "start": 8,
+          "from": "все",
+          "to": "все",
+          "reason": "Контекстная проверка: собирательное всё / множественное все; падеж всем/всём"
+        },
+        {
+          "start": 26,
+          "from": "узнаем",
+          "to": "узнаем",
+          "reason": "Смысл и грамматическая форма в данном предложении требуют е"
+        }
+      ]
+    },
+    "p-9d41d5c60f773439-1": {
+      "speakers": [
+        "C"
+      ],
+      "yo_decisions": []
+    },
+    "p-5c50f5e9fbcc15b0-1": {
+      "edits": [
+        {
+          "from": "- Думаю скоро, - в этот момент Е Сю пришло сообщение в QQ чате. Открыв его, он увидел, что оно было от Ань Вэньи. Он писал, что прибудет в город Н в 19:35.",
+          "to": "- Думаю скоро, - в этот момент Е Сю пришло сообщение в QQ чате. Открыв его, он увидел, что оно было от Ань Вэньи. Он писал, что прибудет в город Н в девятнадцать тридцать пять.",
+          "reason": "Раскрытие числительных/сокращений, проверенные контекстные исправления; исходник сохранён отдельно"
+        }
+      ],
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    }
+  }
+}

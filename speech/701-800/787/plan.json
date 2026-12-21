@@ -1,0 +1,323 @@
+{
+  "chapter": 787,
+  "source_sha256": "59aab383c1c65b1f45804d52e1ead22ac830f8fa0b1692e31cdfc9349caba4df",
+  "paragraphs": {
+    "p-2cdda06cf3860d67-1": {
+      "yo_decisions": []
+    },
+    "p-a1b928dfdae0f369-1": {
+      "yo_decisions": [
+        {
+          "start": 124,
+          "from": "тема",
+          "to": "тема",
+          "reason": "Смысл и грамматическая форма в данном предложении требуют е"
+        },
+        {
+          "start": 166,
+          "from": "Тем",
+          "to": "Тем",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-b2da22fad2e8a1a7-1": {
+      "yo_decisions": []
+    },
+    "p-a21e75bb61b234ef-1": {
+      "yo_decisions": []
+    },
+    "p-bd167ad5f89d3802-1": {
+      "yo_decisions": []
+    },
+    "p-e3e11796cbe5d350-1": {
+      "speakers": [
+        "jiale"
+      ],
+      "yo_decisions": []
+    },
+    "p-d6e630f5d4c31fc7-1": {
+      "speakers": [
+        "jiale"
+      ],
+      "yo_decisions": []
+    },
+    "p-d779af826696e537-1": {
+      "speakers": [
+        "jiale"
+      ],
+      "yo_decisions": []
+    },
+    "p-55e6b86073fe9b7c-1": {
+      "speakers": [
+        "jiale"
+      ],
+      "yo_decisions": []
+    },
+    "p-c520dd789b3516fe-1": {
+      "yo_decisions": []
+    },
+    "p-d91070fddaec0dbf-1": {
+      "yo_decisions": [
+        {
+          "start": 191,
+          "from": "тема",
+          "to": "тема",
+          "reason": "Смысл и грамматическая форма в данном предложении требуют е"
+        }
+      ]
+    },
+    "p-c550a270182c6485-1": {
+      "yo_decisions": []
+    },
+    "p-6b57a5f70d0e8615-1": {
+      "speakers": [
+        "lin"
+      ],
+      "yo_decisions": []
+    },
+    "p-9fb56a50f443acaa-1": {
+      "speakers": [
+        "jiale"
+      ],
+      "yo_decisions": []
+    },
+    "p-cdc4911ebc49f7b0-1": {
+      "speakers": [
+        "lin"
+      ],
+      "yo_decisions": []
+    },
+    "p-34063cd2e95fac8f-1": {
+      "speakers": [
+        "jiale"
+      ],
+      "yo_decisions": []
+    },
+    "p-1a903b813e5d7696-1": {
+      "speakers": [
+        "zhangxin"
+      ],
+      "yo_decisions": []
+    },
+    "p-0e38a74cb46ea224-1": {
+      "yo_decisions": []
+    },
+    "p-585f42e34fa3fced-1": {
+      "speakers": [
+        "han"
+      ],
+      "yo_decisions": []
+    },
+    "p-07e87be95d162df5-1": {
+      "segments": [
+        {
+          "start": 0,
+          "end": 285,
+          "role": "n",
+          "kind": "narration"
+        }
+      ],
+      "yo_decisions": []
+    },
+    "p-d9faec31b8aa2fbf-1": {
+      "speakers": [
+        "lin"
+      ],
+      "yo_decisions": []
+    },
+    "p-ddbd2626a64e2f57-1": {
+      "speakers": [
+        "han"
+      ],
+      "yo_decisions": []
+    },
+    "p-2cd1e0d9b4df3ee4-1": {
+      "speakers": [
+        "jiale"
+      ],
+      "yo_decisions": []
+    },
+    "p-5a3685cf9f04aa04-1": {
+      "yo_decisions": []
+    },
+    "p-4e1443213a364454-1": {
+      "speakers": [
+        "lin"
+      ],
+      "yo_decisions": []
+    },
+    "p-7ba0e31a1be1a5f0-1": {
+      "speakers": [
+        "jiale"
+      ],
+      "yo_decisions": [
+        {
+          "start": 81,
+          "from": "все",
+          "to": "всё",
+          "reason": "Контекстная проверка: собирательное всё / множественное все; падеж всем/всём"
+        }
+      ]
+    },
+    "p-aac446a886e6f15d-1": {
+      "speakers": [
+        "zhangxin"
+      ],
+      "yo_decisions": []
+    },
+    "p-65c2b06971d5722f-1": {
+      "speakers": [
+        "lin"
+      ],
+      "yo_decisions": []
+    },
+    "p-18a1e9543189b2b2-1": {
+      "yo_decisions": []
+    },
+    "p-3ad4ad0851c57fce-1": {
+      "speakers": [
+        "han"
+      ],
+      "yo_decisions": []
+    },
+    "p-9f3d2760785e37d6-1": {
+      "speakers": [
+        "jiale"
+      ],
+      "yo_decisions": []
+    },
+    "p-fe72914234b6e038-1": {
+      "yo_decisions": []
+    },
+    "p-0446b58270211f06-1": {
+      "yo_decisions": [
+        {
+          "start": 103,
+          "from": "тем",
+          "to": "тем",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-382f0399071684ec-1": {
+      "yo_decisions": [
+        {
+          "start": 144,
+          "from": "небом",
+          "to": "небом",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-f58d4ac265aac3d5-1": {
+      "yo_decisions": [
+        {
+          "start": 199,
+          "from": "тем",
+          "to": "тем",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-305c1d4da9500ae8-1": {
+      "yo_decisions": [
+        {
+          "start": 416,
+          "from": "лет",
+          "to": "лет",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-e784fff2e6f3b915-1": {
+      "yo_decisions": [
+        {
+          "start": 0,
+          "from": "Чем",
+          "to": "Чем",
+          "reason": "Предложный чём после предлога / сравнительный или творительный чем"
+        },
+        {
+          "start": 65,
+          "from": "тем",
+          "to": "тем",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-7b8c096275a1c3ca-1": {
+      "yo_decisions": []
+    },
+    "p-4be4f9a6be6396da-1": {
+      "yo_decisions": []
+    },
+    "p-56be14e4e47ac53a-1": {
+      "yo_decisions": [
+        {
+          "start": 164,
+          "from": "все",
+          "to": "все",
+          "reason": "Контекстная проверка: собирательное всё / множественное все; падеж всем/всём"
+        }
+      ]
+    },
+    "p-798e0b73cbef4910-1": {
+      "yo_decisions": []
+    },
+    "p-fcec9637820ca18a-1": {
+      "yo_decisions": [
+        {
+          "start": 14,
+          "from": "чем",
+          "to": "чем",
+          "reason": "Союз прежде чем, не предложное чём"
+        },
+        {
+          "start": 102,
+          "from": "тем",
+          "to": "тем",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-568e0ffb589faed0-1": {
+      "segments": [
+        {
+          "start": 0,
+          "end": 441,
+          "role": "n",
+          "kind": "narration"
+        }
+      ],
+      "yo_decisions": [
+        {
+          "start": 238,
+          "from": "все",
+          "to": "все",
+          "reason": "Контекстная проверка: собирательное всё / множественное все; падеж всем/всём"
+        }
+      ]
+    },
+    "p-342b4a04dd9e2dff-1": {
+      "yo_decisions": []
+    },
+    "p-f4b6a687fd80a2a9-1": {
+      "yo_decisions": []
+    },
+    "p-dc5cd5e52f4db08c-1": {
+      "yo_decisions": []
+    },
+    "p-bfcea161b3f53873-1": {
+      "segments": [
+        {
+          "start": 0,
+          "end": 42,
+          "role": "n",
+          "kind": "narration"
+        }
+      ],
+      "yo_decisions": []
+    }
+  }
+}

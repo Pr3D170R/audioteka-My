@@ -20,10 +20,16 @@ def main():
    result=page.evaluate('''chapters=>{
     const layout=captionLayout(),failures=[];let total=0,maxHeight=0,maxChapter=0,minContext=Infinity;
     for(const chapter of chapters){
-     const rows=splitCaptionCues(chapter.rows,chapter.duration,layout),fragment=document.createDocumentFragment();
-     for(const row of rows){const p=document.createElement('p');p.textContent=row[1];fragment.append(p)}
-     textLines.replaceChildren(fragment);
-     const heights=Array.from(textLines.children,p=>p.offsetHeight);
+     const rows=splitCaptionCues(chapter.rows,chapter.duration,layout),heights=[];
+     // Match the player's bounded DOM. Fitting one exceptional word must not
+     // repeatedly reflow thousands of unrelated rows in the audit fixture.
+     for(let start=0;start<rows.length;start+=11){
+      const fragment=document.createDocumentFragment();
+      for(const row of rows.slice(start,start+11)){const p=document.createElement('p');p.textContent=row[1];fragment.append(p)}
+      textLines.replaceChildren(fragment);
+      for(const line of textLines.children)fitCaptionLine(line,textPanel.clientHeight/3);
+      heights.push(...Array.from(textLines.children,p=>p.offsetHeight));
+     }
      for(let i=0;i<heights.length;i++){const h=heights[i];if(h>maxHeight){maxHeight=h;maxChapter=chapter.number}if(h>textPanel.clientHeight-32)failures.push({chapter:chapter.number,height:h});for(const neighbor of [heights[i-1],heights[i+1]])if(neighbor!==undefined){const visible=Math.max(0,Math.min(neighbor*.88,(textPanel.clientHeight-h)/2-neighbor*.06));minContext=Math.min(minContext,visible);if(visible<=8)failures.push({chapter:chapter.number,context_pixels:visible})}}
      const words=rows=>rows.map(r=>r[1]).join(' ').match(/\\S+/gu)||[];
      if(JSON.stringify(words(rows))!==JSON.stringify(words(chapter.rows)))throw Error('Text changed in '+chapter.number);

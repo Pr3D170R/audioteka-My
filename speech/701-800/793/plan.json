@@ -1,0 +1,299 @@
+{
+  "chapter": 793,
+  "source_sha256": "ed79370561b8699877ceabb5a094e4a87dde9a1acba41e54b143dbab5255fcf0",
+  "paragraphs": {
+    "p-169f2811dca6148d-1": {
+      "yo_decisions": []
+    },
+    "p-2e4369fb072a1901-1": {
+      "yo_decisions": []
+    },
+    "p-e4d9ecb74a5bf2c4-1": {
+      "yo_decisions": [
+        {
+          "start": 51,
+          "from": "все",
+          "to": "все",
+          "reason": "Контекстная проверка: собирательное всё / множественное все; падеж всем/всём"
+        }
+      ]
+    },
+    "p-1e53aedea0f56aae-1": {
+      "yo_decisions": []
+    },
+    "p-3fa618f7f3b1e75c-1": {
+      "edits": [
+        {
+          "from": "Когда Тихая Ночь Ли Жуя погиб, здоровье Мягкой Мглы опустилось в красную зону. Под конец у неё осталось меньше 10% здоровья.",
+          "to": "Когда Тихая Ночь Ли Жуя погиб, здоровье Мягкой Мглы опустилось в красную зону. Под конец у неё осталось меньше десяти процентов здоровья.",
+          "reason": "Раскрытие числительных/сокращений, проверенные контекстные исправления; исходник сохранён отдельно"
+        }
+      ],
+      "yo_decisions": []
+    },
+    "p-5f48f6bed1068d1b-1": {
+      "yo_decisions": []
+    },
+    "p-0fbbd1ae84bda445-1": {
+      "yo_decisions": []
+    },
+    "p-df857b87b5f96fb1-1": {
+      "speakers": [
+        "lirui"
+      ],
+      "yo_decisions": []
+    },
+    "p-aef1f64944cfe361-1": {
+      "yo_decisions": []
+    },
+    "p-a8016e4864d56723-1": {
+      "yo_decisions": []
+    },
+    "p-b6905dab555de8d8-1": {
+      "speakers": [
+        "chenye"
+      ],
+      "yo_decisions": []
+    },
+    "p-c9fa80dab717ebf6-1": {
+      "yo_decisions": []
+    },
+    "p-859802fe79aca81d-1": {
+      "speakers": [
+        "u"
+      ],
+      "yo_decisions": []
+    },
+    "p-d0ccd74b92d47da0-1": {
+      "segments": [
+        {
+          "start": 0,
+          "end": 532,
+          "role": "n",
+          "kind": "narration"
+        }
+      ],
+      "yo_decisions": []
+    },
+    "p-465ecdfe23c119a5-1": {
+      "speakers": [
+        "chenye"
+      ],
+      "yo_decisions": [
+        {
+          "start": 84,
+          "from": "тем",
+          "to": "тем",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-acd197762ec6a76f-1": {
+      "segments": [
+        {
+          "start": 0,
+          "end": 355,
+          "role": "n",
+          "kind": "narration"
+        }
+      ],
+      "yo_decisions": []
+    },
+    "p-68cbad2fc4b72113-1": {
+      "yo_decisions": []
+    },
+    "p-35e80664f1194085-1": {
+      "yo_decisions": []
+    },
+    "p-47ed011c2db523f2-1": {
+      "yo_decisions": []
+    },
+    "p-499e22323cf10d23-1": {
+      "yo_decisions": []
+    },
+    "p-1a2cd651da44df50-1": {
+      "yo_decisions": [
+        {
+          "start": 191,
+          "from": "самое",
+          "to": "самое",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-f6e4fa247fe477a2-1": {
+      "yo_decisions": []
+    },
+    "p-459c6d25a64831a4-1": {
+      "yo_decisions": [
+        {
+          "start": 122,
+          "from": "самое",
+          "to": "самое",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-ca4616a17a3db491-1": {
+      "yo_decisions": [
+        {
+          "start": 202,
+          "from": "Тем",
+          "to": "Тем",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-5740ea6a43ce4ac4-1": {
+      "yo_decisions": []
+    },
+    "p-20c3c2522eb95e50-1": {
+      "yo_decisions": []
+    },
+    "p-919502c06be4b5c1-1": {
+      "yo_decisions": []
+    },
+    "p-13a7c1e50f886ea1-1": {
+      "yo_decisions": []
+    },
+    "p-f07c0f769f1e1f94-1": {
+      "yo_decisions": []
+    },
+    "p-e94f9be73d96ad81-1": {
+      "yo_decisions": []
+    },
+    "p-e7e1f2db42bf176d-1": {
+      "yo_decisions": [
+        {
+          "start": 144,
+          "from": "тем",
+          "to": "тем",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-1d5829a6f4af4a45-1": {
+      "speakers": [
+        "u"
+      ],
+      "yo_decisions": []
+    },
+    "p-6fad6469e9a1dbcf-1": {
+      "yo_decisions": []
+    },
+    "p-ad17262d96149fcc-1": {
+      "segments": [
+        {
+          "start": 0,
+          "end": 286,
+          "role": "n",
+          "kind": "narration"
+        }
+      ],
+      "yo_decisions": [
+        {
+          "start": 231,
+          "from": "тем",
+          "to": "тем",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-f7fc8828c68749da-1": {
+      "yo_decisions": [
+        {
+          "start": 355,
+          "from": "чем",
+          "to": "чем",
+          "reason": "Предложный чём после предлога / сравнительный или творительный чем"
+        }
+      ]
+    },
+    "p-c99ce9b2ea5c234b-1": {
+      "yo_decisions": []
+    },
+    "p-aff5f074ca609f60-1": {
+      "yo_decisions": []
+    },
+    "p-3ac30ae285534844-1": {
+      "segments": [
+        {
+          "start": 0,
+          "end": 83,
+          "role": "n",
+          "kind": "narration"
+        }
+      ],
+      "yo_decisions": []
+    },
+    "p-f795637f28a7eb90-1": {
+      "yo_decisions": [
+        {
+          "start": 77,
+          "from": "чем",
+          "to": "чем",
+          "reason": "Предложный чём после предлога / сравнительный или творительный чем"
+        }
+      ]
+    },
+    "p-d5283b0c91b4b42f-1": {
+      "yo_decisions": []
+    },
+    "p-87696f0908b8b6b1-1": {
+      "yo_decisions": []
+    },
+    "p-11259f26a9b5c1ac-1": {
+      "yo_decisions": []
+    },
+    "p-11259f26a9b5c1ac-2": {
+      "yo_decisions": []
+    },
+    "p-f83a8db17500be64-1": {
+      "yo_decisions": []
+    },
+    "p-1e2a173849c5b095-1": {
+      "yo_decisions": []
+    },
+    "p-ddb297a2cf09f8d3-1": {
+      "yo_decisions": []
+    },
+    "p-882d699b1c7de81a-1": {
+      "speakers": [
+        "lirui"
+      ],
+      "yo_decisions": []
+    },
+    "p-f333fb0f9a222ce6-1": {
+      "yo_decisions": [
+        {
+          "start": 32,
+          "from": "тем",
+          "to": "тем",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-b5260f4fb1372afb-1": {
+      "yo_decisions": [
+        {
+          "start": 256,
+          "from": "Тем",
+          "to": "Тем",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        },
+        {
+          "start": 324,
+          "from": "все",
+          "to": "все",
+          "reason": "Контекстная проверка: собирательное всё / множественное все; падеж всем/всём"
+        }
+      ]
+    },
+    "p-db4a39a93a837cbd-1": {
+      "speakers": [
+        "w"
+      ],
+      "yo_decisions": []
+    }
+  }
+}

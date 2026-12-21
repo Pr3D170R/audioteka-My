@@ -1,0 +1,34 @@
+{
+  "chapters": 100,
+  "range": [
+    701,
+    800
+  ],
+  "duration_seconds": 61371.55733333333,
+  "mp3_bytes": 982083632,
+  "lossless_cache_bytes": 2482703575,
+  "verified_remote_asset_parts": 670,
+  "responsive_chapters": 100,
+  "responsive_cases": 2000,
+  "whole_catalogue_cue_chapters": 341,
+  "whole_catalogue_scenarios": 6,
+  "local_tests": {
+    "python_catalogue_and_upload": 10,
+    "javascript": 40,
+    "browser": 19,
+    "bounded_release_pipeline": 3
+  },
+  "worker_dry_run": true,
+  "catalogue_last_chapter": 800,
+  "listening_review": "pending_user",
+  "merge_performed": false,
+  "site_published": false,
+  "runtime_sha256": {
+    "cue-layout.js": "8c60e4b41a3f1c4a1fd452740ef3707afe7128c7551ca18ac4ce2f5a74d909a4",
+    "prompter.js": "39aef86452ca908a874aa48bd4951846ea0483dc95df37fc0d28e645e3909e45",
+    "style.css": "f77807ecbcd1a551f98fbcbf4621cea7b2fd653ef791fd7ad7666e64cfb58dc0",
+    "public/index.html": "5273d1ca5eb25fc6fd6f3aa381486d20904b3668f1c2195b014f764394b2092b",
+    "release-assets.json": "a44556b9f2615e75939837e62185b04b17fa145ddf0756c35b0fce3901898273",
+    "static-catalog.json": "81feb3703e5fed07d7468984ed4936755861fd4e47dfdfe623cee8480047787c"
+  }
+}

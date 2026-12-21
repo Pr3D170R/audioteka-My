@@ -1,0 +1,95 @@
+{
+  "model_sha256": "896ab96347d5bd781ab97959d4fd6885620e5aab52405d3445626eb7c1414b00",
+  "voices": {
+    "aidar": {
+      "type": "built_in"
+    },
+    "baya": {
+      "type": "built_in"
+    },
+    "eugene": {
+      "type": "built_in"
+    },
+    "kseniya": {
+      "type": "built_in"
+    },
+    "man10.pt": {
+      "sha256": "3511178352a94ab98d8feaf6700e6984f4b3696c04bfdb854b568c852049cae0",
+      "repository_path": "speech/461-600/man10.pt",
+      "bytes": 2130
+    },
+    "man9.pt": {
+      "sha256": "f1d28fd59b9adbda26f749a50f6447d74cb8e5f408dc073592d2883cabd87d42",
+      "repository_path": "speech/461-600/man9.pt",
+      "bytes": 2125
+    },
+    "redo/F.pt": {
+      "sha256": "e09829cf21b3efcca77ee11db5ed86f2f05116db98dd6217707a741d36c26333",
+      "repository_path": "speech/461-600/redo/F.pt",
+      "bytes": 2046
+    },
+    "redo/G.pt": {
+      "sha256": "180a3fb1bce3c021ab550ac04be534242b351111a4e301d88360ca679c10e2db",
+      "repository_path": "speech/461-600/redo/G.pt",
+      "bytes": 2046
+    },
+    "redo/I.pt": {
+      "sha256": "01bb0df31b88bdff23e28c07ba333c2cf4964544434090a9ce3584da645b7c64",
+      "repository_path": "speech/461-600/redo/I.pt",
+      "bytes": 2046
+    },
+    "redo/J.pt": {
+      "sha256": "fdf7cbde3d01a9d9f3c3e59803c3f08000fbbd323d689e595ab4141813970498",
+      "repository_path": "speech/461-600/redo/J.pt",
+      "bytes": 2046
+    },
+    "redo/K.pt": {
+      "sha256": "12597140367b930d52961bcef0348f67de26e73fce42a33053d642b299c0de73",
+      "repository_path": "speech/461-600/redo/K.pt",
+      "bytes": 2046
+    },
+    "redo/O.pt": {
+      "sha256": "bd67562876072701c1f2df1d1dbfa7ee650762b4c04fc0a5850bb4d0ef901cd0",
+      "repository_path": "speech/461-600/redo/O.pt",
+      "bytes": 2046
+    },
+    "redo/R.pt": {
+      "sha256": "3eb31cfbe35c2093da91992524f63ac888aaaf6d2cb55ff4f6de32b2d51ce1f8",
+      "repository_path": "speech/461-600/redo/R.pt",
+      "bytes": 2046
+    },
+    "redo/U.pt": {
+      "sha256": "3b1d01f0c8de98ff641c8097f8eca9dc876d87c72047a2c6aded9ecf92021fd0",
+      "repository_path": "speech/461-600/redo/U.pt",
+      "bytes": 2046
+    },
+    "redo/Z.pt": {
+      "sha256": "5b31129be6af44e0a7d8027bed35aca62db4e57543d43ba63089eb7df1ab1edd",
+      "repository_path": "speech/461-600/redo/Z.pt",
+      "bytes": 2046
+    },
+    "redo/bun.pt": {
+      "sha256": "c0e80d1a0b871aeccf86bce7a53029a5dc7a0e3afebef9ac66be8909650775a9",
+      "repository_path": "speech/461-600/redo/bun.pt",
+      "bytes": 2120
+    },
+    "redo/luo.pt": {
+      "sha256": "0c3126c4e3bd8cf4ebdb61f78ca3a986b381f657143043e069ce37b17b22355c",
+      "repository_path": "speech/461-600/redo/luo.pt",
+      "bytes": 2120
+    },
+    "trial/bun.pt": {
+      "sha256": "c0e80d1a0b871aeccf86bce7a53029a5dc7a0e3afebef9ac66be8909650775a9",
+      "repository_path": "speech/461-600/trial/bun.pt",
+      "bytes": 2120
+    },
+    "trial/luo.pt": {
+      "sha256": "0c3126c4e3bd8cf4ebdb61f78ca3a986b381f657143043e069ce37b17b22355c",
+      "repository_path": "speech/461-600/trial/luo.pt",
+      "bytes": 2120
+    },
+    "xenia": {
+      "type": "built_in"
+    }
+  }
+}

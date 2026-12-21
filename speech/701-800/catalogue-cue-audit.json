@@ -1,0 +1,90 @@
+{
+  "scenarios": [
+    {
+      "chapters": 341,
+      "total_rows": 121620,
+      "max_height": 66,
+      "max_chapter": 460,
+      "min_neighbor_visible": 36.08,
+      "text_width": 244,
+      "panel_height": 216,
+      "failures": [],
+      "width": 320,
+      "height": 640,
+      "font_override": null
+    },
+    {
+      "chapters": 341,
+      "total_rows": 104442,
+      "max_height": 66,
+      "max_chapter": 460,
+      "min_neighbor_visible": 36.08,
+      "text_width": 277,
+      "panel_height": 259,
+      "failures": [],
+      "width": 353,
+      "height": 809,
+      "font_override": null
+    },
+    {
+      "chapters": 341,
+      "total_rows": 91991,
+      "max_height": 66,
+      "max_chapter": 460,
+      "min_neighbor_visible": 36.08,
+      "text_width": 314,
+      "panel_height": 270,
+      "failures": [],
+      "width": 390,
+      "height": 844,
+      "font_override": null
+    },
+    {
+      "chapters": 341,
+      "total_rows": 77379,
+      "max_height": 66,
+      "max_chapter": 460,
+      "min_neighbor_visible": 36.08,
+      "text_width": 484,
+      "panel_height": 300,
+      "failures": [],
+      "width": 768,
+      "height": 1024,
+      "font_override": null
+    },
+    {
+      "chapters": 341,
+      "total_rows": 85321,
+      "max_height": 74,
+      "max_chapter": 460,
+      "min_neighbor_visible": 39.6,
+      "text_width": 404,
+      "panel_height": 288,
+      "failures": [],
+      "width": 1365,
+      "height": 900,
+      "font_override": null
+    },
+    {
+      "chapters": 341,
+      "total_rows": 415247,
+      "max_height": 72,
+      "max_chapter": 462,
+      "min_neighbor_visible": 38.72,
+      "text_width": 244,
+      "panel_height": 216,
+      "failures": [],
+      "width": 320,
+      "height": 640,
+      "font_override": 36
+    }
+  ],
+  "source_chapters": 341,
+  "source_rows": 57504,
+  "oversized_source_chapters": 183,
+  "checks": [
+    "all source words retained",
+    "all rows fit and at least 8px of each existing neighbor remains visible after centering",
+    "real font and CSS at five viewport sizes and doubled phone text"
+  ]
+}

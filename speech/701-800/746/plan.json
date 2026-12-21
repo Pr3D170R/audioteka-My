@@ -1,0 +1,268 @@
+{
+  "chapter": 746,
+  "source_sha256": "7017be165f1f65dd49465ed6ebc95b9abdeeec7a51d7be7ea92fd587d70809d0",
+  "paragraphs": {
+    "p-08409b89d5090a3b-1": {
+      "yo_decisions": []
+    },
+    "p-3b2f7a201d901f1c-1": {
+      "speakers": [
+        "jiang"
+      ],
+      "yo_decisions": []
+    },
+    "p-a3fbfb575b00dcef-1": {
+      "yo_decisions": []
+    },
+    "p-33728a8df99bd84e-1": {
+      "yo_decisions": [
+        {
+          "start": 339,
+          "from": "чем",
+          "to": "чем",
+          "reason": "Предложный чём после предлога / сравнительный или творительный чем"
+        }
+      ]
+    },
+    "p-fb01794d94667c29-1": {
+      "yo_decisions": []
+    },
+    "p-e71a64a95a708643-1": {
+      "yo_decisions": []
+    },
+    "p-8684fe3490cb1f5c-1": {
+      "yo_decisions": []
+    },
+    "p-88ff310b4669b370-1": {
+      "speakers": [
+        "three"
+      ],
+      "yo_decisions": []
+    },
+    "p-f24d5b51bbd5b08a-1": {
+      "speakers": [
+        "w"
+      ],
+      "yo_decisions": []
+    },
+    "p-24d91eb343775687-1": {
+      "speakers": [
+        "three"
+      ],
+      "yo_decisions": []
+    },
+    "p-e7090e8ae7b854ce-1": {
+      "speakers": [
+        "w"
+      ],
+      "yo_decisions": []
+    },
+    "p-1f219420fe26c0a8-1": {
+      "yo_decisions": []
+    },
+    "p-9ba20a6e987edc56-1": {
+      "edits": [
+        {
+          "from": "Три Мира Шесть Дорог нервно ждал появления возможности. Мысли же Вэй Чэня блуждали где-то далеко. Он уже видел в своих руках руку смерти 70 уровня. Его долгожданное желание вот-вот должно было исполниться. В этот момент его начали заполнять эмоции.",
+          "to": "Три Мира Шесть Дорог нервно ждал появления возможности. Мысли же Вэй Чэня блуждали где-то далеко. Он уже видел в своих руках руку смерти семидесятого уровня. Его долгожданное желание вот-вот должно было исполниться. В этот момент его начали заполнять эмоции.",
+          "reason": "Раскрытие числительных/сокращений, проверенные контекстные исправления; исходник сохранён отдельно"
+        }
+      ],
+      "yo_decisions": []
+    },
+    "p-ee3093a948acaffa-1": {
+      "speakers": [
+        "w"
+      ],
+      "yo_decisions": []
+    },
+    "p-4a7518dde6f5dcbd-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-69d28a5938001cb4-1": {
+      "yo_decisions": []
+    },
+    "p-8d5400b06ec81f73-1": {
+      "yo_decisions": []
+    },
+    "p-a20e07e14d5d281c-1": {
+      "speakers": [
+        "w"
+      ],
+      "yo_decisions": []
+    },
+    "p-6df4d48fa0c8a0a1-1": {
+      "yo_decisions": []
+    },
+    "p-d5f97bb390bbb03f-1": {
+      "yo_decisions": []
+    },
+    "p-5cc728a57a1446d1-1": {
+      "speakers": [
+        "lu"
+      ],
+      "yo_decisions": []
+    },
+    "p-21540cac2156783d-1": {
+      "speakers": [
+        "luo"
+      ],
+      "yo_decisions": []
+    },
+    "p-d3dff222cec33b08-1": {
+      "yo_decisions": []
+    },
+    "p-9fe6bb4b1b08c730-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-c23588a9e1f94e8a-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-ab21cc843358f768-1": {
+      "yo_decisions": []
+    },
+    "p-7bd265b9369e1946-1": {
+      "yo_decisions": []
+    },
+    "p-a7f3ca581dd79585-1": {
+      "speakers": [
+        "lu"
+      ],
+      "yo_decisions": []
+    },
+    "p-91a0e0f268ae90f5-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-8a7896828190b7a9-1": {
+      "speakers": [
+        "w"
+      ],
+      "yo_decisions": []
+    },
+    "p-bd4b616d6f8849ab-1": {
+      "speakers": [
+        "three"
+      ],
+      "yo_decisions": []
+    },
+    "p-9173803edb8f1bf6-1": {
+      "speakers": [
+        "w"
+      ],
+      "yo_decisions": []
+    },
+    "p-13aa13dcfacbd833-1": {
+      "speakers": [
+        "w"
+      ],
+      "yo_decisions": []
+    },
+    "p-65bee423c711f0c2-1": {
+      "yo_decisions": []
+    },
+    "p-f2c9f823c1f1bafb-1": {
+      "speakers": [
+        "w"
+      ],
+      "yo_decisions": [
+        {
+          "start": 146,
+          "from": "перед",
+          "to": "перед",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-165515110a14dad9-1": {
+      "speakers": [
+        "three"
+      ],
+      "yo_decisions": []
+    },
+    "p-2ddf9893638c9023-1": {
+      "speakers": [
+        "w"
+      ],
+      "yo_decisions": []
+    },
+    "p-a3fbfb575b00dcef-2": {
+      "yo_decisions": []
+    },
+    "p-2bc6010fc8d3b62a-1": {
+      "yo_decisions": []
+    },
+    "p-b98dcc3be04686c9-1": {
+      "yo_decisions": []
+    },
+    "p-b2623c9b93e84f5c-1": {
+      "yo_decisions": []
+    },
+    "p-b93d1e47f467e8cb-1": {
+      "yo_decisions": []
+    },
+    "p-ecf70c610e172448-1": {
+      "yo_decisions": []
+    },
+    "p-9d3180abcf15eda8-1": {
+      "yo_decisions": []
+    },
+    "p-eb5ab4ae2217cdb2-1": {
+      "speakers": [
+        "spring"
+      ],
+      "yo_decisions": []
+    },
+    "p-ddd27e49b0692c82-1": {
+      "speakers": [
+        "w"
+      ],
+      "yo_decisions": []
+    },
+    "p-a3fbfb575b00dcef-3": {
+      "yo_decisions": []
+    },
+    "p-98622fb19b569bff-1": {
+      "speakers": [
+        "three"
+      ],
+      "yo_decisions": []
+    },
+    "p-41de548957e00048-1": {
+      "yo_decisions": []
+    },
+    "p-627daa53951da20b-1": {
+      "yo_decisions": [
+        {
+          "start": 758,
+          "from": "тем",
+          "to": "тем",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        },
+        {
+          "start": 898,
+          "from": "перед",
+          "to": "перед",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-83b3ec5fc7a958f5-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    }
+  }
+}

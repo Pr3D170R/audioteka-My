@@ -1,0 +1,384 @@
+{
+  "chapter": 774,
+  "source_sha256": "0a13a26de86e90ffd4e890eb1578c5c0472c972c1a3570237c1a8c778bc3dfc0",
+  "paragraphs": {
+    "p-05716d59216141ac-1": {
+      "yo_decisions": []
+    },
+    "p-7742b22f5a6fa2b5-1": {
+      "yo_decisions": []
+    },
+    "p-090dad9b51ef19d9-1": {
+      "segments": [
+        {
+          "start": 0,
+          "end": 286,
+          "role": "n",
+          "kind": "narration"
+        }
+      ],
+      "yo_decisions": []
+    },
+    "p-f2d02bd8533b323c-1": {
+      "yo_decisions": []
+    },
+    "p-5d5ebaf131966fe7-1": {
+      "yo_decisions": []
+    },
+    "p-13580428c1bba1c6-1": {
+      "speakers": [
+        "ming"
+      ],
+      "yo_decisions": []
+    },
+    "p-81d5c6001d23530f-1": {
+      "speakers": [
+        "C"
+      ],
+      "yo_decisions": []
+    },
+    "p-8568a03775ced42e-1": {
+      "speakers": [
+        "ming"
+      ],
+      "yo_decisions": []
+    },
+    "p-8a796411dc94e489-1": {
+      "speakers": [
+        "C"
+      ],
+      "yo_decisions": []
+    },
+    "p-525bb50034d61e40-1": {
+      "speakers": [
+        "ming"
+      ],
+      "yo_decisions": []
+    },
+    "p-fbdc8794eb7d0fef-1": {
+      "speakers": [
+        "C"
+      ],
+      "yo_decisions": []
+    },
+    "p-c4a3536050a67c05-1": {
+      "speakers": [
+        "ming"
+      ],
+      "yo_decisions": []
+    },
+    "p-08a334e7b5bb2344-1": {
+      "speakers": [
+        "C"
+      ],
+      "yo_decisions": []
+    },
+    "p-f970e1f17148913e-1": {
+      "edits": [
+        {
+          "from": "- Неплоха, очень неплоха! Они ничем не хуже профессионалов! – с восхищением воскликнул Малыш Мин. Он был искренен, вот только его навыков могло быть не достаточно, чтобы делать подобные выводы. Он считал, что если они сумели с такой лёгкостью их победить, то они определённо были на про-уровне. Но в реальности всё было не так просто. Это было то же самое, как сравнивать ученика начальной школы и студента университета, дав им вычислить пример: 1+1 = 2.",
+          "to": "- Неплоха, очень неплоха! Они ничем не хуже профессионалов! – с восхищением воскликнул Малыш Мин. Он был искренен, вот только его навыков могло быть не достаточно, чтобы делать подобные выводы. Он считал, что если они сумели с такой лёгкостью их победить, то они определённо были на про-уровне. Но в реальности всё было не так просто. Это было то же самое, как сравнивать ученика начальной школы и студента университета, дав им вычислить пример: один плюс один  равно  два.",
+          "reason": "Раскрытие числительных/сокращений, проверенные контекстные исправления; исходник сохранён отдельно"
+        }
+      ],
+      "speakers": [
+        "ming"
+      ],
+      "yo_decisions": [
+        {
+          "start": 350,
+          "from": "самое",
+          "to": "самое",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-339347f3c5b7e65f-1": {
+      "speakers": [
+        "C"
+      ],
+      "yo_decisions": []
+    },
+    "p-59b5c66f7e2e9fc1-1": {
+      "speakers": [
+        "ming"
+      ],
+      "yo_decisions": []
+    },
+    "p-f0cfb39ee185fea3-1": {
+      "speakers": [
+        "C"
+      ],
+      "yo_decisions": []
+    },
+    "p-783fdcf5bb2f6f92-1": {
+      "speakers": [
+        "ming"
+      ],
+      "yo_decisions": []
+    },
+    "p-d6b3416cf1e6ee77-1": {
+      "speakers": [
+        "C"
+      ],
+      "yo_decisions": []
+    },
+    "p-06b928701740406d-1": {
+      "speakers": [
+        "ming"
+      ],
+      "yo_decisions": []
+    },
+    "p-5e91ec1d06a8e3e4-1": {
+      "speakers": [
+        "C"
+      ],
+      "yo_decisions": []
+    },
+    "p-70e7f76dfb360814-1": {
+      "speakers": [
+        "ming"
+      ],
+      "yo_decisions": []
+    },
+    "p-afee39a1b9bcd289-1": {
+      "yo_decisions": []
+    },
+    "p-d2ccfe2d5121f2a6-1": {
+      "speakers": [
+        "ming"
+      ],
+      "yo_decisions": []
+    },
+    "p-b342c63c2bfdf5f7-1": {
+      "yo_decisions": []
+    },
+    "p-43f95d04af7c96e9-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-eef2ad5a81e8f318-1": {
+      "speakers": [
+        "ming"
+      ],
+      "yo_decisions": []
+    },
+    "p-64c585fb156a1d3c-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": [
+        {
+          "start": 106,
+          "from": "все",
+          "to": "все",
+          "reason": "Контекстная проверка: собирательное всё / множественное все; падеж всем/всём"
+        }
+      ]
+    },
+    "p-086aa33ae378e918-1": {
+      "speakers": [
+        "ming"
+      ],
+      "yo_decisions": []
+    },
+    "p-806e4629d16aa0ae-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-2288da06c7466004-1": {
+      "speakers": [
+        "ming"
+      ],
+      "yo_decisions": []
+    },
+    "p-5a7a6e8b97304711-1": {
+      "yo_decisions": []
+    },
+    "p-74a25d8a53290c04-1": {
+      "yo_decisions": []
+    },
+    "p-4187b1b35103d832-1": {
+      "speakers": [
+        "C"
+      ],
+      "yo_decisions": []
+    },
+    "p-a6babda7a1321e17-1": {
+      "speakers": [
+        "ming"
+      ],
+      "yo_decisions": []
+    },
+    "p-6c70bb31b91c8c38-1": {
+      "speakers": [
+        "C"
+      ],
+      "yo_decisions": []
+    },
+    "p-170ce5e5de40e95c-1": {
+      "speakers": [
+        "ming"
+      ],
+      "yo_decisions": [
+        {
+          "start": 57,
+          "from": "Все",
+          "to": "Все",
+          "reason": "Контекстная проверка: собирательное всё / множественное все; падеж всем/всём"
+        }
+      ]
+    },
+    "p-028f378b55a50005-1": {
+      "yo_decisions": [
+        {
+          "start": 0,
+          "from": "Тем",
+          "to": "Тем",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-be1738174dc2cbee-1": {
+      "yo_decisions": []
+    },
+    "p-b4a2ec3ce35f1bef-1": {
+      "yo_decisions": [
+        {
+          "start": 68,
+          "from": "чем",
+          "to": "чем",
+          "reason": "Предложный чём после предлога / сравнительный или творительный чем"
+        },
+        {
+          "start": 106,
+          "from": "тем",
+          "to": "тем",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-fa3dd4d6e41dea15-1": {
+      "speakers": [
+        "ming"
+      ],
+      "yo_decisions": []
+    },
+    "p-b2e436035b7dcf39-1": {
+      "speakers": [
+        "C"
+      ],
+      "yo_decisions": []
+    },
+    "p-a44ab658fb8a8a56-1": {
+      "speakers": [
+        "ming"
+      ],
+      "yo_decisions": []
+    },
+    "p-6fbc3932aa7837bd-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": [
+        {
+          "start": 34,
+          "from": "Все",
+          "to": "Все",
+          "reason": "Контекстная проверка: собирательное всё / множественное все; падеж всем/всём"
+        }
+      ]
+    },
+    "p-47d40c9e6f5c2aa2-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": [
+        {
+          "start": 30,
+          "from": "все",
+          "to": "все",
+          "reason": "Контекстная проверка: собирательное всё / множественное все; падеж всем/всём"
+        }
+      ]
+    },
+    "p-2f6eb5271996cd46-1": {
+      "speakers": [
+        "ming"
+      ],
+      "yo_decisions": []
+    },
+    "p-62183acc469b8f6e-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": [
+        {
+          "start": 42,
+          "from": "благодарен",
+          "to": "благодарен",
+          "reason": "Смысл и грамматическая форма в данном предложении требуют е"
+        }
+      ]
+    },
+    "p-14442fe2b50a7f2e-1": {
+      "yo_decisions": []
+    },
+    "p-1ac2375bd719ac37-1": {
+      "yo_decisions": []
+    },
+    "p-76f245670da02c40-1": {
+      "yo_decisions": []
+    },
+    "p-a7c4fceda20910ab-1": {
+      "yo_decisions": []
+    },
+    "p-56a4520a02aaebe7-1": {
+      "yo_decisions": []
+    },
+    "p-65ad153fbabd8b7b-1": {
+      "yo_decisions": []
+    },
+    "p-257f92a90aecdb78-1": {
+      "yo_decisions": []
+    },
+    "p-9a3cd76ec9634196-1": {
+      "yo_decisions": []
+    },
+    "p-a2e52ee387a2ebe5-1": {
+      "yo_decisions": []
+    },
+    "p-4f64165dfd6a846b-1": {
+      "yo_decisions": []
+    },
+    "p-d379cdf554e1e5e2-1": {
+      "speakers": [
+        "ming"
+      ],
+      "yo_decisions": []
+    },
+    "p-83b210c0e0a407d7-1": {
+      "speakers": [
+        "C"
+      ],
+      "yo_decisions": []
+    },
+    "p-1d66a0a4c027515d-1": {
+      "speakers": [
+        "ming"
+      ],
+      "yo_decisions": [
+        {
+          "start": 2,
+          "from": "Тем",
+          "to": "Тем",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    }
+  }
+}

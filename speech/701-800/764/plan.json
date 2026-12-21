@@ -1,0 +1,503 @@
+{
+  "chapter": 764,
+  "source_sha256": "965bfecbc2e0d392ba6e94599a6230c49f342067155aa2e0b9714480fd65fda8",
+  "paragraphs": {
+    "p-6bcbba648395af3d-1": {
+      "yo_decisions": []
+    },
+    "p-5c95724b9d3789be-1": {
+      "yo_decisions": [
+        {
+          "start": 178,
+          "from": "тем",
+          "to": "тем",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        },
+        {
+          "start": 185,
+          "from": "чем",
+          "to": "чем",
+          "reason": "Предложный чём после предлога / сравнительный или творительный чем"
+        },
+        {
+          "start": 269,
+          "from": "все",
+          "to": "все",
+          "reason": "Контекстная проверка: собирательное всё / множественное все; падеж всем/всём"
+        }
+      ]
+    },
+    "p-288fd006844bf800-1": {
+      "yo_decisions": []
+    },
+    "p-c80492e576d58787-1": {
+      "yo_decisions": []
+    },
+    "p-2bf346c186a87aa2-1": {
+      "segments": [
+        {
+          "start": 0,
+          "end": 176,
+          "role": "n",
+          "kind": "narration"
+        }
+      ],
+      "yo_decisions": [
+        {
+          "start": 79,
+          "from": "все",
+          "to": "все",
+          "reason": "Контекстная проверка: собирательное всё / множественное все; падеж всем/всём"
+        },
+        {
+          "start": 133,
+          "from": "все",
+          "to": "все",
+          "reason": "Контекстная проверка: собирательное всё / множественное все; падеж всем/всём"
+        }
+      ]
+    },
+    "p-d53643a28b547eec-1": {
+      "yo_decisions": []
+    },
+    "p-78fd5caf627cc72d-1": {
+      "yo_decisions": [
+        {
+          "start": 123,
+          "from": "самое",
+          "to": "самое",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-153236a3d5d6abf0-1": {
+      "yo_decisions": [
+        {
+          "start": 34,
+          "from": "перед",
+          "to": "перед",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-ed5c254873f88c93-1": {
+      "yo_decisions": []
+    },
+    "p-82200db4b5978c6f-1": {
+      "yo_decisions": []
+    },
+    "p-54b6487cc8aaf9db-1": {
+      "yo_decisions": [
+        {
+          "start": 115,
+          "from": "Тем",
+          "to": "Тем",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-36e2011c9e4c607a-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-2e60fdbfb2e00ec4-1": {
+      "yo_decisions": []
+    },
+    "p-bfd2994fc291ccfe-1": {
+      "yo_decisions": []
+    },
+    "p-932c2756ebfc5812-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-9a817896e9b051c3-1": {
+      "yo_decisions": []
+    },
+    "p-20772163f65200d5-1": {
+      "yo_decisions": []
+    },
+    "p-7e8285eecabf189f-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-550f4fd601895638-1": {
+      "speakers": [
+        "deception"
+      ],
+      "yo_decisions": []
+    },
+    "p-cf1fc88d465c6c2f-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-491a280c6e80bb5e-1": {
+      "speakers": [
+        "deception"
+      ],
+      "yo_decisions": []
+    },
+    "p-1bfc2f1a0ab5eb74-1": {
+      "yo_decisions": []
+    },
+    "p-9c19a3b1cc50f326-1": {
+      "segments": [
+        {
+          "start": 0,
+          "end": 131,
+          "role": "n",
+          "kind": "narration"
+        }
+      ],
+      "yo_decisions": []
+    },
+    "p-bd412a17abf0259b-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-b80ead1c5a327b21-1": {
+      "speakers": [
+        "w"
+      ],
+      "yo_decisions": []
+    },
+    "p-375644da63bcd2da-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-494508a3688bd8e2-1": {
+      "speakers": [
+        "w"
+      ],
+      "yo_decisions": []
+    },
+    "p-9c27507890ce2457-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-7dfab71c4dea1847-1": {
+      "speakers": [
+        "w"
+      ],
+      "yo_decisions": [
+        {
+          "start": 233,
+          "from": "Все",
+          "to": "Все",
+          "reason": "Контекстная проверка: собирательное всё / множественное все; падеж всем/всём"
+        }
+      ]
+    },
+    "p-3fe1bac06549796c-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-e9a3512ad0dae442-1": {
+      "speakers": [
+        "w"
+      ],
+      "yo_decisions": []
+    },
+    "p-54f15333041e0aee-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-e8fd447c831fc18d-1": {
+      "speakers": [
+        "w"
+      ],
+      "yo_decisions": [
+        {
+          "start": 166,
+          "from": "чем",
+          "to": "чем",
+          "reason": "Предложный чём после предлога / сравнительный или творительный чем"
+        },
+        {
+          "start": 184,
+          "from": "Тем",
+          "to": "Тем",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-93ffb15dfb70875b-1": {
+      "speakers": [
+        "B"
+      ],
+      "yo_decisions": []
+    },
+    "p-36cfaf042e2f7b16-1": {
+      "yo_decisions": []
+    },
+    "p-c5e362946ee57e27-1": {
+      "yo_decisions": []
+    },
+    "p-28a59e585c0e68d2-1": {
+      "edits": [
+        {
+          "from": "Сегодня особо нечего было делать. В 3:17 кто-то постучал в дверь тренировочной комнаты. Просунувшаяся в дверной проём голова сотрудника кафе произнесла:",
+          "to": "Сегодня особо нечего было делать. В три семнадцать кто-то постучал в дверь тренировочной комнаты. Просунувшаяся в дверной проём голова сотрудника кафе произнесла:",
+          "reason": "Раскрытие числительных/сокращений, проверенные контекстные исправления; исходник сохранён отдельно"
+        }
+      ],
+      "yo_decisions": []
+    },
+    "p-a785285817fcff4e-1": {
+      "speakers": [
+        "staff"
+      ],
+      "yo_decisions": []
+    },
+    "p-776143c0f627d6ec-1": {
+      "speakers": [
+        "C"
+      ],
+      "yo_decisions": []
+    },
+    "p-9161135a35f91907-1": {
+      "speakers": [
+        "staff"
+      ],
+      "yo_decisions": []
+    },
+    "p-7728fc7ca481ebe1-1": {
+      "yo_decisions": []
+    },
+    "p-ccf085c8d0510dbf-1": {
+      "yo_decisions": []
+    },
+    "p-d984db49e2e03547-1": {
+      "segments": [
+        {
+          "start": 0,
+          "end": 122,
+          "role": "n",
+          "kind": "narration"
+        }
+      ],
+      "yo_decisions": []
+    },
+    "p-6ed729cff07b2bdf-1": {
+      "speakers": [
+        "C"
+      ],
+      "yo_decisions": []
+    },
+    "p-fa66c7eaf016efb7-1": {
+      "speakers": [
+        "staff"
+      ],
+      "yo_decisions": []
+    },
+    "p-59472d622a6f1dc2-1": {
+      "speakers": [
+        "C"
+      ],
+      "yo_decisions": []
+    },
+    "p-5fc96c8ad9b8004d-1": {
+      "speakers": [
+        "staff"
+      ],
+      "yo_decisions": []
+    },
+    "p-4ce5c68f9caa292f-1": {
+      "speakers": [
+        "C"
+      ],
+      "yo_decisions": []
+    },
+    "p-56166a2174a9f9dc-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-e9488b2541f71e37-1": {
+      "yo_decisions": []
+    },
+    "p-3483f4ed7ac871a4-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-ab736913d6e87558-1": {
+      "speakers": [
+        "deception"
+      ],
+      "yo_decisions": []
+    },
+    "p-b98330c69c2cce5c-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-15a2439842071340-1": {
+      "edits": [
+        {
+          "from": "- Самолёт вылетел в 12, - ответил Обман.",
+          "to": "- Самолёт вылетел в двенадцать, - ответил Обман.",
+          "reason": "Раскрытие числительных/сокращений, проверенные контекстные исправления; исходник сохранён отдельно"
+        }
+      ],
+      "speakers": [
+        "deception"
+      ],
+      "yo_decisions": []
+    },
+    "p-0de0ac9348f7c466-1": {
+      "speakers": [
+        "u"
+      ],
+      "yo_decisions": []
+    },
+    "p-3607847f31aa4b6b-1": {
+      "speakers": [
+        "C"
+      ],
+      "yo_decisions": []
+    },
+    "p-21206da9f416d1a6-1": {
+      "speakers": [
+        "deception"
+      ],
+      "yo_decisions": []
+    },
+    "p-8aa297e4fd313b46-1": {
+      "speakers": [
+        "B"
+      ],
+      "yo_decisions": []
+    },
+    "p-e820c82097682e75-1": {
+      "speakers": [
+        "deception"
+      ],
+      "yo_decisions": []
+    },
+    "p-4e06ec73b999ac63-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-9a0c7bee8bef50eb-1": {
+      "yo_decisions": []
+    },
+    "p-20c7cdc48109fae1-1": {
+      "edits": [
+        {
+          "from": "Обман не был особо высок. Его рост составлял примерно 170 см. Его волосы были примерно средней длины. Он не был красавчиком, но и уродом его нельзя было назвать. Тем не менее, его безэмоциональное лицо вызывало враждебное чувство. Помимо враждебности, в нём чувствовалась слабая жажда убийства. В любом случае его можно было понять. Любой на месте Обмана был бы очень зол на Е Сю.",
+          "to": "Обман не был особо высок. Его рост составлял примерно сто семьдесят сантиметров. Его волосы были примерно средней длины. Он не был красавчиком, но и уродом его нельзя было назвать. Тем не менее, его безэмоциональное лицо вызывало враждебное чувство. Помимо враждебности, в нём чувствовалась слабая жажда убийства. В любом случае его можно было понять. Любой на месте Обмана был бы очень зол на Е Сю.",
+          "reason": "Раскрытие числительных/сокращений, проверенные контекстные исправления; исходник сохранён отдельно"
+        }
+      ],
+      "yo_decisions": [
+        {
+          "start": 181,
+          "from": "Тем",
+          "to": "Тем",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-9c06e581693eaa0b-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-c589ea6ffd996162-1": {
+      "speakers": [
+        "deception"
+      ],
+      "yo_decisions": []
+    },
+    "p-ed46b6e16a23e45c-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-b5afcdf5a25c564c-1": {
+      "speakers": [
+        "deception"
+      ],
+      "yo_decisions": []
+    },
+    "p-6cdfbcd204e00f00-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-338d6163fd79a9e7-1": {
+      "speakers": [
+        "deception"
+      ],
+      "yo_decisions": []
+    },
+    "p-7ed9451805f8ac4a-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-9b4dce9a9d52ea5a-1": {
+      "yo_decisions": []
+    },
+    "p-1e97869f5ef17d46-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-e74023eaa1844e66-1": {
+      "speakers": [
+        "deception"
+      ],
+      "yo_decisions": []
+    },
+    "p-4375d36f91bd918f-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-8b575b2650e89610-1": {
+      "yo_decisions": []
+    },
+    "p-d40f4e92c9b7624e-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-74698999cc21e332-1": {
+      "speakers": [
+        "deception"
+      ],
+      "yo_decisions": []
+    }
+  }
+}

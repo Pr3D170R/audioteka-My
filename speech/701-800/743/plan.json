@@ -1,0 +1,347 @@
+{
+  "chapter": 743,
+  "source_sha256": "03ace294139e50182d4e6568578b0bcb6e4bdd2271413bd3d4694d884ca7f6c8",
+  "paragraphs": {
+    "p-854f848a6b5577dc-1": {
+      "yo_decisions": []
+    },
+    "p-9750d4e019c3eaf2-1": {
+      "yo_decisions": []
+    },
+    "p-1fdf79200c0cfa36-1": {
+      "yo_decisions": []
+    },
+    "p-7dce516b8eb27070-1": {
+      "segments": [
+        {
+          "start": 0,
+          "end": 119,
+          "role": "n",
+          "kind": "narration"
+        }
+      ],
+      "yo_decisions": []
+    },
+    "p-6ad4333d8ea1a4f8-1": {
+      "yo_decisions": [
+        {
+          "start": 55,
+          "from": "чем",
+          "to": "чем",
+          "reason": "Предложный чём после предлога / сравнительный или творительный чем"
+        },
+        {
+          "start": 93,
+          "from": "тем",
+          "to": "тем",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        },
+        {
+          "start": 135,
+          "from": "тем",
+          "to": "тем",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-d9abbc1b90d0624e-1": {
+      "yo_decisions": []
+    },
+    "p-401ee86607cec498-1": {
+      "yo_decisions": []
+    },
+    "p-8ecce04a6ddb092f-1": {
+      "yo_decisions": [
+        {
+          "start": 200,
+          "from": "Тем",
+          "to": "Тем",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        },
+        {
+          "start": 268,
+          "from": "тем",
+          "to": "тем",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-324aa397fd97a660-1": {
+      "speakers": [
+        "zhangxin"
+      ],
+      "yo_decisions": []
+    },
+    "p-bf3a53d457ef3421-1": {
+      "yo_decisions": []
+    },
+    "p-bc242cbb02dcacf9-1": {
+      "yo_decisions": []
+    },
+    "p-b5932e00aec99c5d-1": {
+      "yo_decisions": [
+        {
+          "start": 342,
+          "from": "Тем",
+          "to": "Тем",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-930335ecf640462e-1": {
+      "yo_decisions": []
+    },
+    "p-083385b6cc5521e4-1": {
+      "segments": [
+        {
+          "start": 0,
+          "end": 249,
+          "role": "n",
+          "kind": "narration"
+        }
+      ],
+      "yo_decisions": []
+    },
+    "p-9abf89c5d4792aac-1": {
+      "speakers": [
+        "xiao"
+      ],
+      "yo_decisions": []
+    },
+    "p-fb9ca762150f0b05-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-236c4ce10e815107-1": {
+      "yo_decisions": []
+    },
+    "p-bc81dc36d2207c08-1": {
+      "yo_decisions": []
+    },
+    "p-cfac066be0272afd-1": {
+      "yo_decisions": []
+    },
+    "p-de7ab59c3146709c-1": {
+      "yo_decisions": []
+    },
+    "p-6e06552136e99945-1": {
+      "yo_decisions": []
+    },
+    "p-bbd277402c648d42-1": {
+      "yo_decisions": []
+    },
+    "p-122dce8eab9d0a69-1": {
+      "yo_decisions": []
+    },
+    "p-1217ba37f88fd880-1": {
+      "yo_decisions": []
+    },
+    "p-4f9aee8eb7ff6058-1": {
+      "yo_decisions": [
+        {
+          "start": 351,
+          "from": "лет",
+          "to": "лет",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-b74fbdb99340774f-1": {
+      "yo_decisions": []
+    },
+    "p-ffc0edd4db2d7129-1": {
+      "yo_decisions": []
+    },
+    "p-d3117b2ac3a37073-1": {
+      "segments": [
+        {
+          "start": 0,
+          "end": 31,
+          "role": "n",
+          "kind": "narration"
+        }
+      ],
+      "yo_decisions": []
+    },
+    "p-911767efc1b40a46-1": {
+      "yo_decisions": [
+        {
+          "start": 70,
+          "from": "лет",
+          "to": "лет",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-1132cdad911c3a08-1": {
+      "yo_decisions": []
+    },
+    "p-d663d99763eb2bd1-1": {
+      "yo_decisions": []
+    },
+    "p-82f92c4526f00668-1": {
+      "yo_decisions": [
+        {
+          "start": 298,
+          "from": "тем",
+          "to": "тем",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-024c3279aa3ff30c-1": {
+      "yo_decisions": []
+    },
+    "p-4740e2617ebc38b2-1": {
+      "yo_decisions": []
+    },
+    "p-25d4695fc4005466-1": {
+      "segments": [
+        {
+          "start": 0,
+          "end": 88,
+          "role": "n",
+          "kind": "narration"
+        }
+      ],
+      "yo_decisions": []
+    },
+    "p-1e7916f1bea0f252-1": {
+      "segments": [
+        {
+          "start": 0,
+          "end": 196,
+          "role": "n",
+          "kind": "narration"
+        }
+      ],
+      "yo_decisions": []
+    },
+    "p-613a55dc66910b48-1": {
+      "segments": [
+        {
+          "start": 0,
+          "end": 240,
+          "role": "n",
+          "kind": "narration"
+        }
+      ],
+      "yo_decisions": []
+    },
+    "p-9a7ecf49ec1d7472-1": {
+      "yo_decisions": []
+    },
+    "p-4793a6543addea96-1": {
+      "segments": [
+        {
+          "start": 0,
+          "end": 194,
+          "role": "n",
+          "kind": "narration"
+        }
+      ],
+      "yo_decisions": []
+    },
+    "p-e4df9bd2b0e01927-1": {
+      "segments": [
+        {
+          "start": 0,
+          "end": 50,
+          "role": "n",
+          "kind": "narration"
+        }
+      ],
+      "yo_decisions": []
+    },
+    "p-e6f950101a569105-1": {
+      "yo_decisions": []
+    },
+    "p-1dee37bef1301f80-1": {
+      "yo_decisions": []
+    },
+    "p-b5d5a9225b49ef24-1": {
+      "yo_decisions": []
+    },
+    "p-aa7faeffe6e53539-1": {
+      "yo_decisions": []
+    },
+    "p-f1befe5567bfb1bd-1": {
+      "yo_decisions": []
+    },
+    "p-f5543caaecd13eb9-1": {
+      "segments": [
+        {
+          "start": 0,
+          "end": 285,
+          "role": "n",
+          "kind": "narration"
+        }
+      ],
+      "yo_decisions": []
+    },
+    "p-ed666afe45b4941f-1": {
+      "yo_decisions": []
+    },
+    "p-99b26a8be2e333ea-1": {
+      "speakers": [
+        "zhangxin"
+      ],
+      "yo_decisions": []
+    },
+    "p-31a3d632d2741f2b-1": {
+      "yo_decisions": []
+    },
+    "p-a1e3c78db36aec8f-1": {
+      "yo_decisions": [
+        {
+          "start": 154,
+          "from": "Тем",
+          "to": "Тем",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-90b1e85b0cbdc2c1-1": {
+      "yo_decisions": []
+    },
+    "p-dd0f766cc0aef190-1": {
+      "speakers": [
+        "w"
+      ],
+      "yo_decisions": []
+    },
+    "p-f55887d1002468f2-1": {
+      "speakers": [
+        "three"
+      ],
+      "yo_decisions": []
+    },
+    "p-6d3da2bf3c23d640-1": {
+      "speakers": [
+        "w"
+      ],
+      "yo_decisions": []
+    },
+    "p-402f62f724e76c45-1": {
+      "speakers": [
+        "three"
+      ],
+      "yo_decisions": []
+    },
+    "p-679dc13f3f6c48ca-1": {
+      "speakers": [
+        "w"
+      ],
+      "yo_decisions": [
+        {
+          "start": 27,
+          "from": "узнаем",
+          "to": "узнаем",
+          "reason": "Смысл и грамматическая форма в данном предложении требуют е"
+        }
+      ]
+    }
+  }
+}

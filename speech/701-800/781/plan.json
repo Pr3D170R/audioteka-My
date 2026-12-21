@@ -1,0 +1,362 @@
+{
+  "chapter": 781,
+  "source_sha256": "24da3a0338fb5583a7de34a5f710602ef074ee56da83af6040ba082a4860f86f",
+  "paragraphs": {
+    "p-dd8a22b7e984d590-1": {
+      "yo_decisions": []
+    },
+    "p-c4f72bcff383546a-1": {
+      "segments": [
+        {
+          "start": 0,
+          "end": 429,
+          "role": "n",
+          "kind": "narration"
+        }
+      ],
+      "yo_decisions": []
+    },
+    "p-08a142287196876c-1": {
+      "yo_decisions": [
+        {
+          "start": 145,
+          "from": "перед",
+          "to": "перед",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-a757e69987183c1c-1": {
+      "speakers": [
+        "C"
+      ],
+      "yo_decisions": []
+    },
+    "p-bc3fa2c25f3db50b-1": {
+      "yo_decisions": []
+    },
+    "p-fb98f47112769d93-1": {
+      "speakers": [
+        "easy"
+      ],
+      "yo_decisions": [
+        {
+          "start": 88,
+          "from": "теме",
+          "to": "теме",
+          "reason": "Смысл и грамматическая форма в данном предложении требуют е"
+        }
+      ]
+    },
+    "p-fdf1cfff458f968e-1": {
+      "speakers": [
+        "C"
+      ],
+      "yo_decisions": []
+    },
+    "p-58301b5d4cc081fb-1": {
+      "speakers": [
+        "easy"
+      ],
+      "yo_decisions": [
+        {
+          "start": 83,
+          "from": "все",
+          "to": "все",
+          "reason": "Контекстная проверка: собирательное всё / множественное все; падеж всем/всём"
+        }
+      ]
+    },
+    "p-fad1bbc91a6d206d-1": {
+      "speakers": [
+        "C"
+      ],
+      "yo_decisions": []
+    },
+    "p-a5e71441927bf96c-1": {
+      "speakers": [
+        "easy"
+      ],
+      "yo_decisions": []
+    },
+    "p-cc13e0f5ce2dcbc9-1": {
+      "speakers": [
+        "C"
+      ],
+      "yo_decisions": []
+    },
+    "p-5182ec62001fda14-1": {
+      "yo_decisions": [
+        {
+          "start": 441,
+          "from": "чем",
+          "to": "чем",
+          "reason": "Предложный чём после предлога / сравнительный или творительный чем"
+        },
+        {
+          "start": 508,
+          "from": "тем",
+          "to": "тем",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        },
+        {
+          "start": 520,
+          "from": "все",
+          "to": "все",
+          "reason": "Контекстная проверка: собирательное всё / множественное все; падеж всем/всём"
+        }
+      ]
+    },
+    "p-9c7b2148f3ccffbc-1": {
+      "yo_decisions": []
+    },
+    "p-9eb4f36f8f5ea9bd-1": {
+      "yo_decisions": []
+    },
+    "p-85440e49df5bbe63-1": {
+      "yo_decisions": []
+    },
+    "p-d0e1547f21644618-1": {
+      "speakers": [
+        "easy"
+      ],
+      "yo_decisions": []
+    },
+    "p-e05c8bb0c6a87e81-1": {
+      "speakers": [
+        "C"
+      ],
+      "yo_decisions": []
+    },
+    "p-eb5c2bbfd8f94976-1": {
+      "yo_decisions": [
+        {
+          "start": 42,
+          "from": "острие",
+          "to": "острие",
+          "reason": "Смысл и грамматическая форма в данном предложении требуют е"
+        }
+      ]
+    },
+    "p-cf0e0bb886079698-1": {
+      "speakers": [
+        "C"
+      ],
+      "yo_decisions": []
+    },
+    "p-1ea5362db17bea14-1": {
+      "speakers": [
+        "C"
+      ],
+      "yo_decisions": []
+    },
+    "p-485684ba4cee1637-1": {
+      "speakers": [
+        "easy"
+      ],
+      "yo_decisions": [
+        {
+          "start": 221,
+          "from": "все",
+          "to": "все",
+          "reason": "Контекстная проверка: собирательное всё / множественное все; падеж всем/всём"
+        },
+        {
+          "start": 299,
+          "from": "чем",
+          "to": "чем",
+          "reason": "Предложный чём после предлога / сравнительный или творительный чем"
+        },
+        {
+          "start": 505,
+          "from": "тем",
+          "to": "тем",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-f1cb6eb24e6ef9f0-1": {
+      "speakers": [
+        "u"
+      ],
+      "yo_decisions": []
+    },
+    "p-3985cc9aa862da9b-1": {
+      "segments": [
+        {
+          "start": 0,
+          "end": 334,
+          "role": "n",
+          "kind": "narration"
+        }
+      ],
+      "yo_decisions": []
+    },
+    "p-2192834aed0ae13f-1": {
+      "segments": [
+        {
+          "start": 0,
+          "end": 42,
+          "role": "n",
+          "kind": "narration"
+        }
+      ],
+      "yo_decisions": []
+    },
+    "p-f9a0eede6e81d48f-1": {
+      "speakers": [
+        "easy"
+      ],
+      "yo_decisions": []
+    },
+    "p-9b6115fd9471c3c1-1": {
+      "yo_decisions": []
+    },
+    "p-93cddca6c675443d-1": {
+      "yo_decisions": []
+    },
+    "p-d20bbd1d82e7a14c-1": {
+      "yo_decisions": []
+    },
+    "p-2dc757c1481797cc-1": {
+      "speakers": [
+        "easy"
+      ],
+      "yo_decisions": []
+    },
+    "p-6dfd1ae3f5984b05-1": {
+      "yo_decisions": []
+    },
+    "p-5272e13ed2f805b7-1": {
+      "yo_decisions": []
+    },
+    "p-32595d9545134482-1": {
+      "yo_decisions": [
+        {
+          "start": 30,
+          "from": "Тем",
+          "to": "Тем",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-dbcf5142a8edd6ce-1": {
+      "yo_decisions": [
+        {
+          "start": 0,
+          "from": "Тем",
+          "to": "Тем",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-d805ca5bb3225e1a-1": {
+      "yo_decisions": []
+    },
+    "p-a5f1cdb969893293-1": {
+      "yo_decisions": []
+    },
+    "p-5cc3fa73d053d788-1": {
+      "yo_decisions": []
+    },
+    "p-30ae62ebec025b26-1": {
+      "yo_decisions": []
+    },
+    "p-7471ebac2c7b3df6-1": {
+      "yo_decisions": [
+        {
+          "start": 168,
+          "from": "тем",
+          "to": "тем",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-ea5220c5de86ca66-1": {
+      "yo_decisions": []
+    },
+    "p-a20fbb1b23970b3b-1": {
+      "yo_decisions": [
+        {
+          "start": 168,
+          "from": "унижен",
+          "to": "унижен",
+          "reason": "Смысл и грамматическая форма в данном предложении требуют е"
+        }
+      ]
+    },
+    "p-13af09258a1fca22-1": {
+      "yo_decisions": [
+        {
+          "start": 323,
+          "from": "Все",
+          "to": "Все",
+          "reason": "Контекстная проверка: собирательное всё / множественное все; падеж всем/всём"
+        }
+      ]
+    },
+    "p-ab6c3e3b6ff16c55-1": {
+      "yo_decisions": []
+    },
+    "p-9f7ff23d30e21fc4-1": {
+      "speakers": [
+        "easy"
+      ],
+      "yo_decisions": []
+    },
+    "p-695bb2f826298624-1": {
+      "yo_decisions": []
+    },
+    "p-600798856c716491-1": {
+      "yo_decisions": []
+    },
+    "p-c6258d020d5ee5dd-1": {
+      "yo_decisions": [
+        {
+          "start": 293,
+          "from": "перед",
+          "to": "перед",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-eef4713dc2d17e05-1": {
+      "yo_decisions": [
+        {
+          "start": 7,
+          "from": "перед",
+          "to": "перед",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-82ae6692272c80c7-1": {
+      "yo_decisions": []
+    },
+    "p-6f70014610480319-1": {
+      "yo_decisions": [
+        {
+          "start": 65,
+          "from": "Все",
+          "to": "Все",
+          "reason": "Контекстная проверка: собирательное всё / множественное все; падеж всем/всём"
+        }
+      ]
+    },
+    "p-3fc0bc415816885f-1": {
+      "yo_decisions": []
+    },
+    "p-5631964fa1fa4b91-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-13705a7b0c718668-1": {
+      "speakers": [
+        "w"
+      ],
+      "yo_decisions": []
+    }
+  }
+}

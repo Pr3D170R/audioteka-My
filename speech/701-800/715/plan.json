@@ -1,0 +1,426 @@
+{
+  "chapter": 715,
+  "source_sha256": "d92ecee5451f1a87352c4bcf07bfc960969dc6df39207e7c2babafa53b9c0431",
+  "paragraphs": {
+    "p-7c6c2d6554f63008-1": {
+      "yo_decisions": []
+    },
+    "p-cade5e67ec5692b2-1": {
+      "yo_decisions": []
+    },
+    "p-843975c5a749aac7-1": {
+      "yo_decisions": [
+        {
+          "start": 23,
+          "from": "Чем",
+          "to": "Чем",
+          "reason": "Предложный чём после предлога / сравнительный или творительный чем"
+        },
+        {
+          "start": 75,
+          "from": "тем",
+          "to": "тем",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-b07630760ebc106f-1": {
+      "yo_decisions": []
+    },
+    "p-5a8ff2f2af519092-1": {
+      "speakers": [
+        "guard"
+      ],
+      "yo_decisions": []
+    },
+    "p-2f69f91b90bd9fdf-1": {
+      "speakers": [
+        "liu"
+      ],
+      "yo_decisions": []
+    },
+    "p-d6c43c50e588eb5c-1": {
+      "speakers": [
+        "guard"
+      ],
+      "yo_decisions": []
+    },
+    "p-96f0421c4cfec7cd-1": {
+      "yo_decisions": []
+    },
+    "p-31a586e1f6e9a5e6-1": {
+      "yo_decisions": [
+        {
+          "start": 124,
+          "from": "все",
+          "to": "все",
+          "reason": "Контекстная проверка: собирательное всё / множественное все; падеж всем/всём"
+        }
+      ]
+    },
+    "p-c3d42eb7578d1086-1": {
+      "segments": [
+        {
+          "start": 0,
+          "end": 545,
+          "role": "n",
+          "kind": "narration"
+        }
+      ],
+      "yo_decisions": []
+    },
+    "p-f67b2468334dfd94-1": {
+      "yo_decisions": []
+    },
+    "p-e3a41d932c6e11a8-1": {
+      "yo_decisions": []
+    },
+    "p-51da3f68a8bf8cd3-1": {
+      "segments": [
+        {
+          "start": 0,
+          "end": 109,
+          "role": "n",
+          "kind": "narration"
+        }
+      ],
+      "yo_decisions": []
+    },
+    "p-49eafaf97b09efe7-1": {
+      "segments": [
+        {
+          "start": 0,
+          "end": 192,
+          "role": "n",
+          "kind": "narration"
+        }
+      ],
+      "yo_decisions": []
+    },
+    "p-ecc4e74c6961565b-1": {
+      "yo_decisions": []
+    },
+    "p-4aa33aaea2892eaa-1": {
+      "speakers": [
+        "he"
+      ],
+      "yo_decisions": []
+    },
+    "p-441f1c03441611bc-1": {
+      "speakers": [
+        "liu"
+      ],
+      "yo_decisions": []
+    },
+    "p-4bab4f2f99ae3414-1": {
+      "yo_decisions": []
+    },
+    "p-b21fddb5546b3152-1": {
+      "yo_decisions": []
+    },
+    "p-8e615e45754ed0ea-1": {
+      "yo_decisions": [
+        {
+          "start": 158,
+          "from": "Все",
+          "to": "Все",
+          "reason": "Контекстная проверка: собирательное всё / множественное все; падеж всем/всём"
+        }
+      ]
+    },
+    "p-5d4e0496c4e9ac83-1": {
+      "yo_decisions": []
+    },
+    "p-3952743971543a2e-1": {
+      "yo_decisions": []
+    },
+    "p-7511655d66c3a4d4-1": {
+      "yo_decisions": []
+    },
+    "p-30ed2e7387a86c41-1": {
+      "segments": [
+        {
+          "start": 0,
+          "end": 353,
+          "role": "n",
+          "kind": "narration"
+        }
+      ],
+      "yo_decisions": []
+    },
+    "p-5be26dece19c5fa4-1": {
+      "segments": [
+        {
+          "start": 0,
+          "end": 235,
+          "role": "n",
+          "kind": "narration"
+        }
+      ],
+      "yo_decisions": []
+    },
+    "p-0b2283a9065ca8a0-1": {
+      "segments": [
+        {
+          "start": 0,
+          "end": 14,
+          "role": "n",
+          "kind": "narration"
+        }
+      ],
+      "yo_decisions": []
+    },
+    "p-b476dbe4788c2659-1": {
+      "yo_decisions": []
+    },
+    "p-2304919619f3d9f3-1": {
+      "yo_decisions": []
+    },
+    "p-f669ab7797bd5868-1": {
+      "yo_decisions": [
+        {
+          "start": 91,
+          "from": "тем",
+          "to": "тем",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-79afb1969d52c3bc-1": {
+      "segments": [
+        {
+          "start": 0,
+          "end": 206,
+          "role": "n",
+          "kind": "narration"
+        }
+      ],
+      "yo_decisions": [
+        {
+          "start": 60,
+          "from": "перед",
+          "to": "перед",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        },
+        {
+          "start": 199,
+          "from": "узнает",
+          "to": "узнает",
+          "reason": "Смысл и грамматическая форма в данном предложении требуют е"
+        }
+      ]
+    },
+    "p-77ba20540403e0a9-1": {
+      "yo_decisions": []
+    },
+    "p-0358eb3eb3aa53d2-1": {
+      "yo_decisions": [
+        {
+          "start": 112,
+          "from": "чем",
+          "to": "чем",
+          "reason": "Предложный чём после предлога / сравнительный или творительный чем"
+        }
+      ]
+    },
+    "p-24564b6f94a9f339-1": {
+      "yo_decisions": []
+    },
+    "p-f2f396d415065ceb-1": {
+      "yo_decisions": [
+        {
+          "start": 0,
+          "from": "Перед",
+          "to": "Перед",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-2bb20df68a378aae-1": {
+      "speakers": [
+        "liu"
+      ],
+      "yo_decisions": []
+    },
+    "p-4ccaf65307d9c8b3-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-99cd9cdcc7496a33-1": {
+      "speakers": [
+        "liu"
+      ],
+      "yo_decisions": [
+        {
+          "start": 28,
+          "from": "Все",
+          "to": "Все",
+          "reason": "Контекстная проверка: собирательное всё / множественное все; падеж всем/всём"
+        }
+      ]
+    },
+    "p-c217af46bb46121a-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-f96314a0f38db67a-1": {
+      "speakers": [
+        "liu"
+      ],
+      "yo_decisions": []
+    },
+    "p-4927448d9d16ec4a-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-2fe306efda60a526-1": {
+      "speakers": [
+        "liu"
+      ],
+      "yo_decisions": []
+    },
+    "p-5c58c1e7fd91fb47-1": {
+      "speakers": [
+        "liu"
+      ],
+      "yo_decisions": []
+    },
+    "p-2edd95b3a9203168-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-9f89da3a328bc0a0-1": {
+      "speakers": [
+        "liu"
+      ],
+      "yo_decisions": []
+    },
+    "p-b4bf9cb2c54da4aa-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-5b6bc1031304d3b3-1": {
+      "yo_decisions": []
+    },
+    "p-8c4819f6d93b2fad-1": {
+      "speakers": [
+        "liu"
+      ],
+      "yo_decisions": [
+        {
+          "start": 47,
+          "from": "перед",
+          "to": "перед",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        },
+        {
+          "start": 299,
+          "from": "чем",
+          "to": "чем",
+          "reason": "Предложный чём после предлога / сравнительный или творительный чем"
+        }
+      ]
+    },
+    "p-ce89c1bb65f1f530-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-a4908a8d69c244c0-1": {
+      "speakers": [
+        "liu"
+      ],
+      "yo_decisions": []
+    },
+    "p-b809c28a7a1dfcbf-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": [
+        {
+          "start": 62,
+          "from": "лет",
+          "to": "лет",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-03f01be342b84306-1": {
+      "speakers": [
+        "T"
+      ],
+      "yo_decisions": []
+    },
+    "p-a7a79e6f0669ed87-1": {
+      "speakers": [
+        "liu"
+      ],
+      "yo_decisions": []
+    },
+    "p-913ff153d3733f67-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-d67008e83a1b4684-1": {
+      "speakers": [
+        "liu"
+      ],
+      "yo_decisions": []
+    },
+    "p-69ab57e2f9148497-1": {
+      "speakers": [
+        "w"
+      ],
+      "yo_decisions": []
+    },
+    "p-d2cb947d7a6c044e-1": {
+      "speakers": [
+        "B"
+      ],
+      "yo_decisions": []
+    },
+    "p-a0dae44d2b720c2e-1": {
+      "speakers": [
+        "w"
+      ],
+      "yo_decisions": []
+    },
+    "p-d29f7521130266d6-1": {
+      "speakers": [
+        "B"
+      ],
+      "yo_decisions": []
+    },
+    "p-7ff984615a77e09b-1": {
+      "speakers": [
+        "w"
+      ],
+      "yo_decisions": []
+    },
+    "p-4b3aa3ab7d4fece4-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-4b2b397077cfc16e-1": {
+      "speakers": [
+        "B"
+      ],
+      "yo_decisions": []
+    }
+  }
+}

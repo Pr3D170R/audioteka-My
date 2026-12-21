@@ -1,0 +1,384 @@
+{
+  "chapter": 733,
+  "source_sha256": "a92f13ee53a537d782f019cd6263a41d2b05338051188f13ec134964f1409282",
+  "paragraphs": {
+    "p-eee199cb898d176e-1": {
+      "yo_decisions": []
+    },
+    "p-5117001fd6370c9d-1": {
+      "yo_decisions": [
+        {
+          "start": 3,
+          "from": "все",
+          "to": "все",
+          "reason": "Контекстная проверка: собирательное всё / множественное все; падеж всем/всём"
+        },
+        {
+          "start": 40,
+          "from": "все",
+          "to": "все",
+          "reason": "Контекстная проверка: собирательное всё / множественное все; падеж всем/всём"
+        }
+      ]
+    },
+    "p-89b70eb8283304d6-1": {
+      "yo_decisions": []
+    },
+    "p-870fb36298ad8616-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-ad1ed264999d1d2f-1": {
+      "speakers": [
+        "lu"
+      ],
+      "yo_decisions": []
+    },
+    "p-aa4be89b8e9acb77-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-1da4272628442d99-1": {
+      "yo_decisions": []
+    },
+    "p-f501b9287edd7e94-1": {
+      "speakers": [
+        "lu"
+      ],
+      "yo_decisions": []
+    },
+    "p-4f60654c7a146193-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-cffb59ca83d2fef9-1": {
+      "speakers": [
+        "lu"
+      ],
+      "yo_decisions": []
+    },
+    "p-cc26920d9820c90b-1": {
+      "yo_decisions": [
+        {
+          "start": 58,
+          "from": "все",
+          "to": "все",
+          "reason": "Контекстная проверка: собирательное всё / множественное все; падеж всем/всём"
+        }
+      ]
+    },
+    "p-cee8a1180f4b942f-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-bb154bbb0262fa36-1": {
+      "yo_decisions": [
+        {
+          "start": 306,
+          "from": "перед",
+          "to": "перед",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-97d2c09d8db700de-1": {
+      "yo_decisions": []
+    },
+    "p-764ccbe3b9ac5086-1": {
+      "yo_decisions": []
+    },
+    "p-bb1b2e2e6e5c1460-1": {
+      "speakers": [
+        "zhangxin"
+      ],
+      "yo_decisions": []
+    },
+    "p-298f10f223e9a7f6-1": {
+      "speakers": [
+        "zhangxin"
+      ],
+      "yo_decisions": [
+        {
+          "start": 289,
+          "from": "все",
+          "to": "все",
+          "reason": "Контекстная проверка: собирательное всё / множественное все; падеж всем/всём"
+        }
+      ]
+    },
+    "p-2f0b599f4bd3b4a2-1": {
+      "yo_decisions": []
+    },
+    "p-856d636007f442c9-1": {
+      "yo_decisions": []
+    },
+    "p-7d805f45a148256b-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-a6844af64e66ea4d-1": {
+      "speakers": [
+        "lu"
+      ],
+      "yo_decisions": []
+    },
+    "p-3b170834124d0f2b-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-5c44c0c46528884c-1": {
+      "speakers": [
+        "lu"
+      ],
+      "yo_decisions": []
+    },
+    "p-ad1ea5c73f9cdb56-1": {
+      "speakers": [
+        "lu"
+      ],
+      "yo_decisions": []
+    },
+    "p-b46dfd5f59d258d6-1": {
+      "speakers": [
+        "luo"
+      ],
+      "yo_decisions": []
+    },
+    "p-42bedd7f1a8f98fd-1": {
+      "speakers": [
+        "lu"
+      ],
+      "yo_decisions": []
+    },
+    "p-8e09b79066fd76ad-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-d37e13646eacafcc-1": {
+      "speakers": [
+        "lu"
+      ],
+      "yo_decisions": []
+    },
+    "p-6f82fcf3b13d107e-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-9bca596b1c20201c-1": {
+      "speakers": [
+        "lu"
+      ],
+      "yo_decisions": [
+        {
+          "start": 223,
+          "from": "Тем",
+          "to": "Тем",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-9e4bcb20dbe315f7-1": {
+      "speakers": [
+        "lu"
+      ],
+      "yo_decisions": []
+    },
+    "p-3f97d729c6947b91-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-3089993dd0e3b39d-1": {
+      "speakers": [
+        "lu"
+      ],
+      "yo_decisions": []
+    },
+    "p-f80314e307139a71-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-06b83b35122fae37-1": {
+      "speakers": [
+        "lu"
+      ],
+      "yo_decisions": []
+    },
+    "p-f112a79937168d0d-1": {
+      "speakers": [
+        "lu"
+      ],
+      "yo_decisions": []
+    },
+    "p-42850b62c4f7e7d0-1": {
+      "yo_decisions": []
+    },
+    "p-eaaf231d083c29eb-1": {
+      "yo_decisions": []
+    },
+    "p-7bf8b0de05075950-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-9f48dbe052755436-1": {
+      "speakers": [
+        "lu"
+      ],
+      "yo_decisions": []
+    },
+    "p-a761635a9b711d81-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-f2ec3229983a4003-1": {
+      "yo_decisions": []
+    },
+    "p-d5b3d1e8a8ab4579-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-8e69f42a8ffadf0a-1": {
+      "speakers": [
+        "lu"
+      ],
+      "yo_decisions": []
+    },
+    "p-69c8bdacc3673912-1": {
+      "yo_decisions": []
+    },
+    "p-d1ebf0c25e0b9bcc-1": {
+      "speakers": [
+        "zhangxin"
+      ],
+      "yo_decisions": []
+    },
+    "p-bc4eacf984f3934c-1": {
+      "yo_decisions": [
+        {
+          "start": 127,
+          "from": "Тем",
+          "to": "Тем",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-878a89df1d8d22fc-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-db94c559d51095ec-1": {
+      "yo_decisions": []
+    },
+    "p-c116ad627c9723af-1": {
+      "speakers": [
+        "lu"
+      ],
+      "yo_decisions": []
+    },
+    "p-b651e295c79098a5-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-2a9428ee5d878b19-1": {
+      "yo_decisions": []
+    },
+    "p-b459e5d64e4d4c84-1": {
+      "yo_decisions": []
+    },
+    "p-19d1c4bfa9f7bed9-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-3bac348f68fea7a2-1": {
+      "speakers": [
+        "lu"
+      ],
+      "yo_decisions": []
+    },
+    "p-1036cf49015407db-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-4174c4fa318c0a8d-1": {
+      "edits": [
+        {
+          "from": "- По крайней мере, расскажи мне о её навыках исступления! – Лу Ханьвэнь понятия не имел, что делал этот дикий босс 55 уровня.",
+          "to": "- По крайней мере, расскажи мне о её навыках исступления! – Лу Ханьвэнь понятия не имел, что делал этот дикий босс пятьдесят пятого уровня.",
+          "reason": "Раскрытие числительных/сокращений, проверенные контекстные исправления; исходник сохранён отдельно"
+        }
+      ],
+      "speakers": [
+        "lu"
+      ],
+      "yo_decisions": []
+    },
+    "p-724d39dd3bece2fb-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": [
+        {
+          "start": 195,
+          "from": "все",
+          "to": "все",
+          "reason": "Контекстная проверка: собирательное всё / множественное все; падеж всем/всём"
+        },
+        {
+          "start": 285,
+          "from": "тем",
+          "to": "тем",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-d032326433f6881c-1": {
+      "edits": [
+        {
+          "from": "Навык исступления дикого босса 55 уровня, Жанны, Красной Ленты: горное землетрясение.",
+          "to": "Навык исступления дикого босса пятьдесят пятого уровня, Жанны, Красной Ленты: горное землетрясение.",
+          "reason": "Раскрытие числительных/сокращений, проверенные контекстные исправления; исходник сохранён отдельно"
+        }
+      ],
+      "yo_decisions": []
+    },
+    "p-1601abd16e0f19d8-1": {
+      "yo_decisions": []
+    },
+    "p-62e9c70ab9604dfa-1": {
+      "yo_decisions": []
+    }
+  }
+}
