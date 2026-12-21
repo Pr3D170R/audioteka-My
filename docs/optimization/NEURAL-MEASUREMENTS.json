@@ -1,0 +1,28 @@
+{
+  "model_load_seconds": 1.0923220139811747,
+  "peak_rss_kib": 565580,
+  "torch": "2.6.0+cpu",
+  "fixture": "Two original short sentences, old narrator profile, no book chapters",
+  "runs": [
+    {
+      "elapsed": 10.795532504998846,
+      "audio_seconds": 5.0125,
+      "rtf": 2.1537221955109915,
+      "pcm_sha256": "5e5144d483063ed61d76ab128154ff143b90eb4bef12a1f4b6b3efb90369e3d9",
+      "total_synth_calls": 2
+    },
+    {
+      "elapsed": 0.007538689998909831,
+      "audio_seconds": 5.0125,
+      "rtf": 0.0015039780546453527,
+      "pcm_sha256": "5e5144d483063ed61d76ab128154ff143b90eb4bef12a1f4b6b3efb90369e3d9",
+      "total_synth_calls": 2
+    }
+  ],
+  "environment": {
+    "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+    "logical_cpus": 3,
+    "architecture": "x86_64",
+    "render_threads": 2
+  }
+}

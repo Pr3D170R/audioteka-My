@@ -1,0 +1,11 @@
+{
+  "scope": "Local fixture, metadata latency 20 ms, five sequential Range requests",
+  "cold_each_request": {
+    "metadata_requests": 5,
+    "elapsed_ms": 171.912732
+  },
+  "same_asset": {
+    "metadata_requests": 1,
+    "elapsed_ms": 24.161472000000003
+  }
+}

@@ -2,8 +2,8 @@
 
 Рабочая копия плеера для Cloudflare Workers. `worker.js` обслуживает вход,
 прогресс и аудио. `public/` содержит веб-интерфейс и файлы для офлайн-режима.
-Текущий HTML уже собран. Для пересборки после правок в шаблонах сначала
-восстановите аудио, затем запустите `python build.py`.
+Текущий HTML уже собран. Для пересборки после правок запустите `python build.py`. Для сборки HTML
+достаточно манифестов из Git, скачивать все MP3 не требуется.
 
 ## GitHub
 
@@ -72,3 +72,22 @@ WAV-образцы. Он принимает JSON с репликами, созд
 записаны в `release-assets.json`. Каталог и суфлёр расширены до главы 620.
 Повторная проверка и загрузка выполняются через `speech/606-620/publish.py`.
 Для появления новых глав на действующем сайте требуется публикация Worker.
+
+## Оптимизация и надёжность
+
+Цель ветки `improvements/performance-and-reliability` — выполнение всех 14 пунктов
+[отчёта по коду](docs/optimization/RECOMMENDATIONS.md).
+Готовность, критерии проверки и журнал работ находятся в
+[плане выполнения](docs/optimization/PLAN.md).
+
+## Проверки и завершённый план оптимизации
+
+[Результаты всех 14 пунктов](docs/optimization/PLAN.md) и [инструкции для пунктов 5–14](docs/optimization/COMPLETION.md).
+
+```bash
+python tools/check.py
+node --test tests/*.test.mjs
+python tests/browser_player.py
+```
+
+Браузерным проверкам нужен Playwright и Chromium, видео и звуковым фикстурам нужны FFmpeg, NumPy и Pillow. Автономные проверки не требуют токенов и не публикуют Worker. Полный набор команд выполняется в `.github/workflows/checks.yml`. Дополнительные измерения запускаются скриптами `tools/benchmark*.py` и `tools/benchmark_releases.mjs`.

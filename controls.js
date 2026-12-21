@@ -1,6 +1,27 @@
+// Both current voices share the same timeline. Only these static audio paths
+// depend on /cues/<chapter>.json; uploads and other chapters are independent.
+function cuePathForAudio(path){
+ const match=/^\/(?:film\/)?(\d+)\.mp3$/.exec(path)
+ const number=Number(match?.[1])
+ return number>=460&&number<=620?'/cues/'+number+'.json':null
+}
+async function deleteSavedChapter(index){
+ const key=keyFor(index),text=cuePathForAudio(key)
+ await cache.delete(key)
+ saved.delete(key)
+ savedVersions.delete(key)
+ if(!text)return
+ try{
+  const requests=await cache.keys()
+  const needed=requests.some(request=>cuePathForAudio(new URL(request.url).pathname)===text)
+  if(!needed)await cache.delete(text)
+ }catch{
+  // Retaining an unused text is safer than losing another voice's offline text.
+ }
+}
 const limited=()=>data.bookLimit??data.chapterLimit??me.globalLimit??50
 const local=j=>saved.has(keyFor(j))
-const outdated=j=>local(j)&&saved.get(keyFor(j))!==sizes[j]
+const outdated=j=>local(j)&&outdatedAudio(saved.get(keyFor(j)),savedVersions.get(keyFor(j)),sizes[j],versionFor(j))
 const playSaved=j=>local(j)&&(!outdated(j)||!navigator.onLine)
 function showDownloadHelp(){
  const needsUpdate=numbers.some((_,j)=>outdated(j)&&!$('r'+j).hidden)
@@ -76,17 +97,19 @@ async function download(indices,batch=false){
    const key=keyFor(j)
    if(local(j)&&!outdated(j)){
     if(!batch&&confirm('Удалить главу '+numbers[j]+' с устройства? Отметка сохранится.')){
-     await cache.delete(key);if(cueUrl(j))await cache.delete(cueUrl(j));saved.delete(key);updateChapterList()
+     await deleteSavedChapter(j);updateChapterList()
      if(offline){a.pause();await flush();location.reload()}
     }
     continue
    }
    $('feedback').textContent='Загружаю главу '+numbers[j]+'…'
-   const r=await fetch(key,{cache:'no-store'})
+   const r=await fetch(key+'?version='+encodeURIComponent(versionFor(j)),{cache:'no-store'})
    if(r.status!==200)throw Error('Не удалось получить аудио.')
    const blob=await r.blob()
-   if(!blob.size||blob.size!==sizes[j])throw Error('Файл неполный. Повторите загрузку.')
-   await cache.put(key,new Response(blob,{headers:{'Content-Type':'audio/mpeg','x-size':blob.size}}))
+   const version=versionFor(j)
+   const response=await versionedAudioResponse(blob,sizes[j],version)
+   await cache.put(key,response)
+   savedVersions.set(key,version)
    saved.set(key,blob.size);updateChapterList()
    if(cueUrl(j))await readCues(j,true).catch(()=>{})
   }
@@ -105,15 +128,12 @@ updateChapterList()
 
 async function removeFinishedDownload(index){
  if(!local(index))return
- const key=keyFor(index)
  try{
-  await cache.delete(key)
-  if(cueUrl(index))await cache.delete(cueUrl(index))
+  await deleteSavedChapter(index)
  }catch{
   $('feedback').textContent='Не удалось удалить офлайн-копию главы '+numbers[index]
   return
  }
- saved.delete(key)
  updateChapterList()
  $('feedback').textContent='Глава '+numbers[index]+' прослушана. Офлайн-копия удалена.'
  if(offline && i===index && a.ended){

@@ -1,0 +1,14 @@
+{
+  "scope": "Local Chromium, fresh storage, 100 ms response delay for each API and MP3, one-second synthetic tone, no bandwidth limit",
+  "baseline_commit": "f56d8a3",
+  "baseline": {
+    "controls_ready_ms": 860.7000000178814,
+    "playing_ms": 1136.0999999940395,
+    "chapter_rows": 277
+  },
+  "optimized": {
+    "controls_ready_ms": 645.8000000119209,
+    "playing_ms": 844.8000000119209,
+    "chapter_rows": 50
+  }
+}

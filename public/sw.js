@@ -10,7 +10,10 @@ self.addEventListener('fetch',event=>{
   const store=await caches.open(shell)
   const key=page?'/':req
   try{
-   const res=await fetch(req)
+   const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),8000)
+   let res
+   try{res=await fetch(req,{signal:controller.signal})}finally{clearTimeout(timer)}
+   if(res.status>=500)throw Error('Сеть временно недоступна')
    if(res.status===401||page&&!(await res.clone().text()).includes('id="library"')){
     await caches.delete(shell)
     return res

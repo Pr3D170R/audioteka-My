@@ -1,9 +1,15 @@
-export async function releaseAudio(request, env, asset) {
-  if (asset.parts) return multipartAudio(request, env, asset)
-  if (!env.AUDIO_GITHUB_TOKEN) throw new Error('AUDIO_GITHUB_TOKEN is required')
-  const metadata = await fetch('https://api.github.com/repos/Pr3D170R/audioteka-My/releases/assets/' + asset.id, {
+// Only signed locations are cached. Reader authorization remains in worker.js.
+const signedLocations=new Map()
+const locationTTL=30000,locationLimit=256
+async function signedLocation(env,id,refresh=false){
+ const token=env.AUDIO_GITHUB_TOKEN,key=token+':'+id,now=Date.now()
+ const existing=signedLocations.get(key)
+ if(!refresh&&existing&&existing.expires>now)return existing.promise
+ const entry={expires:now+locationTTL}
+ entry.promise=(async()=>{
+  const metadata = await fetch('https://api.github.com/repos/Pr3D170R/audioteka-My/releases/assets/' + id, {
     headers: {
-      Authorization: 'Bearer ' + env.AUDIO_GITHUB_TOKEN,
+      Authorization: 'Bearer ' + token,
       Accept: 'application/octet-stream',
       'User-Agent': 'private-audio-shelf',
       'X-GitHub-Api-Version': '2022-11-28'
@@ -14,11 +20,30 @@ export async function releaseAudio(request, env, asset) {
   if (metadata.status !== 302 || !location || new URL(location).protocol !== 'https:') {
     throw new Error('GitHub audio unavailable')
   }
+  const expiry=Date.parse(new URL(location).searchParams.get('se')||'')
+  if(Number.isFinite(expiry))entry.expires=Math.min(entry.expires,expiry-5000)
+  return location
+ })()
+ signedLocations.delete(key)
+ signedLocations.set(key,entry)
+ while(signedLocations.size>locationLimit)signedLocations.delete(signedLocations.keys().next().value)
+ try{return await entry.promise}catch(error){if(signedLocations.get(key)===entry)signedLocations.delete(key);throw error}
+}
+
+export async function releaseAudio(request, env, asset) {
+  if (asset.parts) return multipartAudio(request, env, asset)
+  if (!env.AUDIO_GITHUB_TOKEN) throw new Error('AUDIO_GITHUB_TOKEN is required')
+  let location=await signedLocation(env,asset.id)
   const headers = new Headers()
   for (const name of ['range', 'if-range']) {
     if (request.headers.has(name)) headers.set(name, request.headers.get(name))
   }
-  const upstream = await fetch(location, { method: request.method, headers })
+  let upstream = await fetch(location, { method: request.method, headers })
+  if([401,403,404].includes(upstream.status)){
+    await upstream.body?.cancel()
+    location=await signedLocation(env,asset.id,true)
+    upstream=await fetch(location,{method:request.method,headers})
+  }
   if (![200, 206, 416].includes(upstream.status)) throw new Error('Audio download failed')
   const resultHeaders = new Headers({
     'Content-Type': 'audio/mpeg',
