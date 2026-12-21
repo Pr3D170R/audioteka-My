@@ -958,9 +958,12 @@
       "chapter": 790,
       "title": "Глава 790. Узкомыслящий",
       "source": "790/source.txt",
-      "status": "prepared",
+      "status": "uploaded_verified",
       "text_checked": true,
-      "listening_review": "not_rendered"
+      "listening_review": "pending_user",
+      "duration_seconds": 633.645625,
+      "audio_sha256": "948c51b130b910d89b5702628811666f4b2d42fa9501e044ca42b418b5f3a67f",
+      "full_decode_checked": true
     },
     {
       "chapter": 791,
