@@ -1,0 +1,407 @@
+{
+  "chapter": 667,
+  "source_sha256": "3f800f860e647bddddc72b84b46f3c74862a91831226c032d31582c795781154",
+  "paragraphs": {
+    "p-400a39fdb07d793a-1": {
+      "yo_decisions": []
+    },
+    "p-8844f5229d196e15-1": {
+      "yo_decisions": [
+        {
+          "start": 40,
+          "from": "все",
+          "to": "все",
+          "reason": "Ручная проверка контекста"
+        },
+        {
+          "start": 108,
+          "from": "все",
+          "to": "все",
+          "reason": "Ручная проверка контекста"
+        }
+      ]
+    },
+    "p-8fcd27447701ee08-1": {
+      "yo_decisions": []
+    },
+    "p-19459749c281adae-1": {
+      "yo_decisions": []
+    },
+    "p-a61660903634dc6b-1": {
+      "yo_decisions": [
+        {
+          "start": 85,
+          "from": "все",
+          "to": "все",
+          "reason": "Ручная проверка контекста"
+        }
+      ]
+    },
+    "p-ae51c7a935e2c344-1": {
+      "yo_decisions": [
+        {
+          "start": 209,
+          "from": "чем",
+          "to": "чем",
+          "reason": "Ручная проверка контекста"
+        }
+      ]
+    },
+    "p-51a576558ae48270-1": {
+      "yo_decisions": [
+        {
+          "start": 321,
+          "from": "все",
+          "to": "все",
+          "reason": "Ручная проверка контекста"
+        }
+      ]
+    },
+    "p-0a94be07fd3a1447-1": {
+      "yo_decisions": []
+    },
+    "p-8f5fc7d01c75364d-1": {
+      "yo_decisions": []
+    },
+    "p-4997252d07023cda-1": {
+      "yo_decisions": [
+        {
+          "start": 161,
+          "from": "чем",
+          "to": "чем",
+          "reason": "Ручная проверка контекста"
+        }
+      ]
+    },
+    "p-35ed51082b5a0adc-1": {
+      "yo_decisions": []
+    },
+    "p-b3b28fb0e33641e4-1": {
+      "segments": [
+        {
+          "start": 0,
+          "end": 27,
+          "role": "deception",
+          "kind": "speech"
+        }
+      ],
+      "yo_decisions": []
+    },
+    "p-1406c4a2f3aeafd9-1": {
+      "yo_decisions": []
+    },
+    "p-c4eb71d1c98307f5-1": {
+      "segments": [
+        {
+          "start": 0,
+          "end": 47,
+          "role": "deception",
+          "kind": "speech"
+        }
+      ],
+      "yo_decisions": []
+    },
+    "p-197e3d4fc9f0852f-1": {
+      "yo_decisions": []
+    },
+    "p-493df89112803a19-1": {
+      "yo_decisions": []
+    },
+    "p-2b9412b4d8364ae9-1": {
+      "yo_decisions": []
+    },
+    "p-8dc797a2942d40c8-1": {
+      "yo_decisions": []
+    },
+    "p-60e9316ebb1e00e0-1": {
+      "yo_decisions": []
+    },
+    "p-4820f5193b604767-1": {
+      "yo_decisions": []
+    },
+    "p-9cdd369eefc53630-1": {
+      "yo_decisions": []
+    },
+    "p-66f327b28453acf7-1": {
+      "segments": [
+        {
+          "start": 0,
+          "end": 70,
+          "role": "deception",
+          "kind": "speech"
+        }
+      ],
+      "yo_decisions": []
+    },
+    "p-4dfe178c60cdab7e-1": {
+      "yo_decisions": []
+    },
+    "p-b23939159ea9939f-1": {
+      "yo_decisions": []
+    },
+    "p-55d031cfd956f9a4-1": {
+      "yo_decisions": []
+    },
+    "p-9004ea3f945535e1-1": {
+      "yo_decisions": [
+        {
+          "start": 126,
+          "from": "Тем",
+          "to": "Тем",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-79579811ef1fe126-1": {
+      "segments": [
+        {
+          "start": 0,
+          "end": 120,
+          "role": "deception",
+          "kind": "speech"
+        },
+        {
+          "start": 120,
+          "end": 138,
+          "role": "n",
+          "kind": "narration"
+        }
+      ],
+      "yo_decisions": []
+    },
+    "p-b030e10a494e6869-1": {
+      "segments": [
+        {
+          "start": 0,
+          "end": 46,
+          "role": "deception",
+          "kind": "speech"
+        },
+        {
+          "start": 46,
+          "end": 225,
+          "role": "n",
+          "kind": "narration"
+        }
+      ],
+      "yo_decisions": []
+    },
+    "p-640ed81b98e079f8-1": {
+      "yo_decisions": []
+    },
+    "p-2c4cf58ae628b215-1": {
+      "speakers": [
+        "T"
+      ],
+      "yo_decisions": []
+    },
+    "p-d212234c12f87829-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-53b9d3794ea9a950-1": {
+      "yo_decisions": []
+    },
+    "p-80bab4ffbbd480ab-1": {
+      "segments": [
+        {
+          "start": 0,
+          "end": 18,
+          "role": "deception",
+          "kind": "speech"
+        }
+      ],
+      "yo_decisions": []
+    },
+    "p-476c3e79f960c331-1": {
+      "yo_decisions": []
+    },
+    "p-6b52e55484d7efa0-1": {
+      "yo_decisions": []
+    },
+    "p-ff7385711322d1b5-1": {
+      "yo_decisions": [
+        {
+          "start": 18,
+          "from": "все",
+          "to": "все",
+          "reason": "Ручная проверка контекста"
+        }
+      ]
+    },
+    "p-3e4dfcfe9f51d7e3-1": {
+      "yo_decisions": []
+    },
+    "p-a3e8b73d382da27e-1": {
+      "yo_decisions": []
+    },
+    "p-e4690d98c9981567-1": {
+      "yo_decisions": []
+    },
+    "p-e11bbc8697e1c662-1": {
+      "yo_decisions": []
+    },
+    "p-3e80a2b9f1c59816-1": {
+      "yo_decisions": []
+    },
+    "p-2d01e13fce66e94a-1": {
+      "yo_decisions": []
+    },
+    "p-9eb18acbccd73ab5-1": {
+      "yo_decisions": []
+    },
+    "p-7b2643cc4b28c1b7-1": {
+      "yo_decisions": []
+    },
+    "p-070d58a0b104751a-1": {
+      "yo_decisions": []
+    },
+    "p-d1b1ada1d8a70f31-1": {
+      "segments": [
+        {
+          "start": 0,
+          "end": 175,
+          "role": "n",
+          "kind": "narration"
+        }
+      ],
+      "yo_decisions": []
+    },
+    "p-900ac33ebebd1bd5-1": {
+      "yo_decisions": []
+    },
+    "p-be2d4c77b78915cd-1": {
+      "yo_decisions": [
+        {
+          "start": 146,
+          "from": "перед",
+          "to": "перед",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-b261bf932819c8dc-1": {
+      "yo_decisions": [
+        {
+          "start": 67,
+          "from": "все",
+          "to": "все",
+          "reason": "Ручная проверка контекста"
+        }
+      ]
+    },
+    "p-4341e4667df7ccb9-1": {
+      "yo_decisions": []
+    },
+    "p-374a5820c38ad58d-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-b22b084a5c7cd651-1": {
+      "yo_decisions": []
+    },
+    "p-8de4fcc04c81456b-1": {
+      "yo_decisions": []
+    },
+    "p-ff5ebd3d494aea1b-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-6392fe35be91481f-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-1ee1ae0651d2fe1a-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-28d5d5e3d024fb20-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-1142e6503f5811f6-1": {
+      "speakers": [
+        "deception"
+      ],
+      "yo_decisions": []
+    },
+    "p-4b8f8704838bf698-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-ebceff0761bca585-1": {
+      "speakers": [
+        "deception"
+      ],
+      "yo_decisions": []
+    },
+    "p-6a6aa8695321dc25-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-16829a05e985b22e-1": {
+      "speakers": [
+        "deception"
+      ],
+      "yo_decisions": []
+    },
+    "p-6765b3291c7b374f-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-6d6fd4b4d22a71f8-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-3edef966c8bb8be8-1": {
+      "speakers": [
+        "deception"
+      ],
+      "yo_decisions": []
+    },
+    "p-6da856f7d9d33a74-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-ef0f1743a19ae489-1": {
+      "speakers": [
+        "deception"
+      ],
+      "yo_decisions": []
+    },
+    "p-524506625b0985f0-1": {
+      "yo_decisions": []
+    },
+    "p-55d944ce00b74e15-1": {
+      "yo_decisions": []
+    },
+    "p-ac45734f5fe67e7f-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    }
+  }
+}

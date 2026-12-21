@@ -15,12 +15,13 @@ function worker(record,owner=true){
  let reads=0,batch=[]
  const source=readFileSync(new URL('../worker.js',import.meta.url),'utf8').replace(/^import .*$/gm,'').replace('export default','globalThis.worker=')
  const context=vm.createContext({Request,Response,URL,Headers,ReadableStream,Uint8Array,TextEncoder,ArrayBuffer,Number,Object,JSON,Date,atob,btoa,crypto:webcrypto,
-  staticCatalogue:[{number:620}],readLimitedAudio,filmAssets:{},releaseAssets:{},bundles:{}})
+  staticCatalogue:[{number:620},{number:700,cues:'/cues/700.json'}],readLimitedAudio,filmAssets:{},releaseAssets:{},bundles:{}})
  vm.runInContext(source,context)
  const DB={prepare(sql){return {bind(...args){return {sql,args,
   async first(){if(sql.includes('JOIN sessions'))return owner===null?null:{id:'reader',owner,progress:'{}'};if(sql.includes('SELECT size'))return {size:6};return {id:'book'}},
   async raw(){reads++;return [[record]]}}}}},async batch(writes){batch=writes}}
- return {fetch:request=>context.worker.fetch(request,{DB}),reads:()=>reads,batch:()=>batch}
+ const ASSETS={fetch:async()=>new Response('[[0,"line"]]')}
+ return {fetch:request=>context.worker.fetch(request,{DB,ASSETS}),reads:()=>reads,batch:()=>batch}
 }
 const headers={cookie:'__Host-shelf='+'a'.repeat(48)}
 test('old base64 and new binary audio support Range, HEAD and revoked sessions',async()=>{
@@ -45,4 +46,19 @@ test('new uploads bind BLOB bytes without base64 expansion',async()=>{
  const audio=app.batch().find(write=>write.sql.includes('audio_parts'))
  assert.ok(audio.args[2] instanceof ArrayBuffer)
  assert.equal(audio.args[2].byteLength,64)
+})
+test('sparse static chapters reject collisions but permit missing chapter uploads',async()=>{
+ const app=worker(null),bytes=new Uint8Array(64);bytes.set([73,68,51])
+ const upload=num=>app.fetch(new Request('https://x.test/upload?book=king&num='+num+'&title=One&duration=5',{
+  method:'POST',headers:{...headers,Origin:'https://x.test','Content-Type':'audio/mpeg'},body:bytes}))
+ assert.equal((await upload(700)).status,409)
+ assert.equal((await upload(625)).status,200)
+})
+test('published new cues retain reader authorization and unpublished gaps return 404',async()=>{
+ const response=await worker(null).fetch(new Request('https://x.test/cues/700.json',{headers}))
+ assert.equal(response.status,200)
+ assert.match(response.headers.get('content-type'),/application\/json/)
+ assert.deepEqual(await response.json(),[[0,'line']])
+ assert.equal((await worker(null).fetch(new Request('https://x.test/cues/621.json',{headers}))).status,404)
+ assert.equal((await worker(null,null).fetch(new Request('https://x.test/cues/700.json',{headers}))).status,401)
 })

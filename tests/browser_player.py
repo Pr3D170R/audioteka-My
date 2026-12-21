@@ -36,11 +36,11 @@ class BrowserPlayerTests(unittest.TestCase):
   self.context=self.browser.new_context(service_workers='block',accept_downloads=True)
   self.page=self.context.new_page();self.page.set_default_timeout(10000)
   self.errors=[];self.page.on('pageerror',lambda error:self.errors.append(str(error)))
-  self.requests=[];self.tracks=[];self.sync_conflict_once=False;self.revision=0;self.sync_requests=[]
+  self.requests=[];self.tracks=[];self.owner=False;self.sync_conflict_once=False;self.revision=0;self.sync_requests=[]
   def route(handler):
    path=handler.request.url.split('localhost:9827',1)[-1].split('?',1)[0];self.requests.append(path)
    if path=='/catalog':data={'books':[{'id':'king','title':'Аватар Короля'},{'id':'custom','title':'Другая книга'}],'tracks':self.tracks,'history':{}}
-   elif path=='/me':data={'id':'fixture','label':'Reader','owner':False,'progress':{},'revision':self.revision,'globalLimit':50}
+   elif path=='/me':data={'id':'fixture','label':'Reader','owner':self.owner,'progress':{},'revision':self.revision,'globalLimit':50}
    elif path=='/audio-variants':data={'500':{'size':4,'version':'asset:film'}}
    elif path=='/sync':
     self.sync_requests.append(json.loads(handler.request.post_data))
@@ -70,13 +70,40 @@ class BrowserPlayerTests(unittest.TestCase):
   self.page.click('#next')
   self.page.wait_for_function("document.querySelector('#num').textContent.includes('400')")
   self.assertEqual(self.page.locator('#list .row b').first.text_content(),'400')
-  self.page.select_option('#jumpchapter',str(len(json.loads((ROOT/'extra.json').read_text()))+400-344))
-  self.assertEqual(self.page.locator('#list .row b').last.text_content(),str(len(json.loads((ROOT/'extra.json').read_text()))+400))
+  self.page.select_option('#jumpchapter',str(620-344))
+  self.assertEqual(self.page.locator('#num').text_content(),'ГЛАВА 620')
   self.assertLessEqual(self.page.locator('#list .row').count(),50)
   self.page.select_option('#jumpchapter',str(500-344))
   self.page.select_option('#voiceVariant','film')
   self.assertIn('/film/500.mp3',self.page.locator('#audio').get_attribute('src'))
   self.assertEqual(self.errors,[])
+ def test_sparse_chapters_keep_paths_prompter_and_stable_progress(self):
+  self.tracks=[{'id':'gap','book':'king','num':701,'title':'Existing upload','duration':600,'size':4}]
+  self.open(632)
+  self.assertIn('/632.mp3',self.page.locator('#audio').get_attribute('src'))
+  self.page.click('#textToggle');self.page.wait_for_selector('#textLines [aria-current]')
+  self.assertIn('/cues/632.json',self.requests)
+  self.page.evaluate("window.dispatchEvent(new PageTransitionEvent('pagehide'))")
+  self.page.wait_for_function("JSON.parse(localStorage.getItem('shelf:fixture')).state.i===632-344")
+  self.page.locator('#jumpchapter').select_option(label='701 · Existing upload')
+  self.assertIn('/track/gap',self.page.locator('#audio').get_attribute('src'))
+  self.page.locator('#jumpchapter').select_option(label='700 · '+json.loads((ROOT/'additional-chapters.json').read_text())[-1]['title'])
+  self.assertIn('/700.mp3',self.page.locator('#audio').get_attribute('src'))
+  self.assertEqual(self.errors,[])
+ def test_owner_upload_uses_last_number_and_allows_gaps_without_overwriting_static(self):
+  import subprocess
+  self.owner=True;self.open(632);uploads=[]
+  audio=subprocess.check_output(['ffmpeg','-v','error','-f','lavfi','-i','sine=frequency=440:duration=0.1','-f','mp3','pipe:1'])
+  def block_upload(route):
+   uploads.append(route.request.url);route.fulfill(status=503,body='{}')
+  self.page.route('**/upload?**',block_upload)
+  def select(name):self.page.locator('#files').set_input_files({'name':name,'mimeType':'audio/mpeg','buffer':audio})
+  select('700.mp3');self.page.wait_for_function("document.querySelector('#result').textContent.includes('занят')")
+  self.assertEqual(uploads,[])
+  select('sample.mp3');self.page.wait_for_function("document.querySelector('#result').textContent.includes('не загружена')")
+  self.assertIn('num=701',uploads[-1])
+  select('801.mp3');self.page.wait_for_function("document.querySelector('#result').textContent.includes('801 не загружена')")
+  self.assertIn('num=801',uploads[-1]);self.assertEqual(self.errors,[])
  def test_throttled_progress_and_immediate_seek_snapshot(self):
   self.open(500)
   result=self.page.evaluate('''()=>{

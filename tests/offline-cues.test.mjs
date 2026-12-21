@@ -36,7 +36,7 @@ function player({voice='old',failDelete=null,failKeys=false}={}){
  let activeVoice=voice,networkCalls=0
  const context=vm.createContext({
   URL,Request,Response,Map,Number,Array,Error,encodeURIComponent,
-  staticCatalogue:[500,501,620,631].map(number=>({number,cues:'/cues/'+number+'.json'})),
+  staticCatalogue:[500,501,620,631,700].map(number=>({number,cues:'/cues/'+number+'.json'})),
   parsedCues:new Map(),book:'king',numbers:[500],names:['Глава'],data,cache,saved,savedVersions,
   navigator:{onLine:false,serviceWorker:{controller:{}}},me:{globalLimit:50},
   keyFor:()=>activeVoice==='old'?'/500.mp3':'/film/500.mp3',
@@ -57,6 +57,13 @@ function player({voice='old',failDelete=null,failKeys=false}={}){
  return {entries,context,cache,data,feedback,play,setVoice:value=>{activeVoice=value},
          networkCalls:()=>networkCalls,run:code=>vm.runInContext(code,context)}
 }
+
+test('cue dependencies use published chapter numbers including sparse additions',()=>{
+ const p=player()
+ assert.equal(p.run("cuePathForAudio('/700.mp3')"),'/cues/700.json')
+ assert.equal(p.run("cuePathForAudio('/621.mp3')"),null)
+ assert.equal(p.run("cuePathForAudio('/track/upload-id')"),null)
+})
 
 for(const method of ['manual','finished']){
  for(const first of ['old','film']){

@@ -1,0 +1,330 @@
+{
+  "chapter": 648,
+  "source_sha256": "1ea1f566aef3094c558c48813c824a436ae485e1cd120cf6aafe7ff25583c00b",
+  "paragraphs": {
+    "p-792424c85c629f10-1": {
+      "yo_decisions": []
+    },
+    "p-e3a6126ee439abf6-1": {
+      "yo_decisions": []
+    },
+    "p-7169c28620a7e271-1": {
+      "yo_decisions": []
+    },
+    "p-6715585fbd4ec40a-1": {
+      "yo_decisions": []
+    },
+    "p-c9dcb3a7baab95c2-1": {
+      "yo_decisions": []
+    },
+    "p-92c470243aa05d69-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-67a259b1a612166c-1": {
+      "yo_decisions": []
+    },
+    "p-179ceda9f9db2acd-1": {
+      "speakers": [
+        "luo"
+      ],
+      "yo_decisions": []
+    },
+    "p-1016c131b2f8f10d-1": {
+      "yo_decisions": []
+    },
+    "p-ecd2e27ce4890a68-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-9cef787b1cf31d84-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-744de6bdb7965b11-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-679c245407780776-1": {
+      "yo_decisions": []
+    },
+    "p-cc5e63739bed1088-1": {
+      "segments": [
+        {
+          "start": 0,
+          "end": 220,
+          "role": "n",
+          "kind": "narration"
+        }
+      ],
+      "yo_decisions": [
+        {
+          "start": 81,
+          "from": "Все",
+          "to": "Все",
+          "reason": "Ручная проверка контекста"
+        }
+      ]
+    },
+    "p-54a627e3a1c7510c-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-865f8263b973f01f-1": {
+      "speakers": [
+        "B"
+      ],
+      "yo_decisions": []
+    },
+    "p-d7a43ccf20b5c651-1": {
+      "yo_decisions": []
+    },
+    "p-dbd98fd15e98748e-1": {
+      "yo_decisions": []
+    },
+    "p-fbbc836485dbc860-1": {
+      "yo_decisions": []
+    },
+    "p-799144b59f50d4db-1": {
+      "yo_decisions": []
+    },
+    "p-eae280f7581bd5fa-1": {
+      "speakers": [
+        "B"
+      ],
+      "yo_decisions": []
+    },
+    "p-afbdea666261a9ca-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": [
+        {
+          "start": 342,
+          "from": "перед",
+          "to": "перед",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        },
+        {
+          "start": 453,
+          "from": "все",
+          "to": "все",
+          "reason": "Ручная проверка контекста"
+        }
+      ]
+    },
+    "p-2e192f9ff21654bf-1": {
+      "yo_decisions": []
+    },
+    "p-52aaf65287bc63b9-1": {
+      "yo_decisions": [
+        {
+          "start": 100,
+          "from": "Тем",
+          "to": "Тем",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-4eb9ff076ab7b25d-1": {
+      "speakers": [
+        "blue"
+      ],
+      "yo_decisions": []
+    },
+    "p-8aa93dd159c650be-1": {
+      "yo_decisions": []
+    },
+    "p-71e2b63a06ef8882-1": {
+      "yo_decisions": []
+    },
+    "p-9b16699cfa5c1ddb-1": {
+      "speakers": [
+        "spring"
+      ],
+      "yo_decisions": []
+    },
+    "p-a3fbfb575b00dcef-1": {
+      "yo_decisions": []
+    },
+    "p-86b09979adb0dffd-1": {
+      "speakers": [
+        "blue"
+      ],
+      "yo_decisions": []
+    },
+    "p-09fdc1a9d66624cf-1": {
+      "yo_decisions": []
+    },
+    "p-9da7cd3a0d1a62a9-1": {
+      "yo_decisions": []
+    },
+    "p-b637a8667da25795-1": {
+      "yo_decisions": [
+        {
+          "start": 101,
+          "from": "все",
+          "to": "все",
+          "reason": "Ручная проверка контекста"
+        }
+      ]
+    },
+    "p-b8dfa82c34fe8f3a-1": {
+      "yo_decisions": [
+        {
+          "start": 153,
+          "from": "все",
+          "to": "все",
+          "reason": "Ручная проверка контекста"
+        }
+      ]
+    },
+    "p-f2b50d020570a3c1-1": {
+      "yo_decisions": []
+    },
+    "p-2508bf3df768f72e-1": {
+      "yo_decisions": [
+        {
+          "start": 31,
+          "from": "Весны",
+          "to": "Весны",
+          "reason": "Ручная проверка контекста"
+        }
+      ]
+    },
+    "p-994f4f1d9188d9c1-1": {
+      "yo_decisions": []
+    },
+    "p-855cf5051ac21eea-1": {
+      "yo_decisions": []
+    },
+    "p-d6a8342d675453ad-1": {
+      "speakers": [
+        "jiang"
+      ],
+      "yo_decisions": []
+    },
+    "p-b8cc303370d79cec-1": {
+      "speakers": [
+        "aris"
+      ],
+      "yo_decisions": []
+    },
+    "p-96e978b3ee08514b-1": {
+      "speakers": [
+        "u"
+      ],
+      "yo_decisions": []
+    },
+    "p-9d1e750907ced42b-1": {
+      "speakers": [
+        "u"
+      ],
+      "yo_decisions": []
+    },
+    "p-a3fbfb575b00dcef-2": {
+      "yo_decisions": []
+    },
+    "p-945db35f342888d0-1": {
+      "speakers": [
+        "u"
+      ],
+      "yo_decisions": []
+    },
+    "p-9e8f2045df4dabd9-1": {
+      "speakers": [
+        "u"
+      ],
+      "yo_decisions": [
+        {
+          "start": 9,
+          "from": "все",
+          "to": "все",
+          "reason": "Множественное число, не всё"
+        }
+      ]
+    },
+    "p-699d961ea232bfb5-1": {
+      "speakers": [
+        "u"
+      ],
+      "yo_decisions": []
+    },
+    "p-740b89b5220779cd-1": {
+      "yo_decisions": []
+    },
+    "p-28ad7fd5ff25fc8e-1": {
+      "speakers": [
+        "u"
+      ],
+      "yo_decisions": []
+    },
+    "p-5c24a66eff2a0cf5-1": {
+      "speakers": [
+        "u"
+      ],
+      "yo_decisions": []
+    },
+    "p-171608e2bca0096f-1": {
+      "speakers": [
+        "u"
+      ],
+      "yo_decisions": []
+    },
+    "p-66e79f1e856cfbd0-1": {
+      "speakers": [
+        "u"
+      ],
+      "yo_decisions": []
+    },
+    "p-3537ebb87e0ac27c-1": {
+      "speakers": [
+        "u"
+      ],
+      "yo_decisions": []
+    },
+    "p-c4950e26d9e7c746-1": {
+      "speakers": [
+        "u"
+      ],
+      "yo_decisions": []
+    },
+    "p-15c1ecaa104f7b31-1": {
+      "speakers": [
+        "u"
+      ],
+      "yo_decisions": []
+    },
+    "p-5efa4c454569ede3-1": {
+      "speakers": [
+        "u"
+      ],
+      "yo_decisions": []
+    },
+    "p-eecda8131fe8101a-1": {
+      "yo_decisions": []
+    },
+    "p-8396030cdbed8c68-1": {
+      "yo_decisions": []
+    },
+    "p-f6092266801ed350-1": {
+      "yo_decisions": []
+    },
+    "p-9e58090b86e67f22-1": {
+      "yo_decisions": []
+    },
+    "p-193e5ccdc7fa9122-1": {
+      "yo_decisions": []
+    }
+  }
+}

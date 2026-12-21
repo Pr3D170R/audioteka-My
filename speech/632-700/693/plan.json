@@ -1,0 +1,368 @@
+{
+  "chapter": 693,
+  "source_sha256": "d2b6263ce833dc38fb00eb25326a3246dcc31968e5cac767e9fca6bfed65e577",
+  "paragraphs": {
+    "p-27c05543f3d1c4b9-1": {
+      "yo_decisions": []
+    },
+    "p-041c35fd3b975165-1": {
+      "yo_decisions": []
+    },
+    "p-4478017a97755e9c-1": {
+      "yo_decisions": []
+    },
+    "p-50832bb443ce9f11-1": {
+      "yo_decisions": [
+        {
+          "start": 0,
+          "from": "Тем",
+          "to": "Тем",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-d419b468c881106b-1": {
+      "yo_decisions": []
+    },
+    "p-b7140792ea31728b-1": {
+      "yo_decisions": [
+        {
+          "start": 170,
+          "from": "всем",
+          "to": "всем",
+          "reason": "Ручная проверка контекста"
+        }
+      ]
+    },
+    "p-937f3696e076df42-1": {
+      "speakers": [
+        "spring"
+      ],
+      "yo_decisions": []
+    },
+    "p-7559f444397cdd15-1": {
+      "yo_decisions": [
+        {
+          "start": 103,
+          "from": "Весны",
+          "to": "Весны",
+          "reason": "Ручная проверка контекста"
+        }
+      ]
+    },
+    "p-87ea2c8b60b2d77b-1": {
+      "yo_decisions": []
+    },
+    "p-af7c758e88419009-1": {
+      "yo_decisions": []
+    },
+    "p-736fe09bad394e3f-1": {
+      "yo_decisions": [
+        {
+          "start": 142,
+          "from": "Тем",
+          "to": "Тем",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        },
+        {
+          "start": 309,
+          "from": "тем",
+          "to": "тем",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-14ce21d01ee186c2-1": {
+      "yo_decisions": []
+    },
+    "p-5eb2eb99a68a0baa-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-0965b6a1cda75f44-1": {
+      "yo_decisions": []
+    },
+    "p-3b9793a7ae7a3552-1": {
+      "speakers": [
+        "w"
+      ],
+      "yo_decisions": []
+    },
+    "p-a92051eb19f3a432-1": {
+      "yo_decisions": []
+    },
+    "p-16d4dfb715f6f4f9-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-4936ecec6500ba86-1": {
+      "speakers": [
+        "w"
+      ],
+      "yo_decisions": []
+    },
+    "p-efed057c78e84216-1": {
+      "yo_decisions": []
+    },
+    "p-97ae872c1083dfd7-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-a85d29deea57c529-1": {
+      "yo_decisions": []
+    },
+    "p-24f416a414778297-1": {
+      "yo_decisions": []
+    },
+    "p-7346d2581d7bbc83-1": {
+      "yo_decisions": [
+        {
+          "start": 32,
+          "from": "все",
+          "to": "все",
+          "reason": "Ручная проверка контекста"
+        },
+        {
+          "start": 214,
+          "from": "Чем",
+          "to": "Чем",
+          "reason": "Ручная проверка контекста"
+        },
+        {
+          "start": 244,
+          "from": "тем",
+          "to": "тем",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-99e33bea6ae7c9d5-1": {
+      "speakers": [
+        "w"
+      ],
+      "yo_decisions": []
+    },
+    "p-9ab5c4a0b2b1a357-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-0bf041bef3cece1f-1": {
+      "speakers": [
+        "w"
+      ],
+      "yo_decisions": []
+    },
+    "p-77d0be812bd3a8ee-1": {
+      "speakers": [
+        "w"
+      ],
+      "yo_decisions": []
+    },
+    "p-a2c0787ffaa26882-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-0e579fe7bc986f09-1": {
+      "speakers": [
+        "w"
+      ],
+      "yo_decisions": []
+    },
+    "p-a7cd469c6f30a81f-1": {
+      "yo_decisions": [
+        {
+          "start": 201,
+          "from": "Тем",
+          "to": "Тем",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-de2d31c06170a1e8-1": {
+      "speakers": [
+        "w"
+      ],
+      "yo_decisions": [
+        {
+          "start": 506,
+          "from": "все",
+          "to": "все",
+          "reason": "Ручная проверка контекста"
+        }
+      ]
+    },
+    "p-a7b76bc6c7e8788e-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-6b1065e0e5729df1-1": {
+      "speakers": [
+        "w"
+      ],
+      "yo_decisions": []
+    },
+    "p-c93cddc69bbccb07-1": {
+      "yo_decisions": []
+    },
+    "p-82f06a83d54175b8-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-603c5932f1bc1798-1": {
+      "yo_decisions": []
+    },
+    "p-cb2e06d0fabbf043-1": {
+      "yo_decisions": [
+        {
+          "start": 166,
+          "from": "Тем",
+          "to": "Тем",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        },
+        {
+          "start": 362,
+          "from": "все",
+          "to": "все",
+          "reason": "Ручная проверка контекста"
+        }
+      ]
+    },
+    "p-e82c3824928eec38-1": {
+      "yo_decisions": []
+    },
+    "p-fe9fef5248fe7970-1": {
+      "yo_decisions": [
+        {
+          "start": 171,
+          "from": "Весны",
+          "to": "Весны",
+          "reason": "Ручная проверка контекста"
+        }
+      ]
+    },
+    "p-5e828a0317f61a2f-1": {
+      "yo_decisions": []
+    },
+    "p-b6a17834e111e31d-1": {
+      "segments": [
+        {
+          "start": 0,
+          "end": 307,
+          "role": "n",
+          "kind": "narration"
+        }
+      ],
+      "yo_decisions": [
+        {
+          "start": 246,
+          "from": "Все",
+          "to": "Все",
+          "reason": "Множественное число, не всё"
+        }
+      ]
+    },
+    "p-faff8e98aa8a6b60-1": {
+      "yo_decisions": []
+    },
+    "p-1e96099210dad4b9-1": {
+      "segments": [
+        {
+          "start": 0,
+          "end": 178,
+          "role": "n",
+          "kind": "narration"
+        }
+      ],
+      "yo_decisions": []
+    },
+    "p-7c9f8fdbb6f57792-1": {
+      "segments": [
+        {
+          "start": 0,
+          "end": 230,
+          "role": "n",
+          "kind": "narration"
+        }
+      ],
+      "yo_decisions": []
+    },
+    "p-219ba4441f6e870e-1": {
+      "segments": [
+        {
+          "start": 0,
+          "end": 193,
+          "role": "n",
+          "kind": "narration"
+        }
+      ],
+      "yo_decisions": []
+    },
+    "p-ca13a40ce32f733b-1": {
+      "segments": [
+        {
+          "start": 0,
+          "end": 470,
+          "role": "n",
+          "kind": "narration"
+        }
+      ],
+      "yo_decisions": [
+        {
+          "start": 186,
+          "from": "звезды",
+          "to": "звезды",
+          "reason": "Ручная проверка контекста"
+        }
+      ]
+    },
+    "p-1a35dfec393d62e5-1": {
+      "segments": [
+        {
+          "start": 0,
+          "end": 193,
+          "role": "n",
+          "kind": "narration"
+        }
+      ],
+      "yo_decisions": []
+    },
+    "p-9b5e85c2f396e55f-1": {
+      "segments": [
+        {
+          "start": 0,
+          "end": 627,
+          "role": "n",
+          "kind": "narration"
+        }
+      ],
+      "yo_decisions": []
+    },
+    "p-c7628d5688a8f795-1": {
+      "yo_decisions": [
+        {
+          "start": 28,
+          "from": "все",
+          "to": "все",
+          "reason": "Ручная проверка контекста"
+        }
+      ]
+    },
+    "p-6d64f2706802e742-1": {
+      "yo_decisions": []
+    }
+  }
+}

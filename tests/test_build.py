@@ -14,15 +14,24 @@ class CatalogueTests(unittest.TestCase):
  def setUp(self):
   self.temp=tempfile.TemporaryDirectory();self.addCleanup(self.temp.cleanup)
   self.root=Path(self.temp.name);self.cwd=Path.cwd();self.addCleanup(os.chdir,self.cwd)
-  for name in ('before-library.html','film-assets.json'):shutil.copyfile(ROOT/name,self.root/name)
+  for name in ('before-library.html','film-assets.json','additional-chapters.json'):shutil.copyfile(ROOT/name,self.root/name)
   shutil.copytree(ROOT/'public/cues',self.root/'public/cues')
   self.extra=json.loads((ROOT/'extra.json').read_text());self.assets=json.loads((ROOT/'release-assets.json').read_text())
   os.chdir(self.root)
  def test_valid_catalogue_preserves_numbers_and_versions(self):
   result=build_catalogue(self.extra,self.assets)
-  self.assertEqual([row['number'] for row in result],list(range(344,401+len(self.extra))))
+  self.assertEqual([row['number'] for row in result],list(range(344,401+len(self.extra)))+list(range(632,701)))
   self.assertEqual(result[500-344]['version'],'sha256:'+self.assets['500.mp3']['sha256'])
   self.assertTrue(result[500-344]['cueVersion'])
+  self.assertEqual(result[-1]['path'],'/700.mp3')
+  self.assertEqual(result[-1]['cues'],'/cues/700.json')
+ def test_missing_new_chapter_cues_are_rejected(self):
+  (self.root/'public/cues/700.json').unlink()
+  with self.assertRaises(FileNotFoundError):build_catalogue(self.extra,self.assets)
+ def test_duplicate_or_out_of_order_additional_number_is_rejected(self):
+  path=self.root/'additional-chapters.json';rows=json.loads(path.read_text())
+  rows[1]['number']=rows[0]['number'];path.write_text(json.dumps(rows))
+  with self.assertRaises(ValueError):build_catalogue(self.extra,self.assets)
  def test_corrupt_content_version_is_rejected(self):
   self.assets['500.mp3']['sha256']='bad'
   with self.assertRaises(ValueError):build_catalogue(self.extra,self.assets)

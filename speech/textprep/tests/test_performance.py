@@ -27,6 +27,13 @@ class PerformanceTests(unittest.TestCase):
         self.assertEqual(data,rebuilt)
         validate(data,json.loads((folder/'performance.json').read_text()))
 
+    def test_nonverbal_ellipsis_is_silence_without_loading_model(self):
+        from native_synth import NativeSynth
+        engine=NativeSynth('/missing-model')
+        raw=engine.generate('<speak>...</speak>','eugene')
+        self.assertEqual(raw,bytes(12000))
+        self.assertIsNone(engine.model)
+
     def test_template_blocks_until_reviewed(self):
         data=prepared();plan=template(data)
         with self.assertRaises(ValueError):validate(data,plan)

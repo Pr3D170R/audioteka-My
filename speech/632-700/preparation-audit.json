@@ -1,0 +1,637 @@
+{
+  "range": [
+    632,
+    700
+  ],
+  "prepared_chapters": 69,
+  "generated_chapters": 69,
+  "tests_passed": 32,
+  "source_coverage_checked": true,
+  "yo_unresolved": 0,
+  "attribution_method": "Имена и авторские ремарки; отдельные контекстные решения для неявных ответов и мыслей. Безымянные коллективные реплики озвучивает представитель u.",
+  "direction_method": "Контекст авторских ремарок, параметры SSML и сценические паузы; эмоция не управляется прямой нейронной командой.",
+  "listening_review": "pending_user",
+  "chapters": [
+    {
+      "chapter": 632,
+      "paragraphs": 56,
+      "segments": 92,
+      "editorial_edits": 18,
+      "pronunciation_changes": 122,
+      "yo_changes": 18,
+      "ready": true
+    },
+    {
+      "chapter": 633,
+      "paragraphs": 42,
+      "segments": 72,
+      "editorial_edits": 21,
+      "pronunciation_changes": 100,
+      "yo_changes": 10,
+      "ready": true
+    },
+    {
+      "chapter": 634,
+      "paragraphs": 57,
+      "segments": 87,
+      "editorial_edits": 19,
+      "pronunciation_changes": 93,
+      "yo_changes": 12,
+      "ready": true
+    },
+    {
+      "chapter": 635,
+      "paragraphs": 73,
+      "segments": 109,
+      "editorial_edits": 32,
+      "pronunciation_changes": 66,
+      "yo_changes": 10,
+      "ready": true
+    },
+    {
+      "chapter": 636,
+      "paragraphs": 34,
+      "segments": 40,
+      "editorial_edits": 3,
+      "pronunciation_changes": 87,
+      "yo_changes": 13,
+      "ready": true
+    },
+    {
+      "chapter": 637,
+      "paragraphs": 55,
+      "segments": 84,
+      "editorial_edits": 6,
+      "pronunciation_changes": 81,
+      "yo_changes": 9,
+      "ready": true
+    },
+    {
+      "chapter": 638,
+      "paragraphs": 50,
+      "segments": 72,
+      "editorial_edits": 15,
+      "pronunciation_changes": 96,
+      "yo_changes": 13,
+      "ready": true
+    },
+    {
+      "chapter": 639,
+      "paragraphs": 42,
+      "segments": 60,
+      "editorial_edits": 6,
+      "pronunciation_changes": 65,
+      "yo_changes": 16,
+      "ready": true
+    },
+    {
+      "chapter": 640,
+      "paragraphs": 50,
+      "segments": 78,
+      "editorial_edits": 3,
+      "pronunciation_changes": 85,
+      "yo_changes": 17,
+      "ready": true
+    },
+    {
+      "chapter": 641,
+      "paragraphs": 50,
+      "segments": 73,
+      "editorial_edits": 2,
+      "pronunciation_changes": 47,
+      "yo_changes": 18,
+      "ready": true
+    },
+    {
+      "chapter": 642,
+      "paragraphs": 65,
+      "segments": 100,
+      "editorial_edits": 5,
+      "pronunciation_changes": 48,
+      "yo_changes": 15,
+      "ready": true
+    },
+    {
+      "chapter": 643,
+      "paragraphs": 47,
+      "segments": 74,
+      "editorial_edits": 0,
+      "pronunciation_changes": 77,
+      "yo_changes": 20,
+      "ready": true
+    },
+    {
+      "chapter": 644,
+      "paragraphs": 50,
+      "segments": 65,
+      "editorial_edits": 5,
+      "pronunciation_changes": 65,
+      "yo_changes": 13,
+      "ready": true
+    },
+    {
+      "chapter": 645,
+      "paragraphs": 58,
+      "segments": 87,
+      "editorial_edits": 1,
+      "pronunciation_changes": 57,
+      "yo_changes": 12,
+      "ready": true
+    },
+    {
+      "chapter": 646,
+      "paragraphs": 61,
+      "segments": 96,
+      "editorial_edits": 4,
+      "pronunciation_changes": 57,
+      "yo_changes": 14,
+      "ready": true
+    },
+    {
+      "chapter": 647,
+      "paragraphs": 40,
+      "segments": 49,
+      "editorial_edits": 3,
+      "pronunciation_changes": 23,
+      "yo_changes": 15,
+      "ready": true
+    },
+    {
+      "chapter": 648,
+      "paragraphs": 60,
+      "segments": 74,
+      "editorial_edits": 0,
+      "pronunciation_changes": 18,
+      "yo_changes": 8,
+      "ready": true
+    },
+    {
+      "chapter": 649,
+      "paragraphs": 61,
+      "segments": 102,
+      "editorial_edits": 9,
+      "pronunciation_changes": 57,
+      "yo_changes": 16,
+      "ready": true
+    },
+    {
+      "chapter": 650,
+      "paragraphs": 47,
+      "segments": 59,
+      "editorial_edits": 6,
+      "pronunciation_changes": 50,
+      "yo_changes": 8,
+      "ready": true
+    },
+    {
+      "chapter": 651,
+      "paragraphs": 47,
+      "segments": 54,
+      "editorial_edits": 0,
+      "pronunciation_changes": 24,
+      "yo_changes": 8,
+      "ready": true
+    },
+    {
+      "chapter": 652,
+      "paragraphs": 49,
+      "segments": 53,
+      "editorial_edits": 3,
+      "pronunciation_changes": 26,
+      "yo_changes": 16,
+      "ready": true
+    },
+    {
+      "chapter": 653,
+      "paragraphs": 46,
+      "segments": 58,
+      "editorial_edits": 1,
+      "pronunciation_changes": 38,
+      "yo_changes": 16,
+      "ready": true
+    },
+    {
+      "chapter": 654,
+      "paragraphs": 43,
+      "segments": 55,
+      "editorial_edits": 0,
+      "pronunciation_changes": 37,
+      "yo_changes": 15,
+      "ready": true
+    },
+    {
+      "chapter": 655,
+      "paragraphs": 51,
+      "segments": 61,
+      "editorial_edits": 5,
+      "pronunciation_changes": 46,
+      "yo_changes": 12,
+      "ready": true
+    },
+    {
+      "chapter": 656,
+      "paragraphs": 47,
+      "segments": 50,
+      "editorial_edits": 1,
+      "pronunciation_changes": 26,
+      "yo_changes": 16,
+      "ready": true
+    },
+    {
+      "chapter": 657,
+      "paragraphs": 57,
+      "segments": 80,
+      "editorial_edits": 7,
+      "pronunciation_changes": 52,
+      "yo_changes": 16,
+      "ready": true
+    },
+    {
+      "chapter": 658,
+      "paragraphs": 59,
+      "segments": 95,
+      "editorial_edits": 2,
+      "pronunciation_changes": 45,
+      "yo_changes": 10,
+      "ready": true
+    },
+    {
+      "chapter": 659,
+      "paragraphs": 64,
+      "segments": 88,
+      "editorial_edits": 3,
+      "pronunciation_changes": 24,
+      "yo_changes": 9,
+      "ready": true
+    },
+    {
+      "chapter": 660,
+      "paragraphs": 57,
+      "segments": 77,
+      "editorial_edits": 2,
+      "pronunciation_changes": 21,
+      "yo_changes": 12,
+      "ready": true
+    },
+    {
+      "chapter": 661,
+      "paragraphs": 55,
+      "segments": 60,
+      "editorial_edits": 1,
+      "pronunciation_changes": 10,
+      "yo_changes": 11,
+      "ready": true
+    },
+    {
+      "chapter": 662,
+      "paragraphs": 45,
+      "segments": 49,
+      "editorial_edits": 0,
+      "pronunciation_changes": 9,
+      "yo_changes": 20,
+      "ready": true
+    },
+    {
+      "chapter": 663,
+      "paragraphs": 47,
+      "segments": 66,
+      "editorial_edits": 4,
+      "pronunciation_changes": 12,
+      "yo_changes": 9,
+      "ready": true
+    },
+    {
+      "chapter": 664,
+      "paragraphs": 59,
+      "segments": 94,
+      "editorial_edits": 1,
+      "pronunciation_changes": 26,
+      "yo_changes": 16,
+      "ready": true
+    },
+    {
+      "chapter": 665,
+      "paragraphs": 47,
+      "segments": 61,
+      "editorial_edits": 10,
+      "pronunciation_changes": 44,
+      "yo_changes": 14,
+      "ready": true
+    },
+    {
+      "chapter": 666,
+      "paragraphs": 56,
+      "segments": 63,
+      "editorial_edits": 0,
+      "pronunciation_changes": 11,
+      "yo_changes": 22,
+      "ready": true
+    },
+    {
+      "chapter": 667,
+      "paragraphs": 70,
+      "segments": 91,
+      "editorial_edits": 0,
+      "pronunciation_changes": 24,
+      "yo_changes": 11,
+      "ready": true
+    },
+    {
+      "chapter": 668,
+      "paragraphs": 75,
+      "segments": 111,
+      "editorial_edits": 3,
+      "pronunciation_changes": 19,
+      "yo_changes": 9,
+      "ready": true
+    },
+    {
+      "chapter": 669,
+      "paragraphs": 61,
+      "segments": 94,
+      "editorial_edits": 1,
+      "pronunciation_changes": 78,
+      "yo_changes": 8,
+      "ready": true
+    },
+    {
+      "chapter": 670,
+      "paragraphs": 60,
+      "segments": 94,
+      "editorial_edits": 4,
+      "pronunciation_changes": 38,
+      "yo_changes": 11,
+      "ready": true
+    },
+    {
+      "chapter": 671,
+      "paragraphs": 56,
+      "segments": 69,
+      "editorial_edits": 2,
+      "pronunciation_changes": 18,
+      "yo_changes": 7,
+      "ready": true
+    },
+    {
+      "chapter": 672,
+      "paragraphs": 80,
+      "segments": 115,
+      "editorial_edits": 4,
+      "pronunciation_changes": 25,
+      "yo_changes": 12,
+      "ready": true
+    },
+    {
+      "chapter": 673,
+      "paragraphs": 58,
+      "segments": 84,
+      "editorial_edits": 1,
+      "pronunciation_changes": 48,
+      "yo_changes": 13,
+      "ready": true
+    },
+    {
+      "chapter": 674,
+      "paragraphs": 53,
+      "segments": 80,
+      "editorial_edits": 0,
+      "pronunciation_changes": 7,
+      "yo_changes": 14,
+      "ready": true
+    },
+    {
+      "chapter": 675,
+      "paragraphs": 47,
+      "segments": 68,
+      "editorial_edits": 2,
+      "pronunciation_changes": 12,
+      "yo_changes": 14,
+      "ready": true
+    },
+    {
+      "chapter": 676,
+      "paragraphs": 55,
+      "segments": 61,
+      "editorial_edits": 4,
+      "pronunciation_changes": 10,
+      "yo_changes": 14,
+      "ready": true
+    },
+    {
+      "chapter": 677,
+      "paragraphs": 51,
+      "segments": 75,
+      "editorial_edits": 4,
+      "pronunciation_changes": 18,
+      "yo_changes": 11,
+      "ready": true
+    },
+    {
+      "chapter": 678,
+      "paragraphs": 45,
+      "segments": 66,
+      "editorial_edits": 4,
+      "pronunciation_changes": 66,
+      "yo_changes": 16,
+      "ready": true
+    },
+    {
+      "chapter": 679,
+      "paragraphs": 55,
+      "segments": 82,
+      "editorial_edits": 8,
+      "pronunciation_changes": 3,
+      "yo_changes": 17,
+      "ready": true
+    },
+    {
+      "chapter": 680,
+      "paragraphs": 62,
+      "segments": 74,
+      "editorial_edits": 2,
+      "pronunciation_changes": 1,
+      "yo_changes": 21,
+      "ready": true
+    },
+    {
+      "chapter": 681,
+      "paragraphs": 45,
+      "segments": 47,
+      "editorial_edits": 7,
+      "pronunciation_changes": 17,
+      "yo_changes": 10,
+      "ready": true
+    },
+    {
+      "chapter": 682,
+      "paragraphs": 44,
+      "segments": 51,
+      "editorial_edits": 3,
+      "pronunciation_changes": 38,
+      "yo_changes": 13,
+      "ready": true
+    },
+    {
+      "chapter": 683,
+      "paragraphs": 42,
+      "segments": 58,
+      "editorial_edits": 2,
+      "pronunciation_changes": 29,
+      "yo_changes": 10,
+      "ready": true
+    },
+    {
+      "chapter": 684,
+      "paragraphs": 57,
+      "segments": 65,
+      "editorial_edits": 2,
+      "pronunciation_changes": 28,
+      "yo_changes": 4,
+      "ready": true
+    },
+    {
+      "chapter": 685,
+      "paragraphs": 42,
+      "segments": 67,
+      "editorial_edits": 4,
+      "pronunciation_changes": 40,
+      "yo_changes": 11,
+      "ready": true
+    },
+    {
+      "chapter": 686,
+      "paragraphs": 46,
+      "segments": 48,
+      "editorial_edits": 0,
+      "pronunciation_changes": 25,
+      "yo_changes": 16,
+      "ready": true
+    },
+    {
+      "chapter": 687,
+      "paragraphs": 38,
+      "segments": 44,
+      "editorial_edits": 1,
+      "pronunciation_changes": 45,
+      "yo_changes": 12,
+      "ready": true
+    },
+    {
+      "chapter": 688,
+      "paragraphs": 59,
+      "segments": 91,
+      "editorial_edits": 0,
+      "pronunciation_changes": 54,
+      "yo_changes": 14,
+      "ready": true
+    },
+    {
+      "chapter": 689,
+      "paragraphs": 41,
+      "segments": 51,
+      "editorial_edits": 0,
+      "pronunciation_changes": 41,
+      "yo_changes": 7,
+      "ready": true
+    },
+    {
+      "chapter": 690,
+      "paragraphs": 58,
+      "segments": 85,
+      "editorial_edits": 0,
+      "pronunciation_changes": 36,
+      "yo_changes": 10,
+      "ready": true
+    },
+    {
+      "chapter": 691,
+      "paragraphs": 50,
+      "segments": 70,
+      "editorial_edits": 1,
+      "pronunciation_changes": 31,
+      "yo_changes": 9,
+      "ready": true
+    },
+    {
+      "chapter": 692,
+      "paragraphs": 65,
+      "segments": 108,
+      "editorial_edits": 1,
+      "pronunciation_changes": 58,
+      "yo_changes": 9,
+      "ready": true
+    },
+    {
+      "chapter": 693,
+      "paragraphs": 50,
+      "segments": 67,
+      "editorial_edits": 0,
+      "pronunciation_changes": 56,
+      "yo_changes": 17,
+      "ready": true
+    },
+    {
+      "chapter": 694,
+      "paragraphs": 32,
+      "segments": 35,
+      "editorial_edits": 1,
+      "pronunciation_changes": 29,
+      "yo_changes": 16,
+      "ready": true
+    },
+    {
+      "chapter": 695,
+      "paragraphs": 51,
+      "segments": 70,
+      "editorial_edits": 3,
+      "pronunciation_changes": 34,
+      "yo_changes": 8,
+      "ready": true
+    },
+    {
+      "chapter": 696,
+      "paragraphs": 50,
+      "segments": 77,
+      "editorial_edits": 1,
+      "pronunciation_changes": 26,
+      "yo_changes": 7,
+      "ready": true
+    },
+    {
+      "chapter": 697,
+      "paragraphs": 57,
+      "segments": 59,
+      "editorial_edits": 1,
+      "pronunciation_changes": 8,
+      "yo_changes": 17,
+      "ready": true
+    },
+    {
+      "chapter": 698,
+      "paragraphs": 48,
+      "segments": 76,
+      "editorial_edits": 0,
+      "pronunciation_changes": 18,
+      "yo_changes": 16,
+      "ready": true
+    },
+    {
+      "chapter": 699,
+      "paragraphs": 50,
+      "segments": 59,
+      "editorial_edits": 1,
+      "pronunciation_changes": 9,
+      "yo_changes": 11,
+      "ready": true
+    },
+    {
+      "chapter": 700,
+      "paragraphs": 47,
+      "segments": 62,
+      "editorial_edits": 0,
+      "pronunciation_changes": 27,
+      "yo_changes": 12,
+      "ready": true
+    }
+  ]
+}
