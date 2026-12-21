@@ -49,6 +49,7 @@ def main():
     for seconds in [0,durations[n]*.3,durations[n]*.65,durations[n]*.95]:
      page.evaluate("seconds=>{const s=document.querySelector('#seek');s.value=seconds;s.dispatchEvent(new Event('input'))}",seconds);page.wait_for_timeout(80)
      panel=page.locator('#textPanel').bounding_box();line=page.locator('#textLines [aria-current]').bounding_box();assert line and panel
+     assert panel['width']>=120,(n,width,font,'player column collapsed',panel)
      assert line['height']<=panel['height']*.52+3,(n,width,font,'line too tall',line,panel)
      assert line['y']>=panel['y']-2 and line['y']+line['height']<=panel['y']+panel['height']+2,(n,width,font,'active text clipped')
      assert page.locator('#textLines p').count()<=11

@@ -77,6 +77,14 @@ class BrowserPlayerTests(unittest.TestCase):
   self.page.select_option('#voiceVariant','film')
   self.assertIn('/film/500.mp3',self.page.locator('#audio').get_attribute('src'))
   self.assertEqual(self.errors,[])
+ def test_long_chapter_option_does_not_collapse_landscape_player(self):
+  last=json.loads((ROOT/'additional-chapters.json').read_text())[-1]['number']
+  self.tracks=[{'id':'long','book':'king','num':last+1,'title':'Очень длинное название главы '*30,'duration':600,'size':4}]
+  self.page.set_viewport_size({'width':844,'height':390})
+  self.open(608)
+  self.page.click('#textToggle');self.page.wait_for_selector('#textLines [aria-current]')
+  self.assertGreater(self.page.locator('#textPanel').bounding_box()['width'],200)
+  self.assertEqual(self.errors,[])
  def test_sparse_chapters_keep_paths_prompter_and_stable_progress(self):
   last=json.loads((ROOT/'additional-chapters.json').read_text())[-1]
   gap=last['number']+1

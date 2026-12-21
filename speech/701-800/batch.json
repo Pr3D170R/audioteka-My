@@ -339,41 +339,56 @@
       "chapter": 731,
       "title": "Глава 731. Не собираясь прорываться",
       "source": "731/source.txt",
-      "status": "prepared",
+      "status": "uploaded_verified",
       "text_checked": true,
-      "listening_review": "not_rendered"
+      "listening_review": "pending_user",
+      "duration_seconds": 614.4195,
+      "audio_sha256": "aa18bbfeac84a34512cab0cb545169b91095a232668084614b4376d9542fcf74",
+      "full_decode_checked": true
     },
     {
       "chapter": 732,
       "title": "Глава 732. Именно так сражаются Боги",
       "source": "732/source.txt",
-      "status": "prepared",
+      "status": "uploaded_verified",
       "text_checked": true,
-      "listening_review": "not_rendered"
+      "listening_review": "pending_user",
+      "duration_seconds": 643.7079166666666,
+      "audio_sha256": "cdd6a895b00c816154ef1f824fec703378931b26782fd5196b17c5984c1aed7a",
+      "full_decode_checked": true
     },
     {
       "chapter": 733,
       "title": "Глава 733. Больше урона",
       "source": "733/source.txt",
-      "status": "prepared",
+      "status": "uploaded_verified",
       "text_checked": true,
-      "listening_review": "not_rendered"
+      "listening_review": "pending_user",
+      "duration_seconds": 610.2835,
+      "audio_sha256": "ab4309996008a60d5be1725b2a30329e46eb661891f43fd1ec53b99de6230ef7",
+      "full_decode_checked": true
     },
     {
       "chapter": 734,
       "title": "Глава 734. Привлечение внимания разгневанного босса",
       "source": "734/source.txt",
-      "status": "prepared",
+      "status": "uploaded_verified",
       "text_checked": true,
-      "listening_review": "not_rendered"
+      "listening_review": "pending_user",
+      "duration_seconds": 626.083125,
+      "audio_sha256": "b7cb282c8dc35af4e0c079cc4715a36e28a1c4a1ca1f931e114839a0becb2d21",
+      "full_decode_checked": true
     },
     {
       "chapter": 735,
       "title": "Глава 735. Он вернулся",
       "source": "735/source.txt",
-      "status": "prepared",
+      "status": "uploaded_verified",
       "text_checked": true,
-      "listening_review": "not_rendered"
+      "listening_review": "pending_user",
+      "duration_seconds": 625.6665,
+      "audio_sha256": "8ca8b7951d1a22117afd1c3faeaa2ef3a7da9e1392272812ab7979530263e9b4",
+      "full_decode_checked": true
     },
     {
       "chapter": 736,
@@ -829,33 +844,45 @@
       "chapter": 781,
       "title": "Глава 781. Изи Бро",
       "source": "781/source.txt",
-      "status": "prepared",
+      "status": "uploaded_verified",
       "text_checked": true,
-      "listening_review": "not_rendered"
+      "listening_review": "pending_user",
+      "duration_seconds": 591.4125833333334,
+      "audio_sha256": "b976a860bac4f4ba744adad14f8cb49aa2d24cc13ca07abb8010fcb8ab604756",
+      "full_decode_checked": true
     },
     {
       "chapter": 782,
       "title": "Глава 782. Отраднее разделить вместе потерю лица, чем переживать её в одиночестве!",
       "source": "782/source.txt",
-      "status": "prepared",
+      "status": "uploaded_verified",
       "text_checked": true,
-      "listening_review": "not_rendered"
+      "listening_review": "pending_user",
+      "duration_seconds": 661.80475,
+      "audio_sha256": "873db45691cdb51de873601569504b3a9f4d21d261a8c4d7f1c3ae124dce6eb8",
+      "full_decode_checked": true
     },
     {
       "chapter": 783,
       "title": "Глава 783. Не на том же уровне",
       "source": "783/source.txt",
-      "status": "prepared",
+      "status": "uploaded_verified",
       "text_checked": true,
-      "listening_review": "not_rendered"
+      "listening_review": "pending_user",
+      "duration_seconds": 646.3715416666666,
+      "audio_sha256": "915fc3a42f1f8591957f3d1c4873eadf8265a9cf610166eb76316c691b590bac",
+      "full_decode_checked": true
     },
     {
       "chapter": 784,
       "title": "Глава 784. Новые высоты",
       "source": "784/source.txt",
-      "status": "prepared",
+      "status": "uploaded_verified",
       "text_checked": true,
-      "listening_review": "not_rendered"
+      "listening_review": "pending_user",
+      "duration_seconds": 610.215,
+      "audio_sha256": "71e45613448b5d8fc19866f8ba4595ddfe9b23f19eedfbb95a27e673c1a9ca4b",
+      "full_decode_checked": true
     },
     {
       "chapter": 785,

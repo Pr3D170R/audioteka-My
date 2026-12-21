@@ -58,6 +58,9 @@
 @media(prefers-reduced-motion:reduce){#textLines,#textLines p{transition:none}}
 
 #zipParts{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:8px}#zipParts button{padding:8px 12px}
+
+/* Long chapter options must not consume the audio player's grid column. */
+@media(min-width:801px){main{grid-template-columns:minmax(0,1fr) minmax(0,1.05fr)}main>section{min-width:0}}
 </style>
 <header><div><small>АУДИОКНИГА</small><h1>Аватар Короля</h1></div><button id="archive" hidden>↓ Скачать</button></header>
 <dialog id="zipDialog" aria-labelledby="zipTitle">

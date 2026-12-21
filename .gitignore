@@ -23,3 +23,4 @@ speech/701-800/.cache/
 speech/701-800/**/*.mp3
 speech/701-800/**/*.pcm
 speech/701-800/.batch.lock
+speech/701-800/**/*.json.tmp
