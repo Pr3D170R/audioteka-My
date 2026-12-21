@@ -1,0 +1,5 @@
+__pycache__/
+*.pcm
+*.mp3
+*.tar.gz
+*.upload

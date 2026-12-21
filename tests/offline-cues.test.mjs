@@ -36,6 +36,7 @@ function player({voice='old',failDelete=null,failKeys=false}={}){
  let activeVoice=voice,networkCalls=0
  const context=vm.createContext({
   URL,Request,Response,Map,Number,Array,Error,encodeURIComponent,
+  staticCatalogue:[500,501,620,631].map(number=>({number,cues:'/cues/'+number+'.json'})),
   parsedCues:new Map(),book:'king',numbers:[500],names:['Глава'],data,cache,saved,savedVersions,
   navigator:{onLine:false,serviceWorker:{controller:{}}},me:{globalLimit:50},
   keyFor:()=>activeVoice==='old'?'/500.mp3':'/film/500.mp3',
@@ -149,4 +150,11 @@ test('offline legacy cues are not mistaken for the current online version',async
  p.context.fetch=async()=>Response.json([[0,'Обновлённый текст']])
  assert.deepEqual(await p.run('readCues(0,true)'),[[0,'Обновлённый текст']])
  assert.equal(p.entries.get('/cues/500.json').headers.get('x-cue-version'),'new-version')
+})
+
+test('new chapters get offline cues from the catalogue without a hardcoded upper bound',()=>{
+ const p=player()
+ assert.equal(p.run("cuePathForAudio('/631.mp3')"),'/cues/631.json')
+ assert.equal(p.run("cuePathForAudio('/632.mp3')"),null)
+ assert.equal(p.run("cuePathForAudio('/track/upload-id')"),null)
 })

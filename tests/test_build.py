@@ -20,7 +20,7 @@ class CatalogueTests(unittest.TestCase):
   os.chdir(self.root)
  def test_valid_catalogue_preserves_numbers_and_versions(self):
   result=build_catalogue(self.extra,self.assets)
-  self.assertEqual([row['number'] for row in result],list(range(344,621)))
+  self.assertEqual([row['number'] for row in result],list(range(344,401+len(self.extra))))
   self.assertEqual(result[500-344]['version'],'sha256:'+self.assets['500.mp3']['sha256'])
   self.assertTrue(result[500-344]['cueVersion'])
  def test_corrupt_content_version_is_rejected(self):

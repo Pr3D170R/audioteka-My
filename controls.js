@@ -1,9 +1,9 @@
-// Both current voices share the same timeline. Only these static audio paths
-// depend on /cues/<chapter>.json; uploads and other chapters are independent.
+// Cue availability comes from the same versioned catalogue as the audio.
+// Uploaded tracks remain independent from the static book timeline.
 function cuePathForAudio(path){
  const match=/^\/(?:film\/)?(\d+)\.mp3$/.exec(path)
  const number=Number(match?.[1])
- return number>=460&&number<=620?'/cues/'+number+'.json':null
+ return staticCatalogue.find(entry=>entry.number===number)?.cues||null
 }
 async function deleteSavedChapter(index){
  const key=keyFor(index),text=cuePathForAudio(key)

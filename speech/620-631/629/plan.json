@@ -1,0 +1,399 @@
+{
+  "chapter": 629,
+  "source_sha256": "f2f4000ebbdfb9871b1b6ebb0c0069d7e1feaaa0af7d40c431a3afc18695d4a2",
+  "review_status": "assistant_context_review",
+  "paragraphs": {
+    "p-18e3111cc112231c-1": {
+      "speakers": [
+        "W"
+      ]
+    },
+    "p-67e3aa82e6431f2f-1": {
+      "speakers": [
+        "W"
+      ]
+    },
+    "p-1da803e05877ceba-1": {
+      "speakers": [
+        "W"
+      ]
+    },
+    "p-54958dd1936f5201-1": {
+      "speakers": [
+        "C"
+      ]
+    },
+    "p-80b37e1f44ff8dcb-1": {
+      "speakers": [
+        "E"
+      ]
+    },
+    "p-d29aa25f5ccc5877-1": {
+      "speakers": [
+        "L"
+      ]
+    },
+    "p-dd194b0c090ecac4-1": {
+      "speakers": [
+        "W"
+      ]
+    },
+    "p-c0300ad60c28e302-1": {
+      "speakers": [
+        "E"
+      ]
+    },
+    "p-0d6560bd0d49497a-1": {
+      "speakers": [
+        "L"
+      ]
+    },
+    "p-5daf3b9b5ffe50ee-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": [
+        {
+          "start": 119,
+          "from": "тем",
+          "to": "тем",
+          "reason": "Местоимение/союз, имя Тёма по сюжету отсутствует"
+        }
+      ]
+    },
+    "p-d2281f6cd34b4d7a-1": {
+      "speakers": [
+        "L"
+      ]
+    },
+    "p-0c84f3bc000c6f81-1": {
+      "speakers": [
+        "v"
+      ]
+    },
+    "p-6972db5f0e7e172e-1": {
+      "speakers": [
+        "L"
+      ]
+    },
+    "p-da6704603103fed8-1": {
+      "speakers": [
+        "E"
+      ]
+    },
+    "p-a705dd636d61ab39-1": {
+      "speakers": [
+        "L"
+      ]
+    },
+    "p-8ef65580957deaea-1": {
+      "speakers": [
+        "W"
+      ]
+    },
+    "p-f38cdffff365eece-1": {
+      "speakers": [
+        "C"
+      ]
+    },
+    "p-301f3246827f7b5e-1": {
+      "speakers": [
+        "E"
+      ]
+    },
+    "p-538f5264e79cbfbf-1": {
+      "speakers": [
+        "L"
+      ]
+    },
+    "p-93493cb80a2a090a-1": {
+      "speakers": [
+        "W"
+      ],
+      "edits": [
+        {
+          "from": "Вэй Чэй",
+          "to": "Вэй Чэнь",
+          "reason": "Контекстная проверка: согласование/явная опечатка без изменения сюжета"
+        }
+      ]
+    },
+    "p-959bd65bd7b9c69c-1": {
+      "speakers": [
+        "luo"
+      ]
+    },
+    "p-7fd73d1f5218082e-1": {
+      "speakers": [
+        "E"
+      ]
+    },
+    "p-966dedfb4d8708f8-1": {
+      "speakers": [
+        "luo"
+      ]
+    },
+    "p-2d93ad5b0746ee98-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": [
+        {
+          "start": 72,
+          "from": "теме",
+          "to": "теме",
+          "reason": "Тема разговора, не личное имя Тёма"
+        }
+      ]
+    },
+    "p-6eface42d54cdb95-1": {
+      "speakers": [
+        "luo"
+      ]
+    },
+    "p-a9cf6fd715d15880-1": {
+      "speakers": [
+        "E"
+      ]
+    },
+    "p-d25368c9c6d801eb-1": {
+      "speakers": [
+        "luo"
+      ]
+    },
+    "p-c2bde9c3abea0ec5-1": {
+      "speakers": [
+        "E"
+      ]
+    },
+    "p-7a4a3fc964347413-1": {
+      "speakers": [
+        "luo"
+      ]
+    },
+    "p-2205d615e9ff343b-1": {
+      "speakers": [
+        "E"
+      ]
+    },
+    "p-58da7026c995ad9c-1": {
+      "speakers": [
+        "luo"
+      ]
+    },
+    "p-3c3155d4481fff6c-1": {
+      "speakers": [
+        "E"
+      ]
+    },
+    "p-25b30828436c4b08-1": {
+      "speakers": [
+        "luo"
+      ]
+    },
+    "p-923fd1cf049f1345-1": {
+      "speakers": [
+        "E"
+      ]
+    },
+    "p-40b913d20b8fcfa9-1": {
+      "speakers": [
+        "luo"
+      ],
+      "yo_decisions": [
+        {
+          "start": 297,
+          "from": "Тем",
+          "to": "Тем",
+          "reason": "Местоимение/союз, имя Тёма по сюжету отсутствует"
+        }
+      ]
+    },
+    "p-4012a2458acdf3e1-1": {
+      "segments": [
+        {
+          "start": 0,
+          "end": 129,
+          "role": "n",
+          "kind": "narration"
+        }
+      ]
+    },
+    "p-c493f10364f3f13f-1": {
+      "segments": [
+        {
+          "start": 0,
+          "end": 291,
+          "role": "n",
+          "kind": "narration"
+        }
+      ]
+    },
+    "p-9e6fb1680ccfa2fe-1": {
+      "speakers": [
+        "luo"
+      ]
+    },
+    "p-0c4f81128d5c9e38-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": [
+        {
+          "start": 209,
+          "from": "тем",
+          "to": "тем",
+          "reason": "Местоимение/союз, имя Тёма по сюжету отсутствует"
+        }
+      ]
+    },
+    "p-faccc8f3611166c1-1": {
+      "speakers": [
+        "luo"
+      ]
+    },
+    "p-3018f6779349790c-1": {
+      "speakers": [
+        "E"
+      ]
+    },
+    "p-e71b84d8fa9f91db-1": {
+      "speakers": [
+        "luo"
+      ]
+    },
+    "p-afdc77443e8efed5-1": {
+      "speakers": [
+        "E"
+      ]
+    },
+    "p-ebaf4145d942c777-1": {
+      "speakers": [
+        "luo"
+      ]
+    },
+    "p-fcacbf8e837bf4d1-1": {
+      "speakers": [
+        "E"
+      ]
+    },
+    "p-60e0dbdffe91cc70-1": {
+      "speakers": [
+        "luo"
+      ]
+    },
+    "p-c9d19cba8eef6269-1": {
+      "speakers": [
+        "E"
+      ]
+    },
+    "p-9e47aa018a6c35a0-1": {
+      "speakers": [
+        "luo"
+      ],
+      "edits": [
+        {
+          "from": "Если понадобиться больше",
+          "to": "Если понадобится больше",
+          "reason": "Контекстная проверка: согласование/явная опечатка без изменения сюжета"
+        }
+      ]
+    },
+    "p-bc0ff069e0f2eb12-1": {
+      "speakers": [
+        "E"
+      ]
+    },
+    "p-43f9352bed1bca6f-1": {
+      "speakers": [
+        "luo"
+      ]
+    },
+    "p-32080dd273c41077-1": {
+      "speakers": [
+        "E"
+      ]
+    },
+    "p-2f603a7f6f2cdbe6-1": {
+      "speakers": [
+        "luo"
+      ]
+    },
+    "p-45b3ffa5d3c678f0-1": {
+      "yo_decisions": [
+        {
+          "start": 122,
+          "from": "тем",
+          "to": "тем",
+          "reason": "Местоимение/союз, имя Тёма по сюжету отсутствует"
+        },
+        {
+          "start": 387,
+          "from": "все",
+          "to": "все",
+          "reason": "Все/всем относится к людям, персонажам, предметам или совокупности, не «всё/во всём»"
+        }
+      ]
+    },
+    "p-0e48361224d37143-1": {
+      "yo_decisions": [
+        {
+          "start": 28,
+          "from": "всем",
+          "to": "всем",
+          "reason": "Все/всем относится к людям, персонажам, предметам или совокупности, не «всё/во всём»"
+        }
+      ]
+    },
+    "p-86a281a187539927-1": {
+      "yo_decisions": [
+        {
+          "start": 107,
+          "from": "Все",
+          "to": "Все",
+          "reason": "Все/всем относится к людям, персонажам, предметам или совокупности, не «всё/во всём»"
+        }
+      ]
+    },
+    "p-37b7d2e0756c8d2f-1": {
+      "yo_decisions": [
+        {
+          "start": 151,
+          "from": "тем",
+          "to": "тем",
+          "reason": "Местоимение/союз, имя Тёма по сюжету отсутствует"
+        }
+      ]
+    },
+    "p-44cbb83a3ec18f76-1": {
+      "yo_decisions": [
+        {
+          "start": 242,
+          "from": "всем",
+          "to": "всем",
+          "reason": "Творительный падеж после «за»: за всем происходящим, е сохраняется"
+        }
+      ]
+    },
+    "p-353c4388a0c8e345-1": {
+      "yo_decisions": [
+        {
+          "start": 61,
+          "from": "тем",
+          "to": "тем",
+          "reason": "Местоимение/союз, имя Тёма по сюжету отсутствует"
+        }
+      ]
+    },
+    "p-e9ca25469bfae00b-1": {
+      "yo_decisions": [
+        {
+          "start": 190,
+          "from": "тем",
+          "to": "тем",
+          "reason": "Местоимение/союз, имя Тёма по сюжету отсутствует"
+        }
+      ]
+    }
+  }
+}

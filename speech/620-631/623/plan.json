@@ -1,0 +1,452 @@
+{
+  "chapter": 623,
+  "source_sha256": "fded3e087ac097ba93d12ad026f004a2745c314d96195f6dce06a305424ba8d4",
+  "review_status": "assistant_context_review",
+  "paragraphs": {
+    "p-9c3d7cc6bcf6a578-1": {
+      "speakers": [
+        "M"
+      ]
+    },
+    "p-06205dee4818ef89-1": {
+      "segments": [
+        {
+          "start": 0,
+          "end": 42,
+          "role": "M",
+          "kind": "speech"
+        },
+        {
+          "start": 42,
+          "end": 539,
+          "role": "n",
+          "kind": "narration"
+        }
+      ]
+    },
+    "p-7bfcf96bc1d10a07-1": {
+      "speakers": [
+        "E"
+      ]
+    },
+    "p-77eae523de1c4646-1": {
+      "speakers": [
+        "W"
+      ]
+    },
+    "p-96d956bd8375e4a3-1": {
+      "speakers": [
+        "E"
+      ]
+    },
+    "p-081f650005372b23-1": {
+      "speakers": [
+        "W"
+      ]
+    },
+    "p-ec9e113761530e7c-1": {
+      "speakers": [
+        "M"
+      ]
+    },
+    "p-84eca5c0979a062f-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": [
+        {
+          "start": 30,
+          "from": "Все",
+          "to": "Все",
+          "reason": "Все/всем относится к людям, персонажам, предметам или совокупности, не «всё/во всём»"
+        },
+        {
+          "start": 59,
+          "from": "всем",
+          "to": "всем",
+          "reason": "Все/всем относится к людям, персонажам, предметам или совокупности, не «всё/во всём»"
+        }
+      ]
+    },
+    "p-e5c733c321334038-1": {
+      "speakers": [
+        "W"
+      ],
+      "yo_decisions": [
+        {
+          "start": 276,
+          "from": "всем",
+          "to": "всем",
+          "reason": "Творительный падеж после «за»: за всем происходящим, е сохраняется"
+        }
+      ]
+    },
+    "p-d63b9973c63fbd2b-1": {
+      "speakers": [
+        "M"
+      ]
+    },
+    "p-7bef6503fdc523ab-1": {
+      "speakers": [
+        "E"
+      ]
+    },
+    "p-03d9952fcb0f0c9f-1": {
+      "speakers": [
+        "M"
+      ]
+    },
+    "p-ad50950820b96582-1": {
+      "speakers": [
+        "E"
+      ]
+    },
+    "p-44ddc34a4a6be765-1": {
+      "speakers": [
+        "M"
+      ]
+    },
+    "p-dc07247d277e90a5-1": {
+      "speakers": [
+        "E"
+      ]
+    },
+    "p-20aac9a01ccb6175-1": {
+      "speakers": [
+        "M"
+      ]
+    },
+    "p-ea736c256ed946d2-1": {
+      "speakers": [
+        "E"
+      ]
+    },
+    "p-0c09432c76ff8828-1": {
+      "speakers": [
+        "E"
+      ]
+    },
+    "p-6d1e8802c592f5a9-1": {
+      "speakers": [
+        "W"
+      ],
+      "yo_decisions": [
+        {
+          "start": 358,
+          "from": "тем",
+          "to": "тем",
+          "reason": "Местоимение/союз, имя Тёма по сюжету отсутствует"
+        }
+      ]
+    },
+    "p-293d371a5cc7e4e6-1": {
+      "speakers": [
+        "M"
+      ]
+    },
+    "p-2a1acb41bd1ea816-1": {
+      "speakers": [
+        "E"
+      ]
+    },
+    "p-acb19da752825fab-1": {
+      "speakers": [
+        "M"
+      ]
+    },
+    "p-a7fcad100fef89d9-1": {
+      "speakers": [
+        "E"
+      ]
+    },
+    "p-541486424537b2f6-1": {
+      "speakers": [
+        "M"
+      ]
+    },
+    "p-cb7ae1fd3831a639-1": {
+      "speakers": [
+        "E"
+      ]
+    },
+    "p-21840ae07af42ad5-1": {
+      "speakers": [
+        "W"
+      ]
+    },
+    "p-af920d5c108c05d3-1": {
+      "speakers": [
+        "E"
+      ]
+    },
+    "p-c5be3a6547120887-1": {
+      "speakers": [
+        "W"
+      ]
+    },
+    "p-9fce29d55dc5e1bd-1": {
+      "speakers": [
+        "E"
+      ]
+    },
+    "p-79723669d7bc66d6-1": {
+      "speakers": [
+        "W"
+      ]
+    },
+    "p-0bd9cb415c06e6f4-1": {
+      "speakers": [
+        "E"
+      ]
+    },
+    "p-3d14985be0ed21eb-1": {
+      "speakers": [
+        "W"
+      ]
+    },
+    "p-9bcf7f3a065ddc7f-1": {
+      "speakers": [
+        "E"
+      ]
+    },
+    "p-056c5f68f35f7f6e-1": {
+      "speakers": [
+        "W"
+      ]
+    },
+    "p-a9f2f4bfd607d346-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": [
+        {
+          "start": 10,
+          "from": "лет",
+          "to": "лет",
+          "reason": "Годы/возраст, не полёт"
+        }
+      ]
+    },
+    "p-2ad7e8010d97fcce-1": {
+      "speakers": [
+        "W"
+      ]
+    },
+    "p-55f1e2d46e8ef01e-1": {
+      "speakers": [
+        "E"
+      ]
+    },
+    "p-4fbcbfad3366d1c3-1": {
+      "speakers": [
+        "W"
+      ]
+    },
+    "p-f315f0482535871f-1": {
+      "speakers": [
+        "E"
+      ]
+    },
+    "p-926b020ca7948610-1": {
+      "speakers": [
+        "W"
+      ]
+    },
+    "p-ca6f27da674b5fd4-1": {
+      "speakers": [
+        "E"
+      ]
+    },
+    "p-489d2672f7f6fd88-1": {
+      "speakers": [
+        "W"
+      ]
+    },
+    "p-369c3e747f252dd4-1": {
+      "speakers": [
+        "E"
+      ]
+    },
+    "p-24f05656baba79f2-1": {
+      "segments": [
+        {
+          "start": 0,
+          "end": 301,
+          "role": "n",
+          "kind": "narration"
+        }
+      ]
+    },
+    "p-e3ea4af61662331c-1": {
+      "speakers": [
+        "W"
+      ]
+    },
+    "p-2b480ddd65c0dccc-1": {
+      "speakers": [
+        "W"
+      ]
+    },
+    "p-0a136918e21134a1-1": {
+      "speakers": [
+        "C"
+      ]
+    },
+    "p-f55881475f371704-1": {
+      "speakers": [
+        "W"
+      ]
+    },
+    "p-911f73f8b869046f-1": {
+      "speakers": [
+        "E"
+      ]
+    },
+    "p-adf95f8b2346ab77-1": {
+      "speakers": [
+        "W"
+      ]
+    },
+    "p-7b5197e666cbc86b-1": {
+      "speakers": [
+        "W"
+      ],
+      "yo_decisions": [
+        {
+          "start": 647,
+          "from": "тем",
+          "to": "тем",
+          "reason": "Местоимение/союз, имя Тёма по сюжету отсутствует"
+        }
+      ]
+    },
+    "p-502669d18749da9d-1": {
+      "speakers": [
+        "C"
+      ]
+    },
+    "p-a7d6044130c9c457-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": [
+        {
+          "start": 51,
+          "from": "тем",
+          "to": "тем",
+          "reason": "Местоимение/союз, имя Тёма по сюжету отсутствует"
+        }
+      ]
+    },
+    "p-b78c72fcd866fec0-1": {
+      "speakers": [
+        "C"
+      ]
+    },
+    "p-d9313cad26192171-1": {
+      "speakers": [
+        "C"
+      ]
+    },
+    "p-c7ba1c1e6291e2db-1": {
+      "speakers": [
+        "E"
+      ]
+    },
+    "p-67dd944fed48e214-1": {
+      "speakers": [
+        "E"
+      ]
+    },
+    "p-8d236603634bfa6e-1": {
+      "speakers": [
+        "L"
+      ],
+      "yo_decisions": [
+        {
+          "start": 191,
+          "from": "Тем",
+          "to": "Тем",
+          "reason": "Местоимение/союз, имя Тёма по сюжету отсутствует"
+        }
+      ]
+    },
+    "p-fd467bbf48084c1d-1": {
+      "speakers": [
+        "E"
+      ]
+    },
+    "p-5cd10c9af4d69d21-1": {
+      "speakers": [
+        "L"
+      ]
+    },
+    "p-17e6f05f214d6a2f-1": {
+      "speakers": [
+        "E",
+        "C"
+      ]
+    },
+    "p-c76f21bd234fc217-1": {
+      "speakers": [
+        "v"
+      ],
+      "yo_decisions": [
+        {
+          "start": 28,
+          "from": "все",
+          "to": "все",
+          "reason": "Все/всем относится к людям, персонажам, предметам или совокупности, не «всё/во всём»"
+        }
+      ]
+    },
+    "p-af8822e5b046c42f-1": {
+      "speakers": [
+        "C"
+      ]
+    },
+    "p-8b820ecf2036cf00-1": {
+      "speakers": [
+        "T"
+      ]
+    },
+    "p-679e0b3038baf44c-1": {
+      "speakers": [
+        "C"
+      ],
+      "yo_decisions": [
+        {
+          "start": 53,
+          "from": "Тем",
+          "to": "Тем",
+          "reason": "Местоимение/союз, имя Тёма по сюжету отсутствует"
+        }
+      ]
+    },
+    "p-d83bc1616616afb1-1": {
+      "speakers": [
+        "T"
+      ]
+    },
+    "p-0f20e61d9779f24e-1": {
+      "speakers": [
+        "v"
+      ]
+    },
+    "p-4957c828c49448fd-1": {
+      "speakers": [
+        "T"
+      ]
+    },
+    "p-3c3521aefa2ad642-1": {
+      "yo_decisions": [
+        {
+          "start": 28,
+          "from": "Тем",
+          "to": "Тем",
+          "reason": "Местоимение/союз, имя Тёма по сюжету отсутствует"
+        }
+      ]
+    }
+  }
+}

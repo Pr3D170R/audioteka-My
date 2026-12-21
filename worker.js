@@ -12,6 +12,7 @@ function decodePart(data){
  return bytes
 }
 const STATIC_END=staticCatalogue.at(-1).number
+const staticCuePaths=new Set(staticCatalogue.flatMap(entry=>entry.cues?[entry.cues]:[]))
 import bundles from './zips.json'
 const headers={'Strict-Transport-Security':'max-age=31536000','cache-control':'private, no-store','X-Content-Type-Options':'nosniff','referrer-policy':'no-referrer','X-Frame-Options':'DENY'}
 const json=(value,status=200,extra={})=>Response.json(value,{status,headers:{...headers,...extra}})
@@ -160,7 +161,7 @@ export default {async fetch(req,env){
   const r=await db('INSERT OR IGNORE INTO readers(id,label,keyhash) VALUES (?,?,?)',random(),label,await digest(key)).run()
   return r.meta.changes?json({key}):json({},409)
  }
- if(!post && /^\/cues\/(46\d|4[7-9]\d|5\d\d|60\d|61\d|620)\.json$/.test(p)){
+ if(!post && staticCuePaths.has(p)){
   const asset=await env.ASSETS.fetch(req)
   return new Response(asset.body,{status:asset.status,headers:{...headers,'content-type':'application/json;charset=utf-8'}})
  }

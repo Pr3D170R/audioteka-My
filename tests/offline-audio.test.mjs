@@ -15,6 +15,7 @@ function player({blob,version,cachedSize=blob.size,cachedVersion='',online=true}
  const progress={i:0,0:193.5,bookLimit:50}
  const context=vm.createContext({
   Blob,Response,crypto:webcrypto,URL,Map,Number,Error,encodeURIComponent,
+  staticCatalogue:[{number:500,cues:'/cues/500.json'}],
   navigator:{onLine:online,serviceWorker:{controller:{}}},
   saved:new Map([['/500.mp3',cachedSize]]),savedVersions:new Map([['/500.mp3',cachedVersion]]),
   sizes:[blob.size],numbers:[500],keyFor:()=>'/500.mp3',versionFor:()=>version,
