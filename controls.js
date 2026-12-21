@@ -1,5 +1,5 @@
-// Cue availability comes from the same versioned catalogue as the audio.
-// Uploaded tracks remain independent from the static book timeline.
+// Both current voices share the same timeline. Only these static audio paths
+// get cue availability from the versioned catalogue; uploads are independent.
 function cuePathForAudio(path){
  const match=/^\/(?:film\/)?(\d+)\.mp3$/.exec(path)
  const number=Number(match?.[1])

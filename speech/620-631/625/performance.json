@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "prepared_sha256": "29bc4ee0c5aecd0317e53897e8d48732593cede4f6ab519f4250917670348663",
+  "prepared_sha256": "2b7975fe08bffa7d7b170a2cb217bb5b5b25ab50eaabe3d4a0c8611f4feef086",
   "voices": {
     "B": [
       "trial/bun.pt",
