@@ -1,0 +1,64 @@
+{
+  "scope": "Chapter 621, one CPU environment; not a general language accuracy benchmark",
+  "baseline": {
+    "duration": 622.306625,
+    "chunks": 152,
+    "cache_hits": 1,
+    "synth_calls": 151,
+    "wall_seconds": 46.17318577699916
+  },
+  "reviewed_cold": {
+    "duration": 626.1384583333333,
+    "chunks": 152,
+    "cache_hits": 1,
+    "synth_calls": 151,
+    "wall_seconds": 46.844878599004005
+  },
+  "one_accent_edit": {
+    "chunks": 152,
+    "cache_hits": 151,
+    "synth_calls": 1,
+    "wall_seconds": 11.357152374999714
+  },
+  "unchanged_rebuild": {
+    "chunks": 152,
+    "cache_hits": 152,
+    "synth_calls": 0,
+    "wall_seconds": 11.866750421002507
+  },
+  "voices": {
+    "n": [
+      "man10.pt",
+      1
+    ],
+    "w": [
+      "man9.pt",
+      0.92
+    ],
+    "E": [
+      "eugene",
+      0.965
+    ],
+    "M": [
+      "man9.pt",
+      0.935
+    ]
+  },
+  "models_equal": true,
+  "yo_benchmark": {
+    "scope": "Artificial erased-ё copy of chapter 621; not an estimate of arbitrary Russian text accuracy",
+    "dictionary": {
+      "provider": "OpenCorpora via pymorphy3",
+      "pymorphy3": "2.0.6",
+      "dictionary": "2.4.417150.4580142"
+    },
+    "actual_chapter_changes": 0,
+    "actual_context_decisions": 14,
+    "erased_fixture_missing_yo": 45,
+    "automatic_recovered": 32,
+    "automatic_wrong_insertions": 0,
+    "remaining_missing_yo": 13,
+    "ambiguous_words_for_review": 27,
+    "unknown_words_for_review": 15
+  }
+}
