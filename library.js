@@ -28,5 +28,5 @@ function escapeText(value){
  el.textContent=value
  return el.innerHTML
 }
-const offline=query.has('offline')
+const offline=query.has('offline')||!navigator.onLine
 const registration='serviceWorker' in navigator?await navigator.serviceWorker.register('/sw.js').catch(()=>null):null

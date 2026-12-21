@@ -1,0 +1,31 @@
+name: Validate audioteka
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: npm ci
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg
+      - run: pip install numpy Pillow playwright
+      - run: python -m playwright install --with-deps chromium
+      - run: python tools/check.py
+      - run: python -m unittest discover -s tests -p test_build.py -v
+      - run: git diff --exit-code public/index.html static-catalog.json
+      - run: node --test tests/*.test.mjs
+      - run: python -m unittest discover -s speech -p test_render_cache.py -v
+      - run: python -m unittest discover -s speech/film -p test_publication.py -v
+      - run: python -m unittest discover -s speech/film -p test_job.py -v
+      - run: python -m unittest discover -s speech/film -p test_render.py -v
+      - run: python -m unittest discover -s speech/video -p 'test_*.py' -v
+      - run: python tests/browser_player.py -v
+      - run: npx wrangler deploy --dry-run --outdir /tmp/worker-build

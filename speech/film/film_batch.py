@@ -1,8 +1,10 @@
 from voices import *
-import hashlib,time,sys,gc,ctypes
+import hashlib,time,sys,gc,ctypes,io
+sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
+from render_cache import inputs_hash,file_hash,runtime_versions,valid_artifacts,write_manifest,load_segment,save_segment,FileHashes,encode_pcm16
 from collections import defaultdict,Counter
 ROOT=Path(os.environ.get('AUDIO_WORKSPACE','/workspace/work'))
-DEST=ROOT/'film-output'
+DEST=Path(os.environ.get('AUDIO_OUTPUT',str(ROOT/'film-output')))
 DEST.mkdir(exist_ok=True)
 config=json.loads((ROOT/'film/voices.json').read_text())
 profiles=config['voices']
@@ -57,7 +59,6 @@ def chunks_at_pauses(source):
 for layer in model.m.modules():
  if hasattr(layer,'weight_g'):torch.nn.utils.remove_weight_norm(layer)
 embeddings={}
-reference_hashes={}
 with Path('converter.pth').open('rb') as model_stream:
  model_hash=hashlib.file_digest(model_stream,'sha256').hexdigest()
 tts=None
@@ -88,11 +89,12 @@ def synthetic_line(text,name,length):
  result=np.pad(result,(0,max(0,length-len(result))))[:length]
  return clean(result)
 def target_for(name):
- if name not in embeddings:
-  ref=ROOT/'film'/profiles[name]['reference']
+ ref=ROOT/'film'/profiles[name]['reference']
+ key=(name,resource_hash(ref))
+ if key not in embeddings:
   samples=clean(trim(get(ref)))
-  embeddings[name]=model.embed(samples)
- return embeddings[name]
+  embeddings[key]=model.embed(samples)
+ return embeddings[key]
 def timings(n,rows):
  folder=ROOT/('voices600' if n<=600 else 'trial')
  if n<=600:return json.loads((folder/f'{n}.times').read_text())
@@ -102,13 +104,15 @@ def timings(n,rows):
   result.append([t,duration])
   t+=duration+(.66 if paragraph==0 else .23 if j+1==len(rows) or paragraph!=rows[j+1][0] else .065)
  return result
+resource_hash=FileHashes()
+algorithm={'renderer':file_hash(__file__),'voices_code':file_hash(Path(__file__).with_name('voices.py')),
+ 'cache':file_hash(Path(__file__).resolve().parents[1]/'render_cache.py'),'converter':model_hash,
+ 'converter_config':file_hash('config.json'),
+ 'runtime':runtime_versions(['torch','numpy','scipy','praat-parselmouth','openvoice']),
+ 'ffmpeg':sp.check_output(['ffmpeg','-version'],text=True).splitlines()[0]}
 for n in map(int,sys.argv[1:]):
  dest=DEST/f'{n}-film.mp3'
  audit=DEST/f'{n}.json'
- if dest.exists() and audit.exists():
-  try:previous=json.loads(audit.read_text())
-  except json.JSONDecodeError:previous={}
-  if previous.get('sha256')==hashlib.sha256(dest.read_bytes()).hexdigest():continue
  folder=ROOT/('voices600' if n<=600 else 'trial')
  rows=json.loads((folder/f'{n}.json').read_text())
  chapter_defaults={}
@@ -118,64 +122,84 @@ for n in map(int,sys.argv[1:]):
  chapter_defaults={role:choices.most_common(1)[0][0] for role,choices in counts.items()}
  times=timings(n,rows)
  src=ROOT/f'shelf/public/{n}.mp3'
+ source_hash=file_hash(src)
+ prosody_path=folder/f'{n}.prosody.json'
+ prosody=json.loads(prosody_path.read_text()) if prosody_path.exists() else None
+ if prosody is not None and len(prosody)!=len(rows):raise ValueError('Не совпадает сценарий и интонационная разметка')
+ segment_keys={}
+ resolved=[]
+ for j,row in enumerate(rows):
+  if row[1]=='n':continue
+  name=profile_for(rows,j)
+  profile=profiles[name]
+  reference=resource_hash(ROOT/'film'/profile['reference']) if profile.get('reference') else None
+  tts_hash=resource_hash(ROOT/'ru.pt') if not reference else None
+  detail={'algorithm':algorithm,'source':source_hash,'chapter':n,'index':j,'row':row,
+   'timing':times[j],'prosody':prosody[j] if prosody is not None else None,
+   'name':name,'profile':profile,'reference':reference,'tts':tts_hash}
+  segment_keys[j]=inputs_hash(detail)
+  resolved.append([j,name,segment_keys[j]])
+ fingerprint=inputs_hash({'algorithm':algorithm,'source':source_hash,'rows':rows,'timings':times,
+  'prosody':prosody,'config':config,'segments':resolved})
+ if valid_artifacts(audit,fingerprint,{'mp3':dest}):
+  print('CACHED',n,flush=True)
+  continue
  x=np.frombuffer(sp.check_output(['ffmpeg','-v','error','-i',str(src),'-ar',str(s),'-ac','1','-f','f32le','-']),'<f4').copy()
  used=[]
  cache_root=DEST/'segments'/str(n)
  cache_root.mkdir(parents=True,exist_ok=True)
- source_hash=hashlib.sha256(src.read_bytes()).hexdigest()
- base_key=source_hash+model_hash+json.dumps(config,sort_keys=True,ensure_ascii=False)+'film-v1'
  start=time.time()
  for j,(paragraph,role,text) in enumerate(rows):
   if role=='n':continue
   name=profile_for(rows,j)
   used.append([j,role,name])
   t,d=times[j];a=round(t*s);b=min(len(x),round((t+d)*s))
-  if not profiles[name].get('reference'):
-   x[a:b]=synthetic_line(text,name,b-a)
-   print(n,j,'SYNTHETIC',name,flush=True)
-   gc.collect();allocator.malloc_trim(0)
-   continue
-  if name not in reference_hashes:
-   reference_hashes[name]=hashlib.sha256((ROOT/'film'/profiles[name]['reference']).read_bytes()).hexdigest()
-  segment_key=hashlib.sha256((base_key+str(j)+name+repr((t,d))+reference_hashes[name]).encode()).hexdigest()[:20]
+  segment_key=segment_keys[j]
   segment_path=cache_root/(str(j)+'-'+segment_key+'.npy')
-  if segment_path.exists():
-   cached=np.load(segment_path,allow_pickle=False)
-   if len(cached)==b-a and np.isfinite(cached).all():
-    x[a:b]=cached
-    print(n,j,'CACHED',flush=True)
-    continue
-  source=x[a:b].copy()
-  converted=[]
-  for chunk_number,chunk in enumerate(chunks_at_pauses(source)):
-   if len(chunk)<1024 or np.std(chunk)<.001:
-    converted.append(chunk);continue
-   chunk=clean(chunk)
-   src_embedding=model.embed(chunk)
-   target=.84*target_for(name)+.16*src_embedding
-   torch.manual_seed(n*10000+j*100+chunk_number)
-   wave=model.convert(chunk,src_embedding,target,.26)
-   wave=np.interp(np.linspace(0,len(wave)-1,len(chunk)),np.arange(len(wave)),wave)
-   wave=clean(wave)
-   ramp=min(150,len(wave)//4)
-   wave[:ramp]*=np.linspace(0,1,ramp)
-   wave[-ramp:]*=np.linspace(1,0,ramp)
-   converted.append(wave)
-  result=np.concatenate(converted)
-  assert len(result)==b-a
+  data=load_segment(segment_path,segment_key)
+  if data is not None:
+   try:
+    cached=np.load(io.BytesIO(data),allow_pickle=False)
+    if cached.ndim==1 and len(cached)==b-a and np.isfinite(cached).all():
+     x[a:b]=cached
+     print(n,j,'CACHED',flush=True)
+     continue
+   except (ValueError,OSError,EOFError):pass
+  if not profiles[name].get('reference'):
+   result=synthetic_line(text,name,b-a)
+  else:
+   source=x[a:b].copy()
+   converted=[]
+   for chunk_number,chunk in enumerate(chunks_at_pauses(source)):
+    if len(chunk)<1024 or np.std(chunk)<.001:
+     converted.append(chunk);continue
+    chunk=clean(chunk)
+    src_embedding=model.embed(chunk)
+    target=.84*target_for(name)+.16*src_embedding
+    torch.manual_seed(n*10000+j*100+chunk_number)
+    wave=model.convert(chunk,src_embedding,target,.26)
+    wave=np.interp(np.linspace(0,len(wave)-1,len(chunk)),np.arange(len(wave)),wave)
+    wave=clean(wave)
+    ramp=min(150,len(wave)//4)
+    wave[:ramp]*=np.linspace(0,1,ramp)
+    wave[-ramp:]*=np.linspace(1,0,ramp)
+    converted.append(wave)
+   result=np.concatenate(converted)
+   assert len(result)==b-a
+  if len(result)!=b-a or not np.isfinite(result).all():raise ValueError(f'Некорректный сегмент {n}/{j}')
   x[a:b]=result
-  temporary_segment=segment_path.with_suffix('.tmp')
-  with temporary_segment.open('wb') as stream:
-   np.save(stream,x[a:b],allow_pickle=False)
-  temporary_segment.replace(segment_path)
-  del source,converted,result
+  buffer=io.BytesIO()
+  np.save(buffer,result,allow_pickle=False)
+  save_segment(segment_path,segment_key,buffer.getvalue())
+  del result
+  if profiles[name].get('reference'):del source,converted
   gc.collect()
   allocator.malloc_trim(0)
   print(n,j,len(rows),round(time.time()-start),flush=True)
- pcm=np.round(np.clip(x,-.998,.998)*32767).astype('<i2').tobytes()
- sp.run(['ffmpeg','-v','error','-y','-f','s16le','-ar',str(s),'-ac','1','-i','-','-b:a','96k','-metadata',f'title=Глава {n} · film','-metadata','album=Аватар Короля','-metadata','comment=Синтетические голоса film; диктор из прежней озвучки',str(dest)],input=pcm,check=True)
- sp.run(['ffmpeg','-v','error','-xerror','-i',str(dest),'-f','null','-'],check=True)
- temporary_audit=audit.with_suffix('.tmp')
- temporary_audit.write_text(json.dumps({'chapter':n,'narrator':'original audio','roles':used,'duration':len(x)/s,'sha256':hashlib.sha256(dest.read_bytes()).hexdigest()},ensure_ascii=False,indent=2))
- temporary_audit.replace(audit)
+ partial=dest.with_name(f'{n}-film.partial.mp3')
+ encode_pcm16(x,s,['-b:a','96k','-metadata',f'title=Глава {n} · film','-metadata','album=Аватар Короля','-metadata','comment=Синтетические голоса film; диктор из прежней озвучки',str(partial)])
+ sp.run(['ffmpeg','-v','error','-xerror','-i',str(partial),'-f','null','-'],check=True)
+ os.replace(partial,dest)
+ write_manifest(audit,fingerprint,{'mp3':dest},chapter=n,narrator='original audio',roles=used,
+  duration=len(x)/s,sha256=file_hash(dest))
  print('DONE',n,round(time.time()-start),dest.stat().st_size,flush=True)

@@ -1,0 +1,216 @@
+"""Local browser fixtures. No production service or credentials are used."""
+import json
+from pathlib import Path
+import unittest
+import os,shutil
+import time
+from playwright.sync_api import sync_playwright
+
+ROOT=Path(__file__).resolve().parents[1]
+
+def child_memory_kib():
+ # Linux PSS includes shared pages proportionally, rather than adding RSS twice.
+ total=0;pending=[os.getpid()];seen=set()
+ while pending:
+  pid=pending.pop()
+  if pid in seen:continue
+  seen.add(pid)
+  try:
+   for children in Path(f'/proc/{pid}/task').glob('*/children'):pending.extend(map(int,children.read_text().split()))
+   if pid!=os.getpid():
+    total+=next((int(line.split()[1]) for line in Path(f'/proc/{pid}/smaps_rollup').read_text().splitlines() if line.startswith('Pss:')),0)
+  except (OSError,ValueError):pass
+ return total
+
+class BrowserPlayerTests(unittest.TestCase):
+ @classmethod
+ def setUpClass(cls):
+  cls.metrics={}
+  cls.pw=sync_playwright().start()
+  cls.browser=cls.pw.chromium.launch(executable_path=os.environ.get('CHROMIUM_PATH') or shutil.which('chromium'),args=['--no-sandbox','--disable-dev-shm-usage','--enable-precise-memory-info'])
+ @classmethod
+ def tearDownClass(cls):
+  cls.browser.close();cls.pw.stop()
+  if os.environ.get('AUDIO_MEASUREMENTS'):Path(os.environ['AUDIO_MEASUREMENTS']).write_text(json.dumps(cls.metrics,indent=2)+'\n')
+ def setUp(self):
+  self.context=self.browser.new_context(service_workers='block',accept_downloads=True)
+  self.page=self.context.new_page();self.page.set_default_timeout(10000)
+  self.errors=[];self.page.on('pageerror',lambda error:self.errors.append(str(error)))
+  self.requests=[];self.tracks=[];self.sync_conflict_once=False;self.revision=0;self.sync_requests=[]
+  def route(handler):
+   path=handler.request.url.split('localhost:9827',1)[-1].split('?',1)[0];self.requests.append(path)
+   if path=='/catalog':data={'books':[{'id':'king','title':'Аватар Короля'},{'id':'custom','title':'Другая книга'}],'tracks':self.tracks,'history':{}}
+   elif path=='/me':data={'id':'fixture','label':'Reader','owner':False,'progress':{},'revision':self.revision,'globalLimit':50}
+   elif path=='/audio-variants':data={'500':{'size':4,'version':'asset:film'}}
+   elif path=='/sync':
+    self.sync_requests.append(json.loads(handler.request.post_data))
+    if self.sync_conflict_once:
+     self.sync_conflict_once=False;self.revision=7
+     handler.fulfill(status=409,content_type='application/json',body='{}');return
+    data={'rev':self.revision+1}
+   elif path.startswith('/cues/'):
+    data=[[index*.5,'Строка '+str(index)] for index in range(500)]
+   elif path in ('/','/index.html'):
+    handler.fulfill(status=200,content_type='text/html',body=(ROOT/'public/index.html').read_text());return
+   else:handler.fulfill(status=404,body='');return
+   handler.fulfill(status=200,content_type='application/json',body=json.dumps(data))
+  self.context.route('http://localhost:9827/**',route)
+  self.page.add_init_script("window.writes=0;const set=Storage.prototype.setItem;Storage.prototype.setItem=function(k,v){if(k.startsWith('shelf:'))window.writes++;return set.call(this,k,v)}")
+ def tearDown(self):
+  self.context.close()
+ def open(self,chapter,book='king'):
+  self.page.goto('http://localhost:9827/?book='+book+'#'+str(chapter))
+  self.page.wait_for_function("n=>document.querySelector('#num').textContent.includes(String(n))",arg=chapter)
+  self.assertEqual(self.errors,[])
+ def test_page_boundaries_far_navigation_and_variants(self):
+  self.open(399)
+  self.assertEqual(self.page.locator('#list .row').count(),50)
+  self.metrics['chapter_rows']=50
+  self.assertEqual(self.page.locator('#list .row b').last.text_content(),'399')
+  self.page.click('#next')
+  self.page.wait_for_function("document.querySelector('#num').textContent.includes('400')")
+  self.assertEqual(self.page.locator('#list .row b').first.text_content(),'400')
+  self.page.select_option('#jumpchapter',str(620-344))
+  self.assertEqual(self.page.locator('#list .row b').last.text_content(),'620')
+  self.assertLessEqual(self.page.locator('#list .row').count(),50)
+  self.page.select_option('#jumpchapter',str(500-344))
+  self.page.select_option('#voiceVariant','film')
+  self.assertIn('/film/500.mp3',self.page.locator('#audio').get_attribute('src'))
+  self.assertEqual(self.errors,[])
+ def test_throttled_progress_and_immediate_seek_snapshot(self):
+  self.open(500)
+  result=self.page.evaluate('''()=>{
+   const audio=document.querySelector('#audio');for(const [key,value] of Object.entries({paused:false,ended:false,seeking:false,duration:650,currentTime:0}))Object.defineProperty(audio,key,{value,writable:true,configurable:true});
+   audio.dispatchEvent(new Event('loadedmetadata'));window.writes=0;
+   for(let index=1;index<=40;index++){audio.currentTime=index*.25;audio.dispatchEvent(new Event('timeupdate'))}
+   const before=window.writes;const seek=document.querySelector('#seek');seek.value=123;seek.dispatchEvent(new Event('input'));
+   return {before,after:window.writes,draft:JSON.parse(localStorage.getItem('shelf:fixture'))}
+  }''')
+  self.metrics['snapshot_writes_for_40_events']=result['before'];self.metrics['writes_after_seek']=result['after']
+  self.assertEqual(result['before'],0)
+  self.assertGreater(result['after'],0)
+  self.assertEqual(result['draft']['state'][str(500-344)],123)
+ def test_prompter_is_bounded_and_reuses_parsed_rows(self):
+  self.open(500);self.page.click('#textToggle')
+  self.page.wait_for_selector('#textLines [aria-current]')
+  self.assertLessEqual(self.page.locator('#textLines p').count(),11)
+  self.metrics['text_rows']=self.page.locator('#textLines p').count()
+  before=self.requests.count('/cues/500.json')
+  self.page.click('#textToggle');self.page.click('#textToggle')
+  self.page.wait_for_selector('#textLines [aria-current]')
+  self.assertEqual(self.requests.count('/cues/500.json'),before)
+  self.page.evaluate("const seek=document.querySelector('#seek');seek.value=120;seek.dispatchEvent(new Event('input'))")
+  self.assertEqual(self.page.locator('#textLines [aria-current]').text_content(),'Строка 240')
+  self.assertEqual(self.errors,[])
+
+ def test_sparse_custom_chapters_use_correct_pages(self):
+  self.tracks=[{'id':str(n),'book':'custom','num':n,'title':str(n),'duration':5,'size':4} for n in (49,50,99,100)]
+  self.open(49,'custom')
+  self.assertEqual(self.page.locator('#list .row').count(),1)
+  self.page.click('#next')
+  self.assertEqual(self.page.locator('#list .row b').all_text_contents(),['50','99'])
+  self.page.select_option('#jumpchapter','3')
+  self.assertEqual(self.page.locator('#list .row b').all_text_contents(),['100'])
+  self.assertEqual(self.errors,[])
+ def test_initial_requests_start_together_without_duplicate_profile_fetch(self):
+  self.open(500)
+  starts=self.page.evaluate("performance.getEntriesByType('resource').filter(e=>['/catalog','/me','/audio-variants'].includes(new URL(e.name).pathname)).map(e=>e.startTime)")
+  self.assertEqual(len(starts),3)
+  self.assertLess(max(starts)-min(starts),100)
+  self.assertEqual(self.requests.count('/me'),1)
+  self.metrics['initial_request_start_spread_ms']=max(starts)-min(starts)
+ def test_zip_worker_creates_valid_archive(self):
+  import zipfile
+  size=json.loads((ROOT/'release-assets.json').read_text())['500.mp3']['size']
+  self.page.add_init_script('window.showSaveFilePicker=undefined')
+  self.open(500)
+  self.page.route('**/500.mp3*',lambda route:route.fulfill(status=200,content_type='audio/mpeg',body=b'a'*size))
+  self.page.click('#archive')
+  self.page.select_option('#zipFrom',str(500-344));self.page.select_option('#zipTo',str(500-344))
+  from threading import Event,Thread
+  self.page.evaluate('window.zipHeapBefore=performance.memory.usedJSHeapSize;window.zipHeapPeak=window.zipHeapBefore;window.zipTickCount=0;window.zipLastTick=performance.now();window.zipMaxGap=0;window.zipTimer=setInterval(()=>{window.zipHeapPeak=Math.max(window.zipHeapPeak,performance.memory.usedJSHeapSize);window.zipTickCount++;const now=performance.now();window.zipMaxGap=Math.max(window.zipMaxGap,now-window.zipLastTick);window.zipLastTick=now},10)')
+  stop=Event();memory=[child_memory_kib()]
+  def sample():
+   while not stop.wait(.02):memory.append(child_memory_kib())
+  thread=Thread(target=sample,daemon=True);thread.start()
+  try:
+   with self.page.expect_download() as info:self.page.click('#zipSave')
+  finally:stop.set();thread.join()
+  self.metrics.update(self.page.evaluate('clearInterval(window.zipTimer);({zip_renderer_js_heap_before_bytes:window.zipHeapBefore,zip_renderer_js_heap_peak_bytes:window.zipHeapPeak,zip_event_loop_ticks:window.zipTickCount,zip_max_tick_gap_ms:window.zipMaxGap})'))
+  self.metrics['zip_fixture_bytes']=size
+  self.metrics['zip_browser_driver_pss_before_kib']=memory[0] or None
+  self.metrics['zip_browser_driver_pss_peak_kib']=max(memory) or None
+
+  with zipfile.ZipFile(info.value.path()) as archive:
+   self.assertEqual(archive.testzip(),None)
+   self.assertEqual(archive.getinfo('500.mp3').file_size,size)
+  self.assertEqual(self.errors,[])
+
+ def test_reduced_motion_and_hidden_text(self):
+  self.open(500);self.page.emulate_media(reduced_motion='reduce');self.page.click('#textToggle')
+  self.page.wait_for_selector('#textLines [aria-current]')
+  self.assertEqual(self.page.locator('#textLines p').first.evaluate('node=>getComputedStyle(node).transitionDuration'),'0s')
+  elapsed=self.page.evaluate("""()=>{const audio=document.querySelector('#audio');Object.defineProperty(audio,'currentTime',{value:0,writable:true,configurable:true});const start=performance.now();for(let index=0;index<1000;index++){audio.currentTime=(index%500)*.5;audio.dispatchEvent(new Event('seeked'))}return performance.now()-start}""")
+  self.metrics['1000_highlights_ms']=elapsed
+  self.page.click('#textToggle')
+  self.assertEqual(self.page.locator('#textLines p').count(),0)
+
+ def test_sync_conflict_keeps_local_position_when_reader_accepts(self):
+  self.sync_conflict_once=True
+  self.page.on('dialog',lambda dialog:dialog.accept())
+  self.open(500)
+  self.page.evaluate("""()=>{const audio=document.querySelector('#audio');for(const [key,value] of Object.entries({paused:false,ended:false,seeking:false,duration:650,currentTime:0}))Object.defineProperty(audio,key,{value,writable:true,configurable:true});audio.dispatchEvent(new Event('loadedmetadata'));const seek=document.querySelector('#seek');seek.value=123;seek.dispatchEvent(new Event('input'));audio.dispatchEvent(new Event('pause'))}""")
+  self.page.wait_for_function("JSON.parse(localStorage.getItem('shelf:fixture')).rev===8")
+  draft=self.page.evaluate("JSON.parse(localStorage.getItem('shelf:fixture'))")
+  self.assertEqual(draft['state'][str(500-344)],123)
+  self.assertFalse(draft['pending'])
+  self.assertEqual(self.sync_requests[-1]['rev'],7)
+ def test_metadata_failure_reopens_from_cached_profile_and_catalogue(self):
+  self.open(500)
+  self.page.evaluate("""async()=>{const store=await caches.open('shelf-shell-v1');for(const path of ['/catalog','/me?book=king','/audio-variants']){const response=await fetch(path);await store.put(path,response)}}""")
+  for pattern in ('**/catalog','**/me?*','**/audio-variants'):
+   self.page.route(pattern,lambda route:route.abort('failed'))
+  self.page.reload()
+  self.page.wait_for_function("document.querySelector('#num').textContent.includes('500')")
+  self.assertLessEqual(self.page.locator('#list .row').count(),50)
+  self.assertEqual(self.errors,[])
+
+ def test_zip_disk_error_aborts_stream_and_restores_controls(self):
+  size=json.loads((ROOT/'release-assets.json').read_text())['500.mp3']['size']
+  self.open(500)
+  self.page.route('**/500.mp3*',lambda route:route.fulfill(status=200,content_type='audio/mpeg',body=b'a'*size))
+  self.page.evaluate("window.streamAborted=false;window.showSaveFilePicker=async()=>({createWritable:async()=>({write:async()=>{throw new DOMException('Full','QuotaExceededError')},abort:async()=>{window.streamAborted=true}})})")
+  self.page.click('#archive')
+  self.page.select_option('#zipFrom',str(500-344));self.page.select_option('#zipTo',str(500-344))
+  self.page.click('#zipSave')
+  self.page.wait_for_function('window.streamAborted')
+  self.assertFalse(self.page.locator('#zipFrom').is_disabled())
+  self.assertIn('место',self.page.locator('#zipInfo').text_content())
+  self.assertEqual(self.errors,[])
+
+ def test_remaining_film_voice_reopens_after_old_copy_is_completed(self):
+  self.open(500)
+  self.page.evaluate("""async()=>{const cache=await caches.open('audio-fixture');await cache.put('/film/500.mp3',new Response('film',{headers:{'x-size':'4','x-audio-version':'asset:film'}}));await cache.put('/cues/500.json',Response.json([[0,'Сохранённый текст']]));localStorage.setItem('audio-voice:king','old')}""")
+  self.page.add_init_script("Object.defineProperty(navigator,'onLine',{get:()=>false})")
+  self.page.goto('http://localhost:9827/?book=king&offline=1#500')
+  self.page.wait_for_function("document.querySelector('#num').textContent.includes('500')")
+  self.assertEqual(self.page.locator('#voiceVariant').input_value(),'film')
+  self.assertIn('/film/500.mp3?local=fixture',self.page.locator('#audio').get_attribute('src'))
+  self.assertEqual(self.page.locator('#list .row').count(),1)
+  self.assertIn('offline=1',self.page.url)
+  self.page.click('#textToggle');self.page.wait_for_selector('#textLines [aria-current]')
+  self.assertEqual(self.page.locator('#textLines [aria-current]').text_content(),'Сохранённый текст')
+  self.page.reload();self.page.wait_for_function("document.querySelector('#num').textContent.includes('500')")
+  self.assertEqual(self.page.locator('#voiceVariant').input_value(),'film')
+  self.assertEqual(self.errors,[])
+ def test_offline_launch_without_explicit_flag_selects_saved_voice(self):
+  self.open(500)
+  self.page.evaluate("""async()=>{const cache=await caches.open('audio-fixture');await cache.put('/film/500.mp3',new Response('film',{headers:{'x-size':'4','x-audio-version':'asset:film'}}));localStorage.setItem('audio-voice:king','old')}""")
+  self.page.add_init_script("Object.defineProperty(navigator,'onLine',{get:()=>false})")
+  self.page.goto('http://localhost:9827/?book=king&restart=1#500')
+  self.page.wait_for_function("document.querySelector('#num').textContent.includes('500')")
+  self.assertIn('/film/500.mp3?local=fixture',self.page.locator('#audio').get_attribute('src'))
+  self.assertEqual(self.page.locator('#list .row').count(),1)
+  self.assertEqual(self.errors,[])
+
+if __name__=='__main__':unittest.main()

@@ -2,6 +2,7 @@
 
 import argparse
 import hashlib
+import io
 import json
 import math
 import os
@@ -11,6 +12,9 @@ import subprocess
 import sys
 import tempfile
 import textwrap
+
+sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
+from render_cache import inputs_hash,write_manifest,load_segment,save_segment
 
 ROOT = Path(__file__).resolve().parent
 
@@ -115,7 +119,7 @@ def render(args, rows):
         return converter.ref_enc(spectrogram(samples).transpose(1, 2)).unsqueeze(-1)
 
     references = {}
-    hashes = {}
+    hashes = {str(Path(__file__).resolve()):hashlib.sha256(Path(__file__).read_bytes()).hexdigest()}
     for path in (args.tts, args.converter, args.converter_config):
         hashes[str(path.resolve())] = hashlib.sha256(path.read_bytes()).hexdigest()
     for _, _, _, voice in rows:
@@ -143,12 +147,16 @@ def render(args, rows):
         with (staging / "chapter.pcm").open("wb") as stream:
             for index, (paragraph, role, text, voice) in enumerate(rows):
                 key = json.dumps([text, voice, hashes, 1], ensure_ascii=False, sort_keys=True)
-                cache_path = args.cache / (hashlib.sha256(key.encode()).hexdigest() + ".wav")
-                if cache_path.exists():
-                    rate, samples = wavfile.read(cache_path)
-                    if rate != 22050:
-                        raise ValueError(f"Неверная частота кэша {cache_path}")
-                else:
+                cache_key=hashlib.sha256(key.encode()).hexdigest()
+                cache_path = args.cache / (cache_key + ".wav")
+                cached=load_segment(cache_path,cache_key)
+                samples=None
+                if cached is not None:
+                    try:
+                        rate,samples=wavfile.read(io.BytesIO(cached))
+                        if rate!=22050 or samples.ndim!=1 or not len(samples) or not np.isfinite(samples).all():samples=None
+                    except (ValueError,OSError):samples=None
+                if samples is None:
                     # Sentence boundaries preserve the original order and limit CPU memory.
                     import re
                     sentences = re.split(r"(?<=[.!?…])\s+", text)
@@ -180,7 +188,7 @@ def render(args, rows):
                         temporary = Path(handle.name)
                     try:
                         wavfile.write(temporary, 22050, samples)
-                        os.replace(temporary, cache_path)
+                        save_segment(cache_path,cache_key,temporary.read_bytes())
                     finally:
                         temporary.unlink(missing_ok=True)
                 if not np.isfinite(samples).all() or np.max(abs(samples)) < .0001:
@@ -204,8 +212,9 @@ def render(args, rows):
                         "-f", "null", "-"], check=True)
         (staging / "chapter.pcm").unlink()
         (staging / "segments.json").write_text(json.dumps(timings, ensure_ascii=False, indent=2), encoding="utf-8")
-        (staging / "render.json").write_text(json.dumps({"models": hashes, "voices": rows,
-                                                         "torch": torch.__version__}, ensure_ascii=False, indent=2), encoding="utf-8")
+        write_manifest(staging/'render.json',inputs_hash({'voices':rows,'models':hashes}),
+                       {'audio':staging/'chapter.mp3','timings':staging/'segments.json'},
+                       models=hashes,voices=rows,torch=torch.__version__)
         create_player(staging / "index.html")
         # Refuse an existing destination, including when another renderer finished first.
         staging.rename(args.output)

@@ -13,6 +13,8 @@ import sys
 import tempfile
 from threading import Lock
 
+sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
+from render_cache import valid_artifacts,write_manifest,inputs_hash,runtime_versions
 ROOT = Path(__file__).resolve().parent
 FILM = ROOT.parent / "film"
 FONT = ROOT / "assets" / "fonts" / "OpenSans-Regular.ttf"
@@ -20,8 +22,14 @@ sys.path.insert(0, str(FILM))
 from render import load_inputs
 
 
+from functools import lru_cache
+@lru_cache(maxsize=1)
+def encoder_version():
+    return subprocess.check_output(['ffmpeg','-version'],text=True).splitlines()[0]
+
+
 def fingerprint(value):
-    encoded = json.dumps(value, ensure_ascii=False, sort_keys=True).encode()
+    encoded = json.dumps([value,runtime_versions(['Pillow']),encoder_version()], ensure_ascii=False, sort_keys=True).encode()
     return hashlib.sha256(encoded).hexdigest()
 
 
@@ -47,6 +55,30 @@ def write_json(path, value):
         temporary.unlink(missing_ok=True)
 
 
+def stage_valid(path,key):
+    valid=valid_artifacts(str(path)+'.json',key,{'output':path})
+    if valid:os.utime(path.parent,None)
+    return valid
+
+
+def record_stage(path,key):
+    write_manifest(str(path)+'.json',key,{'output':path})
+
+
+def prune_cache(root,days):
+    import time,re
+    if days<1:raise ValueError('Возраст кэша должен быть положительным')
+    cutoff=time.time()-days*86400
+    removed=0
+    for category in ('speech','audio','video','soundtrack','final'):
+        parent=root/category
+        if parent.is_symlink() or not parent.is_dir():continue
+        for folder in parent.iterdir():
+            if not folder.is_symlink() and folder.is_dir() and re.fullmatch('[a-f0-9]{64}',folder.name) and folder.stat().st_mtime<cutoff:
+                shutil.rmtree(folder);removed+=1
+    return removed
+
+
 def load_project(path):
     config = read_json(path)
     if not isinstance(config, dict):
@@ -62,6 +94,9 @@ def load_project(path):
     if type(fps) is not int or not 1 <= fps <= 30:
         raise ValueError("fps должен быть целым числом от 1 до 30")
     config["fps"] = fps
+    config.setdefault('preset','ultrafast');config.setdefault('crf',22)
+    if config['preset'] not in ('ultrafast','superfast','veryfast','faster','fast','medium'):raise ValueError('Неверный preset')
+    if type(config['crf']) is not int or not 0<=config['crf']<=40:raise ValueError('Неверный crf')
     names = config.get("characters", [])
     if not isinstance(names, list) or len(names) > 2 or not all(isinstance(name, str) for name in names):
         raise ValueError("characters должен быть списком из одного или двух имён")
@@ -141,17 +176,18 @@ def prepare_chapters(config, args):
         existing = chapter["render"] / "render.json"
         if existing.is_file() and (chapter["render"] / "chapter.mp3").is_file() and (chapter["render"] / "segments.json").is_file():
             recorded = read_json(existing)
-            # Older render manifests do not record the generator source hash.
             hashes_match = all(recorded.get("models", {}).get(path) == digest
-                               for path, digest in dependencies.items() if path != str(FILM / "render.py"))
-            if recorded.get("voices") == rows and hashes_match:
+                               for path, digest in dependencies.items())
+            if recorded.get("voices") == rows and hashes_match and valid_artifacts(existing,inputs_hash({'voices':rows,'models':dependencies}),{'audio':chapter['render']/'chapter.mp3','timings':chapter['render']/'segments.json'}):
                 return result
         key = fingerprint([rows, dependencies])
         output = config["cache"] / "speech" / key
         with generation_guard:
             generation_lock = generation_locks.setdefault(key, Lock())
         with generation_lock:
-            if not (output / "chapter.mp3").is_file():
+            if not valid_artifacts(output/'render.json',inputs_hash({'voices':rows,'models':dependencies}),{'audio':output/'chapter.mp3','timings':output/'segments.json'}):
+                if output.is_symlink():raise ValueError('Кэш озвучки не должен быть символьной ссылкой')
+                if output.exists():shutil.rmtree(output)
                 command = [sys.executable, str(FILM / "render.py"), str(chapter["script"]),
                            "--voices", str(config["voices"]), "--output", str(output)]
                 for name in ("tts", "converter", "converter_config", "openvoice_root"):
@@ -159,6 +195,7 @@ def prepare_chapters(config, args):
                     if value:
                         command.extend(["--" + name.replace("_", "-"), str(value.resolve())])
                 subprocess.run(command, check=True)
+        os.utime(output,None)
         print(f"Глава {chapter['number']}: озвучка {output}", flush=True)
         result["render"] = output
         return result
@@ -207,10 +244,11 @@ def prepare_audio(config, chapters):
     folder = config["cache"] / "audio" / key
     folder.mkdir(parents=True, exist_ok=True)
     manifest = folder / "timeline.json"
-    if manifest.is_file() and (folder / "audio.pcm").is_file():
+    if valid_artifacts(folder/'audio-cache.json',key,{'pcm':folder/'audio.pcm','timeline':manifest}):
         timeline = read_json(manifest)
         if (folder / "audio.pcm").stat().st_size == timeline["samples"] * 2:
             print("Звук и временные метки взяты из кэша", flush=True)
+            os.utime(folder,None)
             return folder, timeline
     timeline = {"chapters": [], "segments": []}
     temporary = folder / "audio.partial"
@@ -253,6 +291,7 @@ def prepare_audio(config, chapters):
     timeline["samples"] = samples
     timeline["duration"] = samples / 22050
     write_json(manifest, timeline)
+    write_manifest(folder/'audio-cache.json',key,{'pcm':folder/'audio.pcm','timeline':manifest})
     return folder, timeline
 
 
@@ -340,12 +379,12 @@ def write_subtitles(path, config, timeline, duration):
 def encode_base(config, audio, timeline, preview):
     duration = min(preview, timeline["duration"]) if preview else timeline["duration"]
     key = fingerprint([file_hash(audio / "timeline.json"), file_hash(config["background"]),
-                       config["title"], config.get("characters", []), config["fps"], duration,
+                       config["title"], config.get("characters", []), config["fps"], config["preset"], config["crf"], duration,
                        file_hash(Path(__file__)), file_hash(ROOT / "assets" / "styles.ass"), file_hash(FONT)])
     folder = config["cache"] / "video" / key
     folder.mkdir(parents=True, exist_ok=True)
     target = folder / "body.mp4"
-    if target.is_file():
+    if stage_valid(target,key):
         print("Основное видео взято из кэша", flush=True)
         return target, duration
     (folder / "fonts").mkdir(exist_ok=True)
@@ -356,11 +395,12 @@ def encode_base(config, audio, timeline, preview):
     subprocess.run(["ffmpeg", "-v", "warning", "-y", "-loop", "1", "-framerate", "1",
                     "-i", str(config["background"]), "-map", "0:v", "-an", "-vf",
                     f"scale=1920:1080,setsar=1,fps={config['fps']},ass=teleprompter.ass:fontsdir=fonts",
-                    "-t", str(duration), "-c:v", "libx264", "-preset", "ultrafast", "-tune", "stillimage",
-                    "-crf", "22", "-pix_fmt", "yuv420p", "-threads", "2", "-filter_threads", "1",
+                    "-t", str(duration), "-c:v", "libx264", "-preset", config["preset"], "-tune", "stillimage",
+                    "-crf", str(config["crf"]), "-pix_fmt", "yuv420p", "-threads", "2", "-filter_threads", "1",
                     "-movflags", "+faststart", "-progress", "progress.txt",
                     "-nostats", str(temporary)], cwd=folder, check=True)
     os.replace(temporary, target)
+    record_stage(target,key)
     return target, duration
 
 
@@ -383,11 +423,11 @@ def write_chapters(path, title, timeline, duration, offset):
 
 
 def encode_audio(config, audio, duration, offset):
-    key = fingerprint([str(audio), duration, offset, file_hash(Path(__file__))])
+    key = fingerprint([file_hash(audio / "audio.pcm"), duration, offset, file_hash(Path(__file__))])
     folder = config["cache"] / "soundtrack" / key
     folder.mkdir(parents=True, exist_ok=True)
     target = folder / "audio.m4a"
-    if target.is_file():
+    if stage_valid(target,key):
         return target
     filters = f"atrim=duration={duration},asetpts=N/SR/TB"
     if offset:
@@ -397,24 +437,28 @@ def encode_audio(config, audio, duration, offset):
                     "-i", str(audio / "audio.pcm"), "-af", filters, "-c:a", "aac", "-ar", "48000",
                     "-b:a", "128k", str(temporary)], check=True)
     os.replace(temporary, target)
+    record_stage(target,key)
     return target
 
 
 def finalize(config, body, audio, timeline, duration):
     channel = config.get("channel")
-    key = fingerprint([str(body), file_hash(audio / "timeline.json"),
+    key = fingerprint([file_hash(body),file_hash(Path(__file__)),config["title"],config["fps"],config["preset"],config["crf"],duration,file_hash(audio / "timeline.json"),
                        {**channel, "image": file_hash(channel["image"])} if channel else None])
     folder = config["cache"] / "final" / key
     folder.mkdir(parents=True, exist_ok=True)
     target = folder / "video.mp4"
     offset = channel["seconds"] if channel else 0
-    if target.is_file():
+    if stage_valid(target,key):
         print("Итоговое видео взято из кэша", flush=True)
         return target, duration + offset * 2
     shutil.copy2(FONT, folder / "font.ttf")
     write_chapters(folder / "chapters.ffmeta", config["title"], timeline, duration, offset)
     # Local, fixed filenames keep FFmpeg filter and concat paths portable on Windows.
-    shutil.copyfile(body, folder / "body.mp4")
+    local_body=folder / "body.mp4"
+    local_body.unlink(missing_ok=True)
+    try:os.link(body,local_body)
+    except OSError:shutil.copyfile(body,local_body)
     if channel:
         (folder / "channel.txt").write_text(channel["name"], encoding="utf-8")
         if channel.get("mode", "icon") == "background":
@@ -423,8 +467,8 @@ def finalize(config, body, audio, timeline, duration):
             scale = "scale=720:720:force_original_aspect_ratio=decrease,pad=1920:1080:(ow-iw)/2:(oh-ih)/2:color=0x07121d"
         filters = scale + f",setsar=1,drawtext=fontfile=font.ttf:textfile=channel.txt:expansion=none:fontcolor=white:fontsize=42:x=(w-tw)/2:y=970,fps={config['fps']},format=yuv420p"
         subprocess.run(["ffmpeg", "-v", "error", "-y", "-loop", "1", "-framerate", "1", "-i", str(channel["image"]),
-                        "-vf", filters, "-t", str(offset), "-an", "-c:v", "libx264", "-preset", "ultrafast",
-                        "-tune", "stillimage", "-crf", "22", "-threads", "2", "-filter_threads", "1", "card.mp4"], cwd=folder, check=True)
+                        "-vf", filters, "-t", str(offset), "-an", "-c:v", "libx264", "-preset", config["preset"],
+                        "-tune", "stillimage", "-crf", str(config["crf"]), "-threads", "2", "-filter_threads", "1", "card.mp4"], cwd=folder, check=True)
         inputs = "file 'card.mp4'\nfile 'body.mp4'\nfile 'card.mp4'\n"
     else:
         inputs = "file 'body.mp4'\n"
@@ -445,6 +489,7 @@ def finalize(config, body, audio, timeline, duration):
     if len(probe.get("chapters", [])) != expected_chapters:
         raise ValueError("В итоговом MP4 потерялись метки глав")
     os.replace(temporary, target)
+    record_stage(target,key)
     (folder / "body.mp4").unlink()
     return target, expected
 
@@ -480,12 +525,14 @@ def main():
     parser.add_argument("--check", action="store_true", help="Проверить проект без синтеза и кодирования")
     parser.add_argument("--preview-seconds", type=float, help="Собрать начало видео для проверки оформления")
     parser.add_argument("--jobs", type=int, default=1, help="Число параллельных задач синтеза глав")
+    parser.add_argument("--prune-cache-days",type=int,help="Удалить неиспользуемые стадии старше заданного числа дней")
     parser.add_argument("--verify", action="store_true", help="Проверить декодирование всего итогового MP4")
     for option in ("tts", "converter", "converter-config", "openvoice-root"):
         parser.add_argument("--" + option, type=Path)
     args = parser.parse_args()
     lock = None
     try:
+        if args.prune_cache_days is not None and args.prune_cache_days<1:raise ValueError('Возраст кэша должен быть положительным')
         if args.jobs < 1:
             raise ValueError("--jobs должен быть положительным")
         if args.preview_seconds is not None and (not math.isfinite(args.preview_seconds) or args.preview_seconds <= 0):
@@ -507,6 +554,7 @@ def main():
             raise ValueError(f"Уже идёт сборка проекта. После аварийного завершения удалите {lock_path}") from None
         lock.write(str(os.getpid()))
         lock.flush()
+        if args.prune_cache_days:prune_cache(config['cache'],args.prune_cache_days)
         chapters = prepare_chapters(config, args)
         audio, timeline = prepare_audio(config, chapters)
         body, duration = encode_base(config, audio, timeline, args.preview_seconds)

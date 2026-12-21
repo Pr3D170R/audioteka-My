@@ -7,7 +7,7 @@ import tempfile
 from threading import Thread
 import unittest
 
-from build import ROOT, load_project, paginate, validate_segments, wrap_text, write_chapters
+from build import prune_cache, stage_valid, record_stage, ROOT, load_project, paginate, validate_segments, wrap_text, write_chapters
 from serve import PlayerHandler
 
 
@@ -24,6 +24,9 @@ class VideoInputTests(unittest.TestCase):
         project["background"] = str(ROOT / "assets" / "background.png")
         project["channel"]["image"] = str(ROOT / "assets" / "channel.png")
         project["chapters"][0]["script"] = str(ROOT / "examples" / "chapter.json")
+        script=self.root/'script.json';script.write_text(json.dumps([[0,'n','Тест']]))
+        voices=self.root/'voices.json';voices.write_text(json.dumps({'voices':{'n':{'speaker':'aidar'}}}))
+        project['voices']=str(voices);project['chapters'][0]['script']=str(script)
         path = self.root / "project.json"
         path.write_text(json.dumps(project))
         loaded = load_project(path)
@@ -33,6 +36,19 @@ class VideoInputTests(unittest.TestCase):
         path.write_text(json.dumps(project))
         with self.assertRaisesRegex(ValueError, "уникальными"):
             load_project(path)
+
+    def test_stage_hashes_and_pruning_preserve_new_and_unrelated_paths(self):
+        import os,time
+        stage=self.root/'body.mp4';stage.write_bytes(b'valid')
+        record_stage(stage,'key');self.assertTrue(stage_valid(stage,'key'))
+        stage.write_bytes(b'wrong');self.assertFalse(stage_valid(stage,'key'))
+        category=self.root/'video';category.mkdir()
+        old=category/('a'*64);old.mkdir();os.utime(old,(time.time()-172800,time.time()-172800))
+        fresh=category/('b'*64);fresh.mkdir()
+        unrelated=category/'notes';unrelated.mkdir()
+        self.assertEqual(prune_cache(self.root,1),1)
+        self.assertTrue(fresh.exists());self.assertTrue(unrelated.exists())
+        with self.assertRaises(ValueError):prune_cache(self.root,-1)
 
     def test_long_imported_text_keeps_every_word(self):
         text = "Длинная реплика должна оставаться целой по смыслу. " * 35

@@ -1,9 +1,12 @@
 const cacheName='audio-'+me.id
 const cache=window.caches?await caches.open(cacheName).catch(()=>null):null
 const saved=new Map()
+const savedVersions=new Map()
 if(cache)for(const request of await cache.keys()){
  const response=await cache.match(request)
- saved.set(new URL(request.url).pathname,Number(response.headers.get('x-size')))
+ const path=new URL(request.url).pathname
+ saved.set(path,Number(response.headers.get('x-size')))
+ savedVersions.set(path,response.headers.get('x-audio-version')||'')
 }
 const keyFor=j=>new URL(file(j),location.href).pathname
 const linkFor=id=>'/?book='+id+(offline?'&offline=1':'')
