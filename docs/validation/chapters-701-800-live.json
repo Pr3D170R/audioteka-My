@@ -1,0 +1,772 @@
+{
+  "source_commit": "129faa6",
+  "cloudflare_version": "632285df-d50c-4e52-b7fb-1adefcb767c4",
+  "chapters": [
+    {
+      "chapter": 701,
+      "bytes": 8939564,
+      "range_cases": 3,
+      "range_across_parts": true,
+      "exact_cues": true
+    },
+    {
+      "chapter": 702,
+      "bytes": 10042412,
+      "range_cases": 3,
+      "range_across_parts": true,
+      "exact_cues": true
+    },
+    {
+      "chapter": 703,
+      "bytes": 10200620,
+      "range_cases": 3,
+      "range_across_parts": true,
+      "exact_cues": true
+    },
+    {
+      "chapter": 704,
+      "bytes": 10279724,
+      "range_cases": 3,
+      "range_across_parts": true,
+      "exact_cues": true
+    },
+    {
+      "chapter": 705,
+      "bytes": 10180652,
+      "range_cases": 3,
+      "range_across_parts": true,
+      "exact_cues": true
+    },
+    {
+      "chapter": 706,
+      "bytes": 9385772,
+      "range_cases": 3,
+      "range_across_parts": true,
+      "exact_cues": true
+    },
+    {
+      "chapter": 707,
+      "bytes": 10538156,
+      "range_cases": 3,
+      "range_across_parts": true,
+      "exact_cues": true
+    },
+    {
+      "chapter": 708,
+      "bytes": 9304748,
+      "range_cases": 3,
+      "range_across_parts": true,
+      "exact_cues": true
+    },
+    {
+      "chapter": 709,
+      "bytes": 10445228,
+      "range_cases": 3,
+      "range_across_parts": true,
+      "exact_cues": true
+    },
+    {
+      "chapter": 710,
+      "bytes": 10644140,
+      "range_cases": 3,
+      "range_across_parts": true,
+      "exact_cues": true
+    },
+    {
+      "chapter": 711,
+      "bytes": 10940972,
+      "range_cases": 3,
+      "range_across_parts": true,
+      "exact_cues": true
+    },
+    {
+      "chapter": 712,
+      "bytes": 10406828,
+      "range_cases": 3,
+      "range_across_parts": true,
+      "exact_cues": true
+    },
+    {
+      "chapter": 713,
+      "bytes": 10624940,
+      "range_cases": 3,
+      "range_across_parts": true,
+      "exact_cues": true
+    },
+    {
+      "chapter": 714,
+      "bytes": 10396076,
+      "range_cases": 3,
+      "range_across_parts": true,
+      "exact_cues": true
+    },
+    {
+      "chapter": 715,
+      "bytes": 10088492,
+      "range_cases": 3,
+      "range_across_parts": true,
+      "exact_cues": true
+    },
+    {
+      "chapter": 716,
+      "bytes": 10326956,
+      "range_cases": 3,
+      "range_across_parts": true,
+      "exact_cues": true
+    },
+    {
+      "chapter": 717,
+      "bytes": 9660716,
+      "range_cases": 3,
+      "range_across_parts": true,
+      "exact_cues": true
+    },
+    {
+      "chapter": 718,
+      "bytes": 9372716,
+      "range_cases": 3,
+      "range_across_parts": true,
+      "exact_cues": true
+    },
+    {
+      "chapter": 719,
+      "bytes": 9895724,
+      "range_cases": 3,
+      "range_across_parts": true,
+      "exact_cues": true
+    },
+    {
+      "chapter": 720,
+      "bytes": 9872300,
+      "range_cases": 3,
+      "range_across_parts": true,
+      "exact_cues": true
+    },
+    {
+      "chapter": 721,
+      "bytes": 9402284,
+      "range_cases": 3,
+      "range_across_parts": true,
+      "exact_cues": true
+    },
+    {
+      "chapter": 722,
+      "bytes": 9757484,
+      "range_cases": 3,
+      "range_across_parts": true,
+      "exact_cues": true
+    },
+    {
+      "chapter": 723,
+      "bytes": 9598124,
+      "range_cases": 3,
+      "range_across_parts": true,
+      "exact_cues": true
+    },
+    {
+      "chapter": 724,
+      "bytes": 10079660,
+      "range_cases": 3,
+      "range_across_parts": true,
+      "exact_cues": true
+    },
+    {
+      "chapter": 725,
+      "bytes": 9444908,
+      "range_cases": 3,
+      "range_across_parts": true,
+      "exact_cues": true
+    },
+    {
+      "chapter": 726,
+      "bytes": 9952940,
+      "range_cases": 3,
+      "range_across_parts": true,
+      "exact_cues": true
+    },
+    {
+      "chapter": 727,
+      "bytes": 9579692,
+      "range_cases": 3,
+      "range_across_parts": true,
+      "exact_cues": true
+    },
+    {
+      "chapter": 728,
+      "bytes": 9167660,
+      "range_cases": 3,
+      "range_across_parts": true,
+      "exact_cues": true
+    },
+    {
+      "chapter": 729,
+      "bytes": 10049324,
+      "range_cases": 3,
+      "range_across_parts": true,
+      "exact_cues": true
+    },
+    {
+      "chapter": 730,
+      "bytes": 11255084,
+      "range_cases": 3,
+      "range_across_parts": true,
+      "exact_cues": true
+    },
+    {
+      "chapter": 731,
+      "bytes": 9831980,
+      "range_cases": 3,
+      "range_across_parts": true,
+      "exact_cues": true
+    },
+    {
+      "chapter": 732,
+      "bytes": 10300844,
+      "range_cases": 3,
+      "range_across_parts": true,
+      "exact_cues": true
+    },
+    {
+      "chapter": 733,
+      "bytes": 9765932,
+      "range_cases": 3,
+      "range_across_parts": true,
+      "exact_cues": true
+    },
+    {
+      "chapter": 734,
+      "bytes": 10018604,
+      "range_cases": 3,
+      "range_across_parts": true,
+      "exact_cues": true
+    },
+    {
+      "chapter": 735,
+      "bytes": 10012076,
+      "range_cases": 3,
+      "range_across_parts": true,
+      "exact_cues": true
+    },
+    {
+      "chapter": 736,
+      "bytes": 9756716,
+      "range_cases": 3,
+      "range_across_parts": true,
+      "exact_cues": true
+    },
+    {
+      "chapter": 737,
+      "bytes": 9759404,
+      "range_cases": 3,
+      "range_across_parts": true,
+      "exact_cues": true
+    },
+    {
+      "chapter": 738,
+      "bytes": 10252460,
+      "range_cases": 3,
+      "range_across_parts": true,
+      "exact_cues": true
+    },
+    {
+      "chapter": 739,
+      "bytes": 10471724,
+      "range_cases": 3,
+      "range_across_parts": true,
+      "exact_cues": true
+    },
+    {
+      "chapter": 740,
+      "bytes": 10019372,
+      "range_cases": 3,
+      "range_across_parts": true,
+      "exact_cues": true
+    },
+    {
+      "chapter": 741,
+      "bytes": 10379564,
+      "range_cases": 3,
+      "range_across_parts": true,
+      "exact_cues": true
+    },
+    {
+      "chapter": 742,
+      "bytes": 10052780,
+      "range_cases": 3,
+      "range_across_parts": true,
+      "exact_cues": true
+    },
+    {
+      "chapter": 743,
+      "bytes": 10625708,
+      "range_cases": 3,
+      "range_across_parts": true,
+      "exact_cues": true
+    },
+    {
+      "chapter": 744,
+      "bytes": 9749804,
+      "range_cases": 3,
+      "range_across_parts": true,
+      "exact_cues": true
+    },
+    {
+      "chapter": 745,
+      "bytes": 9497516,
+      "range_cases": 3,
+      "range_across_parts": true,
+      "exact_cues": true
+    },
+    {
+      "chapter": 746,
+      "bytes": 9804716,
+      "range_cases": 3,
+      "range_across_parts": true,
+      "exact_cues": true
+    },
+    {
+      "chapter": 747,
+      "bytes": 9224108,
+      "range_cases": 3,
+      "range_across_parts": true,
+      "exact_cues": true
+    },
+    {
+      "chapter": 748,
+      "bytes": 10297388,
+      "range_cases": 3,
+      "range_across_parts": true,
+      "exact_cues": true
+    },
+    {
+      "chapter": 749,
+      "bytes": 9623852,
+      "range_cases": 3,
+      "range_across_parts": true,
+      "exact_cues": true
+    },
+    {
+      "chapter": 750,
+      "bytes": 9420716,
+      "range_cases": 3,
+      "range_across_parts": true,
+      "exact_cues": true
+    },
+    {
+      "chapter": 751,
+      "bytes": 8906924,
+      "range_cases": 3,
+      "range_across_parts": true,
+      "exact_cues": true
+    },
+    {
+      "chapter": 752,
+      "bytes": 9040940,
+      "range_cases": 3,
+      "range_across_parts": true,
+      "exact_cues": true
+    },
+    {
+      "chapter": 753,
+      "bytes": 10260908,
+      "range_cases": 3,
+      "range_across_parts": true,
+      "exact_cues": true
+    },
+    {
+      "chapter": 754,
+      "bytes": 9894956,
+      "range_cases": 3,
+      "range_across_parts": true,
+      "exact_cues": true
+    },
+    {
+      "chapter": 755,
+      "bytes": 9102380,
+      "range_cases": 3,
+      "range_across_parts": true,
+      "exact_cues": true
+    },
+    {
+      "chapter": 756,
+      "bytes": 10732844,
+      "range_cases": 3,
+      "range_across_parts": true,
+      "exact_cues": true
+    },
+    {
+      "chapter": 757,
+      "bytes": 9114284,
+      "range_cases": 3,
+      "range_across_parts": true,
+      "exact_cues": true
+    },
+    {
+      "chapter": 758,
+      "bytes": 9511340,
+      "range_cases": 3,
+      "range_across_parts": true,
+      "exact_cues": true
+    },
+    {
+      "chapter": 759,
+      "bytes": 9202220,
+      "range_cases": 3,
+      "range_across_parts": true,
+      "exact_cues": true
+    },
+    {
+      "chapter": 760,
+      "bytes": 9275948,
+      "range_cases": 3,
+      "range_across_parts": true,
+      "exact_cues": true
+    },
+    {
+      "chapter": 761,
+      "bytes": 8897324,
+      "range_cases": 3,
+      "range_across_parts": true,
+      "exact_cues": true
+    },
+    {
+      "chapter": 762,
+      "bytes": 10072364,
+      "range_cases": 3,
+      "range_across_parts": true,
+      "exact_cues": true
+    },
+    {
+      "chapter": 763,
+      "bytes": 10101548,
+      "range_cases": 3,
+      "range_across_parts": true,
+      "exact_cues": true
+    },
+    {
+      "chapter": 764,
+      "bytes": 9140780,
+      "range_cases": 3,
+      "range_across_parts": true,
+      "exact_cues": true
+    },
+    {
+      "chapter": 765,
+      "bytes": 9414188,
+      "range_cases": 3,
+      "range_across_parts": true,
+      "exact_cues": true
+    },
+    {
+      "chapter": 766,
+      "bytes": 9175724,
+      "range_cases": 3,
+      "range_across_parts": true,
+      "exact_cues": true
+    },
+    {
+      "chapter": 767,
+      "bytes": 8964524,
+      "range_cases": 3,
+      "range_across_parts": true,
+      "exact_cues": true
+    },
+    {
+      "chapter": 768,
+      "bytes": 9745580,
+      "range_cases": 3,
+      "range_across_parts": true,
+      "exact_cues": true
+    },
+    {
+      "chapter": 769,
+      "bytes": 9830444,
+      "range_cases": 3,
+      "range_across_parts": true,
+      "exact_cues": true
+    },
+    {
+      "chapter": 770,
+      "bytes": 9429164,
+      "range_cases": 3,
+      "range_across_parts": true,
+      "exact_cues": true
+    },
+    {
+      "chapter": 771,
+      "bytes": 10153004,
+      "range_cases": 3,
+      "range_across_parts": true,
+      "exact_cues": true
+    },
+    {
+      "chapter": 772,
+      "bytes": 10210988,
+      "range_cases": 3,
+      "range_across_parts": true,
+      "exact_cues": true
+    },
+    {
+      "chapter": 773,
+      "bytes": 10091948,
+      "range_cases": 3,
+      "range_across_parts": true,
+      "exact_cues": true
+    },
+    {
+      "chapter": 774,
+      "bytes": 9429932,
+      "range_cases": 3,
+      "range_across_parts": true,
+      "exact_cues": true
+    },
+    {
+      "chapter": 775,
+      "bytes": 8686892,
+      "range_cases": 3,
+      "range_across_parts": true,
+      "exact_cues": true
+    },
+    {
+      "chapter": 776,
+      "bytes": 9755564,
+      "range_cases": 3,
+      "range_across_parts": true,
+      "exact_cues": true
+    },
+    {
+      "chapter": 777,
+      "bytes": 10032812,
+      "range_cases": 3,
+      "range_across_parts": true,
+      "exact_cues": true
+    },
+    {
+      "chapter": 778,
+      "bytes": 9995180,
+      "range_cases": 3,
+      "range_across_parts": true,
+      "exact_cues": true
+    },
+    {
+      "chapter": 779,
+      "bytes": 10282412,
+      "range_cases": 3,
+      "range_across_parts": true,
+      "exact_cues": true
+    },
+    {
+      "chapter": 780,
+      "bytes": 10128044,
+      "range_cases": 3,
+      "range_across_parts": true,
+      "exact_cues": true
+    },
+    {
+      "chapter": 781,
+      "bytes": 9464108,
+      "range_cases": 3,
+      "range_across_parts": true,
+      "exact_cues": true
+    },
+    {
+      "chapter": 782,
+      "bytes": 10590380,
+      "range_cases": 3,
+      "range_across_parts": true,
+      "exact_cues": true
+    },
+    {
+      "chapter": 783,
+      "bytes": 10343468,
+      "range_cases": 3,
+      "range_across_parts": true,
+      "exact_cues": true
+    },
+    {
+      "chapter": 784,
+      "bytes": 9764780,
+      "range_cases": 3,
+      "range_across_parts": true,
+      "exact_cues": true
+    },
+    {
+      "chapter": 785,
+      "bytes": 9547820,
+      "range_cases": 3,
+      "range_across_parts": true,
+      "exact_cues": true
+    },
+    {
+      "chapter": 786,
+      "bytes": 9421100,
+      "range_cases": 3,
+      "range_across_parts": true,
+      "exact_cues": true
+    },
+    {
+      "chapter": 787,
+      "bytes": 9768620,
+      "range_cases": 3,
+      "range_across_parts": true,
+      "exact_cues": true
+    },
+    {
+      "chapter": 788,
+      "bytes": 9732140,
+      "range_cases": 3,
+      "range_across_parts": true,
+      "exact_cues": true
+    },
+    {
+      "chapter": 789,
+      "bytes": 9543980,
+      "range_cases": 3,
+      "range_across_parts": true,
+      "exact_cues": true
+    },
+    {
+      "chapter": 790,
+      "bytes": 10139564,
+      "range_cases": 3,
+      "range_across_parts": true,
+      "exact_cues": true
+    },
+    {
+      "chapter": 791,
+      "bytes": 9406892,
+      "range_cases": 3,
+      "range_across_parts": true,
+      "exact_cues": true
+    },
+    {
+      "chapter": 792,
+      "bytes": 9467180,
+      "range_cases": 3,
+      "range_across_parts": true,
+      "exact_cues": true
+    },
+    {
+      "chapter": 793,
+      "bytes": 10081964,
+      "range_cases": 3,
+      "range_across_parts": true,
+      "exact_cues": true
+    },
+    {
+      "chapter": 794,
+      "bytes": 9075116,
+      "range_cases": 3,
+      "range_across_parts": true,
+      "exact_cues": true
+    },
+    {
+      "chapter": 795,
+      "bytes": 8795180,
+      "range_cases": 3,
+      "range_across_parts": true,
+      "exact_cues": true
+    },
+    {
+      "chapter": 796,
+      "bytes": 9732524,
+      "range_cases": 3,
+      "range_across_parts": true,
+      "exact_cues": true
+    },
+    {
+      "chapter": 797,
+      "bytes": 9729836,
+      "range_cases": 3,
+      "range_across_parts": true,
+      "exact_cues": true
+    },
+    {
+      "chapter": 798,
+      "bytes": 10390700,
+      "range_cases": 3,
+      "range_across_parts": true,
+      "exact_cues": true
+    },
+    {
+      "chapter": 799,
+      "bytes": 10197548,
+      "range_cases": 3,
+      "range_across_parts": true,
+      "exact_cues": true
+    },
+    {
+      "chapter": 800,
+      "bytes": 9610412,
+      "range_cases": 3,
+      "range_across_parts": true,
+      "exact_cues": true
+    }
+  ],
+  "owner_progress_writes": 0,
+  "separate_reader_identity_verified": true,
+  "html_sha256": "5273d1ca5eb25fc6fd6f3aa381486d20904b3668f1c2195b014f764394b2092b",
+  "full_audio_samples": [
+    {
+      "chapter": 701,
+      "sha256": "d331f981ce03b347eb96458537e1c57b1ae32eaec1bc4c66ef947cb13e4b7f74",
+      "bytes": 8939564,
+      "full_decode": true
+    },
+    {
+      "chapter": 750,
+      "sha256": "985d9eecc55f033fac50208617160d47c9128d11aca8cb3ea9905524ea364047",
+      "bytes": 9420716,
+      "full_decode": true
+    },
+    {
+      "chapter": 800,
+      "sha256": "a561c3f9cbdb41fb2e527d77212524c66dd6b9ce245585970fdb0ca326f4170a",
+      "bytes": 9610412,
+      "full_decode": true
+    }
+  ],
+  "browser_chapters": [
+    {
+      "chapter": 701,
+      "active_height": 65.65625,
+      "panel_height": 216
+    },
+    {
+      "chapter": 712,
+      "active_height": 62.53125,
+      "panel_height": 216
+    },
+    {
+      "chapter": 749,
+      "active_height": 65.671875,
+      "panel_height": 216
+    },
+    {
+      "chapter": 750,
+      "active_height": 65.671875,
+      "panel_height": 216
+    },
+    {
+      "chapter": 799,
+      "active_height": 65.671875,
+      "panel_height": 216
+    },
+    {
+      "chapter": 800,
+      "active_height": 65.671875,
+      "panel_height": 216
+    }
+  ],
+  "browser_playback": true,
+  "browser_seek_seconds": 120,
+  "javascript_errors": [],
+  "browser_transport": "Production responses via certificate-verified httpx; TLS verification enabled",
+  "owner_progress_unchanged_during_checks": false,
+  "owner_progress_write_guard": true,
+  "existing_chapters_checked": [
+    344,
+    500,
+    700
+  ]
+}
