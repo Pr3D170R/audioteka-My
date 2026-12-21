@@ -1,0 +1,507 @@
+{
+  "start": 632,
+  "end": 700,
+  "voice_family": "legacy",
+  "narrator": "man10.pt",
+  "template": "speech/textprep/STUDIO.md",
+  "chapters": [
+    {
+      "chapter": 632,
+      "title": "Глава 632. Команда Одного Человека",
+      "status": "audio_generated",
+      "source": "632/source.txt",
+      "duration_seconds": 551.77325,
+      "audio_sha256": "ced4a07844273400434cfd5a3861d15a10fdf5a66456f73e9d16baa27b3cc9c3",
+      "text_checked": true,
+      "full_decode_checked": true,
+      "source_sha256": "4c8028ea9a64507c9510fefd0c23f03a372ccfc7fea8ce207f58dd245084daf1",
+      "listening_review": "pending_user"
+    },
+    {
+      "chapter": 633,
+      "title": "Глава 633. Тупик",
+      "status": "audio_generated",
+      "source": "633/source.txt",
+      "duration_seconds": 535.018875,
+      "audio_sha256": "9522a0fdb547eb815c9c63285965c6d0dced238147e43e53342cbd94e726ba9d",
+      "text_checked": true,
+      "full_decode_checked": true,
+      "source_sha256": "0b9da11cdfde4385135f60d7bf383f751375c4a4e121e87c2bdb3caa1786e7ba",
+      "listening_review": "pending_user"
+    },
+    {
+      "chapter": 634,
+      "title": "Глава 634. Финальный тест",
+      "status": "audio_generated",
+      "source": "634/source.txt",
+      "duration_seconds": 547.8491666666666,
+      "audio_sha256": "933366c2693ea8ee77dadcf0e489d848b2ac53feb9e5523f3142dd34f6dcb2b7",
+      "text_checked": true,
+      "full_decode_checked": true,
+      "source_sha256": "1dfbccc0d0f8b9a9e97dda64d4faa381668fc3e55c7e0c8b8f84cac0f6458f8b",
+      "listening_review": "pending_user"
+    },
+    {
+      "chapter": 635,
+      "title": "Глава 635. 20 миллионов",
+      "status": "pending_review",
+      "source": "635/source.txt",
+      "source_sha256": "d53cb415566a030a802f64070f1fce86a36e9001c158690fd38513a055186d1d"
+    },
+    {
+      "chapter": 636,
+      "title": "Глава 636. Финальное решение",
+      "status": "pending_review",
+      "source": "636/source.txt",
+      "source_sha256": "c9c61dad35b82026bca2acd16387c68f7b9ded442599b24dde2f6eabb038b395"
+    },
+    {
+      "chapter": 637,
+      "title": "Глава 637. Большая сумма денег",
+      "status": "pending_review",
+      "source": "637/source.txt",
+      "source_sha256": "01c3b427b5e54c659a7950782fce7b2034b4d452446d4962136de2e826796fb5"
+    },
+    {
+      "chapter": 638,
+      "title": "Глава 638. Защита перед неожиданностью",
+      "status": "pending_review",
+      "source": "638/source.txt",
+      "source_sha256": "bda3ab2c65195f756cf331e4004104c9cc41da5f8e5a0fff097eb6e18eb649f7"
+    },
+    {
+      "chapter": 639,
+      "title": "Глава 639. Плей-офф",
+      "status": "pending_review",
+      "source": "639/source.txt",
+      "source_sha256": "73c5802c55e450fdd449033f61489aebcfb8ae7a9d8a724615a20a1c554efec8"
+    },
+    {
+      "chapter": 640,
+      "title": "Глава 640. Ты тоже можешь это увидеть!",
+      "status": "pending_review",
+      "source": "640/source.txt",
+      "source_sha256": "5f1473b20aa8ff3efbcb5e761fff27b9483102d0f1e7d06068e1d7a3ab9c72fd"
+    },
+    {
+      "chapter": 641,
+      "title": "Глава 641. Времена изменились",
+      "status": "pending_review",
+      "source": "641/source.txt",
+      "source_sha256": "16e3385a926b7d8caab20f0cec00e6d07d6edb82bfb560ddfe2297a525eb039e"
+    },
+    {
+      "chapter": 642,
+      "title": "Глава 642. Топ четыре",
+      "status": "pending_review",
+      "source": "642/source.txt",
+      "source_sha256": "2aee4fd947392c3564c797003ba4c4007d7a86da30d85df90b04d894389cd931"
+    },
+    {
+      "chapter": 643,
+      "title": "Глава 643. Стандартный путь",
+      "status": "pending_review",
+      "source": "643/source.txt",
+      "source_sha256": "2d4aaad15d933413dc1132103bade4f5bc1dd5820ba0c0a023e617b3eb04226e"
+    },
+    {
+      "chapter": 644,
+      "title": "Глава 644. Итоги",
+      "status": "pending_review",
+      "source": "644/source.txt",
+      "source_sha256": "7b42367a1be7ea63e92dcc92da53d26bb0e533c19250e5b82ec44de7b7459fcc"
+    },
+    {
+      "chapter": 645,
+      "title": "Глава 645. Чрезмерное улучшение",
+      "status": "pending_review",
+      "source": "645/source.txt",
+      "source_sha256": "fb29d9b2ee034c540557eda72fafa682ae7b524b7beb9f0a17b2c29231dc6205"
+    },
+    {
+      "chapter": 646,
+      "title": "Глава 646. Давайте украдём босса",
+      "status": "pending_review",
+      "source": "646/source.txt",
+      "source_sha256": "0171fa04ef2b9c451036c66a1e315630fa380e9ea0add5fafdef101604d5ba54"
+    },
+    {
+      "chapter": 647,
+      "title": "Глава 647. Ты ищешь собственной смерти?",
+      "status": "pending_review",
+      "source": "647/source.txt",
+      "source_sha256": "d2bafbbb8f131212bb586ec584574b77252cf05c13ca468fd2d1b53e6a6d0ae0"
+    },
+    {
+      "chapter": 648,
+      "title": "Глава 648. Появление босса",
+      "status": "pending_review",
+      "source": "648/source.txt",
+      "source_sha256": "1ea1f566aef3094c558c48813c824a436ae485e1cd120cf6aafe7ff25583c00b"
+    },
+    {
+      "chapter": 649,
+      "title": "Глава 649. День перед финалом",
+      "status": "pending_review",
+      "source": "649/source.txt",
+      "source_sha256": "efdb970fe59a694501932e5bbefeee527ac89e74355be8b1ef9b17bd333e0d31"
+    },
+    {
+      "chapter": 650,
+      "title": "Глава 650. Делать одновременно два дела",
+      "status": "pending_review",
+      "source": "650/source.txt",
+      "source_sha256": "5d5b669ecc1e68df1ff4cac2e52ba0b2adce7693d6e8671c8c9b3d3d84317bca"
+    },
+    {
+      "chapter": 651,
+      "title": "Глава 651. Командная работа Самсары",
+      "status": "pending_review",
+      "source": "651/source.txt",
+      "source_sha256": "8075eacf94837314b52408405faa0fd2fefa9e5151cc04fff16e889c1a482dce"
+    },
+    {
+      "chapter": 652,
+      "title": "Глава 652. Тактика команды Синего Дождя",
+      "status": "pending_review",
+      "source": "652/source.txt",
+      "source_sha256": "7c253e7ec486f6e04a4fd369e64a4fe77dd828bcf85352aa56e93a7330587a24"
+    },
+    {
+      "chapter": 653,
+      "title": "Глава 653. Граница пределов",
+      "status": "pending_review",
+      "source": "653/source.txt",
+      "source_sha256": "d3842d84597138d17fcfc0fabaa65cc595770f41d1b0148d8762743ecf33f1de"
+    },
+    {
+      "chapter": 654,
+      "title": "Глава 654. Столкновение козырных карт",
+      "status": "pending_review",
+      "source": "654/source.txt",
+      "source_sha256": "a71677899169d4be6535f9da3f3da221a5f2ea2dba7ed26af18f0bdf94a488c2"
+    },
+    {
+      "chapter": 655,
+      "title": "Глава 655. Размен",
+      "status": "pending_review",
+      "source": "655/source.txt",
+      "source_sha256": "727a20058dbfba0f61938d824d22da7e613f4f51eb614324648349bcf6ee0ed9"
+    },
+    {
+      "chapter": 656,
+      "title": "Глава 656. Не считаясь с потерями",
+      "status": "pending_review",
+      "source": "656/source.txt",
+      "source_sha256": "fc5d5f4ee88290b939a21a645a135ed2ad1e39da5bfe8636fb36be32b2c03425"
+    },
+    {
+      "chapter": 657,
+      "title": "Глава 657. Народная война",
+      "status": "pending_review",
+      "source": "657/source.txt",
+      "source_sha256": "be4edd09fdca9d3a389f9462e0e3dd8fa431b9edf7054931c60230ce4d331c4c"
+    },
+    {
+      "chapter": 658,
+      "title": "Глава 658. Битва во Дворце Тьмы",
+      "status": "pending_review",
+      "source": "658/source.txt",
+      "source_sha256": "7b10d73452d79d264bc07373fc7d8a2d6e59c437ecd2df4776c26a2a549a016f"
+    },
+    {
+      "chapter": 659,
+      "title": "Глава 659. Кто кого ограбил?",
+      "status": "pending_review",
+      "source": "659/source.txt",
+      "source_sha256": "0e5e60152797e113b89682c7e5d5b702ec30fa7425499795ec6344ffaf2c7d2b"
+    },
+    {
+      "chapter": 660,
+      "title": "Глава 660. Не дайте ему выйти из боя",
+      "status": "pending_review",
+      "source": "660/source.txt",
+      "source_sha256": "766f7e28e94aeef8555e4cdbfe8095217e2445c1c9c0fe901225d966aae44c74"
+    },
+    {
+      "chapter": 661,
+      "title": "Глава 661. Поспешный побег",
+      "status": "pending_review",
+      "source": "661/source.txt",
+      "source_sha256": "4583d526d8df265fee0803868011d52b43f16aaea2db9aa19c699f0f389828ef"
+    },
+    {
+      "chapter": 662,
+      "title": "Глава 662. Сердце танца теней",
+      "status": "pending_review",
+      "source": "662/source.txt",
+      "source_sha256": "6b295ce808201b3724f8bcc84d6fa1fe81dce2812caa4ae0599e9d4436d8979a"
+    },
+    {
+      "chapter": 663,
+      "title": "Глава 663. Нельзя позволить ему ускользнуть",
+      "status": "pending_review",
+      "source": "663/source.txt",
+      "source_sha256": "57ca5ce0f22913082cff1ef55d1976b172084416d6582e874fc8408b4e10f100"
+    },
+    {
+      "chapter": 664,
+      "title": "Глава 664. Немного подхалимства",
+      "status": "pending_review",
+      "source": "664/source.txt",
+      "source_sha256": "6b16c68f73d4e3fa4430898d86b9da8b2641225d928c2db6d2ed02f01f0e4435"
+    },
+    {
+      "chapter": 665,
+      "title": "Глава 665. Неудовлетворительное снаряжение",
+      "status": "pending_review",
+      "source": "665/source.txt",
+      "source_sha256": "8f8318e522738067820a40941dfd8deb22915bc881a7e9d62ad8262c55532f82"
+    },
+    {
+      "chapter": 666,
+      "title": "Глава 666. Неэффективный высокоуровневый навык",
+      "status": "pending_review",
+      "source": "666/source.txt",
+      "source_sha256": "930cab46bff6dbab4356458f96aad92ec21b11d325511f9a14a76bf7b682c01e"
+    },
+    {
+      "chapter": 667,
+      "title": "Глава 667. Разговор во время битвы",
+      "status": "pending_review",
+      "source": "667/source.txt",
+      "source_sha256": "3f800f860e647bddddc72b84b46f3c74862a91831226c032d31582c795781154"
+    },
+    {
+      "chapter": 668,
+      "title": "Глава 668. Точка возрождения",
+      "status": "pending_review",
+      "source": "668/source.txt",
+      "source_sha256": "f533435f61d75192cff6ca01bf61a4c2c54563f5c07519770841d6ff6c95de0f"
+    },
+    {
+      "chapter": 669,
+      "title": "Глава 669. Три задачи",
+      "status": "pending_review",
+      "source": "669/source.txt",
+      "source_sha256": "2101a4dcc6dd261907ef0488452e8a8bf633c233b81de7707f7e2c13c0fe6349"
+    },
+    {
+      "chapter": 670,
+      "title": "Глава 670. Новое начало",
+      "status": "pending_review",
+      "source": "670/source.txt",
+      "source_sha256": "5ca90db210ae17a64522c6c284b8f130ae435c55ef7d6b1678c464297a3c61e0"
+    },
+    {
+      "chapter": 671,
+      "title": "Глава 671. Правильный способ кражи босса",
+      "status": "pending_review",
+      "source": "671/source.txt",
+      "source_sha256": "ac55dc141bcefa6b4b8f18bfc00fe3e4aa56dd2bffc7b2c60cfb824f1f0b7143"
+    },
+    {
+      "chapter": 672,
+      "title": "Глава 672. Спокойствие слабой команды",
+      "status": "pending_review",
+      "source": "672/source.txt",
+      "source_sha256": "754b6e12c64ac9e0bf396d599f6886c2e19fdb75160e22514c0128c80098d7e7"
+    },
+    {
+      "chapter": 673,
+      "title": "Глава 673. Это недоразумение",
+      "status": "pending_review",
+      "source": "673/source.txt",
+      "source_sha256": "1120f66bfa6a7294613fe390cc1bee6154313ff919b2791b6cfaffebb92db3c0"
+    },
+    {
+      "chapter": 674,
+      "title": "Глава 674. Это неправильно!",
+      "status": "pending_review",
+      "source": "674/source.txt",
+      "source_sha256": "10995010eefdddb013d85ceb092a14da589c6d1b25aea92aab460718fbc8b825"
+    },
+    {
+      "chapter": 675,
+      "title": "Глава 675. Давайте объединимся!",
+      "status": "pending_review",
+      "source": "675/source.txt",
+      "source_sha256": "a2efd471c9719beef6b588a9a0a991bb6c483224bf7d5a2b1f9063ef329d2866"
+    },
+    {
+      "chapter": 676,
+      "title": "Глава 676. Кинжальная команда",
+      "status": "pending_review",
+      "source": "676/source.txt",
+      "source_sha256": "61ec773b5e6822afa7ce6fec2bbccc0641122b9638e9230a009f6d3970603a36"
+    },
+    {
+      "chapter": 677,
+      "title": "Глава 677. Просто убьём больше",
+      "status": "pending_review",
+      "source": "677/source.txt",
+      "source_sha256": "f5fc327122ccd040cb89d49b8a3208fb558054a5817a54b57ee52498f8198431"
+    },
+    {
+      "chapter": 678,
+      "title": "Глава 678. Картина в багровых тонах",
+      "status": "pending_review",
+      "source": "678/source.txt",
+      "source_sha256": "bdfcbd57856e3e57c89361dd510506c129fd1a2b58c635c2bc1e7a1df7da0d9b"
+    },
+    {
+      "chapter": 679,
+      "title": "Глава 679. Это всего лишь дикий босс 60 уровня",
+      "status": "pending_review",
+      "source": "679/source.txt",
+      "source_sha256": "ef07f7372d1002de366e490f1a8ade6fd62b8f78a6f12941137695848728c522"
+    },
+    {
+      "chapter": 680,
+      "title": "Глава 680. Фактические помощники",
+      "status": "pending_review",
+      "source": "680/source.txt",
+      "source_sha256": "bf5cdef014cee86e60b96fd41667a003188fb40e964cfdb656570eac6231c9f9"
+    },
+    {
+      "chapter": 681,
+      "title": "Глава 681. Урожайный день",
+      "status": "pending_review",
+      "source": "681/source.txt",
+      "source_sha256": "be2c8071542c84bebdd4e739b28a8630ed88d05c81c3864818850717f8e02221"
+    },
+    {
+      "chapter": 682,
+      "title": "Глава 682. Группа смерти",
+      "status": "pending_review",
+      "source": "682/source.txt",
+      "source_sha256": "cb8b3760ce16f5560884c9a80c869700a698bda97d04b0e88c2a85b43377d899"
+    },
+    {
+      "chapter": 683,
+      "title": "Глава 683. Сокрушён",
+      "status": "pending_review",
+      "source": "683/source.txt",
+      "source_sha256": "4536eace0e320aba48a8c5511f50dfa0d5cab868f698428378d6eee5d87a5621"
+    },
+    {
+      "chapter": 684,
+      "title": "Глава 684. Чемпионы",
+      "status": "pending_review",
+      "source": "684/source.txt",
+      "source_sha256": "7841377316b151c98d2b622984d2f2bdb8e906621e4b062fc7c47b77622aeabf"
+    },
+    {
+      "chapter": 685,
+      "title": "Глава 685. Празднование победы",
+      "status": "pending_review",
+      "source": "685/source.txt",
+      "source_sha256": "f75c1bde57cac72073838d0f48d8de292c0b61ce928bec249e9975dc5b52819b"
+    },
+    {
+      "chapter": 686,
+      "title": "Глава 686. Радость в страдании",
+      "status": "pending_review",
+      "source": "686/source.txt",
+      "source_sha256": "fd5b50cc730460b8f61d04249517897a356a8218a71776a5218b940d1c56ca73"
+    },
+    {
+      "chapter": 687,
+      "title": "Глава 687. Переносчики сбора остатков",
+      "status": "pending_review",
+      "source": "687/source.txt",
+      "source_sha256": "947e9269f3d0ef325a65429c365970a3a143cbf9be997cce5b2fb9eccfd4cb45"
+    },
+    {
+      "chapter": 688,
+      "title": "Глава 688. Приход и уход",
+      "status": "pending_review",
+      "source": "688/source.txt",
+      "source_sha256": "f365ca157fe714a2adb24d18fa56e3b2bdce66425eda4a4524cb8b8339e3e5ba"
+    },
+    {
+      "chapter": 689,
+      "title": "Глава 689. Здесь, чтобы устроить засаду",
+      "status": "pending_review",
+      "source": "689/source.txt",
+      "source_sha256": "195ed36f4eefa4a2962ae5b20640f063c5cc39fabb3ab3b924d95776d0989078"
+    },
+    {
+      "chapter": 690,
+      "title": "Глава 690. У тебя есть хоть какая-то сила воли?",
+      "status": "pending_review",
+      "source": "690/source.txt",
+      "source_sha256": "6b8b08e6724cd86b0dd6caea7f3b688bc8fb512ebe147a09bc30ca66f8294a1a"
+    },
+    {
+      "chapter": 691,
+      "title": "Глава 691. Это не сбор остатков!",
+      "status": "pending_review",
+      "source": "691/source.txt",
+      "source_sha256": "26794e85b5504eadec92d9dd2ffb5120e45ef4a1db6e1ef0596ae4a6c0f898d3"
+    },
+    {
+      "chapter": 692,
+      "title": "Глава 692. Парни, неужели я вас напугал?",
+      "status": "pending_review",
+      "source": "692/source.txt",
+      "source_sha256": "3e8bc50e8f0f84d8260274cbc34d23f86a9fae12be2ab6bef1fc53dda71aafc0"
+    },
+    {
+      "chapter": 693,
+      "title": "Глава 693. Церемония награждения",
+      "status": "pending_review",
+      "source": "693/source.txt",
+      "source_sha256": "d2b6263ce833dc38fb00eb25326a3246dcc31968e5cac767e9fca6bfed65e577"
+    },
+    {
+      "chapter": 694,
+      "title": "Глава 694. Первый летний трансфер",
+      "status": "pending_review",
+      "source": "694/source.txt",
+      "source_sha256": "f53a14033de590e8c52937b6a3a7c136e2dcdf3fcfb5983769b2cbc2d732225f"
+    },
+    {
+      "chapter": 695,
+      "title": "Глава 695. Представительная группа из четырёх игроков",
+      "status": "pending_review",
+      "source": "695/source.txt",
+      "source_sha256": "31b385c11236b5527a5a9ed9614cc3a9fe408b10d19cbf8e8ca5b1120bc101d9"
+    },
+    {
+      "chapter": 696,
+      "title": "Глава 696. Особенности гильдий",
+      "status": "pending_review",
+      "source": "696/source.txt",
+      "source_sha256": "0c39724c113cf68e2ab3239ff686d6b65820ec06dc7d9ad9ae89e2381bd6c847"
+    },
+    {
+      "chapter": 697,
+      "title": "Глава 697. Лучший новичок",
+      "status": "pending_review",
+      "source": "697/source.txt",
+      "source_sha256": "549ab5fae4d9ef0d38d8453361b353841efcb3cc7e52d4bb0840a648c325948d"
+    },
+    {
+      "chapter": 698,
+      "title": "Глава 698. Прибытие",
+      "status": "pending_review",
+      "source": "698/source.txt",
+      "source_sha256": "eb9cc532af6f2b548968b9ca2b7608bf4ea2c86feb45b8a03fe3437a3e5d1be3"
+    },
+    {
+      "chapter": 699,
+      "title": "Глава 699. Чуть позже его воскреси",
+      "status": "pending_review",
+      "source": "699/source.txt",
+      "source_sha256": "081278c824c9baa9509fea7e9857faa529bad19eef83b0797ddc5b926131df3e"
+    },
+    {
+      "chapter": 700,
+      "title": "Глава 700. Концентрация",
+      "status": "pending_review",
+      "source": "700/source.txt",
+      "source_sha256": "5d51a8ad6d23316b3bd583dbcaaac222b3bfaf4c42444794d1f1b4a681296d35"
+    }
+  ]
+}
