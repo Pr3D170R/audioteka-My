@@ -678,9 +678,12 @@
       "chapter": 770,
       "title": "Глава 770. Тренировочная программа",
       "source": "770/source.txt",
-      "status": "prepared",
+      "status": "uploaded_verified",
       "text_checked": true,
-      "listening_review": "not_rendered"
+      "listening_review": "pending_user",
+      "duration_seconds": 589.2445833333334,
+      "audio_sha256": "4f20a2569872d145f0c9294d3af7981b59d50f362cd9eac9ee283c97c7e2ab48",
+      "full_decode_checked": true
     },
     {
       "chapter": 771,
