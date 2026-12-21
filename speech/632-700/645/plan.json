@@ -1,0 +1,361 @@
+{
+  "chapter": 645,
+  "source_sha256": "fb29d9b2ee034c540557eda72fafa682ae7b524b7beb9f0a17b2c29231dc6205",
+  "paragraphs": {
+    "p-9d1eb8c25fcc8985-1": {
+      "yo_decisions": []
+    },
+    "p-3dbab1977176253d-1": {
+      "yo_decisions": []
+    },
+    "p-4a8df17aff567409-1": {
+      "yo_decisions": []
+    },
+    "p-08d8a559dd9b700c-1": {
+      "yo_decisions": [
+        {
+          "start": 163,
+          "from": "Тем",
+          "to": "Тем",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-d29a8e18de2a93b2-1": {
+      "yo_decisions": []
+    },
+    "p-ab7278764f22841b-1": {
+      "yo_decisions": []
+    },
+    "p-32b30e3bc1725584-1": {
+      "yo_decisions": []
+    },
+    "p-2e8521c413a68b5f-1": {
+      "yo_decisions": [
+        {
+          "start": 0,
+          "from": "Тем",
+          "to": "Тем",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-a0962778cc34c7c8-1": {
+      "yo_decisions": []
+    },
+    "p-22c2d4f132f912ca-1": {
+      "yo_decisions": [
+        {
+          "start": 209,
+          "from": "все",
+          "to": "все",
+          "reason": "Ручная проверка контекста"
+        }
+      ]
+    },
+    "p-b52e5d83106a5c8e-1": {
+      "yo_decisions": []
+    },
+    "p-15504804129c0556-1": {
+      "yo_decisions": [
+        {
+          "start": 167,
+          "from": "Тем",
+          "to": "Тем",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        },
+        {
+          "start": 327,
+          "from": "счетов",
+          "to": "счетов",
+          "reason": "Ручная проверка контекста"
+        }
+      ]
+    },
+    "p-91611ee668a08d20-1": {
+      "yo_decisions": []
+    },
+    "p-30c47b3926a2b7b5-1": {
+      "yo_decisions": []
+    },
+    "p-5a5da9b5912b08a9-1": {
+      "yo_decisions": []
+    },
+    "p-6c98bc9f56ef67f4-1": {
+      "yo_decisions": []
+    },
+    "p-ebd730a029b329c4-1": {
+      "yo_decisions": []
+    },
+    "p-68b8a85021c1dfb4-1": {
+      "yo_decisions": []
+    },
+    "p-f51ea498b2596e45-1": {
+      "yo_decisions": []
+    },
+    "p-3ecff7048f0b6b67-1": {
+      "yo_decisions": []
+    },
+    "p-c61e15a4f5bd8597-1": {
+      "yo_decisions": [
+        {
+          "start": 0,
+          "from": "Тем",
+          "to": "Тем",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        },
+        {
+          "start": 14,
+          "from": "все",
+          "to": "все",
+          "reason": "Ручная проверка контекста"
+        }
+      ]
+    },
+    "p-63dc157f3ac625f2-1": {
+      "yo_decisions": []
+    },
+    "p-8fcbe54fd5f9b58e-1": {
+      "yo_decisions": [
+        {
+          "start": 215,
+          "from": "все",
+          "to": "все",
+          "reason": "Ручная проверка контекста"
+        }
+      ]
+    },
+    "p-08bb07d7a238ea28-1": {
+      "yo_decisions": []
+    },
+    "p-3e4070494b0fe22c-1": {
+      "yo_decisions": []
+    },
+    "p-b11daedc8cfea328-1": {
+      "yo_decisions": [
+        {
+          "start": 0,
+          "from": "Тем",
+          "to": "Тем",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        },
+        {
+          "start": 261,
+          "from": "тем",
+          "to": "тем",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-e7d63098cc915e19-1": {
+      "speakers": [
+        "w"
+      ],
+      "yo_decisions": []
+    },
+    "p-865fc4a4d4c3ae01-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-f613aeeec4657f15-1": {
+      "speakers": [
+        "w"
+      ],
+      "yo_decisions": []
+    },
+    "p-80522bbe9ff48551-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-92e7646ae15db25b-1": {
+      "speakers": [
+        "w"
+      ],
+      "yo_decisions": []
+    },
+    "p-ce7e780f14095656-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-99ac69f2db014f0a-1": {
+      "edits": [
+        {
+          "from": "- Только эти двое? – недоумённо воскликнул Вэй Чэнь. Е Сю указал на Танг Ро и Булочку. Ребята только недавно вошли в Небесную Сферу. С увеличенным количеством опыта, который предоставляла игрокам Небесная Сфера, Танг Ро быстро прокачала 70 уровень. Более того, как и Е Сю она заработала своему персонажу 5000 очков навыков и теперь решала, куда их лучше было распределить.",
+          "to": "- Только эти двое? – недоумённо воскликнул Вэй Чэнь. Е Сю указал на Танг Ро и Булочку. Ребята только недавно вошли в Небесную Сферу. С увеличенным количеством опыта, который предоставляла игрокам Небесная Сфера, Танг Ро быстро прокачала семидесятый уровень. Более того, как и Е Сю она заработала своему персонажу пять тысяч очков навыков и теперь решала, куда их лучше было распределить.",
+          "reason": "Раскрытие числительных/сокращений, проверенные контекстные исправления; исходник сохранён отдельно"
+        }
+      ],
+      "speakers": [
+        "w"
+      ],
+      "yo_decisions": []
+    },
+    "p-74dd7acb950818b3-1": {
+      "yo_decisions": []
+    },
+    "p-206d6df7e6009751-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-3ba3c12814a5996e-1": {
+      "speakers": [
+        "w"
+      ],
+      "yo_decisions": []
+    },
+    "p-a8d4595de63309fa-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-9f3834099cada821-1": {
+      "speakers": [
+        "w"
+      ],
+      "yo_decisions": []
+    },
+    "p-f67b55575fc0390f-1": {
+      "speakers": [
+        "C"
+      ],
+      "yo_decisions": []
+    },
+    "p-077265de6b0f14db-1": {
+      "speakers": [
+        "w"
+      ],
+      "yo_decisions": []
+    },
+    "p-f6dc6572cd1c4e0b-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": [
+        {
+          "start": 15,
+          "from": "чем",
+          "to": "чем",
+          "reason": "Ручная проверка контекста"
+        }
+      ]
+    },
+    "p-361f78043f12fca2-1": {
+      "speakers": [
+        "C"
+      ],
+      "yo_decisions": []
+    },
+    "p-ef9bf92df2d6b9ae-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-7efe4eda9d2e5df5-1": {
+      "speakers": [
+        "w"
+      ],
+      "yo_decisions": []
+    },
+    "p-70e2c7ca15411881-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-fe47a4f975ea7d7e-1": {
+      "speakers": [
+        "w"
+      ],
+      "yo_decisions": []
+    },
+    "p-a780aa6aa8a8981e-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-d0637c6c2a76a562-1": {
+      "speakers": [
+        "w"
+      ],
+      "yo_decisions": []
+    },
+    "p-0e88725486cbbfc4-1": {
+      "speakers": [
+        "w"
+      ],
+      "yo_decisions": []
+    },
+    "p-431c063dee737e09-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-d9d1ac92bf4742e4-1": {
+      "speakers": [
+        "w"
+      ],
+      "yo_decisions": []
+    },
+    "p-b9e4f58fa36870d2-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": [
+        {
+          "start": 88,
+          "from": "тему",
+          "to": "тему",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-d3210a32cacfd6a4-1": {
+      "speakers": [
+        "w"
+      ],
+      "yo_decisions": []
+    },
+    "p-1c9ebc2013eb8fb9-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-a45ef98f546da97d-1": {
+      "speakers": [
+        "w"
+      ],
+      "yo_decisions": []
+    },
+    "p-d864cb887eba8bf0-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-39f0d9bde0fba98b-1": {
+      "speakers": [
+        "w"
+      ],
+      "yo_decisions": []
+    },
+    "p-a14b447e3d7b3c1c-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    }
+  }
+}

@@ -1,0 +1,389 @@
+{
+  "chapter": 674,
+  "source_sha256": "10995010eefdddb013d85ceb092a14da589c6d1b25aea92aab460718fbc8b825",
+  "paragraphs": {
+    "p-fb9d47f67c2811cc-1": {
+      "yo_decisions": []
+    },
+    "p-b86b3d7dce7a5c4a-1": {
+      "yo_decisions": []
+    },
+    "p-249f6b2be317be78-1": {
+      "yo_decisions": []
+    },
+    "p-62d5456e62bac431-1": {
+      "yo_decisions": [
+        {
+          "start": 186,
+          "from": "тем",
+          "to": "тем",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-4f45d7d1d47e0087-1": {
+      "speakers": [
+        "radiant"
+      ],
+      "yo_decisions": []
+    },
+    "p-dea6911059e9a253-1": {
+      "yo_decisions": []
+    },
+    "p-30e414a65f7012b3-1": {
+      "yo_decisions": [
+        {
+          "start": 170,
+          "from": "тем",
+          "to": "тем",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-7893d61647b0ca3b-1": {
+      "speakers": [
+        "radiant"
+      ],
+      "yo_decisions": []
+    },
+    "p-b1dfb2aa203ae4a2-1": {
+      "speakers": [
+        "radiant"
+      ],
+      "yo_decisions": []
+    },
+    "p-548959737e8af8da-1": {
+      "speakers": [
+        "radiant"
+      ],
+      "yo_decisions": []
+    },
+    "p-6cecfa34dce86c2c-1": {
+      "yo_decisions": []
+    },
+    "p-3e174bd338aaac3d-1": {
+      "segments": [
+        {
+          "start": 0,
+          "end": 121,
+          "role": "n",
+          "kind": "narration"
+        }
+      ],
+      "yo_decisions": []
+    },
+    "p-4e775283c03c96c0-1": {
+      "yo_decisions": [
+        {
+          "start": 139,
+          "from": "Тем",
+          "to": "Тем",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-91c04ce35a5f6954-1": {
+      "yo_decisions": []
+    },
+    "p-f4e63df113fed1db-1": {
+      "yo_decisions": []
+    },
+    "p-4cee1fb832b9bae2-1": {
+      "speakers": [
+        "u"
+      ],
+      "yo_decisions": []
+    },
+    "p-4d9ded3bf9d3e207-1": {
+      "speakers": [
+        "radiant"
+      ],
+      "yo_decisions": []
+    },
+    "p-dfc7bd1d0f53371e-1": {
+      "speakers": [
+        "radiant"
+      ],
+      "yo_decisions": []
+    },
+    "p-967bf8d0e419b0ee-1": {
+      "speakers": [
+        "u"
+      ],
+      "yo_decisions": []
+    },
+    "p-2812a74c3040e629-1": {
+      "speakers": [
+        "radiant"
+      ],
+      "yo_decisions": [
+        {
+          "start": 134,
+          "from": "Тем",
+          "to": "Тем",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        },
+        {
+          "start": 178,
+          "from": "перед",
+          "to": "перед",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-8522090779738584-1": {
+      "yo_decisions": []
+    },
+    "p-b1a2a0656821633d-1": {
+      "yo_decisions": []
+    },
+    "p-0551ac2ae5240b00-1": {
+      "segments": [
+        {
+          "start": 0,
+          "end": 548,
+          "role": "n",
+          "kind": "narration"
+        }
+      ],
+      "yo_decisions": []
+    },
+    "p-d6ada253a4cd7faa-1": {
+      "yo_decisions": [
+        {
+          "start": 109,
+          "from": "все",
+          "to": "все",
+          "reason": "Ручная проверка контекста"
+        }
+      ]
+    },
+    "p-7a0a4e1aa3e1b974-1": {
+      "speakers": [
+        "radiant"
+      ],
+      "yo_decisions": []
+    },
+    "p-5ad988a4df7a7295-1": {
+      "speakers": [
+        "u"
+      ],
+      "yo_decisions": [
+        {
+          "start": 130,
+          "from": "Тем",
+          "to": "Тем",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-5c33019279e715df-1": {
+      "speakers": [
+        "radiant"
+      ],
+      "yo_decisions": []
+    },
+    "p-09587611b42c71aa-1": {
+      "speakers": [
+        "u"
+      ],
+      "yo_decisions": []
+    },
+    "p-c1ebb1a2cb471dbd-1": {
+      "speakers": [
+        "u"
+      ],
+      "yo_decisions": []
+    },
+    "p-3bf625eb4c104236-1": {
+      "segments": [
+        {
+          "start": 0,
+          "end": 258,
+          "role": "n",
+          "kind": "narration"
+        }
+      ],
+      "yo_decisions": [
+        {
+          "start": 162,
+          "from": "тем",
+          "to": "тем",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-881904eeddc7f596-1": {
+      "yo_decisions": [
+        {
+          "start": 122,
+          "from": "перед",
+          "to": "перед",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        },
+        {
+          "start": 424,
+          "from": "чем",
+          "to": "чем",
+          "reason": "Ручная проверка контекста"
+        }
+      ]
+    },
+    "p-47ddfd1358788f86-1": {
+      "yo_decisions": []
+    },
+    "p-93fcf7d656b56177-1": {
+      "yo_decisions": [
+        {
+          "start": 269,
+          "from": "чем",
+          "to": "чем",
+          "reason": "Ручная проверка контекста"
+        }
+      ]
+    },
+    "p-7e0b0f9a17f390b9-1": {
+      "yo_decisions": []
+    },
+    "p-b811fa469f550191-1": {
+      "yo_decisions": []
+    },
+    "p-994ea921bff75262-1": {
+      "yo_decisions": []
+    },
+    "p-e4a2c472fb7557bd-1": {
+      "yo_decisions": []
+    },
+    "p-0d3546f2acd2d820-1": {
+      "segments": [
+        {
+          "start": 0,
+          "end": 97,
+          "role": "radiant",
+          "kind": "speech"
+        },
+        {
+          "start": 97,
+          "end": 321,
+          "role": "n",
+          "kind": "narration"
+        }
+      ],
+      "yo_decisions": []
+    },
+    "p-d0588497f6b47acc-1": {
+      "yo_decisions": []
+    },
+    "p-874122dee40b19b0-1": {
+      "segments": [
+        {
+          "start": 0,
+          "end": 33,
+          "role": "radiant",
+          "kind": "speech"
+        }
+      ],
+      "yo_decisions": []
+    },
+    "p-22bed8b9dad2de9c-1": {
+      "speakers": [
+        "guest"
+      ],
+      "yo_decisions": [
+        {
+          "start": 119,
+          "from": "Тем",
+          "to": "Тем",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-4b5dece7711f5515-1": {
+      "speakers": [
+        "luo"
+      ],
+      "yo_decisions": [
+        {
+          "start": 393,
+          "from": "Тем",
+          "to": "Тем",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-6030c2de88ddb327-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-ed6924204a3c64f3-1": {
+      "speakers": [
+        "guest"
+      ],
+      "yo_decisions": []
+    },
+    "p-e6ce5b55b38d0088-1": {
+      "speakers": [
+        "white"
+      ],
+      "yo_decisions": []
+    },
+    "p-3a4b7f663293e722-1": {
+      "speakers": [
+        "guest"
+      ],
+      "yo_decisions": []
+    },
+    "p-df8cc10d641059da-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-e6f7daf9cb716920-1": {
+      "speakers": [
+        "white"
+      ],
+      "yo_decisions": []
+    },
+    "p-8688d7247ac8e8c3-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-6d44d9908398f8ce-1": {
+      "speakers": [
+        "white"
+      ],
+      "yo_decisions": []
+    },
+    "p-5c206202aaeeaf4b-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-50a99ea5026ef78d-1": {
+      "segments": [
+        {
+          "start": 0,
+          "end": 17,
+          "role": "white",
+          "kind": "speech"
+        },
+        {
+          "start": 17,
+          "end": 261,
+          "role": "n",
+          "kind": "narration"
+        }
+      ],
+      "yo_decisions": []
+    },
+    "p-ad3231608696610b-1": {
+      "yo_decisions": []
+    }
+  }
+}

@@ -1,5 +1,5 @@
 """Isolated native Silero synthesis adapter; mixing code is not part of its cache identity."""
-import contextlib,io
+import contextlib,io,re,xml.etree.ElementTree as ET
 from pathlib import Path
 
 SAMPLE_RATE=24000
@@ -9,6 +9,9 @@ class NativeSynth:
         self.root=Path(root);self.model=None
 
     def generate(self,xml,voice):
+        # A printed ellipsis denotes silence, not a word for the model to invent.
+        if not re.search('[А-Яа-яЁё]', ''.join(ET.fromstring(xml).itertext())):
+            return bytes(48*250)
         import numpy as np
         import torch
         if self.model is None:

@@ -1,0 +1,426 @@
+{
+  "chapter": 692,
+  "source_sha256": "3e8bc50e8f0f84d8260274cbc34d23f86a9fae12be2ab6bef1fc53dda71aafc0",
+  "paragraphs": {
+    "p-9719d836e8a048c7-1": {
+      "yo_decisions": []
+    },
+    "p-887008cc8272840a-1": {
+      "yo_decisions": [
+        {
+          "start": 112,
+          "from": "перед",
+          "to": "перед",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-46e1345f9aaf94ae-1": {
+      "yo_decisions": []
+    },
+    "p-7afa66ab1f322870-1": {
+      "yo_decisions": []
+    },
+    "p-e0f7d74f86e978e2-1": {
+      "edits": [
+        {
+          "from": "В конце Мягкая Мгла и Булочка все равно погибли. Два игрока никак не могли победить две сотни экспертов. Особенно когда они из них искал драки, а второй находился там, чтобы «защитить старшего». Ребята без всякой тактики рванули вперёд. В итоге они были сметены морем игроков Синего Ручья.",
+          "to": "В конце Мягкая Мгла и Булочка всё равно погибли. Два игрока никак не могли победить две сотни экспертов. Особенно когда они из них искал драки, а второй находился там, чтобы «защитить старшего». Ребята без всякой тактики рванули вперёд. В итоге они были сметены морем игроков Синего Ручья.",
+          "reason": "Раскрытие числительных/сокращений, проверенные контекстные исправления; исходник сохранён отдельно"
+        }
+      ],
+      "segments": [
+        {
+          "start": 0,
+          "end": 289,
+          "role": "n",
+          "kind": "narration"
+        }
+      ],
+      "yo_decisions": []
+    },
+    "p-7c2ebd63a1d87934-1": {
+      "yo_decisions": [
+        {
+          "start": 124,
+          "from": "небо",
+          "to": "небо",
+          "reason": "Ручная проверка контекста"
+        }
+      ]
+    },
+    "p-8e1b443079bd2f71-1": {
+      "yo_decisions": []
+    },
+    "p-0065ce809c096f8c-1": {
+      "yo_decisions": []
+    },
+    "p-05dcf7f280a15dcc-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-52d31e8ee83b6492-1": {
+      "speakers": [
+        "B"
+      ],
+      "yo_decisions": []
+    },
+    "p-d73d07add05489ec-1": {
+      "speakers": [
+        "T"
+      ],
+      "yo_decisions": [
+        {
+          "start": 252,
+          "from": "всем",
+          "to": "всем",
+          "reason": "Ручная проверка контекста"
+        }
+      ]
+    },
+    "p-61b98854cbefd703-1": {
+      "yo_decisions": []
+    },
+    "p-490d0f6ef14a6b64-1": {
+      "yo_decisions": []
+    },
+    "p-5a962bf96d9d4e00-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-12b1ee5b1cd5225e-1": {
+      "speakers": [
+        "T"
+      ],
+      "yo_decisions": []
+    },
+    "p-6dde743f9c6ea662-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-d2d81a5d9ae9cec9-1": {
+      "yo_decisions": []
+    },
+    "p-7a98581ef72fdcda-1": {
+      "yo_decisions": []
+    },
+    "p-4163d323a0f9a53b-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-9f0452b0d47f7269-1": {
+      "speakers": [
+        "blue"
+      ],
+      "yo_decisions": []
+    },
+    "p-ba014fc75cebfeed-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-463dd8c3a228177e-1": {
+      "speakers": [
+        "blue"
+      ],
+      "yo_decisions": []
+    },
+    "p-4ef53d7d9a1cad1d-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-9ad59334660a5563-1": {
+      "speakers": [
+        "blue"
+      ],
+      "yo_decisions": []
+    },
+    "p-bdb6ac137d99cdf2-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-23289b3ff5051f0c-1": {
+      "yo_decisions": []
+    },
+    "p-74724a5eb7b36e07-1": {
+      "segments": [
+        {
+          "start": 0,
+          "end": 52,
+          "role": "blue",
+          "kind": "speech"
+        },
+        {
+          "start": 52,
+          "end": 290,
+          "role": "n",
+          "kind": "narration"
+        }
+      ],
+      "yo_decisions": []
+    },
+    "p-85db202190ddd06e-1": {
+      "yo_decisions": [
+        {
+          "start": 232,
+          "from": "все",
+          "to": "все",
+          "reason": "Множественное число, не всё"
+        }
+      ]
+    },
+    "p-00e8646b85713ca9-1": {
+      "speakers": [
+        "spring"
+      ],
+      "yo_decisions": []
+    },
+    "p-fd35cb77a52371a3-1": {
+      "yo_decisions": []
+    },
+    "p-eecf18dcf7997fb1-1": {
+      "yo_decisions": []
+    },
+    "p-0d89768e61d51275-1": {
+      "speakers": [
+        "sam"
+      ],
+      "yo_decisions": []
+    },
+    "p-fd37ddbb06f6efe6-1": {
+      "speakers": [
+        "w"
+      ],
+      "yo_decisions": []
+    },
+    "p-10281598d095f0f0-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-39e153abb91f4a04-1": {
+      "speakers": [
+        "w"
+      ],
+      "yo_decisions": [
+        {
+          "start": 33,
+          "from": "все",
+          "to": "все",
+          "reason": "Ручная проверка контекста"
+        },
+        {
+          "start": 279,
+          "from": "Тем",
+          "to": "Тем",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-71e5ecfeda9025a3-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": [
+        {
+          "start": 143,
+          "from": "тем",
+          "to": "тем",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-0e1aaa7c7c0cb86d-1": {
+      "speakers": [
+        "w"
+      ],
+      "yo_decisions": []
+    },
+    "p-91b847872ab6f643-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-9e971519a1c256e6-1": {
+      "speakers": [
+        "w"
+      ],
+      "yo_decisions": []
+    },
+    "p-3bac6b02546a2b2e-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-1163bbff4cbe32c5-1": {
+      "speakers": [
+        "blue"
+      ],
+      "yo_decisions": []
+    },
+    "p-550caefeee0c0350-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-751ecf7cd4b8c830-1": {
+      "speakers": [
+        "blue"
+      ],
+      "yo_decisions": []
+    },
+    "p-8fc1a273700a9d41-1": {
+      "speakers": [
+        "spring"
+      ],
+      "yo_decisions": []
+    },
+    "p-a01a020a05f3b3a7-1": {
+      "yo_decisions": [
+        {
+          "start": 128,
+          "from": "тем",
+          "to": "тем",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-e9b5b8ecbcba70a0-1": {
+      "segments": [
+        {
+          "start": 0,
+          "end": 254,
+          "role": "n",
+          "kind": "narration"
+        }
+      ],
+      "yo_decisions": []
+    },
+    "p-8dea18957e08404d-1": {
+      "yo_decisions": []
+    },
+    "p-e272c37130dda156-1": {
+      "speakers": [
+        "u"
+      ],
+      "yo_decisions": []
+    },
+    "p-75b96e0a905bf983-1": {
+      "speakers": [
+        "spring"
+      ],
+      "yo_decisions": []
+    },
+    "p-d6cdca224ff85fd4-1": {
+      "yo_decisions": []
+    },
+    "p-4d215bc822631fa8-1": {
+      "yo_decisions": []
+    },
+    "p-1315f040619b6483-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-84a2abcdbc62cfd7-1": {
+      "speakers": [
+        "blue"
+      ],
+      "yo_decisions": []
+    },
+    "p-ec0ec96ff1bfbdb3-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-a929e48daebb6f4c-1": {
+      "speakers": [
+        "blue"
+      ],
+      "yo_decisions": []
+    },
+    "p-6a21057ff3359062-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-64e0dda480221ee3-1": {
+      "speakers": [
+        "w"
+      ],
+      "yo_decisions": [
+        {
+          "start": 65,
+          "from": "Тем",
+          "to": "Тем",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-ea8d7826903f3a15-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-f455b3bdd1e505a1-1": {
+      "speakers": [
+        "w"
+      ],
+      "yo_decisions": []
+    },
+    "p-4dd67704666d7568-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-165cfaa13e6b4d82-1": {
+      "yo_decisions": []
+    },
+    "p-80f3130f518471b7-1": {
+      "speakers": [
+        "blue"
+      ],
+      "yo_decisions": []
+    },
+    "p-acf44edbbd53f6b2-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-7ae0c6417ef2cbd7-1": {
+      "speakers": [
+        "blue"
+      ],
+      "yo_decisions": []
+    },
+    "p-3e69ea81fe2e90ce-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    }
+  }
+}

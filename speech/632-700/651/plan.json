@@ -1,0 +1,254 @@
+{
+  "chapter": 651,
+  "source_sha256": "8075eacf94837314b52408405faa0fd2fefa9e5151cc04fff16e889c1a482dce",
+  "paragraphs": {
+    "p-34132fd6ea63b6f5-1": {
+      "yo_decisions": []
+    },
+    "p-45244772ff1c5f2a-1": {
+      "yo_decisions": []
+    },
+    "p-91dbdd48a9ce32e7-1": {
+      "yo_decisions": []
+    },
+    "p-e0e01f5450549b3f-1": {
+      "yo_decisions": []
+    },
+    "p-603b91eb70131462-1": {
+      "yo_decisions": []
+    },
+    "p-b10cb85a0d2d776c-1": {
+      "speakers": [
+        "com"
+      ],
+      "yo_decisions": []
+    },
+    "p-79fb5c1a76ea9e6a-1": {
+      "segments": [
+        {
+          "start": 0,
+          "end": 223,
+          "role": "n",
+          "kind": "narration"
+        }
+      ],
+      "yo_decisions": []
+    },
+    "p-8e577be1078845ad-1": {
+      "yo_decisions": [
+        {
+          "start": 126,
+          "from": "Тем",
+          "to": "Тем",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-7cf5cb7518980c5c-1": {
+      "yo_decisions": []
+    },
+    "p-b7c69f753e25183c-1": {
+      "yo_decisions": []
+    },
+    "p-e26da0a7fc53f41b-1": {
+      "speakers": [
+        "H"
+      ],
+      "yo_decisions": []
+    },
+    "p-5eb622bc12209c51-1": {
+      "yo_decisions": []
+    },
+    "p-5be2120d12ebfbf9-1": {
+      "yo_decisions": []
+    },
+    "p-46785ab05c4605d7-1": {
+      "yo_decisions": []
+    },
+    "p-63f0552397c66b5c-1": {
+      "yo_decisions": []
+    },
+    "p-115edc4a5f0b55c3-1": {
+      "speakers": [
+        "H"
+      ],
+      "yo_decisions": []
+    },
+    "p-96c76cf179797fc9-1": {
+      "speakers": [
+        "com"
+      ],
+      "segments": [
+        {
+          "start": 0,
+          "end": 66,
+          "role": "com",
+          "kind": "speech"
+        },
+        {
+          "start": 66,
+          "end": 247,
+          "role": "n",
+          "kind": "narration"
+        },
+        {
+          "start": 247,
+          "end": 405,
+          "role": "com",
+          "kind": "speech"
+        }
+      ],
+      "yo_decisions": []
+    },
+    "p-6af9d7128a616f6a-1": {
+      "yo_decisions": []
+    },
+    "p-eea0778f06426669-1": {
+      "speakers": [
+        "H"
+      ],
+      "yo_decisions": []
+    },
+    "p-4ffd27f340055c62-1": {
+      "yo_decisions": []
+    },
+    "p-c6dd3ae8785c2f5a-1": {
+      "yo_decisions": [
+        {
+          "start": 44,
+          "from": "Тем",
+          "to": "Тем",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-43dd4754325c98d9-1": {
+      "yo_decisions": [
+        {
+          "start": 392,
+          "from": "чем",
+          "to": "чем",
+          "reason": "Ручная проверка контекста"
+        }
+      ]
+    },
+    "p-630bc6f4c2a81371-1": {
+      "yo_decisions": [
+        {
+          "start": 369,
+          "from": "перед",
+          "to": "перед",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-640815dc6657525a-1": {
+      "yo_decisions": []
+    },
+    "p-c16a88a513979434-1": {
+      "yo_decisions": []
+    },
+    "p-4559dcbaaea636db-1": {
+      "yo_decisions": []
+    },
+    "p-68af74491039ea1c-1": {
+      "yo_decisions": []
+    },
+    "p-03fe2a9b3eebf3f5-1": {
+      "yo_decisions": []
+    },
+    "p-51c6f6268510d464-1": {
+      "speakers": [
+        "com"
+      ],
+      "yo_decisions": []
+    },
+    "p-fd85faa4d54ff900-1": {
+      "speakers": [
+        "H"
+      ],
+      "yo_decisions": []
+    },
+    "p-c7214b6be0f4277d-1": {
+      "yo_decisions": []
+    },
+    "p-4b48694d901aacc0-1": {
+      "yo_decisions": []
+    },
+    "p-be760ab75c25a7b3-1": {
+      "yo_decisions": [
+        {
+          "start": 0,
+          "from": "Тем",
+          "to": "Тем",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        },
+        {
+          "start": 105,
+          "from": "самое",
+          "to": "самое",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-b051bfc41b0efe10-1": {
+      "yo_decisions": []
+    },
+    "p-d84899021e0c7421-1": {
+      "yo_decisions": []
+    },
+    "p-8ee20ab21916a08c-1": {
+      "yo_decisions": []
+    },
+    "p-032445168152126d-1": {
+      "yo_decisions": []
+    },
+    "p-05731973183988fe-1": {
+      "yo_decisions": []
+    },
+    "p-a48735161c64eca0-1": {
+      "yo_decisions": []
+    },
+    "p-a31d1080aaf4b858-1": {
+      "yo_decisions": []
+    },
+    "p-cf3cb3933975895c-1": {
+      "yo_decisions": []
+    },
+    "p-3cd0d8c94aa74fad-1": {
+      "yo_decisions": []
+    },
+    "p-7a014ea734b4e9df-1": {
+      "yo_decisions": []
+    },
+    "p-6a94dc266c8f8066-1": {
+      "yo_decisions": [
+        {
+          "start": 231,
+          "from": "Все",
+          "to": "Все",
+          "reason": "Ручная проверка контекста"
+        }
+      ]
+    },
+    "p-52602ae4c3a70237-1": {
+      "yo_decisions": [
+        {
+          "start": 0,
+          "from": "Все",
+          "to": "Все",
+          "reason": "Ручная проверка контекста"
+        }
+      ]
+    },
+    "p-6e95696cd3fb3d27-1": {
+      "speakers": [
+        "H"
+      ],
+      "yo_decisions": []
+    },
+    "p-6f0b24af5f22679e-1": {
+      "yo_decisions": []
+    }
+  }
+}
