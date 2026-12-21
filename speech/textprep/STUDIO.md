@@ -135,3 +135,5 @@ python speech/textprep/studio.py speech/textprep/examples/631/prepared.json \
   --output work/631-studio --all-takes
 python -m unittest discover -s speech/textprep/tests -v
 ```
+
+Генератор использует прежний режим выполнения упакованной модели TorchScript без дорогого профилирования. На пяти голосах проверено побайтовое совпадение PCM в обоих порядках запуска; [измерения](../632-700/executor-check.json) относятся к коротким фрагментам в конкретной среде и не являются обещанием ускорения целой главы в том же отношении.

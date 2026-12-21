@@ -1,0 +1,350 @@
+{
+  "chapter": 690,
+  "source_sha256": "6b8b08e6724cd86b0dd6caea7f3b688bc8fb512ebe147a09bc30ca66f8294a1a",
+  "paragraphs": {
+    "p-2fa27f42df26c4cc-1": {
+      "yo_decisions": []
+    },
+    "p-06f851a455e5d0af-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-113382c6f8f31844-1": {
+      "speakers": [
+        "B"
+      ],
+      "yo_decisions": []
+    },
+    "p-1dfb953c41ede1c0-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-2b58f21585135912-1": {
+      "speakers": [
+        "B"
+      ],
+      "yo_decisions": []
+    },
+    "p-a1344ffea03a56db-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-91f2a0a7027c006d-1": {
+      "yo_decisions": []
+    },
+    "p-84794b292487c939-1": {
+      "yo_decisions": []
+    },
+    "p-95613d2bae9016a7-1": {
+      "yo_decisions": [
+        {
+          "start": 71,
+          "from": "Тем",
+          "to": "Тем",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-91cd15ce319e31dc-1": {
+      "speakers": [
+        "B"
+      ],
+      "yo_decisions": []
+    },
+    "p-a48f56b67d9f9276-1": {
+      "yo_decisions": []
+    },
+    "p-26da17fc68e52717-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-dade3af00b66a36d-1": {
+      "speakers": [
+        "deception"
+      ],
+      "yo_decisions": []
+    },
+    "p-c301dbb97f03a111-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-e820c82097682e75-1": {
+      "speakers": [
+        "deception"
+      ],
+      "yo_decisions": []
+    },
+    "p-f99f03b917429d1a-1": {
+      "speakers": [
+        "B"
+      ],
+      "yo_decisions": []
+    },
+    "p-6450d5240e06f773-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-a3fbfb575b00dcef-1": {
+      "yo_decisions": []
+    },
+    "p-a3ed3975b659a8da-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-866b94e393dca483-1": {
+      "yo_decisions": []
+    },
+    "p-7aa0e9181611b157-1": {
+      "yo_decisions": []
+    },
+    "p-39701d5163513120-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-112cb1f3a0a05c1c-1": {
+      "speakers": [
+        "C"
+      ],
+      "yo_decisions": []
+    },
+    "p-de0feae1160fcb34-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": [
+        {
+          "start": 115,
+          "from": "узнает",
+          "to": "узнает",
+          "reason": "Ручная проверка контекста"
+        }
+      ]
+    },
+    "p-09d22da3ec51d17e-1": {
+      "speakers": [
+        "C"
+      ],
+      "yo_decisions": []
+    },
+    "p-f93a0075478fff7a-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": [
+        {
+          "start": 269,
+          "from": "все",
+          "to": "все",
+          "reason": "Ручная проверка контекста"
+        }
+      ]
+    },
+    "p-ba3f5bd9761f4957-1": {
+      "yo_decisions": []
+    },
+    "p-8ba776d645f341b8-1": {
+      "yo_decisions": []
+    },
+    "p-7a6b0666923b47ce-1": {
+      "yo_decisions": [
+        {
+          "start": 208,
+          "from": "самое",
+          "to": "самое",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-a0941205a6c6a99e-1": {
+      "yo_decisions": [
+        {
+          "start": 211,
+          "from": "самое",
+          "to": "самое",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-8fd8f474f0e70e5f-1": {
+      "yo_decisions": []
+    },
+    "p-a13eccbcfb57deb2-1": {
+      "segments": [
+        {
+          "start": 0,
+          "end": 18,
+          "role": "E",
+          "kind": "speech"
+        },
+        {
+          "start": 18,
+          "end": 379,
+          "role": "n",
+          "kind": "narration"
+        }
+      ],
+      "yo_decisions": []
+    },
+    "p-f9ccb01397fcdbbd-1": {
+      "yo_decisions": []
+    },
+    "p-a42e9e3a8f95a651-1": {
+      "yo_decisions": []
+    },
+    "p-aedda781b215c0bf-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-0a2ff4b150fe0e6f-1": {
+      "yo_decisions": []
+    },
+    "p-b2993c06b13a9298-1": {
+      "yo_decisions": []
+    },
+    "p-2b73e49fd8fc4b8b-1": {
+      "yo_decisions": []
+    },
+    "p-6e7dfcaba8fcd164-1": {
+      "yo_decisions": []
+    },
+    "p-e222f4be26ad4e1c-1": {
+      "segments": [
+        {
+          "start": 0,
+          "end": 35,
+          "role": "deception",
+          "kind": "speech"
+        },
+        {
+          "start": 35,
+          "end": 52,
+          "role": "n",
+          "kind": "narration"
+        }
+      ],
+      "yo_decisions": []
+    },
+    "p-6113149f58bd58be-1": {
+      "yo_decisions": [
+        {
+          "start": 284,
+          "from": "тем",
+          "to": "тем",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-9779b74d43f84071-1": {
+      "yo_decisions": []
+    },
+    "p-fc6f09458234ead3-1": {
+      "yo_decisions": []
+    },
+    "p-02a2907703afd58c-1": {
+      "yo_decisions": []
+    },
+    "p-9d669e5cf5ac3983-1": {
+      "yo_decisions": []
+    },
+    "p-31fa521d445e2e43-1": {
+      "yo_decisions": []
+    },
+    "p-e2455e518cc489ce-1": {
+      "yo_decisions": []
+    },
+    "p-a4b6928355d76af2-1": {
+      "yo_decisions": []
+    },
+    "p-cc67617c1a6d5443-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-015721fd1b3b4226-1": {
+      "speakers": [
+        "blue"
+      ],
+      "yo_decisions": []
+    },
+    "p-2f5eeb7923e99b65-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": [
+        {
+          "start": 165,
+          "from": "чем",
+          "to": "чем",
+          "reason": "Ручная проверка контекста"
+        }
+      ]
+    },
+    "p-0042be122189a5e9-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-f1e721a491fad4f8-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-851ac834dfe8eacf-1": {
+      "speakers": [
+        "deception"
+      ],
+      "yo_decisions": []
+    },
+    "p-e0084acf8aba17ce-1": {
+      "yo_decisions": []
+    },
+    "p-795a07f82fbb956a-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-742748798f16ca4d-1": {
+      "yo_decisions": []
+    },
+    "p-a56c1dc8f8d0cc8d-1": {
+      "segments": [
+        {
+          "start": 0,
+          "end": 91,
+          "role": "E",
+          "kind": "speech"
+        }
+      ],
+      "yo_decisions": [
+        {
+          "start": 83,
+          "from": "жесток",
+          "to": "жесток",
+          "reason": "Ручная проверка контекста"
+        }
+      ]
+    }
+  }
+}

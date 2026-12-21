@@ -1,0 +1,385 @@
+{
+  "chapter": 659,
+  "source_sha256": "0e5e60152797e113b89682c7e5d5b702ec30fa7425499795ec6344ffaf2c7d2b",
+  "paragraphs": {
+    "p-fd1c44022d8064f0-1": {
+      "yo_decisions": []
+    },
+    "p-5bc120d23cdcf800-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-3e3a23e85da54b6c-1": {
+      "yo_decisions": []
+    },
+    "p-bca4cdde933a23f6-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-f40f7dd6fc1af57f-1": {
+      "speakers": [
+        "luo"
+      ],
+      "yo_decisions": []
+    },
+    "p-49fea11c9dce0056-1": {
+      "yo_decisions": [
+        {
+          "start": 173,
+          "from": "все",
+          "to": "все",
+          "reason": "Множественное число, не всё"
+        }
+      ]
+    },
+    "p-5bdae36b3f804d8b-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-81d8514907beb230-1": {
+      "yo_decisions": [
+        {
+          "start": 302,
+          "from": "все",
+          "to": "все",
+          "reason": "Множественное число, не всё"
+        }
+      ]
+    },
+    "p-ed809beae10c2397-1": {
+      "yo_decisions": []
+    },
+    "p-9cf0c9c2f10e599a-1": {
+      "yo_decisions": []
+    },
+    "p-3addb8f3581724c0-1": {
+      "yo_decisions": []
+    },
+    "p-58b718b910186fed-1": {
+      "yo_decisions": []
+    },
+    "p-b7b4c1b2c25a65cc-1": {
+      "yo_decisions": []
+    },
+    "p-57a35eee02d1fbf9-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-82e1a3d095024d51-1": {
+      "speakers": [
+        "luo"
+      ],
+      "yo_decisions": []
+    },
+    "p-b610189402f7e408-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-576f036b1e0c330a-1": {
+      "speakers": [
+        "luo"
+      ],
+      "yo_decisions": []
+    },
+    "p-7f8e3b74ccf65e31-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-234f3933f9f9ce79-1": {
+      "speakers": [
+        "luo"
+      ],
+      "yo_decisions": []
+    },
+    "p-dbdad8c4ffe13601-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-ec9041cbdbd67542-1": {
+      "speakers": [
+        "luo"
+      ],
+      "yo_decisions": []
+    },
+    "p-7996cb625d6df618-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-cf26df49c8c1f3b8-1": {
+      "speakers": [
+        "luo"
+      ],
+      "yo_decisions": []
+    },
+    "p-fc751b49c5e91ea5-1": {
+      "yo_decisions": [
+        {
+          "start": 212,
+          "from": "Тем",
+          "to": "Тем",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-139dfa6bfc85985a-1": {
+      "yo_decisions": []
+    },
+    "p-ba9c4d02b41a1ee5-1": {
+      "yo_decisions": []
+    },
+    "p-509232f5907ae140-1": {
+      "yo_decisions": [
+        {
+          "start": 109,
+          "from": "самое",
+          "to": "самое",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-6f93c269f792ac2f-1": {
+      "yo_decisions": [
+        {
+          "start": 32,
+          "from": "перед",
+          "to": "перед",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-164f176449e408ff-1": {
+      "yo_decisions": []
+    },
+    "p-c501c907db8d97c9-1": {
+      "yo_decisions": []
+    },
+    "p-79be729db0fe84a1-1": {
+      "speakers": [
+        "coast"
+      ],
+      "yo_decisions": [
+        {
+          "start": 40,
+          "from": "Тем",
+          "to": "Тем",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        },
+        {
+          "start": 466,
+          "from": "все",
+          "to": "все",
+          "reason": "Множественное число, не всё"
+        }
+      ]
+    },
+    "p-7cf9abc4d4de9b7b-1": {
+      "yo_decisions": []
+    },
+    "p-a1f1d71d93d3152f-1": {
+      "yo_decisions": []
+    },
+    "p-52cc3c1b92eb77ad-1": {
+      "yo_decisions": []
+    },
+    "p-fa93305c323b4062-1": {
+      "speakers": [
+        "coast"
+      ],
+      "yo_decisions": []
+    },
+    "p-22c57715d7ed1ebf-1": {
+      "speakers": [
+        "coast"
+      ],
+      "yo_decisions": []
+    },
+    "p-93056c27acba949f-1": {
+      "speakers": [
+        "coast"
+      ],
+      "yo_decisions": []
+    },
+    "p-60991aab657c6c4f-1": {
+      "yo_decisions": [
+        {
+          "start": 203,
+          "from": "Тем",
+          "to": "Тем",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-59e27b248e2db14c-1": {
+      "yo_decisions": []
+    },
+    "p-d91c2f07bcd61782-1": {
+      "yo_decisions": [
+        {
+          "start": 47,
+          "from": "Тем",
+          "to": "Тем",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-5277845c710a5beb-1": {
+      "yo_decisions": []
+    },
+    "p-ca583c80645e0848-1": {
+      "yo_decisions": []
+    },
+    "p-f8f6a0b46a5c5be1-1": {
+      "edits": [
+        {
+          "from": "- Третья команда, направление на 4 часа, бегом.",
+          "to": "- Третья команда, направление на четыре часа, бегом.",
+          "reason": "Раскрытие числительных/сокращений, проверенные контекстные исправления; исходник сохранён отдельно"
+        }
+      ],
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-0999b3e80cafd74a-1": {
+      "edits": [
+        {
+          "from": "- Девятая команда, 8 часов, ловушки.",
+          "to": "- Девятая команда, восемь часов, ловушки.",
+          "reason": "Раскрытие числительных/сокращений, проверенные контекстные исправления; исходник сохранён отдельно"
+        }
+      ],
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-d2b01d4923b9fbb5-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-200de10b4f475f08-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-8a8aafc95068f701-1": {
+      "segments": [
+        {
+          "start": 0,
+          "end": 360,
+          "role": "n",
+          "kind": "narration"
+        }
+      ],
+      "yo_decisions": []
+    },
+    "p-3f92f3c483a9912c-1": {
+      "yo_decisions": []
+    },
+    "p-79505e0950f9ecdd-1": {
+      "yo_decisions": []
+    },
+    "p-68c9609a4e4e0c3e-1": {
+      "yo_decisions": []
+    },
+    "p-2ca7cbc469ef8181-1": {
+      "yo_decisions": []
+    },
+    "p-dead45d9fdf1f4be-1": {
+      "yo_decisions": []
+    },
+    "p-4b8c81b55e4471dd-1": {
+      "yo_decisions": []
+    },
+    "p-e013987efe51013d-1": {
+      "yo_decisions": []
+    },
+    "p-f88a8fb2aad6be42-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-e041562c780b9f38-1": {
+      "edits": [
+        {
+          "from": "- Что случилось? – в недоумении спросил Е Сю. Это был лут из дикого босса 70 уровня, поэтому каким бы неудовлетворительным он ни был, его всегда можно было обменять на нужные им материалы.",
+          "to": "- Что случилось? – в недоумении спросил Е Сю. Это был лут из дикого босса семидесятого уровня, поэтому каким бы неудовлетворительным он ни был, его всегда можно было обменять на нужные им материалы.",
+          "reason": "Раскрытие числительных/сокращений, проверенные контекстные исправления; исходник сохранён отдельно"
+        }
+      ],
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-29b8bd7c55e9e339-1": {
+      "speakers": [
+        "luo"
+      ],
+      "yo_decisions": []
+    },
+    "p-7bfd4073444d915a-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-a55ed4e4806b38bf-1": {
+      "speakers": [
+        "luo"
+      ],
+      "yo_decisions": []
+    },
+    "p-fa80469986737ef6-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-549d2cfe67c4c8f1-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-2af9f057d8b706c4-1": {
+      "speakers": [
+        "B"
+      ],
+      "yo_decisions": []
+    },
+    "p-cd16d955a04b2836-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-4dae197f5c71218e-1": {
+      "speakers": [
+        "w"
+      ],
+      "yo_decisions": []
+    }
+  }
+}

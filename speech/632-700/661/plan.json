@@ -1,0 +1,309 @@
+{
+  "chapter": 661,
+  "source_sha256": "4583d526d8df265fee0803868011d52b43f16aaea2db9aa19c699f0f389828ef",
+  "paragraphs": {
+    "p-5853012b65502f3e-1": {
+      "yo_decisions": []
+    },
+    "p-5750e333e336ac1b-1": {
+      "edits": [
+        {
+          "from": "Техника исчезновения тела позволяла Ниндзя на короткое время стать спайдерменом. Обман был способен продержаться в подобном состоянии 20 секунд. Он хотел использовать это время для планирования своего маршрута побега, однако Мрачный Лорд слишком быстро сумел его найти.",
+          "to": "Техника исчезновения тела позволяла Ниндзя на короткое время стать спайдерменом. Обман был способен продержаться в подобном состоянии двадцать секунд. Он хотел использовать это время для планирования своего маршрута побега, однако Мрачный Лорд слишком быстро сумел его найти.",
+          "reason": "Раскрытие числительных/сокращений, проверенные контекстные исправления; исходник сохранён отдельно"
+        }
+      ],
+      "yo_decisions": []
+    },
+    "p-fc5059be34d2b5b5-1": {
+      "yo_decisions": []
+    },
+    "p-8d4d83aba56601d2-1": {
+      "yo_decisions": [
+        {
+          "start": 80,
+          "from": "Чем",
+          "to": "Чем",
+          "reason": "Ручная проверка контекста"
+        },
+        {
+          "start": 104,
+          "from": "тем",
+          "to": "тем",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-93f426d2b1be608a-1": {
+      "segments": [
+        {
+          "start": 0,
+          "end": 40,
+          "role": "deception",
+          "kind": "speech"
+        },
+        {
+          "start": 40,
+          "end": 174,
+          "role": "n",
+          "kind": "narration"
+        }
+      ],
+      "yo_decisions": []
+    },
+    "p-5e81341cb81358b7-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": [
+        {
+          "start": 0,
+          "from": "Тем",
+          "to": "Тем",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-c7983a68f7097e51-1": {
+      "speakers": [
+        "u"
+      ],
+      "yo_decisions": []
+    },
+    "p-53e5e4e6e3c027f9-1": {
+      "segments": [
+        {
+          "start": 0,
+          "end": 256,
+          "role": "n",
+          "kind": "narration"
+        }
+      ],
+      "yo_decisions": []
+    },
+    "p-d74dc2310e26d2ab-1": {
+      "segments": [
+        {
+          "start": 0,
+          "end": 90,
+          "role": "deception",
+          "kind": "speech"
+        }
+      ],
+      "yo_decisions": []
+    },
+    "p-a133718a3e068de9-1": {
+      "yo_decisions": []
+    },
+    "p-12219b557905f1c9-1": {
+      "yo_decisions": [
+        {
+          "start": 57,
+          "from": "тем",
+          "to": "тем",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-0b7d79b15417a2e8-1": {
+      "yo_decisions": []
+    },
+    "p-dfdb7c9b275b1cb2-1": {
+      "yo_decisions": []
+    },
+    "p-4246067cadef3fc4-1": {
+      "yo_decisions": [
+        {
+          "start": 0,
+          "from": "Тем",
+          "to": "Тем",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-ce55679b63c982f6-1": {
+      "yo_decisions": []
+    },
+    "p-15bdb64c3992da1b-1": {
+      "yo_decisions": []
+    },
+    "p-c61ccebefe772aa6-1": {
+      "yo_decisions": []
+    },
+    "p-4dbe5c187d606600-1": {
+      "yo_decisions": []
+    },
+    "p-cd82d3ca4d71f798-1": {
+      "yo_decisions": []
+    },
+    "p-25a8df9561d250c4-1": {
+      "yo_decisions": []
+    },
+    "p-8dc35af3c7702f56-1": {
+      "yo_decisions": [
+        {
+          "start": 63,
+          "from": "Тем",
+          "to": "Тем",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-a5e984ea8d7f827e-1": {
+      "segments": [
+        {
+          "start": 0,
+          "end": 62,
+          "role": "deception",
+          "kind": "speech"
+        }
+      ],
+      "yo_decisions": []
+    },
+    "p-f929df7dac60a9ce-1": {
+      "yo_decisions": []
+    },
+    "p-55cb09f161c71116-1": {
+      "yo_decisions": []
+    },
+    "p-8e92f6d2fd072bbd-1": {
+      "yo_decisions": []
+    },
+    "p-08f8ea25201799ed-1": {
+      "yo_decisions": []
+    },
+    "p-69894ab1c12eed5b-1": {
+      "yo_decisions": []
+    },
+    "p-34ec77ad40dd92bb-1": {
+      "yo_decisions": []
+    },
+    "p-8591768a804a84bc-1": {
+      "yo_decisions": []
+    },
+    "p-b1cf7487b15143be-1": {
+      "yo_decisions": []
+    },
+    "p-70d3e5d61b61cd93-1": {
+      "yo_decisions": []
+    },
+    "p-8889282afe0562c9-1": {
+      "yo_decisions": []
+    },
+    "p-a89e1f6043561762-1": {
+      "yo_decisions": [
+        {
+          "start": 74,
+          "from": "все",
+          "to": "все",
+          "reason": "Множественное число, не всё"
+        }
+      ]
+    },
+    "p-78e2c7a0dcd2bb9b-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-99a4cc158b574fe9-1": {
+      "speakers": [
+        "B"
+      ],
+      "yo_decisions": []
+    },
+    "p-ebea779226cb7100-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-69164dd25d8c8089-1": {
+      "speakers": [
+        "T"
+      ],
+      "yo_decisions": []
+    },
+    "p-a0277629422e9dc9-1": {
+      "yo_decisions": [
+        {
+          "start": 123,
+          "from": "Тем",
+          "to": "Тем",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-76ebdf334fb8ac1c-1": {
+      "yo_decisions": []
+    },
+    "p-d5800daec61ab61f-1": {
+      "yo_decisions": []
+    },
+    "p-0cda027fb1586ea5-1": {
+      "yo_decisions": []
+    },
+    "p-dc91aee8ea1ab9e4-1": {
+      "yo_decisions": [
+        {
+          "start": 60,
+          "from": "тем",
+          "to": "тем",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-3a05a37c52c9da5c-1": {
+      "yo_decisions": []
+    },
+    "p-afb0d9a7e037e95e-1": {
+      "yo_decisions": []
+    },
+    "p-d0b2d5d8527a1f55-1": {
+      "yo_decisions": []
+    },
+    "p-7327384c522fa483-1": {
+      "yo_decisions": []
+    },
+    "p-fc5a0a12311273cd-1": {
+      "yo_decisions": []
+    },
+    "p-f7a28379af94b98c-1": {
+      "yo_decisions": []
+    },
+    "p-1aae9a6ed5a96e21-1": {
+      "yo_decisions": []
+    },
+    "p-15a85fa2140d6ce4-1": {
+      "yo_decisions": [
+        {
+          "start": 70,
+          "from": "перед",
+          "to": "перед",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        },
+        {
+          "start": 88,
+          "from": "Перед",
+          "to": "Перед",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-9da3cf65db2b95fb-1": {
+      "yo_decisions": []
+    },
+    "p-81197bbc125a1459-1": {
+      "yo_decisions": []
+    },
+    "p-0e050e96fb5bafb2-1": {
+      "yo_decisions": []
+    },
+    "p-58bd74c52203a6aa-1": {
+      "yo_decisions": []
+    },
+    "p-522a2c17d9afda14-1": {
+      "yo_decisions": []
+    }
+  }
+}

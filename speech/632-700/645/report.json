@@ -1,0 +1,36 @@
+{
+  "duration": 574.64075,
+  "role_gains": {
+    "C": 0.6655559469842893,
+    "n": 0.5977402400539396,
+    "w": 0.7274140511678148,
+    "E": 0.7368438803704492
+  },
+  "loudness_measure": {
+    "input_i": "-24.35",
+    "input_tp": "-2.71",
+    "input_lra": "3.10",
+    "input_thresh": "-34.67",
+    "output_i": "-19.17",
+    "output_tp": "-2.00",
+    "output_lra": "2.90",
+    "output_thresh": "-29.49",
+    "normalization_type": "dynamic",
+    "target_offset": "0.17"
+  },
+  "cache_hits": 6,
+  "synth_calls": 170,
+  "dependencies": {
+    "model": "896ab96347d5bd781ab97959d4fd6885620e5aab52405d3445626eb7c1414b00",
+    "adapter": "994800d5a4e63be525a8f0b0f9119cf1f3297cbc6983b369e5889cf20eb814e5",
+    "torch": "2.6.0+cpu",
+    "numpy": "2.3.5",
+    "sample_rate": 24000,
+    "put_yo": false,
+    "seed": 0
+  },
+  "prepared_sha256": "21b5629d751071f8538da3853d0563d0b9ad3ec1ab7bf206725403624d61d6dc",
+  "performance_sha256": "c96deebafaddc00ef728582ba2cca6d96fa526a1d1f41b196c8799a53d054b55",
+  "audio_sha256": "8bf103892fc92da672a9d9a28ea561683289e3fca114741c6d654aac4774cf31",
+  "wall_seconds": 85.98775181299425
+}

@@ -1,0 +1,281 @@
+{
+  "chapter": 686,
+  "source_sha256": "fd5b50cc730460b8f61d04249517897a356a8218a71776a5218b940d1c56ca73",
+  "paragraphs": {
+    "p-d6413fc7fd930efe-1": {
+      "yo_decisions": []
+    },
+    "p-18c1ad26a2af9576-1": {
+      "yo_decisions": []
+    },
+    "p-e7d1dce8af712a31-1": {
+      "segments": [
+        {
+          "start": 0,
+          "end": 339,
+          "role": "n",
+          "kind": "narration"
+        }
+      ],
+      "yo_decisions": []
+    },
+    "p-a3a863f08ce43feb-1": {
+      "segments": [
+        {
+          "start": 0,
+          "end": 328,
+          "role": "n",
+          "kind": "narration"
+        }
+      ],
+      "yo_decisions": []
+    },
+    "p-f7462fef918882c8-1": {
+      "yo_decisions": []
+    },
+    "p-febbee1f9b852231-1": {
+      "yo_decisions": [
+        {
+          "start": 151,
+          "from": "тема",
+          "to": "тема",
+          "reason": "Ручная проверка контекста"
+        },
+        {
+          "start": 205,
+          "from": "тему",
+          "to": "тему",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-1840de7660bd412f-1": {
+      "yo_decisions": []
+    },
+    "p-55711aed22af4b46-1": {
+      "yo_decisions": []
+    },
+    "p-5898283ebc9ce9f2-1": {
+      "yo_decisions": []
+    },
+    "p-c7aaabf31aba5f1b-1": {
+      "yo_decisions": []
+    },
+    "p-28864bfc624b7d5f-1": {
+      "yo_decisions": []
+    },
+    "p-515971688949bda6-1": {
+      "yo_decisions": []
+    },
+    "p-da4efe8380e20ff9-1": {
+      "speakers": [
+        "Y"
+      ],
+      "yo_decisions": []
+    },
+    "p-9ab96b155304bcf2-1": {
+      "yo_decisions": []
+    },
+    "p-ef9ae2711234763f-1": {
+      "yo_decisions": []
+    },
+    "p-cfd83fc20b88f73d-1": {
+      "yo_decisions": []
+    },
+    "p-833053f772c88453-1": {
+      "yo_decisions": []
+    },
+    "p-f962130183f58777-1": {
+      "yo_decisions": []
+    },
+    "p-7668f3092e1e424b-1": {
+      "yo_decisions": []
+    },
+    "p-88606b7fe746bdb6-1": {
+      "yo_decisions": []
+    },
+    "p-b1e4f33a99c56352-1": {
+      "yo_decisions": []
+    },
+    "p-a2791204fb44c43b-1": {
+      "yo_decisions": []
+    },
+    "p-570cdc5dfc6c3c18-1": {
+      "yo_decisions": [
+        {
+          "start": 241,
+          "from": "Тем",
+          "to": "Тем",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        },
+        {
+          "start": 384,
+          "from": "звезды",
+          "to": "звезды",
+          "reason": "Ручная проверка контекста"
+        }
+      ]
+    },
+    "p-99eab5b2d4226c0a-1": {
+      "yo_decisions": []
+    },
+    "p-e5edffe817084613-1": {
+      "yo_decisions": []
+    },
+    "p-1b7272d1e84aaf3b-1": {
+      "yo_decisions": [
+        {
+          "start": 98,
+          "from": "лета",
+          "to": "лета",
+          "reason": "Ручная проверка контекста"
+        }
+      ]
+    },
+    "p-781528a57984371f-1": {
+      "yo_decisions": []
+    },
+    "p-bd96f91de54f3f5d-1": {
+      "yo_decisions": [
+        {
+          "start": 130,
+          "from": "Тем",
+          "to": "Тем",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        },
+        {
+          "start": 144,
+          "from": "все",
+          "to": "все",
+          "reason": "Множественное число, не всё"
+        },
+        {
+          "start": 224,
+          "from": "тем",
+          "to": "тем",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-37ec782b8843e2c2-1": {
+      "segments": [
+        {
+          "start": 0,
+          "end": 381,
+          "role": "n",
+          "kind": "narration"
+        }
+      ],
+      "yo_decisions": [
+        {
+          "start": 61,
+          "from": "Тем",
+          "to": "Тем",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-5f4f844601463870-1": {
+      "yo_decisions": []
+    },
+    "p-9b8447c103171b5f-1": {
+      "yo_decisions": []
+    },
+    "p-fe7b3b17709f2185-1": {
+      "yo_decisions": []
+    },
+    "p-0d98229037c34399-1": {
+      "yo_decisions": []
+    },
+    "p-e07b05020d467b84-1": {
+      "yo_decisions": []
+    },
+    "p-dcf44e41dcc3695e-1": {
+      "yo_decisions": []
+    },
+    "p-e9899e682899446b-1": {
+      "yo_decisions": []
+    },
+    "p-0d75f13247032f33-1": {
+      "yo_decisions": []
+    },
+    "p-db5d7286b561f2f0-1": {
+      "yo_decisions": [
+        {
+          "start": 143,
+          "from": "тем",
+          "to": "тем",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-26a836d99ca2946e-1": {
+      "yo_decisions": [
+        {
+          "start": 140,
+          "from": "тем",
+          "to": "тем",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        },
+        {
+          "start": 236,
+          "from": "все",
+          "to": "все",
+          "reason": "Ручная проверка контекста"
+        }
+      ]
+    },
+    "p-7ed70410d39d4a12-1": {
+      "yo_decisions": [
+        {
+          "start": 225,
+          "from": "Все",
+          "to": "Все",
+          "reason": "Ручная проверка контекста"
+        }
+      ]
+    },
+    "p-55c8c36d56f24a5c-1": {
+      "yo_decisions": [
+        {
+          "start": 81,
+          "from": "все",
+          "to": "все",
+          "reason": "Ручная проверка контекста"
+        }
+      ]
+    },
+    "p-ba338751b0953381-1": {
+      "yo_decisions": []
+    },
+    "p-8baf1d83a3ddfd04-1": {
+      "yo_decisions": []
+    },
+    "p-ba7864de8118a936-1": {
+      "yo_decisions": [
+        {
+          "start": 25,
+          "from": "всем",
+          "to": "всем",
+          "reason": "Ручная проверка контекста"
+        }
+      ]
+    },
+    "p-0fe107cc40323c7d-1": {
+      "yo_decisions": [
+        {
+          "start": 589,
+          "from": "Весны",
+          "to": "Весны",
+          "reason": "Ручная проверка контекста"
+        }
+      ]
+    },
+    "p-fa77e863cd3d02b7-1": {
+      "speakers": [
+        "spring"
+      ],
+      "yo_decisions": []
+    }
+  }
+}

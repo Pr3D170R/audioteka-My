@@ -1,0 +1,338 @@
+{
+  "chapter": 697,
+  "source_sha256": "549ab5fae4d9ef0d38d8453361b353841efcb3cc7e52d4bb0840a648c325948d",
+  "paragraphs": {
+    "p-266e024b9ef1c34a-1": {
+      "yo_decisions": []
+    },
+    "p-09027a2ae0fc04a3-1": {
+      "yo_decisions": []
+    },
+    "p-80cbc203586d5de9-1": {
+      "yo_decisions": []
+    },
+    "p-52e356d1c393d05b-1": {
+      "segments": [
+        {
+          "start": 0,
+          "end": 60,
+          "role": "jiang",
+          "kind": "speech"
+        }
+      ],
+      "yo_decisions": []
+    },
+    "p-a427b98ecee282ec-1": {
+      "yo_decisions": [
+        {
+          "start": 139,
+          "from": "небо",
+          "to": "небо",
+          "reason": "Ручная проверка контекста"
+        }
+      ]
+    },
+    "p-3e90b4d0ce744c01-1": {
+      "yo_decisions": [
+        {
+          "start": 99,
+          "from": "Тем",
+          "to": "Тем",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-9297517d92a609e0-1": {
+      "yo_decisions": []
+    },
+    "p-7787f7184b1f3b14-1": {
+      "yo_decisions": []
+    },
+    "p-e83de8d4490fdccb-1": {
+      "yo_decisions": []
+    },
+    "p-abc6185b3fc0073a-1": {
+      "yo_decisions": []
+    },
+    "p-e2dd3b4a3047f69c-1": {
+      "yo_decisions": []
+    },
+    "p-df489666ac2fe6b1-1": {
+      "yo_decisions": []
+    },
+    "p-a0ca265fc4e3611b-1": {
+      "yo_decisions": []
+    },
+    "p-288c5d8694048b1f-1": {
+      "yo_decisions": []
+    },
+    "p-beac58e16248d51a-1": {
+      "yo_decisions": [
+        {
+          "start": 0,
+          "from": "Все",
+          "to": "Все",
+          "reason": "Ручная проверка контекста"
+        }
+      ]
+    },
+    "p-4741f45e981907a2-1": {
+      "yo_decisions": []
+    },
+    "p-40adfb2b813d00bf-1": {
+      "edits": [
+        {
+          "from": "Внутри этой тюрьмы нельзя было использовать навыки. На заключённого в неё персонажа на 4 секунды накладывалось молчание.",
+          "to": "Внутри этой тюрьмы нельзя было использовать навыки. На заключённого в неё персонажа на четыре секунды накладывалось молчание.",
+          "reason": "Раскрытие числительных/сокращений, проверенные контекстные исправления; исходник сохранён отдельно"
+        }
+      ],
+      "yo_decisions": []
+    },
+    "p-cf2164639017d898-1": {
+      "yo_decisions": [
+        {
+          "start": 110,
+          "from": "чем",
+          "to": "чем",
+          "reason": "Ручная проверка контекста"
+        }
+      ]
+    },
+    "p-4716c174d030ab14-1": {
+      "yo_decisions": []
+    },
+    "p-17b66f2b218044cc-1": {
+      "yo_decisions": []
+    },
+    "p-2ce92b33cdd4d006-1": {
+      "yo_decisions": [
+        {
+          "start": 58,
+          "from": "тем",
+          "to": "тем",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-db0dac6d97aa8f26-1": {
+      "yo_decisions": []
+    },
+    "p-88846818d6304b0c-1": {
+      "yo_decisions": [
+        {
+          "start": 24,
+          "from": "Тем",
+          "to": "Тем",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        },
+        {
+          "start": 52,
+          "from": "тем",
+          "to": "тем",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-3c367bc47295d39a-1": {
+      "yo_decisions": []
+    },
+    "p-9e47f4ac3a743667-1": {
+      "yo_decisions": []
+    },
+    "p-324a045555314440-1": {
+      "yo_decisions": []
+    },
+    "p-f067d53c6ff72f56-1": {
+      "yo_decisions": []
+    },
+    "p-9550a04048bef16c-1": {
+      "yo_decisions": []
+    },
+    "p-02bbc090dd37e51f-1": {
+      "yo_decisions": []
+    },
+    "p-9c9c6bd394872a7d-1": {
+      "yo_decisions": []
+    },
+    "p-b62518326c8a518e-1": {
+      "yo_decisions": []
+    },
+    "p-5e21d61d4016fcae-1": {
+      "yo_decisions": []
+    },
+    "p-dc4918f67b2e6214-1": {
+      "yo_decisions": []
+    },
+    "p-c1eaf35a0b745e0e-1": {
+      "yo_decisions": []
+    },
+    "p-60210fdadaed03a6-1": {
+      "yo_decisions": [
+        {
+          "start": 191,
+          "from": "Все",
+          "to": "Все",
+          "reason": "Множественное число, не всё"
+        }
+      ]
+    },
+    "p-fb572f094b9ea2f9-1": {
+      "yo_decisions": []
+    },
+    "p-d02d080ac78f3d9b-1": {
+      "yo_decisions": []
+    },
+    "p-9438ec5da493241c-1": {
+      "yo_decisions": [
+        {
+          "start": 153,
+          "from": "чем",
+          "to": "чем",
+          "reason": "Ручная проверка контекста"
+        }
+      ]
+    },
+    "p-def1b2704dc65aec-1": {
+      "speakers": [
+        "jiang"
+      ],
+      "yo_decisions": []
+    },
+    "p-dd003f8c8fe6da6f-1": {
+      "speakers": [
+        "zhao"
+      ],
+      "yo_decisions": []
+    },
+    "p-65c86adc79e89582-1": {
+      "segments": [
+        {
+          "start": 0,
+          "end": 145,
+          "role": "n",
+          "kind": "narration"
+        }
+      ],
+      "yo_decisions": []
+    },
+    "p-2b2f2dca433316c7-1": {
+      "yo_decisions": [
+        {
+          "start": 215,
+          "from": "Все",
+          "to": "Все",
+          "reason": "Ручная проверка контекста"
+        },
+        {
+          "start": 273,
+          "from": "перед",
+          "to": "перед",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        },
+        {
+          "start": 633,
+          "from": "Тем",
+          "to": "Тем",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-c496cdacbade3f63-1": {
+      "yo_decisions": []
+    },
+    "p-2bc5fb1d17d6a670-1": {
+      "yo_decisions": [
+        {
+          "start": 202,
+          "from": "тем",
+          "to": "тем",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-f62511a0460d9a4a-1": {
+      "yo_decisions": []
+    },
+    "p-f18bb6ca80a9d56b-1": {
+      "segments": [
+        {
+          "start": 0,
+          "end": 504,
+          "role": "n",
+          "kind": "narration"
+        }
+      ],
+      "yo_decisions": [
+        {
+          "start": 267,
+          "from": "умел",
+          "to": "умел",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-c4adcb68e50e58b8-1": {
+      "yo_decisions": [
+        {
+          "start": 201,
+          "from": "острие",
+          "to": "острие",
+          "reason": "Ручная проверка контекста"
+        }
+      ]
+    },
+    "p-9208862d5b367a62-1": {
+      "yo_decisions": []
+    },
+    "p-ae9b58c3cd7ca832-1": {
+      "yo_decisions": []
+    },
+    "p-d0b2b7db8ad25c76-1": {
+      "yo_decisions": [
+        {
+          "start": 221,
+          "from": "Всем",
+          "to": "Всем",
+          "reason": "Ручная проверка контекста"
+        }
+      ]
+    },
+    "p-dae0a438d86f5da9-1": {
+      "yo_decisions": []
+    },
+    "p-0da5ccbfe35b4a0b-1": {
+      "segments": [
+        {
+          "start": 0,
+          "end": 379,
+          "role": "n",
+          "kind": "narration"
+        }
+      ],
+      "yo_decisions": [
+        {
+          "start": 59,
+          "from": "тем",
+          "to": "тем",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-c1927e01a804ea53-1": {
+      "yo_decisions": []
+    },
+    "p-fea19de9a9f7dda3-1": {
+      "yo_decisions": []
+    },
+    "p-e7e9ecfb470b03c8-1": {
+      "yo_decisions": []
+    },
+    "p-cf159d6d5d9b1b82-1": {
+      "yo_decisions": []
+    },
+    "p-9a97c039406c6fa2-1": {
+      "yo_decisions": []
+    }
+  }
+}

@@ -1,0 +1,412 @@
+{
+  "chapter": 673,
+  "source_sha256": "1120f66bfa6a7294613fe390cc1bee6154313ff919b2791b6cfaffebb92db3c0",
+  "paragraphs": {
+    "p-0a407ad60b8a6ea9-1": {
+      "yo_decisions": []
+    },
+    "p-c761d65f34685284-1": {
+      "segments": [
+        {
+          "start": 0,
+          "end": 29,
+          "role": "luo",
+          "kind": "speech"
+        },
+        {
+          "start": 29,
+          "end": 456,
+          "role": "n",
+          "kind": "narration"
+        }
+      ],
+      "yo_decisions": [
+        {
+          "start": 158,
+          "from": "тем",
+          "to": "тем",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-8ec9f59a5ab81496-1": {
+      "speakers": [
+        "luo"
+      ],
+      "yo_decisions": [
+        {
+          "start": 98,
+          "from": "перед",
+          "to": "перед",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        },
+        {
+          "start": 104,
+          "from": "тем",
+          "to": "тем",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-2386f938775865e6-1": {
+      "yo_decisions": []
+    },
+    "p-7bf16a2d11c6e49d-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-d80f899a668277a0-1": {
+      "speakers": [
+        "luo"
+      ],
+      "yo_decisions": []
+    },
+    "p-86b55276f7c07f5b-1": {
+      "yo_decisions": []
+    },
+    "p-efece588ac85ce37-1": {
+      "speakers": [
+        "luo"
+      ],
+      "yo_decisions": []
+    },
+    "p-1b8278591ab57b1c-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-fec1a0db720cf3d7-1": {
+      "speakers": [
+        "E"
+      ],
+      "segments": [
+        {
+          "start": 0,
+          "end": 161,
+          "role": "luo",
+          "kind": "speech"
+        },
+        {
+          "start": 161,
+          "end": 277,
+          "role": "n",
+          "kind": "narration"
+        },
+        {
+          "start": 277,
+          "end": 377,
+          "role": "E",
+          "kind": "speech"
+        }
+      ],
+      "yo_decisions": [
+        {
+          "start": 60,
+          "from": "все",
+          "to": "все",
+          "reason": "Ручная проверка контекста"
+        }
+      ]
+    },
+    "p-e1f68f550a7efae4-1": {
+      "speakers": [
+        "luo"
+      ],
+      "yo_decisions": []
+    },
+    "p-af1d475f47e19ddd-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-4a900158418c6a50-1": {
+      "yo_decisions": []
+    },
+    "p-809f7177424ec171-1": {
+      "yo_decisions": [
+        {
+          "start": 60,
+          "from": "чем",
+          "to": "чем",
+          "reason": "Ручная проверка контекста"
+        }
+      ]
+    },
+    "p-03e8e697eb1a3681-1": {
+      "speakers": [
+        "luo"
+      ],
+      "yo_decisions": []
+    },
+    "p-77452680431e44f9-1": {
+      "speakers": [
+        "luo"
+      ],
+      "yo_decisions": []
+    },
+    "p-e9c2a1376b4253c7-1": {
+      "segments": [
+        {
+          "start": 0,
+          "end": 200,
+          "role": "n",
+          "kind": "narration"
+        }
+      ],
+      "yo_decisions": []
+    },
+    "p-cf24a6c4c9fd9860-1": {
+      "yo_decisions": []
+    },
+    "p-5820796313f8a3a1-1": {
+      "yo_decisions": []
+    },
+    "p-ad5b7a4654af794a-1": {
+      "segments": [
+        {
+          "start": 0,
+          "end": 46,
+          "role": "luo",
+          "kind": "speech"
+        }
+      ],
+      "yo_decisions": []
+    },
+    "p-20a43341b0bfb235-1": {
+      "yo_decisions": []
+    },
+    "p-f2470625ca994403-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-90ebbf213f4ca611-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": [
+        {
+          "start": 17,
+          "from": "чем",
+          "to": "чем",
+          "reason": "Ручная проверка контекста"
+        }
+      ]
+    },
+    "p-efdf96045d8ba624-1": {
+      "speakers": [
+        "luo"
+      ],
+      "yo_decisions": [
+        {
+          "start": 28,
+          "from": "чем",
+          "to": "чем",
+          "reason": "Ручная проверка контекста"
+        }
+      ]
+    },
+    "p-8a04c20bf6dd888a-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-0224a86d6612b255-1": {
+      "yo_decisions": []
+    },
+    "p-0dc0a3298e7b04aa-1": {
+      "yo_decisions": []
+    },
+    "p-8b0c08736264e3db-1": {
+      "yo_decisions": [
+        {
+          "start": 117,
+          "from": "Тем",
+          "to": "Тем",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-a3fbfb575b00dcef-1": {
+      "yo_decisions": []
+    },
+    "p-069265836c8575a1-1": {
+      "yo_decisions": []
+    },
+    "p-3af86d02bf680023-1": {
+      "yo_decisions": []
+    },
+    "p-d914a99ac27f19f7-1": {
+      "yo_decisions": []
+    },
+    "p-9b4d1d40f2eaf3fa-1": {
+      "yo_decisions": []
+    },
+    "p-674a6b8a3ee28ad0-1": {
+      "segments": [
+        {
+          "start": 0,
+          "end": 109,
+          "role": "luo",
+          "kind": "speech"
+        }
+      ],
+      "yo_decisions": []
+    },
+    "p-c4bed6b7b158cf92-1": {
+      "speakers": [
+        "luo"
+      ],
+      "yo_decisions": []
+    },
+    "p-8a55318fd8baf6bc-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-bca474002b922045-1": {
+      "yo_decisions": [
+        {
+          "start": 395,
+          "from": "все",
+          "to": "все",
+          "reason": "Множественное число, не всё"
+        }
+      ]
+    },
+    "p-7edec6b3d0a586b2-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-6a289da4f89ad9f8-1": {
+      "speakers": [
+        "u"
+      ],
+      "yo_decisions": []
+    },
+    "p-6af95affe6fb4f71-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-789910631f1338e8-1": {
+      "yo_decisions": []
+    },
+    "p-cf48b75ae8fd3718-1": {
+      "yo_decisions": []
+    },
+    "p-11db8db35edf5a3a-1": {
+      "yo_decisions": [
+        {
+          "start": 19,
+          "from": "перед",
+          "to": "перед",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        },
+        {
+          "start": 274,
+          "from": "Все",
+          "to": "Все",
+          "reason": "Множественное число, не всё"
+        }
+      ]
+    },
+    "p-eeaa3f9ce34f9392-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-d86f79ca091e25d9-1": {
+      "speakers": [
+        "u"
+      ],
+      "yo_decisions": []
+    },
+    "p-fa93305c323b4062-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-96c8ee648f0a7cf7-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-ac297513f0640189-1": {
+      "yo_decisions": []
+    },
+    "p-229e4e9b322b646e-1": {
+      "yo_decisions": []
+    },
+    "p-b060640aa8a1cd7a-1": {
+      "yo_decisions": []
+    },
+    "p-da978bbc8094bc70-1": {
+      "yo_decisions": []
+    },
+    "p-25aae9e6aecae4ff-1": {
+      "yo_decisions": [
+        {
+          "start": 103,
+          "from": "тем",
+          "to": "тем",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-f1f479b8d1866dff-1": {
+      "yo_decisions": []
+    },
+    "p-cdb1fd20e93d6713-1": {
+      "yo_decisions": []
+    },
+    "p-bffdc35052f2efec-1": {
+      "edits": [
+        {
+          "from": "Гильдия Лучезарных была одной из клубных гильдий. Команда Лучезарных заняла 17 место в регулярном сезоне. Можно было сказать, что они являлись весьма слабой командой, тем не менее, они так же хотели воспользоваться возникшей возможностью и убить нескольких диких боссов.",
+          "to": "Гильдия Лучезарных была одной из клубных гильдий. Команда Лучезарных заняла семнадцатое место в регулярном сезоне. Можно было сказать, что они являлись весьма слабой командой, тем не менее, они также хотели воспользоваться возникшей возможностью и убить нескольких диких боссов.",
+          "reason": "Раскрытие числительных/сокращений, проверенные контекстные исправления; исходник сохранён отдельно"
+        }
+      ],
+      "yo_decisions": [
+        {
+          "start": 176,
+          "from": "тем",
+          "to": "тем",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-21e644fc4313c2f5-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-de4c1f78b8456970-1": {
+      "speakers": [
+        "cloud"
+      ],
+      "yo_decisions": []
+    },
+    "p-adbb00c3da91d9e6-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    }
+  }
+}

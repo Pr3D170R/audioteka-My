@@ -1,0 +1,252 @@
+{
+  "chapter": 684,
+  "source_sha256": "7841377316b151c98d2b622984d2f2bdb8e906621e4b062fc7c47b77622aeabf",
+  "paragraphs": {
+    "p-6187222ed57a7e32-1": {
+      "yo_decisions": []
+    },
+    "p-e6385b4a195adaca-1": {
+      "yo_decisions": []
+    },
+    "p-43b4a81ed7a512e7-1": {
+      "yo_decisions": []
+    },
+    "p-6b3b8bbc5fdd5aae-1": {
+      "yo_decisions": []
+    },
+    "p-360e2bbac429fa27-1": {
+      "yo_decisions": [
+        {
+          "start": 0,
+          "from": "Тем",
+          "to": "Тем",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-1a0ed553fa566c76-1": {
+      "yo_decisions": []
+    },
+    "p-e8b9a761e609248b-1": {
+      "yo_decisions": []
+    },
+    "p-2a31d6db994977d1-1": {
+      "yo_decisions": []
+    },
+    "p-6e50222f1e52ca49-1": {
+      "yo_decisions": []
+    },
+    "p-ae34674e5f9a786f-1": {
+      "yo_decisions": []
+    },
+    "p-b56885701d0b4b32-1": {
+      "yo_decisions": []
+    },
+    "p-e01b1591bf578a3c-1": {
+      "yo_decisions": []
+    },
+    "p-6fa6b6d99ff82b9d-1": {
+      "yo_decisions": []
+    },
+    "p-b938c786e0b7c2da-1": {
+      "yo_decisions": []
+    },
+    "p-383471f0a78c7d31-1": {
+      "yo_decisions": []
+    },
+    "p-e8c07d621ee79bca-1": {
+      "edits": [
+        {
+          "from": "Борец Лю Боюаня, Хаотичная Облачная Гора, подбросил своего оппонента в воздух. Когда тот приземлился на землю, он уже был мёртв. Команда Самсары лидировала со счётом 2-0.",
+          "to": "Борец Лю Боюаня, Хаотичная Облачная Гора, подбросил своего оппонента в воздух. Когда тот приземлился на землю, он уже был мёртв. Команда Самсары лидировала со счётом два — ноль.",
+          "reason": "Раскрытие числительных/сокращений, проверенные контекстные исправления; исходник сохранён отдельно"
+        }
+      ],
+      "yo_decisions": []
+    },
+    "p-ff46f53edb4dff23-1": {
+      "yo_decisions": []
+    },
+    "p-ed1426bae5ddd372-1": {
+      "yo_decisions": []
+    },
+    "p-77d09effc9c51b51-1": {
+      "yo_decisions": []
+    },
+    "p-32e35aaccc0cdc40-1": {
+      "yo_decisions": []
+    },
+    "p-297957fc41430c72-1": {
+      "speakers": [
+        "u"
+      ],
+      "yo_decisions": []
+    },
+    "p-287dec4db6308b5c-1": {
+      "yo_decisions": []
+    },
+    "p-31fa59a7c2947271-1": {
+      "yo_decisions": []
+    },
+    "p-c3132cdb68c86c74-1": {
+      "yo_decisions": []
+    },
+    "p-b27876da6dfbf85d-1": {
+      "yo_decisions": []
+    },
+    "p-041a3ca5234470c7-1": {
+      "yo_decisions": []
+    },
+    "p-11d1c9cdd77efc98-1": {
+      "yo_decisions": []
+    },
+    "p-36218e817d31e8ea-1": {
+      "yo_decisions": []
+    },
+    "p-e0ab59425ef6aac3-1": {
+      "yo_decisions": []
+    },
+    "p-7fb90cbda21f58fc-1": {
+      "yo_decisions": []
+    },
+    "p-ff054d9f513adc7f-1": {
+      "yo_decisions": []
+    },
+    "p-598661861324f091-1": {
+      "speakers": [
+        "bo"
+      ],
+      "yo_decisions": [
+        {
+          "start": 464,
+          "from": "Тем",
+          "to": "Тем",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-82293289f122577a-1": {
+      "yo_decisions": []
+    },
+    "p-d7347613d8eee59f-1": {
+      "yo_decisions": []
+    },
+    "p-eb2bf2e13dc6c122-1": {
+      "yo_decisions": []
+    },
+    "p-8c04505046ca95c9-1": {
+      "yo_decisions": []
+    },
+    "p-063cc1c976abe2e9-1": {
+      "yo_decisions": []
+    },
+    "p-3553a01048416ec7-1": {
+      "yo_decisions": []
+    },
+    "p-042fca75fbe09693-1": {
+      "yo_decisions": []
+    },
+    "p-681d9717d0e298fa-1": {
+      "yo_decisions": []
+    },
+    "p-58d4f8173a6ba297-1": {
+      "yo_decisions": []
+    },
+    "p-ac97da875b61d3a3-1": {
+      "yo_decisions": []
+    },
+    "p-b341c3aa4afce44f-1": {
+      "yo_decisions": []
+    },
+    "p-ced6594485eb65fc-1": {
+      "yo_decisions": []
+    },
+    "p-1eaf85251d8905e0-1": {
+      "speakers": [
+        "bo"
+      ],
+      "yo_decisions": []
+    },
+    "p-61effbb9687f9bb0-1": {
+      "speakers": [
+        "com"
+      ],
+      "yo_decisions": []
+    },
+    "p-b2d0c2b9a5576978-1": {
+      "edits": [
+        {
+          "from": "Матч подошёл к концу. Команда Самсары одержала победу во всех трёх раундах индивидуальных соревнований. Теперь команды имели счёт 10.5:2.5, а это означало, что победитель уже был определён.",
+          "to": "Матч подошёл к концу. Команда Самсары одержала победу во всех трёх раундах индивидуальных соревнований. Теперь команды имели счёт десять с половиной — два с половиной, а это означало, что победитель уже был определён.",
+          "reason": "Раскрытие числительных/сокращений, проверенные контекстные исправления; исходник сохранён отдельно"
+        }
+      ],
+      "yo_decisions": []
+    },
+    "p-1a44eabdcac997e0-1": {
+      "yo_decisions": []
+    },
+    "p-3bd318b2ed415f98-1": {
+      "yo_decisions": [
+        {
+          "start": 43,
+          "from": "Тем",
+          "to": "Тем",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-b300bd2de6c154c5-1": {
+      "yo_decisions": []
+    },
+    "p-0ff9323807fdb2e1-1": {
+      "speakers": [
+        "com"
+      ],
+      "yo_decisions": []
+    },
+    "p-6e3dd7b48130b023-1": {
+      "speakers": [
+        "bo"
+      ],
+      "yo_decisions": []
+    },
+    "p-31304966a124d25a-1": {
+      "speakers": [
+        "com"
+      ],
+      "yo_decisions": []
+    },
+    "p-9a92db482736a1f6-1": {
+      "speakers": [
+        "com"
+      ],
+      "yo_decisions": [
+        {
+          "start": 265,
+          "from": "летом",
+          "to": "летом",
+          "reason": "Ручная проверка контекста"
+        }
+      ]
+    },
+    "p-3f553959fc7977cc-1": {
+      "speakers": [
+        "bo"
+      ],
+      "yo_decisions": []
+    },
+    "p-cd9c8edff7b4edcb-1": {
+      "speakers": [
+        "com"
+      ],
+      "yo_decisions": []
+    },
+    "p-1843208e89d3c47f-1": {
+      "speakers": [
+        "com"
+      ],
+      "yo_decisions": []
+    }
+  }
+}

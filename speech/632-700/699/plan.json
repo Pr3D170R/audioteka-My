@@ -1,0 +1,277 @@
+{
+  "chapter": 699,
+  "source_sha256": "081278c824c9baa9509fea7e9857faa529bad19eef83b0797ddc5b926131df3e",
+  "paragraphs": {
+    "p-a6fc4ba0545e3a3e-1": {
+      "yo_decisions": []
+    },
+    "p-389571ccc4174a65-1": {
+      "yo_decisions": []
+    },
+    "p-748e20116abf3505-1": {
+      "yo_decisions": []
+    },
+    "p-820d7fc82d5fcd5e-1": {
+      "yo_decisions": []
+    },
+    "p-7bfbfde557b6e338-1": {
+      "yo_decisions": [
+        {
+          "start": 117,
+          "from": "чем",
+          "to": "чем",
+          "reason": "Ручная проверка контекста"
+        }
+      ]
+    },
+    "p-3898181c1bd3e7b2-1": {
+      "yo_decisions": []
+    },
+    "p-4d559d531813565f-1": {
+      "yo_decisions": []
+    },
+    "p-e672c9f1c7de2ef0-1": {
+      "yo_decisions": []
+    },
+    "p-cf5ca0c875f80d7f-1": {
+      "speakers": [
+        "luo"
+      ],
+      "yo_decisions": []
+    },
+    "p-25e6609249403cc6-1": {
+      "yo_decisions": []
+    },
+    "p-38cd711960ebc2b4-1": {
+      "yo_decisions": [
+        {
+          "start": 28,
+          "from": "тем",
+          "to": "тем",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        },
+        {
+          "start": 237,
+          "from": "тем",
+          "to": "тем",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-e8dd1309f2b310ef-1": {
+      "yo_decisions": [
+        {
+          "start": 162,
+          "from": "Тем",
+          "to": "Тем",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-3898181c1bd3e7b2-2": {
+      "yo_decisions": []
+    },
+    "p-f53c8384921631d0-1": {
+      "yo_decisions": []
+    },
+    "p-158ea4c7492e6c84-1": {
+      "yo_decisions": []
+    },
+    "p-0f640a8ffadaa58d-1": {
+      "yo_decisions": []
+    },
+    "p-c6c2c8c85f85fe99-1": {
+      "yo_decisions": []
+    },
+    "p-645a7e06cfddf182-1": {
+      "yo_decisions": []
+    },
+    "p-17a288b453794d6b-1": {
+      "yo_decisions": []
+    },
+    "p-f39f483511cfc86e-1": {
+      "yo_decisions": []
+    },
+    "p-82a2a46934cfeab1-1": {
+      "yo_decisions": []
+    },
+    "p-2689181d05ce4189-1": {
+      "yo_decisions": []
+    },
+    "p-ee0357bb81b6f2ab-1": {
+      "yo_decisions": []
+    },
+    "p-65a614b5ca3907ae-1": {
+      "yo_decisions": []
+    },
+    "p-d2df0082b9a5c97a-1": {
+      "yo_decisions": [
+        {
+          "start": 297,
+          "from": "тем",
+          "to": "тем",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-e732dd2e599f7403-1": {
+      "speakers": [
+        "leaf"
+      ],
+      "yo_decisions": []
+    },
+    "p-e3d98c41331c6053-1": {
+      "yo_decisions": []
+    },
+    "p-690b266f06f98f4b-1": {
+      "speakers": [
+        "leaf"
+      ],
+      "yo_decisions": []
+    },
+    "p-124a254222d50793-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-b68ac1605d56a4f4-1": {
+      "yo_decisions": []
+    },
+    "p-64867b2b922fcd68-1": {
+      "yo_decisions": []
+    },
+    "p-9c4dcac4e61e5c13-1": {
+      "speakers": [
+        "E"
+      ],
+      "yo_decisions": []
+    },
+    "p-c86fe71c320cbcd1-1": {
+      "yo_decisions": [
+        {
+          "start": 370,
+          "from": "все",
+          "to": "все",
+          "reason": "Ручная проверка контекста"
+        }
+      ]
+    },
+    "p-4f2273f480c94f6f-1": {
+      "yo_decisions": []
+    },
+    "p-f03fee3788c96ca0-1": {
+      "segments": [
+        {
+          "start": 0,
+          "end": 196,
+          "role": "n",
+          "kind": "narration"
+        }
+      ],
+      "yo_decisions": []
+    },
+    "p-fabb8571f7a94f07-1": {
+      "yo_decisions": [
+        {
+          "start": 207,
+          "from": "тем",
+          "to": "тем",
+          "reason": "Контекстное правило, исходная орфография сохранена"
+        }
+      ]
+    },
+    "p-ef337127b2f8fa3b-1": {
+      "yo_decisions": []
+    },
+    "p-d4866a373b0af2c3-1": {
+      "speakers": [
+        "u"
+      ],
+      "yo_decisions": []
+    },
+    "p-b7bde91b7f5cbe68-1": {
+      "yo_decisions": [
+        {
+          "start": 42,
+          "from": "Все",
+          "to": "Все",
+          "reason": "Множественное число, не всё"
+        }
+      ]
+    },
+    "p-c5218d6e242f0ad4-1": {
+      "yo_decisions": []
+    },
+    "p-77e25a30d5004792-1": {
+      "yo_decisions": []
+    },
+    "p-6dd7a78bcbe24c22-1": {
+      "yo_decisions": []
+    },
+    "p-c618c92f43ce0149-1": {
+      "yo_decisions": [
+        {
+          "start": 249,
+          "from": "Все",
+          "to": "Все",
+          "reason": "Множественное число, не всё"
+        }
+      ]
+    },
+    "p-0f08c1a793730f82-1": {
+      "speakers": [
+        "wind"
+      ],
+      "yo_decisions": [
+        {
+          "start": 93,
+          "from": "всем",
+          "to": "всем",
+          "reason": "Ручная проверка контекста"
+        }
+      ]
+    },
+    "p-3106721938b34068-1": {
+      "yo_decisions": []
+    },
+    "p-064489ecea7a6d55-1": {
+      "edits": [
+        {
+          "from": "Дикие боссы 70 уровня являлись самыми сильными монстрами Славы. В том, что они были способны моментально убивать игроков, не было ничего необычного.",
+          "to": "Дикие боссы семидесятого уровня являлись самыми сильными монстрами Славы. В том, что они были способны моментально убивать игроков, не было ничего необычного.",
+          "reason": "Раскрытие числительных/сокращений, проверенные контекстные исправления; исходник сохранён отдельно"
+        }
+      ],
+      "yo_decisions": []
+    },
+    "p-e5810e88fd86176e-1": {
+      "yo_decisions": [
+        {
+          "start": 315,
+          "from": "все",
+          "to": "все",
+          "reason": "Множественное число, не всё"
+        }
+      ]
+    },
+    "p-ed9542c7da394e51-1": {
+      "speakers": [
+        "u"
+      ],
+      "yo_decisions": []
+    },
+    "p-4c31c31404638634-1": {
+      "speakers": [
+        "wind"
+      ],
+      "yo_decisions": []
+    },
+    "p-24c8a65952497df7-1": {
+      "speakers": [
+        "wind"
+      ],
+      "yo_decisions": []
+    }
+  }
+}
