@@ -120,7 +120,7 @@ s=s.replace('function paint(t)',read('archive.js')+'\nfunction paint(t)')
 s=s.replace('</article>', '''<button type="button" id="textToggle" aria-expanded="false" aria-controls="textPanel" hidden>Текст главы</button>
 <div id="textPanel" hidden><div id="textLines"></div><div id="textStatus" role="status"></div></div>
 </article>''',1)
-s=s.replace('function paint(t){',read('prompter.js')+'\nfunction paint(t){highlightLine(t);')
+s=s.replace('function paint(t){',read('cue-layout.js').replace('export ', '')+'\n'+read('prompter.js')+'\nfunction paint(t){highlightLine(t);')
 s=s.replace('row(old);row(i);if(run)', 'refreshText();row(old);row(i);if(run)')
 
 from voice_variants import apply_variant_ui

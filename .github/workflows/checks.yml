@@ -30,4 +30,5 @@ jobs:
       - run: python -m unittest discover -s speech/film -p test_render.py -v
       - run: python -m unittest discover -s speech/video -p 'test_*.py' -v
       - run: python tests/browser_player.py -v
+      - run: python tests/audit_cue_layout.py
       - run: npx wrangler deploy --dry-run --outdir /tmp/worker-build

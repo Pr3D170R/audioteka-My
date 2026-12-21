@@ -1,7 +1,7 @@
 const textToggle=$('textToggle'),textPanel=$('textPanel'),textLines=$('textLines')
 const cueUrl=j=>book==='king'?cuePathForAudio(keyFor(j)):null
 const parsedCues=new Map()
-let cues=[],activeLine=-1,textRequest=0,textController=null,windowStart=-1
+let cues=[],sourceCues=[],activeLine=-1,textRequest=0,textController=null,windowStart=-1,textLayoutKey='',textLayoutFrame=0,textLayoutRevision=0
 
 async function readCues(j,store=false,signal){
  const url=cueUrl(j),audioKey=keyFor(j)
@@ -24,6 +24,40 @@ async function readCues(j,store=false,signal){
   await cache.put(url,Response.json(rows,{headers:{'x-cue-version':version}})).catch(()=>{})
  }
  return rows
+}
+
+function captionLayout(){
+ const probe=document.createElement('p')
+ probe.style.cssText='position:absolute;visibility:hidden';probe.textContent='М'
+ textLines.append(probe)
+ const style=getComputedStyle(probe),fontSize=parseFloat(style.fontSize)
+ const font=style.fontStyle+' '+style.fontWeight+' '+style.fontSize+' '+style.fontFamily
+ const width=Math.max(1,textPanel.clientWidth-parseFloat(style.paddingLeft)-parseFloat(style.paddingRight)-2)
+ const lineHeight=parseFloat(style.lineHeight)||fontSize*1.38
+ const padding=parseFloat(style.paddingTop)+parseFloat(style.paddingBottom)
+ const maxLines=Math.max(1,Math.min(2,Math.floor((textPanel.clientHeight/3-padding)/lineHeight)))
+ probe.remove()
+ const context=document.createElement('canvas').getContext('2d')
+ if(context)context.font=font
+ return {key:[width,font,lineHeight,maxLines].join('|'),width,maxLines,
+  measure:text=>context?context.measureText(text).width:Array.from(text).length*fontSize*.7}
+}
+function layoutText(force=false){
+ if(textPanel.hidden||!sourceCues.length)return
+ const layout=captionLayout()
+ if(!force&&layout.key===textLayoutKey){centerLine();return}
+ textLayoutKey=layout.key
+ const duration=Number(dur[i])||sourceCues.at(-1)[0]
+ cues=splitCaptionCues(sourceCues,duration,layout)
+ activeLine=-1;windowStart=-1;textLines.replaceChildren()
+ const revision=++textLayoutRevision
+ textLines.style.transition='none'
+ highlightLine(ready?a.currentTime:target)
+ requestAnimationFrame(()=>{if(revision===textLayoutRevision)textLines.style.transition=''})
+}
+function scheduleTextLayout(){
+ if(textLayoutFrame)return
+ textLayoutFrame=requestAnimationFrame(()=>{textLayoutFrame=0;layoutText()})
 }
 
 function centerLine(){
@@ -79,15 +113,13 @@ async function refreshText(){
  textController?.abort();textController=new AbortController()
  textToggle.hidden=!cueUrl(i)
  textPanel.hidden=textToggle.hidden||textToggle.getAttribute('aria-expanded')!=='true'
- cues=[];activeLine=-1;windowStart=-1;textLines.replaceChildren()
+ cues=[];sourceCues=[];activeLine=-1;windowStart=-1;textLayoutKey='';textLayoutRevision++;textLines.replaceChildren()
  if(textPanel.hidden)return
  $('textStatus').textContent='Загружаю текст…'
  try{
   const rows=await readCues(i,local(i),textController.signal)
   if(request!==textRequest)return
-  cues=rows;$('textStatus').textContent='';textLines.style.transition='none'
-  highlightLine(ready?a.currentTime:target)
-  requestAnimationFrame(()=>{if(request===textRequest)textLines.style.transition=''})
+  sourceCues=rows;$('textStatus').textContent='';layoutText(true)
  }catch(error){
   if(request===textRequest&&error.name!=='AbortError')$('textStatus').textContent='Текст недоступен. Открой суфлёр повторно при подключении к сети.'
  }
@@ -96,5 +128,7 @@ textToggle.onclick=()=>{
  const open=textPanel.hidden
  textToggle.setAttribute('aria-expanded',String(open));textToggle.textContent=open?'Скрыть текст':'Текст главы';refreshText()
 }
-new ResizeObserver(centerLine).observe(textPanel)
+new ResizeObserver(scheduleTextLayout).observe(textPanel)
+window.addEventListener('resize',scheduleTextLayout)
+document.fonts?.addEventListener('loadingdone',scheduleTextLayout)
 a.addEventListener('seeked',()=>highlightLine(a.currentTime))
