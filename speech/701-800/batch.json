@@ -818,9 +818,12 @@
       "chapter": 780,
       "title": "Глава 780. Ищем ищем ищем эксперта!",
       "source": "780/source.txt",
-      "status": "prepared",
+      "status": "uploaded_verified",
       "text_checked": true,
-      "listening_review": "not_rendered"
+      "listening_review": "pending_user",
+      "duration_seconds": 632.9158333333334,
+      "audio_sha256": "8577496ca070e5af33efec1ff65467bbb1b73559aea1a6b00c0f3518030f9154",
+      "full_decode_checked": true
     },
     {
       "chapter": 781,
