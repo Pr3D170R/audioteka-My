@@ -1,0 +1,8 @@
+{
+  "chapter": 701,
+  "downloaded_mp3_full_decode": true,
+  "audio_sha256": "d331f981ce03b347eb96458537e1c57b1ae32eaec1bc4c66ef947cb13e4b7f74",
+  "cache_archive_sha256": "a42fff19386ca38c471a7f5c198ca6991fcac366a369e4b3499879dfc08eb626",
+  "lossless_pcm_chunks_restored_and_verified": 151,
+  "report_restored_exactly": true
+}

@@ -119,9 +119,12 @@
       "chapter": 711,
       "title": "Глава 711. Все силы уничтожены",
       "source": "711/source.txt",
-      "status": "prepared",
+      "status": "uploaded_verified",
       "text_checked": true,
-      "listening_review": "not_rendered"
+      "listening_review": "pending_user",
+      "duration_seconds": 683.7322916666667,
+      "audio_sha256": "607391a3c269f90d5180ef63d54dc17631c5b11fac28e9231e1b867194b5d07b",
+      "full_decode_checked": true
     },
     {
       "chapter": 712,
@@ -527,17 +530,23 @@
       "chapter": 759,
       "title": "Глава 759. Обескураживающий день для команды Сотни Цветов",
       "source": "759/source.txt",
-      "status": "prepared",
+      "status": "uploaded_verified",
       "text_checked": true,
-      "listening_review": "not_rendered"
+      "listening_review": "pending_user",
+      "duration_seconds": 575.0474583333333,
+      "audio_sha256": "8eb7ce24ed546bb95cd2fb6b84c6a533c9b9ae8a006b891bb6a84e2fb73560ef",
+      "full_decode_checked": true
     },
     {
       "chapter": 760,
       "title": "Глава 760. Основная позиция",
       "source": "760/source.txt",
-      "status": "prepared",
+      "status": "uploaded_verified",
       "text_checked": true,
-      "listening_review": "not_rendered"
+      "listening_review": "pending_user",
+      "duration_seconds": 579.657375,
+      "audio_sha256": "c58dfa655d0349f65b36d60a1d31efa6a23b73238ca9520c521968bd53bf5d2d",
+      "full_decode_checked": true
     },
     {
       "chapter": 761,

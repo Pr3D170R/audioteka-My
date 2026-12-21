@@ -1,0 +1,51 @@
+{
+  "prepared_sha256": "6dbea54851e2c93ac7d2cc3ddece384429a0b02c53f90bee74c31fd084328684",
+  "performance_sha256": "477977027fd3e785360020347e3a5df9d07064a70b8a98edd13b56e86290892f",
+  "audio": {
+    "size": 9202220,
+    "sha256": "8eb7ce24ed546bb95cd2fb6b84c6a533c9b9ae8a006b891bb6a84e2fb73560ef",
+    "parts": [
+      {
+        "id": 918103820,
+        "size": 6000000,
+        "sha256": "2bcb3717b55d5957c701a1054fa7858c4bc8973cee071d167e7813fceb48546b"
+      },
+      {
+        "id": 918103885,
+        "size": 3202220,
+        "sha256": "67ac18c8ed02837238aa879a20903b73ae7874b26553a58ab6ab46e7bcc11676"
+      }
+    ],
+    "duration": 575.0474583333333
+  },
+  "cache": {
+    "size": 23554681,
+    "sha256": "9c978e7dc4e223dfb029e656b7d66d99cbbaeda63422c9b309e8d2d0f8bd9aae",
+    "parts": [
+      {
+        "id": 918104091,
+        "size": 6000000,
+        "sha256": "08056a325816fa1c0106a844b441742a8f612ad1743b543059413e1b299ddfad"
+      },
+      {
+        "id": 918104207,
+        "size": 6000000,
+        "sha256": "57a876ce2a4a2bc32c007f0af3706e0ec3b37f0c14ef78582c14c1acd5a78664"
+      },
+      {
+        "id": 918104326,
+        "size": 6000000,
+        "sha256": "5ca651431a8d848ce2658198329d1bcf36eac7a5aef40d7d51322244eec3f77a"
+      },
+      {
+        "id": 918104414,
+        "size": 5554681,
+        "sha256": "d88181fa3adeb14ed5a8bc159c962267d45ed9f0e6fd84bea23babf96d99b280"
+      }
+    ]
+  },
+  "audio_tag": "audio-old-751-800",
+  "cache_tag": "audio-studio-cache-751-800",
+  "full_decode_checked": true,
+  "listening_review": "pending_user"
+}
