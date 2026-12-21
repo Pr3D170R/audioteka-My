@@ -47,8 +47,8 @@
       "status": "audio_generated",
       "source": "635/source.txt",
       "source_sha256": "d53cb415566a030a802f64070f1fce86a36e9001c158690fd38513a055186d1d",
-      "duration_seconds": 637.7540833333334,
-      "audio_sha256": "1eb482ce51e346ddada477b02d3a849b8456d27011bb71fecc5e63adee1ba2cb",
+      "duration_seconds": 638.8265833333334,
+      "audio_sha256": "854323ebd37f1d1f237953f825ec9f1b3cdd55ac4df0d08d536493ed597227f3",
       "text_checked": true,
       "full_decode_checked": true,
       "listening_review": "pending_user"
@@ -95,8 +95,8 @@
       "status": "audio_generated",
       "source": "639/source.txt",
       "source_sha256": "73c5802c55e450fdd449033f61489aebcfb8ae7a9d8a724615a20a1c554efec8",
-      "duration_seconds": 590.0604583333334,
-      "audio_sha256": "c3de75beaf2686dde6d80451758c179a90d3aa4a506d2c7088854fb93d5913f7",
+      "duration_seconds": 590.0354583333333,
+      "audio_sha256": "942a049e45219b221d40ae2c951b2e81d82e66e7a154d964829e1c40d2c979b9",
       "text_checked": true,
       "full_decode_checked": true,
       "listening_review": "pending_user"
@@ -155,8 +155,8 @@
       "status": "audio_generated",
       "source": "644/source.txt",
       "source_sha256": "7b42367a1be7ea63e92dcc92da53d26bb0e533c19250e5b82ec44de7b7459fcc",
-      "duration_seconds": 604.9166666666666,
-      "audio_sha256": "e0a4e68507ab3700fec20742b72568b69cd3d22a161cab9c83b055d8fbe117cb",
+      "duration_seconds": 604.8916666666667,
+      "audio_sha256": "9340dce7874bca73b043649b341b896152eafb61078d2e471cc503d44c16b864",
       "text_checked": true,
       "full_decode_checked": true,
       "listening_review": "pending_user"
@@ -431,8 +431,8 @@
       "status": "audio_generated",
       "source": "667/source.txt",
       "source_sha256": "3f800f860e647bddddc72b84b46f3c74862a91831226c032d31582c795781154",
-      "duration_seconds": 620.0312083333333,
-      "audio_sha256": "46aa84e4554b21ecc6a360a9bb05c94794322e03a5c347078e23f2f7f5ae4c94",
+      "duration_seconds": 620.8287083333333,
+      "audio_sha256": "256cae7b1237b086cd1e68e800792e2c0d099b161f428f8285ff4079f06d087f",
       "text_checked": true,
       "full_decode_checked": true,
       "listening_review": "pending_user"
@@ -716,72 +716,122 @@
     {
       "chapter": 691,
       "title": "Глава 691. Это не сбор остатков!",
-      "status": "prepared",
+      "status": "audio_generated",
       "source": "691/source.txt",
-      "source_sha256": "26794e85b5504eadec92d9dd2ffb5120e45ef4a1db6e1ef0596ae4a6c0f898d3"
+      "source_sha256": "26794e85b5504eadec92d9dd2ffb5120e45ef4a1db6e1ef0596ae4a6c0f898d3",
+      "duration_seconds": 623.4353333333333,
+      "audio_sha256": "a126099d68cd05dbd50d6a276d2351cf45e3e926b72dcd8dd5617d5bac099ad7",
+      "text_checked": true,
+      "full_decode_checked": true,
+      "listening_review": "pending_user"
     },
     {
       "chapter": 692,
       "title": "Глава 692. Парни, неужели я вас напугал?",
-      "status": "prepared",
+      "status": "audio_generated",
       "source": "692/source.txt",
-      "source_sha256": "3e8bc50e8f0f84d8260274cbc34d23f86a9fae12be2ab6bef1fc53dda71aafc0"
+      "source_sha256": "3e8bc50e8f0f84d8260274cbc34d23f86a9fae12be2ab6bef1fc53dda71aafc0",
+      "duration_seconds": 645.4424583333333,
+      "audio_sha256": "ca463fb078f4dd875baf93215a0f7c282dacb55c483dddcd233781ee74b94cd2",
+      "text_checked": true,
+      "full_decode_checked": true,
+      "listening_review": "pending_user"
     },
     {
       "chapter": 693,
       "title": "Глава 693. Церемония награждения",
-      "status": "prepared",
+      "status": "audio_generated",
       "source": "693/source.txt",
-      "source_sha256": "d2b6263ce833dc38fb00eb25326a3246dcc31968e5cac767e9fca6bfed65e577"
+      "source_sha256": "d2b6263ce833dc38fb00eb25326a3246dcc31968e5cac767e9fca6bfed65e577",
+      "duration_seconds": 706.0579166666666,
+      "audio_sha256": "8ed6547d9580f83b30b4c08c8d5432f15ec2b01ebe3f3d58ee751a12953d5735",
+      "text_checked": true,
+      "full_decode_checked": true,
+      "listening_review": "pending_user"
     },
     {
       "chapter": 694,
       "title": "Глава 694. Первый летний трансфер",
-      "status": "prepared",
+      "status": "audio_generated",
       "source": "694/source.txt",
-      "source_sha256": "f53a14033de590e8c52937b6a3a7c136e2dcdf3fcfb5983769b2cbc2d732225f"
+      "source_sha256": "f53a14033de590e8c52937b6a3a7c136e2dcdf3fcfb5983769b2cbc2d732225f",
+      "duration_seconds": 579.0514166666667,
+      "audio_sha256": "7a62c961c4e9e5b1dd5f07e969ef57c90035e279089d50fdd930f8400e350a47",
+      "text_checked": true,
+      "full_decode_checked": true,
+      "listening_review": "pending_user"
     },
     {
       "chapter": 695,
       "title": "Глава 695. Представительная группа из четырёх игроков",
-      "status": "prepared",
+      "status": "audio_generated",
       "source": "695/source.txt",
-      "source_sha256": "31b385c11236b5527a5a9ed9614cc3a9fe408b10d19cbf8e8ca5b1120bc101d9"
+      "source_sha256": "31b385c11236b5527a5a9ed9614cc3a9fe408b10d19cbf8e8ca5b1120bc101d9",
+      "duration_seconds": 632.041875,
+      "audio_sha256": "68497e976c487416e3ed2baa9db667480c7f431fbbdbba806c03dabd826df171",
+      "text_checked": true,
+      "full_decode_checked": true,
+      "listening_review": "pending_user"
     },
     {
       "chapter": 696,
       "title": "Глава 696. Особенности гильдий",
-      "status": "prepared",
+      "status": "audio_generated",
       "source": "696/source.txt",
-      "source_sha256": "0c39724c113cf68e2ab3239ff686d6b65820ec06dc7d9ad9ae89e2381bd6c847"
+      "source_sha256": "0c39724c113cf68e2ab3239ff686d6b65820ec06dc7d9ad9ae89e2381bd6c847",
+      "duration_seconds": 631.2391666666666,
+      "audio_sha256": "f381636501f2186b7bb3f671282b260b3c6e8e29a05871df07e1937c94b2387e",
+      "text_checked": true,
+      "full_decode_checked": true,
+      "listening_review": "pending_user"
     },
     {
       "chapter": 697,
       "title": "Глава 697. Лучший новичок",
-      "status": "prepared",
+      "status": "audio_generated",
       "source": "697/source.txt",
-      "source_sha256": "549ab5fae4d9ef0d38d8453361b353841efcb3cc7e52d4bb0840a648c325948d"
+      "source_sha256": "549ab5fae4d9ef0d38d8453361b353841efcb3cc7e52d4bb0840a648c325948d",
+      "duration_seconds": 586.1370416666666,
+      "audio_sha256": "15babcfbcb681b57232c9a8dc2753278d57c12ad9eef493c2275e4c9d7402001",
+      "text_checked": true,
+      "full_decode_checked": true,
+      "listening_review": "pending_user"
     },
     {
       "chapter": 698,
       "title": "Глава 698. Прибытие",
-      "status": "prepared",
+      "status": "audio_generated",
       "source": "698/source.txt",
-      "source_sha256": "eb9cc532af6f2b548968b9ca2b7608bf4ea2c86feb45b8a03fe3437a3e5d1be3"
+      "source_sha256": "eb9cc532af6f2b548968b9ca2b7608bf4ea2c86feb45b8a03fe3437a3e5d1be3",
+      "duration_seconds": 610.8857083333334,
+      "audio_sha256": "658a98b941f7480f92fc694aa8ac31066350a3bfd5cfe12d408465718b517a92",
+      "text_checked": true,
+      "full_decode_checked": true,
+      "listening_review": "pending_user"
     },
     {
       "chapter": 699,
       "title": "Глава 699. Чуть позже его воскреси",
-      "status": "prepared",
+      "status": "audio_generated",
       "source": "699/source.txt",
-      "source_sha256": "081278c824c9baa9509fea7e9857faa529bad19eef83b0797ddc5b926131df3e"
+      "source_sha256": "081278c824c9baa9509fea7e9857faa529bad19eef83b0797ddc5b926131df3e",
+      "duration_seconds": 599.6466666666666,
+      "audio_sha256": "cc5d586b9e6fd7742b3be933f751d11d6429c9882dcf966994c890111b17721c",
+      "text_checked": true,
+      "full_decode_checked": true,
+      "listening_review": "pending_user"
     },
     {
       "chapter": 700,
       "title": "Глава 700. Концентрация",
-      "status": "prepared",
+      "status": "audio_generated",
       "source": "700/source.txt",
-      "source_sha256": "5d51a8ad6d23316b3bd583dbcaaac222b3bfaf4c42444794d1f1b4a681296d35"
+      "source_sha256": "5d51a8ad6d23316b3bd583dbcaaac222b3bfaf4c42444794d1f1b4a681296d35",
+      "duration_seconds": 570.6848333333334,
+      "audio_sha256": "4a8375eec0612fe39887e859819c7357b26d7171903f4c8a6de15ec186117a0d",
+      "text_checked": true,
+      "full_decode_checked": true,
+      "listening_review": "pending_user"
     }
   ]
 }

@@ -4,13 +4,13 @@
     700
   ],
   "prepared_chapters": 69,
-  "generated_chapters": 31,
+  "generated_chapters": 69,
   "tests_passed": 32,
   "source_coverage_checked": true,
   "yo_unresolved": 0,
   "attribution_method": "Имена и авторские ремарки; отдельные контекстные решения для неявных ответов и мыслей. Безымянные коллективные реплики озвучивает представитель u.",
   "direction_method": "Контекст авторских ремарок, параметры SSML и сценические паузы; эмоция не управляется прямой нейронной командой.",
-  "listening_review": "pending",
+  "listening_review": "pending_user",
   "chapters": [
     {
       "chapter": 632,
