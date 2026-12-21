@@ -87,6 +87,7 @@ function renderTextWindow(){
   fragment.append(line)
  }
  textLines.replaceChildren(fragment)
+ for(const line of textLines.children)fitCaptionLine(line,textPanel.clientHeight/3)
  const current=textLines.querySelector('[data-index="'+activeLine+'"]')
  // Rebase the moving window without moving its existing text on screen.
  // The following centerLine call then animates only the actual line change.

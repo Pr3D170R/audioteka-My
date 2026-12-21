@@ -36,7 +36,7 @@ class BrowserPlayerTests(unittest.TestCase):
   self.context=self.browser.new_context(service_workers='block',accept_downloads=True)
   self.page=self.context.new_page();self.page.set_default_timeout(10000)
   self.errors=[];self.page.on('pageerror',lambda error:self.errors.append(str(error)))
-  self.requests=[];self.tracks=[];self.owner=False;self.sync_conflict_once=False;self.revision=0;self.sync_requests=[]
+  self.requests=[];self.tracks=[];self.owner=False;self.sync_conflict_once=False;self.revision=0;self.sync_requests=[];self.cue_rows=None
   def route(handler):
    path=handler.request.url.split('localhost:9827',1)[-1].split('?',1)[0];self.requests.append(path)
    if path=='/catalog':data={'books':[{'id':'king','title':'Аватар Короля'},{'id':'custom','title':'Другая книга'}],'tracks':self.tracks,'history':{}}
@@ -49,7 +49,7 @@ class BrowserPlayerTests(unittest.TestCase):
      handler.fulfill(status=409,content_type='application/json',body='{}');return
     data={'rev':self.revision+1}
    elif path.startswith('/cues/'):
-    data=[[index*.5,'Строка '+str(index)] for index in range(500)]
+    data=self.cue_rows if self.cue_rows is not None else [[index*.5,'Строка '+str(index)] for index in range(500)]
    elif path in ('/','/index.html'):
     handler.fulfill(status=200,content_type='text/html',body=(ROOT/'public/index.html').read_text());return
    else:handler.fulfill(status=404,body='');return
@@ -84,6 +84,21 @@ class BrowserPlayerTests(unittest.TestCase):
   self.open(608)
   self.page.click('#textToggle');self.page.wait_for_selector('#textLines [aria-current]')
   self.assertGreater(self.page.locator('#textPanel').bounding_box()['width'],200)
+  self.assertEqual(self.errors,[])
+ def test_very_long_word_keeps_text_and_neighboring_lines_with_large_font(self):
+  word='Ха-'*40+'ха!'
+  self.cue_rows=[[0,'Строка перед'],[1,word],[50,'Строка после']]
+  self.page.set_viewport_size({'width':320,'height':640})
+  self.open(712)
+  self.page.add_style_tag(content='#textLines p{font-size:36px!important;line-height:1.38!important}')
+  self.page.evaluate("()=>{const a=document.querySelector('#audio');for(const [k,v] of Object.entries({duration:60,currentTime:5,paused:true,ended:false,seeking:false}))Object.defineProperty(a,k,{value:v,writable:true,configurable:true});a.dispatchEvent(new Event('loadedmetadata'))}")
+  self.page.click('#textToggle');self.page.wait_for_selector('#textLines [aria-current]')
+  self.page.evaluate("()=>{const s=document.querySelector('#seek');s.value=5;s.dispatchEvent(new Event('input'))}")
+  self.page.wait_for_function("word=>document.querySelector('#textLines [aria-current]')?.textContent===word",arg=word)
+  line=self.page.locator('#textLines [aria-current]');panel=self.page.locator('#textPanel').bounding_box()
+  self.assertLessEqual(line.bounding_box()['height'],panel['height']/3+1)
+  self.assertLess(line.evaluate('(p)=>parseFloat(getComputedStyle(p).fontSize)'),36)
+  self.assertEqual(' '.join(self.page.locator('#textLines p').all_text_contents()).split(),' '.join(x[1] for x in self.cue_rows).split())
   self.assertEqual(self.errors,[])
  def test_sparse_chapters_keep_paths_prompter_and_stable_progress(self):
   last=json.loads((ROOT/'additional-chapters.json').read_text())[-1]

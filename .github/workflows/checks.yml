@@ -31,5 +31,6 @@ jobs:
       - run: python -m unittest discover -s speech/video -p 'test_*.py' -v
       - run: python tests/browser_player.py -v
       - run: python speech/701-800/check_prompter.py 751
+      - run: python -m unittest discover -s speech/701-800 -p test_release_batch.py -v
       - run: python tests/audit_cue_layout.py
       - run: npx wrangler deploy --dry-run --outdir /tmp/worker-build

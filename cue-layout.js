@@ -28,3 +28,19 @@ export function splitCaptionCues(rows,duration,{width,maxLines=2,maxWords=12,mea
  }
  return result
 }
+
+// A single unbroken word (for example long hyphenated laughter) cannot be
+// split into word groups. Fit that exceptional block without truncating it.
+export function fitCaptionLine(line,maxHeight){
+ if(line.offsetHeight<=maxHeight)return false
+ const size=parseFloat(getComputedStyle(line).fontSize)
+ let low=1,high=size
+ while(high-low>.25){
+  const middle=(low+high)/2
+  line.style.setProperty('font-size',middle+'px','important')
+  if(line.offsetHeight<=maxHeight)low=middle
+  else high=middle
+ }
+ line.style.setProperty('font-size',low+'px','important')
+ return true
+}

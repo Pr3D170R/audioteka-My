@@ -1,0 +1,1654 @@
+{
+  "chapters": 100,
+  "first": 701,
+  "last": 800,
+  "asset_parts_verified": 670,
+  "duration_seconds": 61371.55733333333,
+  "audio_bytes": 982083632,
+  "cache_bytes": 2482703575,
+  "checks": [
+    "all 100 input fingerprints match rendered reports",
+    "all segment text, roles and cues match",
+    "all MP3 fully decoded before upload",
+    "all asset sizes and SHA-256 verified against Release inventory",
+    "all legacy voice identities pinned",
+    "narrator remains man10.pt"
+  ],
+  "listening_review": "pending_user",
+  "results": [
+    {
+      "chapter": 701,
+      "duration": 558.6240833333334,
+      "segments": 63,
+      "audio_bytes": 8939564,
+      "cache_bytes": 22710286,
+      "audio_sha256": "d331f981ce03b347eb96458537e1c57b1ae32eaec1bc4c66ef947cb13e4b7f74",
+      "characters_per_second": 18.024643584855585,
+      "roles": {
+        "n": 51,
+        "wind": 1,
+        "E": 6,
+        "leaf": 3,
+        "ocean": 2
+      }
+    },
+    {
+      "chapter": 702,
+      "duration": 627.5678333333333,
+      "segments": 64,
+      "audio_bytes": 10042412,
+      "cache_bytes": 25581638,
+      "audio_sha256": "f50c0c939ca1f321bcb26c1032170566c8bb285e39a6c87996a8a9f7042e0aeb",
+      "characters_per_second": 17.926348997598403,
+      "roles": {
+        "n": 50,
+        "zhao": 2,
+        "u": 4,
+        "E": 3,
+        "wind": 3,
+        "ocean": 2
+      }
+    },
+    {
+      "chapter": 703,
+      "duration": 637.457875,
+      "segments": 59,
+      "audio_bytes": 10200620,
+      "cache_bytes": 25949274,
+      "audio_sha256": "e16fd7afdf4e07c74d00b6123ca2e1bf77517e9ba0a7092c110d8c0c75e9522f",
+      "characters_per_second": 18.08590097031902,
+      "roles": {
+        "n": 46,
+        "wind": 3,
+        "zhao": 1,
+        "u": 1,
+        "E": 4,
+        "ocean": 4
+      }
+    },
+    {
+      "chapter": 704,
+      "duration": 642.399,
+      "segments": 60,
+      "audio_bytes": 10279724,
+      "cache_bytes": 26171072,
+      "audio_sha256": "bbea0bc6bf16f9d87bebbd5531fe4e8cd34241394c669fa935da52d8830fb15f",
+      "characters_per_second": 18.17094983024569,
+      "roles": {
+        "n": 50,
+        "E": 6,
+        "ocean": 3,
+        "zhao": 1
+      }
+    },
+    {
+      "chapter": 705,
+      "duration": 636.201125,
+      "segments": 49,
+      "audio_bytes": 10180652,
+      "cache_bytes": 26011441,
+      "audio_sha256": "ab3b56b51a625ef79fe9941958e76bdfe2237dd3ace1543e319cd60e496b8af9",
+      "characters_per_second": 18.17978551986999,
+      "roles": {
+        "n": 47,
+        "zhao": 1,
+        "E": 1
+      }
+    },
+    {
+      "chapter": 706,
+      "duration": 586.5315416666666,
+      "segments": 74,
+      "audio_bytes": 9385772,
+      "cache_bytes": 23669354,
+      "audio_sha256": "ec4a9f8719bb359e04db1723e92e3331d218499a7c52956a175028c1323e0633",
+      "characters_per_second": 17.821718454044493,
+      "roles": {
+        "n": 56,
+        "zhao": 6,
+        "u": 4,
+        "wind": 2,
+        "E": 6
+      }
+    },
+    {
+      "chapter": 707,
+      "duration": 658.5390416666667,
+      "segments": 63,
+      "audio_bytes": 10538156,
+      "cache_bytes": 26687668,
+      "audio_sha256": "3d53a7cb4117a7f365c46bbc3f96aff3ee6ab0f0d3eabe7a6277e1be58b83d91",
+      "characters_per_second": 18.226709793275354,
+      "roles": {
+        "n": 45,
+        "zhao": 3,
+        "E": 8,
+        "wind": 3,
+        "u": 4
+      }
+    },
+    {
+      "chapter": 708,
+      "duration": 581.451625,
+      "segments": 49,
+      "audio_bytes": 9304748,
+      "cache_bytes": 23772836,
+      "audio_sha256": "496741c3a5f33385991cf6e24ab03a6c934ea2d1f981f52ed19d8fb3da9a369e",
+      "characters_per_second": 18.14252389439964,
+      "roles": {
+        "n": 43,
+        "u": 3,
+        "zhao": 2,
+        "wind": 1
+      }
+    },
+    {
+      "chapter": 709,
+      "duration": 652.7321666666667,
+      "segments": 52,
+      "audio_bytes": 10445228,
+      "cache_bytes": 26714598,
+      "audio_sha256": "d05bf872e93fe6b7aba56b320732babb2f33af3fac3954ae00f84669452ee7e9",
+      "characters_per_second": 18.25557343198193,
+      "roles": {
+        "n": 43,
+        "wind": 2,
+        "E": 4,
+        "u": 2,
+        "B": 1
+      }
+    },
+    {
+      "chapter": 710,
+      "duration": 665.1759166666667,
+      "segments": 65,
+      "audio_bytes": 10644140,
+      "cache_bytes": 27097994,
+      "audio_sha256": "dcf071acb3e59479cbcbe4251dfb7ca3f486b0b4be184703203e22a43fb93717",
+      "characters_per_second": 18.023803477551237,
+      "roles": {
+        "n": 59,
+        "zhao": 5,
+        "u": 1
+      }
+    },
+    {
+      "chapter": 711,
+      "duration": 683.7322916666667,
+      "segments": 67,
+      "audio_bytes": 10940972,
+      "cache_bytes": 27825336,
+      "audio_sha256": "607391a3c269f90d5180ef63d54dc17631c5b11fac28e9231e1b867194b5d07b",
+      "characters_per_second": 18.20741853460556,
+      "roles": {
+        "n": 50,
+        "E": 2,
+        "wind": 10,
+        "zhao": 5
+      }
+    },
+    {
+      "chapter": 712,
+      "duration": 650.33175,
+      "segments": 48,
+      "audio_bytes": 10406828,
+      "cache_bytes": 26699602,
+      "audio_sha256": "5e55ab4980e87a3ae54661d4d7f7bbe050d43f46fd369fa43c4739d41af9b903",
+      "characters_per_second": 18.2875893726548,
+      "roles": {
+        "n": 43,
+        "u": 1,
+        "E": 2,
+        "white": 1,
+        "luo": 1
+      }
+    },
+    {
+      "chapter": 713,
+      "duration": 663.9774166666666,
+      "segments": 67,
+      "audio_bytes": 10624940,
+      "cache_bytes": 27007496,
+      "audio_sha256": "2cfe52388b7c15083f94851723d4d719d87de8221e7cdfb67ba78178a2d54df4",
+      "characters_per_second": 18.181341257966984,
+      "roles": {
+        "n": 50,
+        "white": 2,
+        "E": 7,
+        "luo": 3,
+        "guest": 3,
+        "war": 1,
+        "C": 1
+      }
+    },
+    {
+      "chapter": 714,
+      "duration": 649.6599583333333,
+      "segments": 59,
+      "audio_bytes": 10396076,
+      "cache_bytes": 26367407,
+      "audio_sha256": "b7d3e18a389c2b1cfdd3da8873cd93e3e92c94823d10b6959709d8c1eaa7a6be",
+      "characters_per_second": 18.283410956206,
+      "roles": {
+        "n": 46,
+        "he": 1,
+        "tao": 2,
+        "liu": 4,
+        "guard": 6
+      }
+    },
+    {
+      "chapter": 715,
+      "duration": 630.450625,
+      "segments": 95,
+      "audio_bytes": 10088492,
+      "cache_bytes": 25302921,
+      "audio_sha256": "eaf62758eb351c12b895cc8ce645c458191ba22f7d8c373b08036c430b4e24d1",
+      "characters_per_second": 17.90306734964376,
+      "roles": {
+        "n": 63,
+        "guard": 2,
+        "liu": 13,
+        "he": 1,
+        "E": 9,
+        "T": 1,
+        "w": 3,
+        "B": 3
+      }
+    },
+    {
+      "chapter": 716,
+      "duration": 645.3415833333333,
+      "segments": 45,
+      "audio_bytes": 10326956,
+      "cache_bytes": 26314019,
+      "audio_sha256": "c4b4ca2468af6a79451bbc20b4962628e988aa0e5d6f2535c13c643d1f292c60",
+      "characters_per_second": 18.18726749231899,
+      "roles": {
+        "n": 36,
+        "w": 5,
+        "E": 3,
+        "driver": 1
+      }
+    },
+    {
+      "chapter": 717,
+      "duration": 603.7080416666666,
+      "segments": 47,
+      "audio_bytes": 9660716,
+      "cache_bytes": 24784152,
+      "audio_sha256": "8885faaef0a3e78f0b5e0a6a63e57a4422ba4a9fdb3068deda769f55b3540606",
+      "characters_per_second": 18.20582010081722,
+      "roles": {
+        "n": 39,
+        "C": 1,
+        "w": 2,
+        "xiao": 2,
+        "gao": 1,
+        "qiao": 2
+      }
+    },
+    {
+      "chapter": 718,
+      "duration": 585.70975,
+      "segments": 54,
+      "audio_bytes": 9372716,
+      "cache_bytes": 23909439,
+      "audio_sha256": "83d2ae5b509b5528d5bd628b3ddf55a0448ac5957ecd37b2468c46621f65ce4b",
+      "characters_per_second": 17.973066010938012,
+      "roles": {
+        "n": 38,
+        "gao": 5,
+        "qiao": 5,
+        "tao": 4,
+        "xiao": 2
+      }
+    },
+    {
+      "chapter": 719,
+      "duration": 618.3938333333333,
+      "segments": 91,
+      "audio_bytes": 9895724,
+      "cache_bytes": 24858767,
+      "audio_sha256": "30fdf8c796d8b9eb1eebf5c7db7c48fa05e07a509902f05ede1ca047c673ef75",
+      "characters_per_second": 17.73627000916083,
+      "roles": {
+        "n": 53,
+        "u": 3,
+        "E": 6,
+        "guest": 2,
+        "C": 4,
+        "staff": 2,
+        "tao": 6,
+        "xiao": 3,
+        "w": 9,
+        "song": 3
+      }
+    },
+    {
+      "chapter": 720,
+      "duration": 616.9408333333333,
+      "segments": 87,
+      "audio_bytes": 9872300,
+      "cache_bytes": 25016755,
+      "audio_sha256": "8644d0a57c62385f77c259b20b6d8fab574fab349ce27b75f6833f6913ce978b",
+      "characters_per_second": 17.674304262024044,
+      "roles": {
+        "n": 57,
+        "tao": 6,
+        "C": 3,
+        "T": 6,
+        "B": 3,
+        "xiao": 5,
+        "staff": 3,
+        "E": 2,
+        "w": 1,
+        "song": 1
+      }
+    },
+    {
+      "chapter": 721,
+      "duration": 587.567875,
+      "segments": 70,
+      "audio_bytes": 9402284,
+      "cache_bytes": 23826020,
+      "audio_sha256": "a1335d5356413aa6c2db6159b9258147c254ab3c1e57a226a18b83e73a7b89b1",
+      "characters_per_second": 17.65753445931672,
+      "roles": {
+        "n": 45,
+        "tao": 4,
+        "xiao": 2,
+        "staff": 1,
+        "qiao": 5,
+        "w": 3,
+        "song": 1,
+        "E": 3,
+        "C": 2,
+        "u": 1,
+        "T": 2,
+        "B": 1
+      }
+    },
+    {
+      "chapter": 722,
+      "duration": 609.7457916666667,
+      "segments": 48,
+      "audio_bytes": 9757484,
+      "cache_bytes": 24895485,
+      "audio_sha256": "0e931ee8a4296be5cff68150b082f79a608e4b815ec2c22ef055953ca70b17af",
+      "characters_per_second": 18.284669041381246,
+      "roles": {
+        "n": 40,
+        "C": 3,
+        "tao": 3,
+        "grassboss": 2
+      }
+    },
+    {
+      "chapter": 723,
+      "duration": 599.7985833333333,
+      "segments": 55,
+      "audio_bytes": 9598124,
+      "cache_bytes": 24394926,
+      "audio_sha256": "12bfb58825f035419cbcbf64fa5fe12c4200096a3d63a81bd954f1618dd9b523",
+      "characters_per_second": 18.121083146939743,
+      "roles": {
+        "n": 36,
+        "tao": 1,
+        "qiao": 3,
+        "E": 8,
+        "w": 7
+      }
+    },
+    {
+      "chapter": 724,
+      "duration": 629.8837083333333,
+      "segments": 81,
+      "audio_bytes": 10079660,
+      "cache_bytes": 25370107,
+      "audio_sha256": "9394e2a2a3de0bb7f7c719ac8e5b74a2b43899fb62dd6f4b04f5a3793da4d167",
+      "characters_per_second": 17.69056708814438,
+      "roles": {
+        "n": 56,
+        "E": 7,
+        "w": 13,
+        "C": 4,
+        "qiao": 1
+      }
+    },
+    {
+      "chapter": 725,
+      "duration": 590.2195416666667,
+      "segments": 60,
+      "audio_bytes": 9444908,
+      "cache_bytes": 24132827,
+      "audio_sha256": "a2a3345e9dbfe8fc53e9845fc5475f164c2478e4f9dcf3ed4f1580af1351a637",
+      "characters_per_second": 18.128847394285273,
+      "roles": {
+        "n": 40,
+        "qiao": 2,
+        "C": 2,
+        "E": 8,
+        "u": 7,
+        "white": 1
+      }
+    },
+    {
+      "chapter": 726,
+      "duration": 621.9675,
+      "segments": 87,
+      "audio_bytes": 9952940,
+      "cache_bytes": 25038122,
+      "audio_sha256": "c51ddde6d3bd2f409aad5de2ca2d7bfcbd14db8458936b3b754d5e401334256b",
+      "characters_per_second": 17.598990300940162,
+      "roles": {
+        "n": 55,
+        "lu": 11,
+        "blue": 14,
+        "u": 7
+      }
+    },
+    {
+      "chapter": 727,
+      "duration": 598.6555,
+      "segments": 96,
+      "audio_bytes": 9579692,
+      "cache_bytes": 24121163,
+      "audio_sha256": "9805d00fb50d5478c1e59b9d209f38a63f041c3ed3f813b386fce498b0737818",
+      "characters_per_second": 17.355557578607396,
+      "roles": {
+        "n": 55,
+        "war": 12,
+        "u": 9,
+        "E": 11,
+        "white": 3,
+        "luo": 2,
+        "guest": 1,
+        "lu": 3
+      }
+    },
+    {
+      "chapter": 728,
+      "duration": 572.8807916666667,
+      "segments": 43,
+      "audio_bytes": 9167660,
+      "cache_bytes": 23328533,
+      "audio_sha256": "728a479be263f20a9cdb6b8726ebe65e97bdaa1a8cab443cbd677521211a8b3c",
+      "characters_per_second": 17.972325394339236,
+      "roles": {
+        "n": 38,
+        "lu": 2,
+        "E": 3
+      }
+    },
+    {
+      "chapter": 729,
+      "duration": 627.99825,
+      "segments": 43,
+      "audio_bytes": 10049324,
+      "cache_bytes": 25703042,
+      "audio_sha256": "51fc6241bd37b7e95a4988ccfe1c190bd390d2c1886d022b16db4287d6ce6989",
+      "characters_per_second": 18.20387238340234,
+      "roles": {
+        "n": 38,
+        "lu": 1,
+        "E": 2,
+        "zhangxin": 2
+      }
+    },
+    {
+      "chapter": 730,
+      "duration": 703.3494166666667,
+      "segments": 84,
+      "audio_bytes": 11255084,
+      "cache_bytes": 28633796,
+      "audio_sha256": "89b59151027bf4687c3269851a9daefc2a414656937502eedafad252b90674d9",
+      "characters_per_second": 17.716656479300887,
+      "roles": {
+        "n": 54,
+        "blue": 17,
+        "lu": 11,
+        "u": 2
+      }
+    },
+    {
+      "chapter": 731,
+      "duration": 614.4195,
+      "segments": 48,
+      "audio_bytes": 9831980,
+      "cache_bytes": 25082876,
+      "audio_sha256": "aa18bbfeac84a34512cab0cb545169b91095a232668084614b4376d9542fcf74",
+      "characters_per_second": 17.995848113544575,
+      "roles": {
+        "n": 32,
+        "E": 13,
+        "C": 3
+      }
+    },
+    {
+      "chapter": 732,
+      "duration": 643.7079166666666,
+      "segments": 71,
+      "audio_bytes": 10300844,
+      "cache_bytes": 26062368,
+      "audio_sha256": "cdd6a895b00c816154ef1f824fec703378931b26782fd5196b17c5984c1aed7a",
+      "characters_per_second": 17.60891812345014,
+      "roles": {
+        "n": 46,
+        "E": 17,
+        "u": 1,
+        "luo": 2,
+        "zhangxin": 4,
+        "lu": 1
+      }
+    },
+    {
+      "chapter": 733,
+      "duration": 610.2835,
+      "segments": 100,
+      "audio_bytes": 9765932,
+      "cache_bytes": 24185670,
+      "audio_sha256": "ab4309996008a60d5be1725b2a30329e46eb661891f43fd1ec53b99de6230ef7",
+      "characters_per_second": 17.508256408701858,
+      "roles": {
+        "n": 59,
+        "E": 19,
+        "lu": 18,
+        "zhangxin": 3,
+        "luo": 1
+      }
+    },
+    {
+      "chapter": 734,
+      "duration": 626.083125,
+      "segments": 64,
+      "audio_bytes": 10018604,
+      "cache_bytes": 25406548,
+      "audio_sha256": "b7cb282c8dc35af4e0c079cc4715a36e28a1c4a1ca1f931e114839a0becb2d21",
+      "characters_per_second": 17.51684331054283,
+      "roles": {
+        "n": 42,
+        "blue": 8,
+        "lu": 6,
+        "E": 2,
+        "zhangxin": 6
+      }
+    },
+    {
+      "chapter": 735,
+      "duration": 625.6665,
+      "segments": 78,
+      "audio_bytes": 10012076,
+      "cache_bytes": 25278622,
+      "audio_sha256": "8ca8b7951d1a22117afd1c3faeaa2ef3a7da9e1392272812ab7979530263e9b4",
+      "characters_per_second": 17.881730922144623,
+      "roles": {
+        "n": 55,
+        "blue": 6,
+        "lu": 9,
+        "u": 3,
+        "E": 5
+      }
+    },
+    {
+      "chapter": 736,
+      "duration": 609.7082083333333,
+      "segments": 58,
+      "audio_bytes": 9756716,
+      "cache_bytes": 24855398,
+      "audio_sha256": "d116aa70b6252b6defe9252a3d4fb3159a3fdbb4db1af1351f7d5d3581ed190c",
+      "characters_per_second": 17.86428303101545,
+      "roles": {
+        "n": 40,
+        "lu": 1,
+        "E": 7,
+        "zhangxin": 5,
+        "luo": 3,
+        "guest": 1,
+        "war": 1
+      }
+    },
+    {
+      "chapter": 737,
+      "duration": 609.8842916666666,
+      "segments": 69,
+      "audio_bytes": 9759404,
+      "cache_bytes": 24661250,
+      "audio_sha256": "f68a9e243a63ff2ddbe83f7ecbdd4bea3e735ecf3f4622c77da9bede8da9b4e9",
+      "characters_per_second": 17.870602914227653,
+      "roles": {
+        "n": 50,
+        "staff": 1,
+        "C": 2,
+        "E": 7,
+        "S": 2,
+        "xiao": 6,
+        "B": 1
+      }
+    },
+    {
+      "chapter": 738,
+      "duration": 640.689625,
+      "segments": 90,
+      "audio_bytes": 10252460,
+      "cache_bytes": 25759379,
+      "audio_sha256": "dcb374f506914c667a5927e591c405a77e07e2c8a3ad4747dca294e66ba38464",
+      "characters_per_second": 17.58261654385304,
+      "roles": {
+        "n": 68,
+        "qiao": 1,
+        "C": 4,
+        "E": 11,
+        "xiao": 6
+      }
+    },
+    {
+      "chapter": 739,
+      "duration": 654.3943333333333,
+      "segments": 86,
+      "audio_bytes": 10471724,
+      "cache_bytes": 26462114,
+      "audio_sha256": "c30ff863c04b808eb8061de9468e281ba34f1d8ee4ef92adc9fd6c62e0e94f19",
+      "characters_per_second": 17.79202448268959,
+      "roles": {
+        "n": 57,
+        "xiao": 3,
+        "E": 14,
+        "C": 4,
+        "luo": 1,
+        "w": 5,
+        "S": 1,
+        "u": 1
+      }
+    },
+    {
+      "chapter": 740,
+      "duration": 626.1287083333333,
+      "segments": 74,
+      "audio_bytes": 10019372,
+      "cache_bytes": 25465651,
+      "audio_sha256": "8d31c44eaf387f50ad28742672fe1dcd32c89b499fe148d1e91eea0c364897d1",
+      "characters_per_second": 17.77589791342821,
+      "roles": {
+        "n": 49,
+        "u": 2,
+        "E": 4,
+        "xiao": 3,
+        "white": 2,
+        "luo": 1,
+        "salt": 4,
+        "jiang": 5,
+        "zhangxin": 4
+      }
+    },
+    {
+      "chapter": 741,
+      "duration": 648.6337083333333,
+      "segments": 85,
+      "audio_bytes": 10379564,
+      "cache_bytes": 26304565,
+      "audio_sha256": "d12a072abb29811ac3aa0656472f7a84affbb37ed491ccd6c724dd87ede1c9c3",
+      "characters_per_second": 17.476735874748005,
+      "roles": {
+        "n": 61,
+        "zhangxin": 10,
+        "lu": 4,
+        "spring": 3,
+        "blue": 1,
+        "u": 5,
+        "jiang": 1
+      }
+    },
+    {
+      "chapter": 742,
+      "duration": 628.2224166666666,
+      "segments": 58,
+      "audio_bytes": 10052780,
+      "cache_bytes": 25641740,
+      "audio_sha256": "d42db484bc84fd8398b9a9dc6857bc9475b6c1aa0bc4c3ee4fe52089892d8c09",
+      "characters_per_second": 17.75804190368353,
+      "roles": {
+        "n": 52,
+        "zhangxin": 6
+      }
+    },
+    {
+      "chapter": 743,
+      "duration": 664.0255416666666,
+      "segments": 64,
+      "audio_bytes": 10625708,
+      "cache_bytes": 26857087,
+      "audio_sha256": "60e0944af0c68292f598ed38567960861dd8d6676e7a5bdf5cc55e51c1b8b072",
+      "characters_per_second": 17.708656161757833,
+      "roles": {
+        "n": 55,
+        "zhangxin": 2,
+        "xiao": 1,
+        "E": 1,
+        "w": 3,
+        "three": 2
+      }
+    },
+    {
+      "chapter": 744,
+      "duration": 609.2696666666667,
+      "segments": 58,
+      "audio_bytes": 9749804,
+      "cache_bytes": 24652223,
+      "audio_sha256": "a83da4d11f2544f87482e585a57864454479844818efd14a2901cd1e50baf658",
+      "characters_per_second": 17.85744571779655,
+      "roles": {
+        "n": 43,
+        "w": 7,
+        "three": 4,
+        "jiang": 1,
+        "zhangxin": 3
+      }
+    },
+    {
+      "chapter": 745,
+      "duration": 593.5065,
+      "segments": 49,
+      "audio_bytes": 9497516,
+      "cache_bytes": 24237507,
+      "audio_sha256": "5013d4d975b557302fac753462875e2d9dbc4b4b6bfda734deb4cdde2fc4b678",
+      "characters_per_second": 17.949255821124115,
+      "roles": {
+        "n": 41,
+        "jiang": 1,
+        "zhangxin": 1,
+        "w": 3,
+        "three": 3
+      }
+    },
+    {
+      "chapter": 746,
+      "duration": 612.708375,
+      "segments": 77,
+      "audio_bytes": 9804716,
+      "cache_bytes": 24774282,
+      "audio_sha256": "e5a592bd9bc856b45aed75c9d7f68efc8689a015c8fefc2a83e5c4cfc3933d2a",
+      "characters_per_second": 17.646241574550043,
+      "roles": {
+        "n": 49,
+        "jiang": 1,
+        "three": 5,
+        "w": 13,
+        "E": 5,
+        "lu": 2,
+        "luo": 1,
+        "spring": 1
+      }
+    },
+    {
+      "chapter": 747,
+      "duration": 576.4114583333334,
+      "segments": 62,
+      "audio_bytes": 9224108,
+      "cache_bytes": 23425158,
+      "audio_sha256": "912d146a38dbc728d33fa7cec2d1c39c5f71a039271693d7b5b259e58af6fdf4",
+      "characters_per_second": 17.975007002737843,
+      "roles": {
+        "n": 55,
+        "w": 5,
+        "u": 1,
+        "E": 1
+      }
+    },
+    {
+      "chapter": 748,
+      "duration": 643.5014583333333,
+      "segments": 107,
+      "audio_bytes": 10297388,
+      "cache_bytes": 25666605,
+      "audio_sha256": "39271736a4ed3447e202c370db93e50dd3e479b5295d3404df236124cdf1e0b0",
+      "characters_per_second": 17.09397835474991,
+      "roles": {
+        "n": 71,
+        "E": 5,
+        "xiao": 12,
+        "w": 4,
+        "zhangxin": 9,
+        "C": 4,
+        "B": 2
+      }
+    },
+    {
+      "chapter": 749,
+      "duration": 601.40675,
+      "segments": 66,
+      "audio_bytes": 9623852,
+      "cache_bytes": 24084162,
+      "audio_sha256": "f309f958d45179f0dda15c0aab96f9d13cd0ab196ed0abb7ccf1ccf580ae623b",
+      "characters_per_second": 17.949582374989973,
+      "roles": {
+        "n": 38,
+        "w": 13,
+        "E": 13,
+        "S": 1,
+        "C": 1
+      }
+    },
+    {
+      "chapter": 750,
+      "duration": 588.702375,
+      "segments": 55,
+      "audio_bytes": 9420716,
+      "cache_bytes": 23809739,
+      "audio_sha256": "985d9eecc55f033fac50208617160d47c9128d11aca8cb3ea9905524ea364047",
+      "characters_per_second": 18.109320520407277,
+      "roles": {
+        "n": 45,
+        "luo": 1,
+        "u": 4,
+        "C": 1,
+        "E": 1,
+        "han": 2,
+        "lin": 1
+      }
+    },
+    {
+      "chapter": 751,
+      "duration": 556.58825,
+      "segments": 58,
+      "audio_bytes": 8906924,
+      "cache_bytes": 22581537,
+      "audio_sha256": "033d1c5ea6ea3420c109b0be777a8986d919b7423e9a087cdae004149976c6ba",
+      "characters_per_second": 18.397801247151733,
+      "roles": {
+        "n": 43,
+        "w": 5,
+        "E": 7,
+        "C": 1,
+        "u": 1,
+        "luo": 1
+      }
+    },
+    {
+      "chapter": 752,
+      "duration": 564.967625,
+      "segments": 46,
+      "audio_bytes": 9040940,
+      "cache_bytes": 23168013,
+      "audio_sha256": "64437deeac39ff58910f9ed3f0e40046a683017531c001067895b09377d5044b",
+      "characters_per_second": 18.224053103927858,
+      "roles": {
+        "n": 38,
+        "C": 1,
+        "E": 2,
+        "lin": 3,
+        "zhangxin": 2
+      }
+    },
+    {
+      "chapter": 753,
+      "duration": 641.210125,
+      "segments": 60,
+      "audio_bytes": 10260908,
+      "cache_bytes": 25977026,
+      "audio_sha256": "9799107e03da2342767b1dd49ab37c51d6e0f9b0058864a905f43f3b4fe79ad4",
+      "characters_per_second": 18.098591315912238,
+      "roles": {
+        "n": 41,
+        "E": 10,
+        "luo": 1,
+        "u": 1,
+        "w": 7
+      }
+    },
+    {
+      "chapter": 754,
+      "duration": 618.3571666666667,
+      "segments": 30,
+      "audio_bytes": 9894956,
+      "cache_bytes": 25483677,
+      "audio_sha256": "3cfa67c8c844c4889a3373f6c1833064474f1909db81e27382a3af22036058c5",
+      "characters_per_second": 18.44888458477207,
+      "roles": {
+        "n": 30
+      }
+    },
+    {
+      "chapter": 755,
+      "duration": 568.8154583333334,
+      "segments": 73,
+      "audio_bytes": 9102380,
+      "cache_bytes": 22866416,
+      "audio_sha256": "a7109a72c012669d2a20015b666a517cb4da5d9912280884a8451eae684a0939",
+      "characters_per_second": 17.777294642499385,
+      "roles": {
+        "n": 49,
+        "E": 11,
+        "C": 1,
+        "white": 2,
+        "u": 1,
+        "zhangxin": 4,
+        "lin": 5
+      }
+    },
+    {
+      "chapter": 756,
+      "duration": 670.71625,
+      "segments": 96,
+      "audio_bytes": 10732844,
+      "cache_bytes": 26946880,
+      "audio_sha256": "2ce9da68e3bd4c13ff773ff0d543bceb4a843920456e3154e5a96c9f5cabea7d",
+      "characters_per_second": 17.769064041612232,
+      "roles": {
+        "n": 64,
+        "zhangxin": 2,
+        "E": 15,
+        "u": 2,
+        "lin": 11,
+        "lu": 2
+      }
+    },
+    {
+      "chapter": 757,
+      "duration": 569.5632916666667,
+      "segments": 76,
+      "audio_bytes": 9114284,
+      "cache_bytes": 22923566,
+      "audio_sha256": "b90ba5e01fae8fd6f49c790b951f4c0b1f4027e0e70dd236304d66a7bbd26c19",
+      "characters_per_second": 17.738151576511214,
+      "roles": {
+        "n": 49,
+        "zhangxin": 8,
+        "E": 6,
+        "lin": 11,
+        "w": 2
+      }
+    },
+    {
+      "chapter": 758,
+      "duration": 594.3655833333333,
+      "segments": 53,
+      "audio_bytes": 9511340,
+      "cache_bytes": 24273279,
+      "audio_sha256": "6f4f93ee6bc19eaacca589db431c24957f2d6ff4561ed86dfb20d0a1d46f1e3a",
+      "characters_per_second": 18.09828883373827,
+      "roles": {
+        "n": 50,
+        "E": 3
+      }
+    },
+    {
+      "chapter": 759,
+      "duration": 575.0474583333333,
+      "segments": 47,
+      "audio_bytes": 9202220,
+      "cache_bytes": 23554681,
+      "audio_sha256": "8eb7ce24ed546bb95cd2fb6b84c6a533c9b9ae8a006b891bb6a84e2fb73560ef",
+      "characters_per_second": 18.226321755037755,
+      "roles": {
+        "n": 47
+      }
+    },
+    {
+      "chapter": 760,
+      "duration": 579.657375,
+      "segments": 33,
+      "audio_bytes": 9275948,
+      "cache_bytes": 23837553,
+      "audio_sha256": "c58dfa655d0349f65b36d60a1d31efa6a23b73238ca9520c521968bd53bf5d2d",
+      "characters_per_second": 18.205582220014023,
+      "roles": {
+        "n": 33
+      }
+    },
+    {
+      "chapter": 761,
+      "duration": 555.9941666666666,
+      "segments": 37,
+      "audio_bytes": 8897324,
+      "cache_bytes": 22748461,
+      "audio_sha256": "4b1b9510285fee88b7ca8d69a9436c823f3b7b99f98c2a99def9bb308109094d",
+      "characters_per_second": 18.088319271934807,
+      "roles": {
+        "n": 37
+      }
+    },
+    {
+      "chapter": 762,
+      "duration": 629.4327083333334,
+      "segments": 123,
+      "audio_bytes": 10072364,
+      "cache_bytes": 24859395,
+      "audio_sha256": "a691c3f19a3c6f2b73abe9be2dcae5499599565b804dcba3fdbf6345740538eb",
+      "characters_per_second": 17.379141336593765,
+      "roles": {
+        "n": 68,
+        "w": 3,
+        "E": 24,
+        "C": 14,
+        "B": 1,
+        "T": 1,
+        "lixu": 1,
+        "zhangxin": 9,
+        "lin": 2
+      }
+    },
+    {
+      "chapter": 763,
+      "duration": 631.2663333333334,
+      "segments": 71,
+      "audio_bytes": 10101548,
+      "cache_bytes": 25318154,
+      "audio_sha256": "41e224b5aa1306a89f4f09da037de3186ec0534ddf861a4260c2cb5c66bf0ab7",
+      "characters_per_second": 17.615385793318087,
+      "roles": {
+        "n": 53,
+        "C": 2,
+        "E": 2,
+        "lin": 6,
+        "zhangxin": 6,
+        "u": 1,
+        "deception": 1
+      }
+    },
+    {
+      "chapter": 764,
+      "duration": 571.2021666666667,
+      "segments": 124,
+      "audio_bytes": 9140780,
+      "cache_bytes": 22261763,
+      "audio_sha256": "784a961234175866e46b1a5cfe29beea58558361b63b663cbfd1f794e7153bcb",
+      "characters_per_second": 17.356376741101297,
+      "roles": {
+        "n": 72,
+        "E": 23,
+        "deception": 12,
+        "w": 5,
+        "B": 2,
+        "staff": 4,
+        "C": 5,
+        "u": 1
+      }
+    },
+    {
+      "chapter": 765,
+      "duration": 588.308875,
+      "segments": 98,
+      "audio_bytes": 9414188,
+      "cache_bytes": 23571076,
+      "audio_sha256": "5356ed9eb777a8ebcbf2e34f475e0ce9dd407af2a121faf8769f323bc5f05c9b",
+      "characters_per_second": 17.7882749091623,
+      "roles": {
+        "n": 59,
+        "deception": 9,
+        "E": 17,
+        "w": 1,
+        "C": 8,
+        "T": 1,
+        "S": 1,
+        "u": 2
+      }
+    },
+    {
+      "chapter": 766,
+      "duration": 573.3950833333333,
+      "segments": 70,
+      "audio_bytes": 9175724,
+      "cache_bytes": 23233418,
+      "audio_sha256": "9ee964907c2f8de0ddcbc0dadb27a51dace7f06c9bdeb1c9b2225939b8b53694",
+      "characters_per_second": 17.869005678312845,
+      "roles": {
+        "n": 48,
+        "E": 8,
+        "light": 9,
+        "C": 5
+      }
+    },
+    {
+      "chapter": 767,
+      "duration": 560.206,
+      "segments": 76,
+      "audio_bytes": 8964524,
+      "cache_bytes": 22290684,
+      "audio_sha256": "8838dfb70aa58fd8739f31c806640bb3e7d90c768a54057a7dbf2c9725e8cfef",
+      "characters_per_second": 17.684566034637257,
+      "roles": {
+        "n": 44,
+        "light": 4,
+        "E": 13,
+        "B": 8,
+        "deception": 1,
+        "C": 6
+      }
+    },
+    {
+      "chapter": 768,
+      "duration": 609.0205,
+      "segments": 131,
+      "audio_bytes": 9745580,
+      "cache_bytes": 23885656,
+      "audio_sha256": "affc4e4b3a35a159c9a4730ff6ce7c7509038df5280b69925ecd194f1edd3e07",
+      "characters_per_second": 16.984649941997027,
+      "roles": {
+        "n": 75,
+        "C": 6,
+        "w": 21,
+        "E": 12,
+        "qiao": 1,
+        "B": 9,
+        "deception": 1,
+        "an": 3,
+        "light": 3
+      }
+    },
+    {
+      "chapter": 769,
+      "duration": 614.316375,
+      "segments": 176,
+      "audio_bytes": 9830444,
+      "cache_bytes": 22482689,
+      "audio_sha256": "a7d78a004054589afc880a8b9ee0b8d18a9480da76635a453388901937a279d3",
+      "characters_per_second": 17.261464013554907,
+      "roles": {
+        "n": 85,
+        "w": 49,
+        "E": 42
+      }
+    },
+    {
+      "chapter": 770,
+      "duration": 589.2445833333334,
+      "segments": 60,
+      "audio_bytes": 9429164,
+      "cache_bytes": 23948888,
+      "audio_sha256": "4f20a2569872d145f0c9294d3af7981b59d50f362cd9eac9ee283c97c7e2ab48",
+      "characters_per_second": 18.25218305641333,
+      "roles": {
+        "n": 43,
+        "u": 5,
+        "C": 5,
+        "E": 6,
+        "w": 1
+      }
+    },
+    {
+      "chapter": 771,
+      "duration": 634.4746666666666,
+      "segments": 56,
+      "audio_bytes": 10153004,
+      "cache_bytes": 25926615,
+      "audio_sha256": "7847031b25945c6765af9f1e80bd4bc81e1b75e699421fa7f2749e07dc6c870e",
+      "characters_per_second": 18.14572055411721,
+      "roles": {
+        "n": 44,
+        "C": 7,
+        "deception": 1,
+        "E": 4
+      }
+    },
+    {
+      "chapter": 772,
+      "duration": 638.0998333333333,
+      "segments": 130,
+      "audio_bytes": 10210988,
+      "cache_bytes": 25069847,
+      "audio_sha256": "ae61c3b2a095c72740e59b37516018c59e9ff9f590d4d9bb552fc93915e0189f",
+      "characters_per_second": 17.793453950126406,
+      "roles": {
+        "n": 72,
+        "C": 25,
+        "E": 14,
+        "ming": 19
+      }
+    },
+    {
+      "chapter": 773,
+      "duration": 630.6515416666666,
+      "segments": 103,
+      "audio_bytes": 10091948,
+      "cache_bytes": 25095314,
+      "audio_sha256": "ceb874f2ea5e58b5659edd6e2982c05c5ace1de2cca92fd9a35a1a0c63209a84",
+      "characters_per_second": 17.773682072317143,
+      "roles": {
+        "n": 61,
+        "C": 13,
+        "ming": 18,
+        "E": 10,
+        "u": 1
+      }
+    },
+    {
+      "chapter": 774,
+      "duration": 589.286,
+      "segments": 93,
+      "audio_bytes": 9429932,
+      "cache_bytes": 23314271,
+      "audio_sha256": "5dcee7190a87f5f7a39696d7fed03f62601d40775dba07b29e60f5571b029404",
+      "characters_per_second": 17.811385303570763,
+      "roles": {
+        "n": 55,
+        "ming": 20,
+        "C": 12,
+        "E": 6
+      }
+    },
+    {
+      "chapter": 775,
+      "duration": 542.855,
+      "segments": 56,
+      "audio_bytes": 8686892,
+      "cache_bytes": 21877575,
+      "audio_sha256": "f9c69363192013ea8e3a6ae32517419b5dbca0a3feb004117f7b9bde15ecf169",
+      "characters_per_second": 18.139282128745243,
+      "roles": {
+        "n": 35,
+        "an": 2,
+        "C": 2,
+        "w": 6,
+        "E": 10,
+        "u": 1
+      }
+    },
+    {
+      "chapter": 776,
+      "duration": 609.63375,
+      "segments": 130,
+      "audio_bytes": 9755564,
+      "cache_bytes": 24236189,
+      "audio_sha256": "845d7e730456a98ecfb7ffc2e6eb4fd01039a85b61c5d06592375eed939901b1",
+      "characters_per_second": 16.982327504013682,
+      "roles": {
+        "n": 70,
+        "E": 12,
+        "staff": 2,
+        "w": 13,
+        "T": 3,
+        "C": 4,
+        "S": 11,
+        "B": 3,
+        "light": 3,
+        "an": 2,
+        "u": 1,
+        "qiao": 1,
+        "deception": 5
+      }
+    },
+    {
+      "chapter": 777,
+      "duration": 626.96775,
+      "segments": 93,
+      "audio_bytes": 10032812,
+      "cache_bytes": 25321412,
+      "audio_sha256": "74afc257cb55925a8a98857ae2709e3f61dfd6f7c544df01bf7b8c8e4385eff3",
+      "characters_per_second": 17.484152893031577,
+      "roles": {
+        "n": 62,
+        "deception": 2,
+        "S": 1,
+        "w": 3,
+        "E": 3,
+        "C": 11,
+        "an": 3,
+        "T": 1,
+        "B": 1,
+        "staff": 1,
+        "u": 5
+      }
+    },
+    {
+      "chapter": 778,
+      "duration": 624.6212083333334,
+      "segments": 75,
+      "audio_bytes": 9995180,
+      "cache_bytes": 25143481,
+      "audio_sha256": "05fb904356c6f4f4481d5361a372ce6a4a1baf03d2b79c7dc9b9d9b11ac076df",
+      "characters_per_second": 17.805991617986606,
+      "roles": {
+        "n": 43,
+        "u": 7,
+        "C": 12,
+        "ma": 13
+      }
+    },
+    {
+      "chapter": 779,
+      "duration": 642.5680416666667,
+      "segments": 60,
+      "audio_bytes": 10282412,
+      "cache_bytes": 26103653,
+      "audio_sha256": "56382172c2da91d2d345821c1d245baf12b8f4234ccd0aa257bed4af36d5e16d",
+      "characters_per_second": 17.94206878091315,
+      "roles": {
+        "n": 43,
+        "u": 9,
+        "C": 8
+      }
+    },
+    {
+      "chapter": 780,
+      "duration": 632.9158333333334,
+      "segments": 57,
+      "audio_bytes": 10128044,
+      "cache_bytes": 25719979,
+      "audio_sha256": "8577496ca070e5af33efec1ff65467bbb1b73559aea1a6b00c0f3518030f9154",
+      "characters_per_second": 17.875994570104766,
+      "roles": {
+        "n": 43,
+        "u": 8,
+        "C": 6
+      }
+    },
+    {
+      "chapter": 781,
+      "duration": 591.4125833333334,
+      "segments": 70,
+      "audio_bytes": 9464108,
+      "cache_bytes": 23942980,
+      "audio_sha256": "b976a860bac4f4ba744adad14f8cb49aa2d24cc13ca07abb8010fcb8ab604756",
+      "characters_per_second": 17.860627754087634,
+      "roles": {
+        "n": 51,
+        "C": 7,
+        "easy": 8,
+        "u": 1,
+        "E": 2,
+        "w": 1
+      }
+    },
+    {
+      "chapter": 782,
+      "duration": 661.80475,
+      "segments": 59,
+      "audio_bytes": 10590380,
+      "cache_bytes": 26750992,
+      "audio_sha256": "873db45691cdb51de873601569504b3a9f4d21d261a8c4d7f1c3ae124dce6eb8",
+      "characters_per_second": 17.830032196051782,
+      "roles": {
+        "n": 48,
+        "easy": 1,
+        "C": 2,
+        "u": 5,
+        "wrestler": 1,
+        "elementalist": 2
+      }
+    },
+    {
+      "chapter": 783,
+      "duration": 646.3715416666666,
+      "segments": 38,
+      "audio_bytes": 10343468,
+      "cache_bytes": 26572287,
+      "audio_sha256": "915fc3a42f1f8591957f3d1c4873eadf8265a9cf610166eb76316c691b590bac",
+      "characters_per_second": 18.42129368706092,
+      "roles": {
+        "n": 34,
+        "C": 2,
+        "u": 2
+      }
+    },
+    {
+      "chapter": 784,
+      "duration": 610.215,
+      "segments": 62,
+      "audio_bytes": 9764780,
+      "cache_bytes": 24682005,
+      "audio_sha256": "71e45613448b5d8fc19866f8ba4595ddfe9b23f19eedfbb95a27e673c1a9ca4b",
+      "characters_per_second": 17.869111706529665,
+      "roles": {
+        "n": 46,
+        "chenye": 3,
+        "cui": 8,
+        "S": 5
+      }
+    },
+    {
+      "chapter": 785,
+      "duration": 596.65875,
+      "segments": 49,
+      "audio_bytes": 9547820,
+      "cache_bytes": 24233082,
+      "audio_sha256": "a6ffbc75f5503a860e8eca34d67ac5739a77dcc1bf640e0671f59b30e8628a86",
+      "characters_per_second": 17.985154830964934,
+      "roles": {
+        "n": 43,
+        "tao": 4,
+        "cui": 2
+      }
+    },
+    {
+      "chapter": 786,
+      "duration": 588.7417083333333,
+      "segments": 63,
+      "audio_bytes": 9421100,
+      "cache_bytes": 23833815,
+      "audio_sha256": "dba514773c270fc56115f73090e878e3c74a74b4f750efeca8cdf300d08980a4",
+      "characters_per_second": 17.853329993819447,
+      "roles": {
+        "n": 41,
+        "tao": 7,
+        "chenye": 1,
+        "cui": 5,
+        "wangsheng": 3,
+        "jiale": 4,
+        "reporter": 2
+      }
+    },
+    {
+      "chapter": 787,
+      "duration": 610.4435833333333,
+      "segments": 70,
+      "audio_bytes": 9768620,
+      "cache_bytes": 24893085,
+      "audio_sha256": "b4536e8369ee3dd83facaea5b3d0b035671b16149d104c6749a04418b608c263",
+      "characters_per_second": 18.006578003454592,
+      "roles": {
+        "n": 47,
+        "jiale": 11,
+        "lin": 6,
+        "zhangxin": 2,
+        "han": 4
+      }
+    },
+    {
+      "chapter": 788,
+      "duration": 608.16875,
+      "segments": 55,
+      "audio_bytes": 9732140,
+      "cache_bytes": 24890635,
+      "audio_sha256": "d4331b175a3a0db5c342cff4769cce44dedaa1e9228a28b74e5792bab6473ebf",
+      "characters_per_second": 18.189030593893552,
+      "roles": {
+        "n": 42,
+        "cui": 6,
+        "chenye": 3,
+        "trainer": 4
+      }
+    },
+    {
+      "chapter": 789,
+      "duration": 596.41425,
+      "segments": 49,
+      "audio_bytes": 9543980,
+      "cache_bytes": 24402741,
+      "audio_sha256": "32744c16cdb34f46e3a1a04473a74a8e4e74fda68ddd1f5b8bb412c54d5a137b",
+      "characters_per_second": 18.27421125501277,
+      "roles": {
+        "n": 39,
+        "cui": 2,
+        "trainer": 1,
+        "chenye": 5,
+        "lirui": 2
+      }
+    },
+    {
+      "chapter": 790,
+      "duration": 633.645625,
+      "segments": 51,
+      "audio_bytes": 10139564,
+      "cache_bytes": 25784750,
+      "audio_sha256": "948c51b130b910d89b5702628811666f4b2d42fa9501e044ca42b418b5f3a67f",
+      "characters_per_second": 18.043208299591747,
+      "roles": {
+        "n": 38,
+        "chenye": 9,
+        "lirui": 1,
+        "C": 3
+      }
+    },
+    {
+      "chapter": 791,
+      "duration": 587.8469166666666,
+      "segments": 62,
+      "audio_bytes": 9406892,
+      "cache_bytes": 23821237,
+      "audio_sha256": "11ffa77bb0c030cf4de439ff7ecf7ba1d837d98b517d37dfd4ddc9f7b2aa12ed",
+      "characters_per_second": 17.93153914929383,
+      "roles": {
+        "n": 53,
+        "chenye": 4,
+        "lirui": 3,
+        "C": 2
+      }
+    },
+    {
+      "chapter": 792,
+      "duration": 591.6051666666667,
+      "segments": 76,
+      "audio_bytes": 9467180,
+      "cache_bytes": 23849712,
+      "audio_sha256": "d68c8e4a348dda5751a29954f0c14a3b970918f330cf66b2dce01a01345f1b12",
+      "characters_per_second": 17.88016838933399,
+      "roles": {
+        "n": 46,
+        "trainee_a": 8,
+        "trainee_b": 6,
+        "u": 1,
+        "T": 3,
+        "lirui": 3,
+        "qiufei": 1,
+        "C": 5,
+        "E": 3
+      }
+    },
+    {
+      "chapter": 793,
+      "duration": 630.0458333333333,
+      "segments": 56,
+      "audio_bytes": 10081964,
+      "cache_bytes": 25569645,
+      "audio_sha256": "a212aee1c121f49c522934a46f5610ed877ab59c4e30740952bbd4db75872c20",
+      "characters_per_second": 17.976469965809365,
+      "roles": {
+        "n": 49,
+        "lirui": 2,
+        "chenye": 2,
+        "u": 2,
+        "w": 1
+      }
+    },
+    {
+      "chapter": 794,
+      "duration": 567.098,
+      "segments": 73,
+      "audio_bytes": 9075116,
+      "cache_bytes": 22906430,
+      "audio_sha256": "5b2be4e74507aba80159547a012a801eade8e5bbee609230a319c6b5c26838bf",
+      "characters_per_second": 17.859347061707147,
+      "roles": {
+        "n": 50,
+        "w": 4,
+        "E": 10,
+        "C": 1,
+        "T": 3,
+        "u": 2,
+        "chenye": 2,
+        "qiufei": 1
+      }
+    },
+    {
+      "chapter": 795,
+      "duration": 549.618,
+      "segments": 49,
+      "audio_bytes": 8795180,
+      "cache_bytes": 22446760,
+      "audio_sha256": "3b410b667b5ee4ab7886cf0a5c6bb965ca2f9b8d91fc52553e0a5fa5b7f1f41f",
+      "characters_per_second": 18.292705115189094,
+      "roles": {
+        "n": 47,
+        "qiufei": 1,
+        "E": 1
+      }
+    },
+    {
+      "chapter": 796,
+      "duration": 608.1962083333333,
+      "segments": 58,
+      "audio_bytes": 9732524,
+      "cache_bytes": 24786344,
+      "audio_sha256": "cfc37577700788a29d86c696465e99786ec6adedaca045e6474d16daf456beac",
+      "characters_per_second": 17.984327837185766,
+      "roles": {
+        "n": 54,
+        "E": 3,
+        "u": 1
+      }
+    },
+    {
+      "chapter": 797,
+      "duration": 608.0347916666667,
+      "segments": 83,
+      "audio_bytes": 9729836,
+      "cache_bytes": 24714136,
+      "audio_sha256": "3b97cbe6aad43568323159aab5ddfa85dfa32feeecf38e075f5abbb7b800b429",
+      "characters_per_second": 18.225930739297745,
+      "roles": {
+        "n": 79,
+        "E": 1,
+        "u": 2,
+        "chenye": 1
+      }
+    },
+    {
+      "chapter": 798,
+      "duration": 649.323125,
+      "segments": 75,
+      "audio_bytes": 10390700,
+      "cache_bytes": 26217679,
+      "audio_sha256": "d7b9e1b8bd68f80c0db1642be5bb083c9ea62acb26355b7353d09ae0fd851318",
+      "characters_per_second": 18.097307099604684,
+      "roles": {
+        "n": 66,
+        "qiufei": 1,
+        "bai": 1,
+        "chenye": 2,
+        "lirui": 5
+      }
+    },
+    {
+      "chapter": 799,
+      "duration": 637.2614583333333,
+      "segments": 74,
+      "audio_bytes": 10197548,
+      "cache_bytes": 25649163,
+      "audio_sha256": "9acb56c487ed31802c8938e5469cddd703fc7e6747c4dc7770c8a4d5f57529b6",
+      "characters_per_second": 17.616003373811445,
+      "roles": {
+        "n": 55,
+        "qiufei": 5,
+        "u": 1,
+        "chenye": 12,
+        "bai": 1
+      }
+    },
+    {
+      "chapter": 800,
+      "duration": 600.5550833333333,
+      "segments": 81,
+      "audio_bytes": 9610412,
+      "cache_bytes": 24165929,
+      "audio_sha256": "a561c3f9cbdb41fb2e527d77212524c66dd6b9ce245585970fdb0ca326f4170a",
+      "characters_per_second": 17.716942700648747,
+      "roles": {
+        "n": 61,
+        "chenye": 8,
+        "little_zhao": 4,
+        "cui": 8
+      }
+    }
+  ]
+}
