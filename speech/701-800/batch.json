@@ -1098,9 +1098,12 @@
       "chapter": 800,
       "title": "Глава 800. Нелегко доложить",
       "source": "800/source.txt",
-      "status": "prepared",
+      "status": "uploaded_verified",
       "text_checked": true,
-      "listening_review": "not_rendered"
+      "listening_review": "pending_user",
+      "duration_seconds": 600.5550833333333,
+      "audio_sha256": "a561c3f9cbdb41fb2e527d77212524c66dd6b9ce245585970fdb0ca326f4170a",
+      "full_decode_checked": true
     }
   ],
   "start_confirmed": 701,
