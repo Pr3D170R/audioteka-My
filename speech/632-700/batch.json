@@ -152,135 +152,230 @@
     {
       "chapter": 644,
       "title": "Глава 644. Итоги",
-      "status": "prepared",
+      "status": "audio_generated",
       "source": "644/source.txt",
-      "source_sha256": "7b42367a1be7ea63e92dcc92da53d26bb0e533c19250e5b82ec44de7b7459fcc"
+      "source_sha256": "7b42367a1be7ea63e92dcc92da53d26bb0e533c19250e5b82ec44de7b7459fcc",
+      "duration_seconds": 605.1791666666667,
+      "audio_sha256": "0510c9f132daa61f8d038cdaa6c7e80a26022118c8103079c9c4a16cd737d740",
+      "text_checked": true,
+      "full_decode_checked": true,
+      "listening_review": "pending_user"
     },
     {
       "chapter": 645,
       "title": "Глава 645. Чрезмерное улучшение",
-      "status": "prepared",
+      "status": "audio_generated",
       "source": "645/source.txt",
-      "source_sha256": "fb29d9b2ee034c540557eda72fafa682ae7b524b7beb9f0a17b2c29231dc6205"
+      "source_sha256": "fb29d9b2ee034c540557eda72fafa682ae7b524b7beb9f0a17b2c29231dc6205",
+      "duration_seconds": 574.64075,
+      "audio_sha256": "8bf103892fc92da672a9d9a28ea561683289e3fca114741c6d654aac4774cf31",
+      "text_checked": true,
+      "full_decode_checked": true,
+      "listening_review": "pending_user"
     },
     {
       "chapter": 646,
       "title": "Глава 646. Давайте украдём босса",
-      "status": "prepared",
+      "status": "audio_generated",
       "source": "646/source.txt",
-      "source_sha256": "0171fa04ef2b9c451036c66a1e315630fa380e9ea0add5fafdef101604d5ba54"
+      "source_sha256": "0171fa04ef2b9c451036c66a1e315630fa380e9ea0add5fafdef101604d5ba54",
+      "duration_seconds": 669.9362916666666,
+      "audio_sha256": "a62a150eade8bf197bdd587104a9e6dae71faadc26a865bbca1bec9789e706c7",
+      "text_checked": true,
+      "full_decode_checked": true,
+      "listening_review": "pending_user"
     },
     {
       "chapter": 647,
       "title": "Глава 647. Ты ищешь собственной смерти?",
-      "status": "prepared",
+      "status": "audio_generated",
       "source": "647/source.txt",
-      "source_sha256": "d2bafbbb8f131212bb586ec584574b77252cf05c13ca468fd2d1b53e6a6d0ae0"
+      "source_sha256": "d2bafbbb8f131212bb586ec584574b77252cf05c13ca468fd2d1b53e6a6d0ae0",
+      "duration_seconds": 627.6711666666666,
+      "audio_sha256": "7ed952a6b018c809723fcf95c9544a9b7c061b66c63c576de5bf184187cd83eb",
+      "text_checked": true,
+      "full_decode_checked": true,
+      "listening_review": "pending_user"
     },
     {
       "chapter": 648,
       "title": "Глава 648. Появление босса",
-      "status": "prepared",
+      "status": "audio_generated",
       "source": "648/source.txt",
-      "source_sha256": "1ea1f566aef3094c558c48813c824a436ae485e1cd120cf6aafe7ff25583c00b"
+      "source_sha256": "1ea1f566aef3094c558c48813c824a436ae485e1cd120cf6aafe7ff25583c00b",
+      "duration_seconds": 625.11625,
+      "audio_sha256": "5062bc886b1449c8b0f09acf25b7e1d985533e556cb09b979ec64d606176e4df",
+      "text_checked": true,
+      "full_decode_checked": true,
+      "listening_review": "pending_user"
     },
     {
       "chapter": 649,
       "title": "Глава 649. День перед финалом",
-      "status": "prepared",
+      "status": "audio_generated",
       "source": "649/source.txt",
-      "source_sha256": "efdb970fe59a694501932e5bbefeee527ac89e74355be8b1ef9b17bd333e0d31"
+      "source_sha256": "efdb970fe59a694501932e5bbefeee527ac89e74355be8b1ef9b17bd333e0d31",
+      "duration_seconds": 643.076125,
+      "audio_sha256": "3f2ad985a34680ce75392caf465e119701bf7ea76b5fbe5f0f5c6e32369156dc",
+      "text_checked": true,
+      "full_decode_checked": true,
+      "listening_review": "pending_user"
     },
     {
       "chapter": 650,
       "title": "Глава 650. Делать одновременно два дела",
-      "status": "prepared",
+      "status": "audio_generated",
       "source": "650/source.txt",
-      "source_sha256": "5d5b669ecc1e68df1ff4cac2e52ba0b2adce7693d6e8671c8c9b3d3d84317bca"
+      "source_sha256": "5d5b669ecc1e68df1ff4cac2e52ba0b2adce7693d6e8671c8c9b3d3d84317bca",
+      "duration_seconds": 662.9197083333333,
+      "audio_sha256": "0068e40535734c100c1a8ea6688fbd48cfec836202748e20c7193ad3e4173028",
+      "text_checked": true,
+      "full_decode_checked": true,
+      "listening_review": "pending_user"
     },
     {
       "chapter": 651,
       "title": "Глава 651. Командная работа Самсары",
-      "status": "prepared",
+      "status": "audio_generated",
       "source": "651/source.txt",
-      "source_sha256": "8075eacf94837314b52408405faa0fd2fefa9e5151cc04fff16e889c1a482dce"
+      "source_sha256": "8075eacf94837314b52408405faa0fd2fefa9e5151cc04fff16e889c1a482dce",
+      "duration_seconds": 555.225,
+      "audio_sha256": "f481d3f9dfc626fb279599432a2592a1a1cfe1ed5e6ae4b6f658d135beb537d5",
+      "text_checked": true,
+      "full_decode_checked": true,
+      "listening_review": "pending_user"
     },
     {
       "chapter": 652,
       "title": "Глава 652. Тактика команды Синего Дождя",
-      "status": "prepared",
+      "status": "audio_generated",
       "source": "652/source.txt",
-      "source_sha256": "7c253e7ec486f6e04a4fd369e64a4fe77dd828bcf85352aa56e93a7330587a24"
+      "source_sha256": "7c253e7ec486f6e04a4fd369e64a4fe77dd828bcf85352aa56e93a7330587a24",
+      "duration_seconds": 588.83375,
+      "audio_sha256": "252ce036e4378ecf1215d90ff364497d0e75f63076b5620b097d96b6f43d4d58",
+      "text_checked": true,
+      "full_decode_checked": true,
+      "listening_review": "pending_user"
     },
     {
       "chapter": 653,
       "title": "Глава 653. Граница пределов",
-      "status": "prepared",
+      "status": "audio_generated",
       "source": "653/source.txt",
-      "source_sha256": "d3842d84597138d17fcfc0fabaa65cc595770f41d1b0148d8762743ecf33f1de"
+      "source_sha256": "d3842d84597138d17fcfc0fabaa65cc595770f41d1b0148d8762743ecf33f1de",
+      "duration_seconds": 631.9955416666667,
+      "audio_sha256": "c33e839bc14c618c9e7792be3f975de1e3930a2abfb89d92357b19e2c8549024",
+      "text_checked": true,
+      "full_decode_checked": true,
+      "listening_review": "pending_user"
     },
     {
       "chapter": 654,
       "title": "Глава 654. Столкновение козырных карт",
-      "status": "prepared",
+      "status": "audio_generated",
       "source": "654/source.txt",
-      "source_sha256": "a71677899169d4be6535f9da3f3da221a5f2ea2dba7ed26af18f0bdf94a488c2"
+      "source_sha256": "a71677899169d4be6535f9da3f3da221a5f2ea2dba7ed26af18f0bdf94a488c2",
+      "duration_seconds": 599.7701666666667,
+      "audio_sha256": "97c1cb10ca8490cb408f92f750bcabb90edcbec0feb3001d836492ad2a97ca56",
+      "text_checked": true,
+      "full_decode_checked": true,
+      "listening_review": "pending_user"
     },
     {
       "chapter": 655,
       "title": "Глава 655. Размен",
-      "status": "prepared",
+      "status": "audio_generated",
       "source": "655/source.txt",
-      "source_sha256": "727a20058dbfba0f61938d824d22da7e613f4f51eb614324648349bcf6ee0ed9"
+      "source_sha256": "727a20058dbfba0f61938d824d22da7e613f4f51eb614324648349bcf6ee0ed9",
+      "duration_seconds": 615.6779166666666,
+      "audio_sha256": "589b96b89b374e1dccf7c65af858b7e3375342715b9385c0876e95c680145dd5",
+      "text_checked": true,
+      "full_decode_checked": true,
+      "listening_review": "pending_user"
     },
     {
       "chapter": 656,
       "title": "Глава 656. Не считаясь с потерями",
-      "status": "prepared",
+      "status": "audio_generated",
       "source": "656/source.txt",
-      "source_sha256": "fc5d5f4ee88290b939a21a645a135ed2ad1e39da5bfe8636fb36be32b2c03425"
+      "source_sha256": "fc5d5f4ee88290b939a21a645a135ed2ad1e39da5bfe8636fb36be32b2c03425",
+      "duration_seconds": 586.683875,
+      "audio_sha256": "f6191edd3be821467980b4182a42763a8550cb3576140832fe0f693a273249b5",
+      "text_checked": true,
+      "full_decode_checked": true,
+      "listening_review": "pending_user"
     },
     {
       "chapter": 657,
       "title": "Глава 657. Народная война",
-      "status": "prepared",
+      "status": "audio_generated",
       "source": "657/source.txt",
-      "source_sha256": "be4edd09fdca9d3a389f9462e0e3dd8fa431b9edf7054931c60230ce4d331c4c"
+      "source_sha256": "be4edd09fdca9d3a389f9462e0e3dd8fa431b9edf7054931c60230ce4d331c4c",
+      "duration_seconds": 656.2825833333334,
+      "audio_sha256": "77d92d89e1cb1b0535fb4564e61d82f95f3c1a4707d4378893045768dcce59bf",
+      "text_checked": true,
+      "full_decode_checked": true,
+      "listening_review": "pending_user"
     },
     {
       "chapter": 658,
       "title": "Глава 658. Битва во Дворце Тьмы",
-      "status": "prepared",
+      "status": "audio_generated",
       "source": "658/source.txt",
-      "source_sha256": "7b10d73452d79d264bc07373fc7d8a2d6e59c437ecd2df4776c26a2a549a016f"
+      "source_sha256": "7b10d73452d79d264bc07373fc7d8a2d6e59c437ecd2df4776c26a2a549a016f",
+      "duration_seconds": 661.0315833333333,
+      "audio_sha256": "b407043c4d65db8c66797b30d4bbac807d1668a5be57b7a93abc9a4de807d3c0",
+      "text_checked": true,
+      "full_decode_checked": true,
+      "listening_review": "pending_user"
     },
     {
       "chapter": 659,
       "title": "Глава 659. Кто кого ограбил?",
-      "status": "prepared",
+      "status": "audio_generated",
       "source": "659/source.txt",
-      "source_sha256": "0e5e60152797e113b89682c7e5d5b702ec30fa7425499795ec6344ffaf2c7d2b"
+      "source_sha256": "0e5e60152797e113b89682c7e5d5b702ec30fa7425499795ec6344ffaf2c7d2b",
+      "duration_seconds": 649.048375,
+      "audio_sha256": "e619bbf7775067d71cc2e5d13eed6635e86be67fa79508ffbfd04ec868eb0135",
+      "text_checked": true,
+      "full_decode_checked": true,
+      "listening_review": "pending_user"
     },
     {
       "chapter": 660,
       "title": "Глава 660. Не дайте ему выйти из боя",
-      "status": "prepared",
+      "status": "audio_generated",
       "source": "660/source.txt",
-      "source_sha256": "766f7e28e94aeef8555e4cdbfe8095217e2445c1c9c0fe901225d966aae44c74"
+      "source_sha256": "766f7e28e94aeef8555e4cdbfe8095217e2445c1c9c0fe901225d966aae44c74",
+      "duration_seconds": 604.4415416666667,
+      "audio_sha256": "fdee17dbaf385d4852bb37af99db2a74f43b5187714405f8632b2b73200b7717",
+      "text_checked": true,
+      "full_decode_checked": true,
+      "listening_review": "pending_user"
     },
     {
       "chapter": 661,
       "title": "Глава 661. Поспешный побег",
-      "status": "prepared",
+      "status": "audio_generated",
       "source": "661/source.txt",
-      "source_sha256": "4583d526d8df265fee0803868011d52b43f16aaea2db9aa19c699f0f389828ef"
+      "source_sha256": "4583d526d8df265fee0803868011d52b43f16aaea2db9aa19c699f0f389828ef",
+      "duration_seconds": 587.0775833333333,
+      "audio_sha256": "f1963c379f74810d01c54acb4009cf6d5779429c292adad65f4ca45f5b057956",
+      "text_checked": true,
+      "full_decode_checked": true,
+      "listening_review": "pending_user"
     },
     {
       "chapter": 662,
       "title": "Глава 662. Сердце танца теней",
-      "status": "prepared",
+      "status": "audio_generated",
       "source": "662/source.txt",
-      "source_sha256": "6b295ce808201b3724f8bcc84d6fa1fe81dce2812caa4ae0599e9d4436d8979a"
+      "source_sha256": "6b295ce808201b3724f8bcc84d6fa1fe81dce2812caa4ae0599e9d4436d8979a",
+      "duration_seconds": 530.612375,
+      "audio_sha256": "837522e9096d6c564eb9b71ce6c19e146dd3c8b51d47080a73b2011ba5ac5825",
+      "text_checked": true,
+      "full_decode_checked": true,
+      "listening_review": "pending_user"
     },
     {
       "chapter": 663,
