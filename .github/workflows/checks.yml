@@ -20,6 +20,7 @@ jobs:
       - run: python -m playwright install --with-deps chromium
       - run: python tools/check.py
       - run: python -m unittest discover -s tests -p test_build.py -v
+      - run: python -m unittest discover -s tests -p test_release_publish.py -v
       - run: git diff --exit-code public/index.html static-catalog.json
       - run: node --test tests/*.test.mjs
       - run: python -m unittest discover -s speech -p test_render_cache.py -v

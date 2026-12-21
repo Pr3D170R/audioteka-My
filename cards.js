@@ -14,8 +14,8 @@ $('offlineTab').textContent=offline?'Все книги':'Загруженное'
 $('offlineTab').onclick=()=>location.href=offline?'/':'/?offline=1'
 document.querySelector('h1').textContent=query.has('book')||location.hash?current.title:'Аудиотека'
 for(const item of catalog.books){
- const tracks=catalog.tracks.filter(t=>t.book===item.id)
- const count=tracks.length+(item.id==='king'?57+additions.length:0)
+ const tracks=catalog.tracks.filter(t=>t.book===item.id&&!(item.id==='king'&&staticCatalogue.some(entry=>entry.number===t.num)))
+ const count=tracks.length+(item.id==='king'?staticCatalogue.length:0)
  const downloads=[...saved.keys()].filter(path=>item.id==='king'&&path.endsWith('.mp3')||tracks.some(t=>path==='/track/'+t.id))
  const option=new Option(item.title,item.id)
  $('destination').add(option)
@@ -55,7 +55,7 @@ if(me.owner&&!offline){
    const line=document.createElement('div')
    const number=document.createElement('input'),title=document.createElement('input')
    number.type='number';number.min=1;number.max=999999
-   number.value=audio.name.match(/\d+/)?.[0]||(Math.max(0,...catalog.tracks.filter(t=>t.book===$('destination').value).map(t=>t.num),$('destination').value==='king'?400+additions.length:0)+index+1)
+   number.value=audio.name.replace(/\.mp3$/i,'').match(/\d+/)?.[0]||(Math.max(0,...catalog.tracks.filter(t=>t.book===$('destination').value).map(t=>t.num),$('destination').value==='king'?staticCatalogue.at(-1).number:0)+index+1)
    title.value=audio.name.replace(/\.mp3$/i,'').replace(/^(глава\s*)?\d+[\s. –_-]*/i,'')||'Глава '+number.value
    number.readOnly=true;title.readOnly=true;line.append(number,title);$('queue').append(line)
    return {number,title,audio,line}
@@ -69,7 +69,7 @@ if(me.owner&&!offline){
   try{
    for(const entry of queue.filter(e=>!e.done)){
     const n=entry.number.valueAsNumber
-    if(!Number.isInteger(n)||n<1||n>999999||!entry.title.value.trim()||seen.has(n)||dest==='king'&&n<=400+additions.length)throw Error('Проверь номер и название главы '+entry.number.value+'. Такой номер может быть занят.')
+    if(!Number.isInteger(n)||n<1||n>999999||!entry.title.value.trim()||seen.has(n)||dest==='king'&&staticCatalogue.some(chapter=>chapter.number===n))throw Error('Проверь номер и название главы '+entry.number.value+'. Такой номер может быть занят.')
     if(entry.audio.size>20000000)throw Error('Файл превышает 20 МБ.')
     seen.add(n)
    }

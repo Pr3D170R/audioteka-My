@@ -1,0 +1,26 @@
+{
+  "range": [
+    632,
+    700
+  ],
+  "chapter_count": 69,
+  "release_repository": "Pr3D170R/audioteka-My",
+  "release_tag": "audio-library-old",
+  "release_upload": "complete",
+  "remote_sizes_and_sha256": "verified_all_69_from_fresh_metadata",
+  "test_assets": "deleted",
+  "catalogue": "prepared_and_built",
+  "validation": {
+    "build_catalogue_tests": 7,
+    "upload_tests": 3,
+    "javascript_tests": 35,
+    "browser_tests": 15,
+    "deterministic_build_and_syntax": "passed"
+  },
+  "production_deployment": "pending_cloudflare_access",
+  "worker": "my-audio-shelf-f42350",
+  "notes": [
+    "A merge or push does not deploy this Worker.",
+    "Existing D1, secrets and static media must be retained for deployment."
+  ]
+}
