@@ -75,10 +75,20 @@ let i=data.i??Math.max(0,names.length-(data.bookLimit??data.chapterLimit??me.glo
 s=s.replace(" $('r'+j).firstChild.onclick", """ const dl=document.createElement('button');dl.className='dl';dl.id='dl'+j;dl.onclick=()=>download([j]);$('r'+j).lastChild.replaceWith(dl)
  $('r'+j).firstChild.onclick""")
 s=s.replace("+' — Аватар Короля'","+' — '+current.title").replace("artist:'Аватар Короля'","artist:current.title").replace("a.src=file(i)+'?player=2'","a.src=audioPlayerSource(file(i),me.id,playSaved(i),versionFor(i),sizes[i])").replace("disabled=!i;","disabled=step(-1)<0;").replace("disabled=i===names.length-1","disabled=step(1)>=names.length").replace('load(i+1,','load(step(1),').replace('load(i-1,','load(step(-1),')
-s=s[:s.index('const chosen=Number')]+"""if(offline&&!local(i))i=names.findIndex((_,j)=>local(j))
+s=s[:s.index('const chosen=Number')]+"""if(offline&&book==='king'){
+ const requested=names[chosen]?chosen:i
+ if(!local(requested)){
+  const previous=preferredVoice,currentAvailable=names.some((_,j)=>local(j))
+  preferredVoice=previous==='film'?'old':'film'
+  if(local(requested)||!currentAvailable&&names.some((_,j)=>local(j))){
+   try{localStorage.setItem('audio-voice:'+book,preferredVoice)}catch{}
+  }else preferredVoice=previous
+ }
+}
+if(offline&&!local(i))i=names.findIndex((_,j)=>local(j))
 if(i<0){location.replace('/?offline=1');return}
 load(names[chosen]&&(!offline||local(chosen))?chosen:i,false)
-if(names[chosen])history.replaceState(null,'','/?book='+book)
+if(names[chosen])history.replaceState(null,'','/?book='+book+(offline?'&offline=1':''))
 """+s[s.index('function getBackup'):]
 s=s.replace("format:'king-player-1',state","format:book+'-player-1',state:convert(state,true)").replace('const {format,state}=JSON.parse(await f.text())','const {format,state:stored}=JSON.parse(await f.text());const state=convert(stored,false)').replace("format!=='king-player-1'","format!==book+'-player-1'")
 s=s.replace("if(me.owner){\n $('access')","if(me.owner&&navigator.onLine&&!openInPlayer()){\n $('access')").replace('if(me.owner&&navigator.onLine&&!openInPlayer())',"if(me.owner&&navigator.onLine&&!query.has('book')&&!location.hash&&!offline)")

@@ -182,7 +182,7 @@ function escapeText(value){
  el.textContent=value
  return el.innerHTML
 }
-const offline=query.has('offline')
+const offline=query.has('offline')||!navigator.onLine
 const registration='serviceWorker' in navigator?await navigator.serviceWorker.register('/sw.js').catch(()=>null):null
 // Shared by the Worker catalogue and the generated offline player.
 function audioVersion(asset){
@@ -891,10 +891,20 @@ $('rate').value=data.rate||1;$('rate').onchange=()=>{a.defaultPlaybackRate=a.pla
 $('auto').checked=data.auto??true;$('auto').onchange=()=>{data.auto=$('auto').checked;save()}
 document.onkeydown=e=>{if(dialog.open)return;if(e.target.matches('input,select,button,a'))return;if(e.code==='Space'){e.preventDefault();toggle()}if(e.key==='ArrowRight')move(+s.value+15);if(e.key==='ArrowLeft')move(+s.value-15)}
 $('jumpchapter').onchange=function(){if(this.value!==''){const j=+this.value;if(j!==i)load(j,false);else followChapter();$('r'+j)?.scrollIntoView({block:'center'});this.value=''}}
+if(offline&&book==='king'){
+ const requested=names[chosen]?chosen:i
+ if(!local(requested)){
+  const previous=preferredVoice,currentAvailable=names.some((_,j)=>local(j))
+  preferredVoice=previous==='film'?'old':'film'
+  if(local(requested)||!currentAvailable&&names.some((_,j)=>local(j))){
+   try{localStorage.setItem('audio-voice:'+book,preferredVoice)}catch{}
+  }else preferredVoice=previous
+ }
+}
 if(offline&&!local(i))i=names.findIndex((_,j)=>local(j))
 if(i<0){location.replace('/?offline=1');return}
 load(names[chosen]&&(!offline||local(chosen))?chosen:i,false)
-if(names[chosen])history.replaceState(null,'','/?book='+book)
+if(names[chosen])history.replaceState(null,'','/?book='+book+(offline?'&offline=1':''))
 function getBackup(){
  let state={...data,i}
  if(ready&&!a.ended&&state[i]!==-1)state[i]=a.currentTime
