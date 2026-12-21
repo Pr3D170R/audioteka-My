@@ -13,6 +13,7 @@ def main():
         remote.release(tag)
         index.update((asset['id'],asset) for asset in remote.assets[tag].values())
     inventory = json.loads((ROOT/'voice-inventory.json').read_text())
+    dependencies = json.loads((ROOT/'701/report.json').read_text())['dependencies']
     rows = []
     ids = set()
     for n in range(701,801):
@@ -22,6 +23,7 @@ def main():
         for key,value in (('prepared_sha256',fingerprint(prepared)),('performance_sha256',fingerprint(plan))):
             assert report[key] == receipt[key] == value, (n,key)
         assert report['dependencies']['model'] == inventory['model_sha256'], n
+        assert report['dependencies'] == dependencies, (n,'synthesis dependencies changed')
         assert receipt['audio']['sha256'] == report['audio_sha256'], n
         assert receipt['full_decode_checked'], n
         assert len(timings) == len(cues) == len(prepared['segments']), n

@@ -449,81 +449,111 @@
       "chapter": 741,
       "title": "Глава 741. Осада с двух сторон",
       "source": "741/source.txt",
-      "status": "prepared",
+      "status": "uploaded_verified",
       "text_checked": true,
-      "listening_review": "not_rendered"
+      "listening_review": "pending_user",
+      "duration_seconds": 648.6337083333333,
+      "audio_sha256": "d12a072abb29811ac3aa0656472f7a84affbb37ed491ccd6c724dd87ede1c9c3",
+      "full_decode_checked": true
     },
     {
       "chapter": 742,
       "title": "Глава 742. Левый фланг, правый фланг",
       "source": "742/source.txt",
-      "status": "prepared",
+      "status": "uploaded_verified",
       "text_checked": true,
-      "listening_review": "not_rendered"
+      "listening_review": "pending_user",
+      "duration_seconds": 628.2224166666666,
+      "audio_sha256": "d42db484bc84fd8398b9a9dc6857bc9475b6c1aa0bc4c3ee4fe52089892d8c09",
+      "full_decode_checked": true
     },
     {
       "chapter": 743,
       "title": "Глава 743. Завершённая защита",
       "source": "743/source.txt",
-      "status": "prepared",
+      "status": "uploaded_verified",
       "text_checked": true,
-      "listening_review": "not_rendered"
+      "listening_review": "pending_user",
+      "duration_seconds": 664.0255416666666,
+      "audio_sha256": "60e0944af0c68292f598ed38567960861dd8d6676e7a5bdf5cc55e51c1b8b072",
+      "full_decode_checked": true
     },
     {
       "chapter": 744,
       "title": "Глава 744. Три оппонента",
       "source": "744/source.txt",
-      "status": "prepared",
+      "status": "uploaded_verified",
       "text_checked": true,
-      "listening_review": "not_rendered"
+      "listening_review": "pending_user",
+      "duration_seconds": 609.2696666666667,
+      "audio_sha256": "a83da4d11f2544f87482e585a57864454479844818efd14a2901cd1e50baf658",
+      "full_decode_checked": true
     },
     {
       "chapter": 745,
       "title": "Глава 745. Разница в отношении",
       "source": "745/source.txt",
-      "status": "prepared",
+      "status": "uploaded_verified",
       "text_checked": true,
-      "listening_review": "not_rendered"
+      "listening_review": "pending_user",
+      "duration_seconds": 593.5065,
+      "audio_sha256": "5013d4d975b557302fac753462875e2d9dbc4b4b6bfda734deb4cdde2fc4b678",
+      "full_decode_checked": true
     },
     {
       "chapter": 746,
       "title": "Глава 746. Выбросить тебя из битвы",
       "source": "746/source.txt",
-      "status": "prepared",
+      "status": "uploaded_verified",
       "text_checked": true,
-      "listening_review": "not_rendered"
+      "listening_review": "pending_user",
+      "duration_seconds": 612.708375,
+      "audio_sha256": "e5a592bd9bc856b45aed75c9d7f68efc8689a015c8fefc2a83e5c4cfc3933d2a",
+      "full_decode_checked": true
     },
     {
       "chapter": 747,
       "title": "Глава 747. Большой успех",
       "source": "747/source.txt",
-      "status": "prepared",
+      "status": "uploaded_verified",
       "text_checked": true,
-      "listening_review": "not_rendered"
+      "listening_review": "pending_user",
+      "duration_seconds": 576.4114583333334,
+      "audio_sha256": "912d146a38dbc728d33fa7cec2d1c39c5f71a039271693d7b5b259e58af6fdf4",
+      "full_decode_checked": true
     },
     {
       "chapter": 748,
       "title": "Глава 748. Информацию получить не просто",
       "source": "748/source.txt",
-      "status": "prepared",
+      "status": "uploaded_verified",
       "text_checked": true,
-      "listening_review": "not_rendered"
+      "listening_review": "pending_user",
+      "duration_seconds": 643.5014583333333,
+      "audio_sha256": "39271736a4ed3447e202c370db93e50dd3e479b5295d3404df236124cdf1e0b0",
+      "full_decode_checked": true
     },
     {
       "chapter": 749,
       "title": "Глава 749. Всё включено",
       "source": "749/source.txt",
-      "status": "prepared",
+      "status": "uploaded_verified",
       "text_checked": true,
-      "listening_review": "not_rendered"
+      "listening_review": "pending_user",
+      "duration_seconds": 601.40675,
+      "audio_sha256": "f309f958d45179f0dda15c0aab96f9d13cd0ab196ed0abb7ccf1ccf580ae623b",
+      "full_decode_checked": true
     },
     {
       "chapter": 750,
       "title": "Глава 750. Стать чемпионом!",
       "source": "750/source.txt",
-      "status": "prepared",
+      "status": "uploaded_verified",
       "text_checked": true,
-      "listening_review": "not_rendered"
+      "listening_review": "pending_user",
+      "duration_seconds": 588.702375,
+      "audio_sha256": "985d9eecc55f033fac50208617160d47c9128d11aca8cb3ea9905524ea364047",
+      "full_decode_checked": true
     },
     {
       "chapter": 751,
@@ -969,73 +999,100 @@
       "chapter": 791,
       "title": "Глава 791. Давление",
       "source": "791/source.txt",
-      "status": "prepared",
+      "status": "uploaded_verified",
       "text_checked": true,
-      "listening_review": "not_rendered"
+      "listening_review": "pending_user",
+      "duration_seconds": 587.8469166666666,
+      "audio_sha256": "11ffa77bb0c030cf4de439ff7ecf7ba1d837d98b517d37dfd4ddc9f7b2aa12ed",
+      "full_decode_checked": true
     },
     {
       "chapter": 792,
       "title": "Глава 792. Слишком много думаешь",
       "source": "792/source.txt",
-      "status": "prepared",
+      "status": "uploaded_verified",
       "text_checked": true,
-      "listening_review": "not_rendered"
+      "listening_review": "pending_user",
+      "duration_seconds": 591.6051666666667,
+      "audio_sha256": "d68c8e4a348dda5751a29954f0c14a3b970918f330cf66b2dce01a01345f1b12",
+      "full_decode_checked": true
     },
     {
       "chapter": 793,
       "title": "Глава 793. Смена игрока",
       "source": "793/source.txt",
-      "status": "prepared",
+      "status": "uploaded_verified",
       "text_checked": true,
-      "listening_review": "not_rendered"
+      "listening_review": "pending_user",
+      "duration_seconds": 630.0458333333333,
+      "audio_sha256": "a212aee1c121f49c522934a46f5610ed877ab59c4e30740952bbd4db75872c20",
+      "full_decode_checked": true
     },
     {
       "chapter": 794,
       "title": "Глава 794. Ещё одна смена",
       "source": "794/source.txt",
-      "status": "prepared",
+      "status": "uploaded_verified",
       "text_checked": true,
-      "listening_review": "not_rendered"
+      "listening_review": "pending_user",
+      "duration_seconds": 567.098,
+      "audio_sha256": "5b2be4e74507aba80159547a012a801eade8e5bbee609230a319c6b5c26838bf",
+      "full_decode_checked": true
     },
     {
       "chapter": 795,
       "title": "Глава 795. Несокрушимая вера",
       "source": "795/source.txt",
-      "status": "prepared",
+      "status": "uploaded_verified",
       "text_checked": true,
-      "listening_review": "not_rendered"
+      "listening_review": "pending_user",
+      "duration_seconds": 549.618,
+      "audio_sha256": "3b410b667b5ee4ab7886cf0a5c6bb965ca2f9b8d91fc52553e0a5fa5b7f1f41f",
+      "full_decode_checked": true
     },
     {
       "chapter": 796,
       "title": "Глава 796. Дуэль Боевых Магов",
       "source": "796/source.txt",
-      "status": "prepared",
+      "status": "uploaded_verified",
       "text_checked": true,
-      "listening_review": "not_rendered"
+      "listening_review": "pending_user",
+      "duration_seconds": 608.1962083333333,
+      "audio_sha256": "cfc37577700788a29d86c696465e99786ec6adedaca045e6474d16daf456beac",
+      "full_decode_checked": true
     },
     {
       "chapter": 797,
       "title": "Глава 797. Тренировочный матч",
       "source": "797/source.txt",
-      "status": "prepared",
+      "status": "uploaded_verified",
       "text_checked": true,
-      "listening_review": "not_rendered"
+      "listening_review": "pending_user",
+      "duration_seconds": 608.0347916666667,
+      "audio_sha256": "3b97cbe6aad43568323159aab5ddfa85dfa32feeecf38e075f5abbb7b800b429",
+      "full_decode_checked": true
     },
     {
       "chapter": 798,
       "title": "Глава 798. Поражение за поражением",
       "source": "798/source.txt",
-      "status": "prepared",
+      "status": "uploaded_verified",
       "text_checked": true,
-      "listening_review": "not_rendered"
+      "listening_review": "pending_user",
+      "duration_seconds": 649.323125,
+      "audio_sha256": "d7b9e1b8bd68f80c0db1642be5bb083c9ea62acb26355b7353d09ae0fd851318",
+      "full_decode_checked": true
     },
     {
       "chapter": 799,
       "title": "Глава 799. Вздор",
       "source": "799/source.txt",
-      "status": "prepared",
+      "status": "uploaded_verified",
       "text_checked": true,
-      "listening_review": "not_rendered"
+      "listening_review": "pending_user",
+      "duration_seconds": 637.2614583333333,
+      "audio_sha256": "9acb56c487ed31802c8938e5469cddd703fc7e6747c4dc7770c8a4d5f57529b6",
+      "full_decode_checked": true
     },
     {
       "chapter": 800,
