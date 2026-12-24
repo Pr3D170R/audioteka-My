@@ -1,0 +1,425 @@
+{
+  "status": "pending",
+  "yo_issues": [
+    {
+      "paragraph": 2,
+      "paragraph_id": "p-3f9921707b47652d-1",
+      "start": 209,
+      "end": 212,
+      "from": "чем",
+      "kind": "ambiguous",
+      "variants": [
+        "чем",
+        "чём"
+      ],
+      "context": ", Е Сю не стремился к эффективности, поэтому чем проще, тем больше людей могло использовать р"
+    },
+    {
+      "paragraph": 2,
+      "paragraph_id": "p-3f9921707b47652d-1",
+      "start": 220,
+      "end": 223,
+      "from": "тем",
+      "kind": "ambiguous",
+      "variants": [
+        "тем",
+        "тём"
+      ],
+      "context": "тремился к эффективности, поэтому чем проще, тем больше людей могло использовать руководство."
+    },
+    {
+      "paragraph": 4,
+      "paragraph_id": "p-bc43a3e0ca79a085-1",
+      "start": 21,
+      "end": 24,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "Хотя гильдия Счастье все еще была слаба, дождь и ветер, которые после"
+    },
+    {
+      "paragraph": 6,
+      "paragraph_id": "p-03096ead367273d5-1",
+      "start": 97,
+      "end": 101,
+      "from": "всем",
+      "kind": "ambiguous",
+      "variants": [
+        "всем",
+        "всём"
+      ],
+      "context": " завершено, Е Сю отправил массовое сообщение всем лидерам гильдии в списке своих друзей:"
+    },
+    {
+      "paragraph": 11,
+      "paragraph_id": "p-255777f6dd755094-1",
+      "start": 167,
+      "end": 170,
+      "from": "Тем",
+      "kind": "ambiguous",
+      "variants": [
+        "Тем",
+        "Тём"
+      ],
+      "context": " не сомневались в эффективности руководства. Тем не менее, они также знали, что Е Сю не был з"
+    },
+    {
+      "paragraph": 20,
+      "paragraph_id": "p-717947ead4b43a02-1",
+      "start": 82,
+      "end": 85,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "нжевая экипировка, а не что-то важное, но ты все еще хочешь обменять его на гайд? Разве это н"
+    },
+    {
+      "paragraph": 21,
+      "paragraph_id": "p-9fcb6faac2f4b99d-1",
+      "start": 198,
+      "end": 204,
+      "from": "счетам",
+      "kind": "ambiguous",
+      "variants": [
+        "счетам",
+        "счётам"
+      ],
+      "context": "ыли отношения, когда пришло время платить по счетам, он не колебался, но этот вопрос заставил ег"
+    },
+    {
+      "paragraph": 21,
+      "paragraph_id": "p-9fcb6faac2f4b99d-1",
+      "start": 369,
+      "end": 374,
+      "from": "счета",
+      "kind": "ambiguous",
+      "variants": [
+        "счета",
+        "счёта"
+      ],
+      "context": "жение не должно претендовать на статус \"Даже счета братьев должны быть урегулированы без двусмы"
+    },
+    {
+      "paragraph": 22,
+      "paragraph_id": "p-003375528e434f30-1",
+      "start": 60,
+      "end": 64,
+      "from": "всем",
+      "kind": "ambiguous",
+      "variants": [
+        "всем",
+        "всём"
+      ],
+      "context": "те внимания. Я только что разослал сообщения всем лидерам гильдий в списке друзей, – сказал Е "
+    },
+    {
+      "paragraph": 26,
+      "paragraph_id": "p-cc8307e7640e4979-1",
+      "start": 31,
+      "end": 35,
+      "from": "всем",
+      "kind": "ambiguous",
+      "variants": [
+        "всем",
+        "всём"
+      ],
+      "context": "Вскоре он отправил руководство всем. Через короткое время лидеры гильдий написал"
+    },
+    {
+      "paragraph": 27,
+      "paragraph_id": "p-e188b16984a67fa2-1",
+      "start": 13,
+      "end": 16,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "– Что? И это все? – Е Сю послал им лишь руководство по подзем"
+    },
+    {
+      "paragraph": 29,
+      "paragraph_id": "p-5e4e1d6f1ea1cbed-1",
+      "start": 80,
+      "end": 83,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "мелье, одно оранжевое снаряжение? – спросили все лидеры гильдии."
+    },
+    {
+      "paragraph": 31,
+      "paragraph_id": "p-6aa42677513f73cf-1",
+      "start": 53,
+      "end": 56,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "ли другие гайды по подземельям? – спрашивали все."
+    },
+    {
+      "paragraph": 32,
+      "paragraph_id": "p-61d0e32699632865-1",
+      "start": 18,
+      "end": 21,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "– Ребята, они вам все еще нужны?"
+    },
+    {
+      "paragraph": 36,
+      "paragraph_id": "p-dc9ec046c6dc9607-1",
+      "start": 15,
+      "end": 18,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "– Подождите! Я все еще в процессе их создания, – ответил Е Сю."
+    },
+    {
+      "paragraph": 41,
+      "paragraph_id": "p-fc88ccf49a59bc6d-1",
+      "start": 345,
+      "end": 348,
+      "from": "чем",
+      "kind": "ambiguous",
+      "variants": [
+        "чем",
+        "чём"
+      ],
+      "context": "емелья для десяти игроков была намного выше, чем в подземельях на пять человек."
+    },
+    {
+      "paragraph": 44,
+      "paragraph_id": "p-d7fc5fe289015a40-1",
+      "start": 65,
+      "end": 70,
+      "from": "Ехуем",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": "о Шицинем Цуй Ли отправился поговорить с Чен Ехуем, попросив его не зацикливаться на Е Цю и сос"
+    },
+    {
+      "paragraph": 45,
+      "paragraph_id": "p-ee2662e1dc3cd8f8-1",
+      "start": 4,
+      "end": 8,
+      "from": "Ехуй",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": "Чен Ехуй не был на встрече Цуй Ли и команды, поэтому "
+    },
+    {
+      "paragraph": 46,
+      "paragraph_id": "p-f5e8cb17492b7ec1-1",
+      "start": 0,
+      "end": 3,
+      "from": "Тем",
+      "kind": "ambiguous",
+      "variants": [
+        "Тем",
+        "Тём"
+      ],
+      "context": "Тем не менее, Чен Ехуй принял слова Цуй Ли."
+    },
+    {
+      "paragraph": 46,
+      "paragraph_id": "p-f5e8cb17492b7ec1-1",
+      "start": 18,
+      "end": 22,
+      "from": "Ехуй",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": "Тем не менее, Чен Ехуй принял слова Цуй Ли."
+    },
+    {
+      "paragraph": 47,
+      "paragraph_id": "p-44deb3bd4b3a5162-1",
+      "start": 116,
+      "end": 120,
+      "from": "Ехуй",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": "т в этом сезоне - это не Е Цю? – спросил Чен Ехуй."
+    },
+    {
+      "paragraph": 48,
+      "paragraph_id": "p-76645ef1c0935e28-1",
+      "start": 6,
+      "end": 9,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "– Это все еще Е Цю, но мы не можем потерять наше хладн"
+    },
+    {
+      "paragraph": 49,
+      "paragraph_id": "p-dc5cf3c0c7026d69-1",
+      "start": 4,
+      "end": 8,
+      "from": "Ехуй",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": "Чен Ехуй более или менее понял намерения Цуй Ли. Он б"
+    },
+    {
+      "paragraph": 49,
+      "paragraph_id": "p-dc5cf3c0c7026d69-1",
+      "start": 65,
+      "end": 68,
+      "from": "тем",
+      "kind": "ambiguous",
+      "variants": [
+        "тем",
+        "тём"
+      ],
+      "context": "енее понял намерения Цуй Ли. Он был озадачен тем, что Цуй Ли говорил о команде. Какое это име"
+    },
+    {
+      "paragraph": 50,
+      "paragraph_id": "p-a209dc83498a7aba-1",
+      "start": 83,
+      "end": 86,
+      "from": "чем",
+      "kind": "ambiguous",
+      "variants": [
+        "чем",
+        "чём"
+      ],
+      "context": "ю? – Цуй Ли внезапно спросил еще раз, прежде чем Чен Ехуй смог сформулировать свои мысли."
+    },
+    {
+      "paragraph": 50,
+      "paragraph_id": "p-a209dc83498a7aba-1",
+      "start": 91,
+      "end": 95,
+      "from": "Ехуй",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": " Ли внезапно спросил еще раз, прежде чем Чен Ехуй смог сформулировать свои мысли."
+    },
+    {
+      "paragraph": 51,
+      "paragraph_id": "p-0900040134c9e7c2-1",
+      "start": 40,
+      "end": 44,
+      "from": "Ехуй",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": "Как только Цуй Ли упомянул об этом, Чен Ехуй забыл о любой стратегии или посмотреть сверх"
+    },
+    {
+      "paragraph": 53,
+      "paragraph_id": "p-3c5125bbfe18db9d-1",
+      "start": 4,
+      "end": 8,
+      "from": "Ехуй",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": "Чен Ехуй повернул свой монитор с открытой игрой на не"
+    },
+    {
+      "paragraph": 53,
+      "paragraph_id": "p-3c5125bbfe18db9d-1",
+      "start": 51,
+      "end": 54,
+      "from": "нем",
+      "kind": "ambiguous",
+      "variants": [
+        "нем",
+        "нём"
+      ],
+      "context": "уй повернул свой монитор с открытой игрой на нем, чтобы Цуй Ли мог увидеть. Затем он открыл д"
+    },
+    {
+      "paragraph": 57,
+      "paragraph_id": "p-a75db55c6e9f4681-1",
+      "start": 53,
+      "end": 56,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "ночь, когда появилось обновление, про-игроки все спали, поэтому Е Цю, возглавляя команду Счас"
+    },
+    {
+      "paragraph": 57,
+      "paragraph_id": "p-a75db55c6e9f4681-1",
+      "start": 383,
+      "end": 387,
+      "from": "Ехуй",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": "адцать игроков вместе с ними. – объяснил Чен Ехуй."
+    },
+    {
+      "paragraph": 59,
+      "paragraph_id": "p-600435c4884d34f9-1",
+      "start": 134,
+      "end": 138,
+      "from": "Ехуй",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": " отправили их для каких-либо рекордов? – Чен Ехуй был очень подавлен этим."
+    },
+    {
+      "paragraph": 61,
+      "paragraph_id": "p-250349366d334073-1",
+      "start": 105,
+      "end": 108,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "ал свое сердце стабильным. Теперь ты перешел все границы. Я решил пересмотреть отправку наших"
+    },
+    {
+      "paragraph": 62,
+      "paragraph_id": "p-39412d19ed74f0d8-1",
+      "start": 16,
+      "end": 20,
+      "from": "Ехуй",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": "На этот раз Чен Ехуй был полностью ошеломлен. Что происходит? Вне"
+    },
+    {
+      "paragraph": 66,
+      "paragraph_id": "p-01e774e95b8f5edb-1",
+      "start": 4,
+      "end": 8,
+      "from": "Ехуй",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": "Чен Ехуй хотел разрыдаться. Он не мог не возразить:"
+    }
+  ],
+  "attribution_paragraphs": 33
+}

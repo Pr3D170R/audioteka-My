@@ -1,0 +1,429 @@
+{
+  "status": "pending",
+  "yo_issues": [
+    {
+      "paragraph": 1,
+      "paragraph_id": "p-aaa6cd55b9b068a9-1",
+      "start": 13,
+      "end": 16,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "Услышав это, все остановились ошеломленные, и тут же нажали н"
+    },
+    {
+      "paragraph": 1,
+      "paragraph_id": "p-aaa6cd55b9b068a9-1",
+      "start": 104,
+      "end": 107,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": " на запись. В системных объявлениях, если бы все члены группы были из одной гильдии, то систе"
+    },
+    {
+      "paragraph": 1,
+      "paragraph_id": "p-aaa6cd55b9b068a9-1",
+      "start": 198,
+      "end": 201,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "а объявила бы название их гильдии. Однако вы все равно можете просматривать отдельных участни"
+    },
+    {
+      "paragraph": 1,
+      "paragraph_id": "p-aaa6cd55b9b068a9-1",
+      "start": 267,
+      "end": 270,
+      "from": "нее",
+      "kind": "ambiguous",
+      "variants": [
+        "нее",
+        "неё"
+      ],
+      "context": "ривать отдельных участников, если нажмете на нее. Список имен Первого убийства первого босса "
+    },
+    {
+      "paragraph": 1,
+      "paragraph_id": "p-aaa6cd55b9b068a9-1",
+      "start": 353,
+      "end": 358,
+      "from": "Рейфа",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": " босса Земли Отчаявшихся Духов, Изначального Рейфа был зрелищем."
+    },
+    {
+      "paragraph": 4,
+      "paragraph_id": "p-f336ce68cf4426ac-1",
+      "start": 157,
+      "end": 160,
+      "from": "чем",
+      "kind": "ambiguous",
+      "variants": [
+        "чем",
+        "чём"
+      ],
+      "context": "ли новый день занятий. Новое обновление было чем-то, на что про-игроки тоже пришли взглянуть,"
+    },
+    {
+      "paragraph": 4,
+      "paragraph_id": "p-f336ce68cf4426ac-1",
+      "start": 863,
+      "end": 866,
+      "from": "тем",
+      "kind": "ambiguous",
+      "variants": [
+        "тем",
+        "тём"
+      ],
+      "context": " даже подчеркнули, что они должны следить за тем, чтобы сохранить хорошие привычки, чтобы под"
+    },
+    {
+      "paragraph": 5,
+      "paragraph_id": "p-1559a0df0c8ebf4a-1",
+      "start": 207,
+      "end": 210,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "я клубы, возможно, выразили такое пожелание, все равно могут быть про-игроки, которые не спал"
+    },
+    {
+      "paragraph": 6,
+      "paragraph_id": "p-033ad275727de817-1",
+      "start": 0,
+      "end": 3,
+      "from": "Тем",
+      "kind": "ambiguous",
+      "variants": [
+        "Тем",
+        "Тём"
+      ],
+      "context": "Тем не менее, сейчас было уже за восемь утра и т"
+    },
+    {
+      "paragraph": 7,
+      "paragraph_id": "p-aa899e713d755f1a-1",
+      "start": 280,
+      "end": 284,
+      "from": "всем",
+      "kind": "ambiguous",
+      "variants": [
+        "всем",
+        "всём"
+      ],
+      "context": "лялись снова и снова в течение всей ночи. Им всем нужно было время, чтобы собраться, но именно"
+    },
+    {
+      "paragraph": 10,
+      "paragraph_id": "p-beac461a011204de-1",
+      "start": 303,
+      "end": 306,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "ыла жизненно важной частью их работы. Теперь все было немного по-другому. Кошмар, как Е Цю бр"
+    },
+    {
+      "paragraph": 14,
+      "paragraph_id": "p-d06b9c53591eaa50-1",
+      "start": 214,
+      "end": 217,
+      "from": "Тем",
+      "kind": "ambiguous",
+      "variants": [
+        "Тем",
+        "Тём"
+      ],
+      "context": "ми же, как у Счастья в оранжевой экипировке. Тем не менее, их умение, тактика и координация б"
+    },
+    {
+      "paragraph": 14,
+      "paragraph_id": "p-d06b9c53591eaa50-1",
+      "start": 292,
+      "end": 295,
+      "from": "чем",
+      "kind": "ambiguous",
+      "variants": [
+        "чем",
+        "чём"
+      ],
+      "context": "и координация были далеко за пределами того, чем обладала команда Счастье в настоящее время."
+    },
+    {
+      "paragraph": 15,
+      "paragraph_id": "p-47f48b1dc8cf27cc-1",
+      "start": 84,
+      "end": 87,
+      "from": "Тем",
+      "kind": "ambiguous",
+      "variants": [
+        "Тем",
+        "Тём"
+      ],
+      "context": " для десяти игроков заняла около трех часов. Тем не менее, члены Тирании добрались до босса и"
+    },
+    {
+      "paragraph": 15,
+      "paragraph_id": "p-47f48b1dc8cf27cc-1",
+      "start": 378,
+      "end": 381,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "Сю, чтобы подняться и разобраться в них. Они все просто пошли на все, потому что они были уве"
+    },
+    {
+      "paragraph": 15,
+      "paragraph_id": "p-47f48b1dc8cf27cc-1",
+      "start": 398,
+      "end": 401,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "и разобраться в них. Они все просто пошли на все, потому что они были уверены, что независимо"
+    },
+    {
+      "paragraph": 15,
+      "paragraph_id": "p-47f48b1dc8cf27cc-1",
+      "start": 562,
+      "end": 569,
+      "from": "клерика",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": "одчеркивать, что Тирания также имела лучшего клерика во всей Славе..."
+    },
+    {
+      "paragraph": 23,
+      "paragraph_id": "p-cf9907bf90a24802-1",
+      "start": 170,
+      "end": 173,
+      "from": "чем",
+      "kind": "ambiguous",
+      "variants": [
+        "чем",
+        "чём"
+      ],
+      "context": "ков не было много наград, но это было лучше, чем ничего."
+    },
+    {
+      "paragraph": 26,
+      "paragraph_id": "p-c841eb6ad0a5ed41-1",
+      "start": 24,
+      "end": 27,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "Появилась группа людей, все приветствовали его как \"Бога\" или \"старшего\""
+    },
+    {
+      "paragraph": 26,
+      "paragraph_id": "p-c841eb6ad0a5ed41-1",
+      "start": 235,
+      "end": 238,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "о чат был таким активным? Было очевидно, что все они уже начали свою деятельность в интернете"
+    },
+    {
+      "paragraph": 26,
+      "paragraph_id": "p-c841eb6ad0a5ed41-1",
+      "start": 428,
+      "end": 431,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "чение, им бы не позволили возиться с QQ. Они все наслаждались новым обновлением!"
+    },
+    {
+      "paragraph": 28,
+      "paragraph_id": "p-6071d87c09f19588-1",
+      "start": 5,
+      "end": 8,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "– Ты все ешь? – спросил Е Сю."
+    },
+    {
+      "paragraph": 39,
+      "paragraph_id": "p-19da21c73d69f050-1",
+      "start": 35,
+      "end": 38,
+      "from": "чем",
+      "kind": "ambiguous",
+      "variants": [
+        "чем",
+        "чём"
+      ],
+      "context": "– Я получил больше Первых убийств, чем любой из вас, хорошо? – ответил Е Сю."
+    },
+    {
+      "paragraph": 40,
+      "paragraph_id": "p-e37fe265a31b86b0-1",
+      "start": 0,
+      "end": 3,
+      "from": "Все",
+      "kind": "ambiguous",
+      "variants": [
+        "Все",
+        "Всё"
+      ],
+      "context": "Все молчали; не потому ли, что вы бесстыдно пров"
+    },
+    {
+      "paragraph": 44,
+      "paragraph_id": "p-a527a4d8c5ac70e6-1",
+      "start": 7,
+      "end": 11,
+      "from": "черт",
+      "kind": "ambiguous",
+      "variants": [
+        "черт",
+        "чёрт"
+      ],
+      "context": "– Что, черт возьми, ты имеешь в виду?"
+    },
+    {
+      "paragraph": 46,
+      "paragraph_id": "p-e5e81093a6463286-1",
+      "start": 0,
+      "end": 3,
+      "from": "Все",
+      "kind": "ambiguous",
+      "variants": [
+        "Все",
+        "Всё"
+      ],
+      "context": "Все были ошарашены. Неужели такое простое предло"
+    },
+    {
+      "paragraph": 48,
+      "paragraph_id": "p-ce12769bbf00aa62-1",
+      "start": 2,
+      "end": 6,
+      "from": "Черт",
+      "kind": "ambiguous",
+      "variants": [
+        "Черт",
+        "Чёрт"
+      ],
+      "context": "– Черт, я действительно не могу привыкнуть к этому "
+    },
+    {
+      "paragraph": 49,
+      "paragraph_id": "p-3d79a596e0ce7ec8-1",
+      "start": 0,
+      "end": 3,
+      "from": "Все",
+      "kind": "ambiguous",
+      "variants": [
+        "Все",
+        "Всё"
+      ],
+      "context": "Все разразились смехом."
+    },
+    {
+      "paragraph": 50,
+      "paragraph_id": "p-d851faf7497d29e6-1",
+      "start": 0,
+      "end": 3,
+      "from": "Все",
+      "kind": "ambiguous",
+      "variants": [
+        "Все",
+        "Всё"
+      ],
+      "context": "Все знали, кто использовал имя Одного Осеннего Л"
+    },
+    {
+      "paragraph": 50,
+      "paragraph_id": "p-d851faf7497d29e6-1",
+      "start": 149,
+      "end": 152,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "твительно был вундеркиндом. Это было то, что все должны были признать, но этот парень был сли"
+    },
+    {
+      "paragraph": 52,
+      "paragraph_id": "p-39f15ea909015af3-1",
+      "start": 31,
+      "end": 34,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "– Почему люди Великолепной Эры все еще здесь? Должны ли вытесненные люди исключ"
+    },
+    {
+      "paragraph": 55,
+      "paragraph_id": "p-a1f6e6d3e4081400-1",
+      "start": 89,
+      "end": 92,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": " не был настолько медленным. Через мгновение все поняли, что произошло."
+    },
+    {
+      "paragraph": 56,
+      "paragraph_id": "p-2cb69ea8172ca752-1",
+      "start": 2,
+      "end": 6,
+      "from": "Черт",
+      "kind": "ambiguous",
+      "variants": [
+        "Черт",
+        "Чёрт"
+      ],
+      "context": "– Черт! Ты только что добавил это правило, не так л"
+    }
+  ],
+  "attribution_paragraphs": 27
+}

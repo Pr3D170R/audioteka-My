@@ -1,0 +1,263 @@
+{
+  "status": "pending",
+  "yo_issues": [
+    {
+      "paragraph": 1,
+      "paragraph_id": "p-5b864c8de1196e2e-1",
+      "start": 89,
+      "end": 92,
+      "from": "Все",
+      "kind": "ambiguous",
+      "variants": [
+        "Все",
+        "Всё"
+      ],
+      "context": "рьезным тоном, держа сигарету между пальцев. Все в комнате молчали, думая, что это будет уник"
+    },
+    {
+      "paragraph": 1,
+      "paragraph_id": "p-5b864c8de1196e2e-1",
+      "start": 226,
+      "end": 229,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "иань пододвинулся поближе, готовясь записать все его слова, не упустив и слова."
+    },
+    {
+      "paragraph": 7,
+      "paragraph_id": "p-cd6239ca4f55d783-1",
+      "start": 0,
+      "end": 3,
+      "from": "Все",
+      "kind": "ambiguous",
+      "variants": [
+        "Все",
+        "Всё"
+      ],
+      "context": "Все переглянулись. Это звучало словно дурацкая ш"
+    },
+    {
+      "paragraph": 8,
+      "paragraph_id": "p-eb29748b4d13de76-1",
+      "start": 0,
+      "end": 3,
+      "from": "Все",
+      "kind": "ambiguous",
+      "variants": [
+        "Все",
+        "Всё"
+      ],
+      "context": "Все думали именно так, включая Чанг Хианя. Но чт"
+    },
+    {
+      "paragraph": 12,
+      "paragraph_id": "p-75b9f35590bf7577-1",
+      "start": 9,
+      "end": 12,
+      "from": "лет",
+      "kind": "ambiguous",
+      "variants": [
+        "лет",
+        "лёт"
+      ],
+      "context": "— Десять лет."
+    },
+    {
+      "paragraph": 13,
+      "paragraph_id": "p-8d624852eb1a11bc-1",
+      "start": 9,
+      "end": 12,
+      "from": "лет",
+      "kind": "ambiguous",
+      "variants": [
+        "лет",
+        "лёт"
+      ],
+      "context": "— Десять лет… — Чанг Хиань был поражен этим. Игроки Славы"
+    },
+    {
+      "paragraph": 13,
+      "paragraph_id": "p-8d624852eb1a11bc-1",
+      "start": 302,
+      "end": 305,
+      "from": "лет",
+      "kind": "ambiguous",
+      "variants": [
+        "лет",
+        "лёт"
+      ],
+      "context": "могли играть в эту игру на протяжении десяти лет, было очень мало."
+    },
+    {
+      "paragraph": 14,
+      "paragraph_id": "p-402e3d6ecab9d986-1",
+      "start": 45,
+      "end": 48,
+      "from": "лет",
+      "kind": "ambiguous",
+      "variants": [
+        "лет",
+        "лёт"
+      ],
+      "context": "— Что такого в этом? Я тоже играю уже десять лет! — вставил своё слово Вэй Чэнь."
+    },
+    {
+      "paragraph": 15,
+      "paragraph_id": "p-178a73f93f741fd8-1",
+      "start": 104,
+      "end": 109,
+      "from": "темой",
+      "kind": "ambiguous",
+      "variants": [
+        "темой",
+        "тёмой"
+      ],
+      "context": "ь, бывший капитал Синего Дождя, был шикарной темой для интервью. Но Чанг Хиань ничего об этом н"
+    },
+    {
+      "paragraph": 15,
+      "paragraph_id": "p-178a73f93f741fd8-1",
+      "start": 286,
+      "end": 289,
+      "from": "Все",
+      "kind": "ambiguous",
+      "variants": [
+        "Все",
+        "Всё"
+      ],
+      "context": "ождя. Вэй Чэнь? Бывший капитан Синего Дождя? Все это являлось для него чем-то незнакомым. Так"
+    },
+    {
+      "paragraph": 15,
+      "paragraph_id": "p-178a73f93f741fd8-1",
+      "start": 312,
+      "end": 315,
+      "from": "чем",
+      "kind": "ambiguous",
+      "variants": [
+        "чем",
+        "чём"
+      ],
+      "context": "итан Синего Дождя? Все это являлось для него чем-то незнакомым. Такого не должно было случить"
+    },
+    {
+      "paragraph": 20,
+      "paragraph_id": "p-65fd569c978b1835-1",
+      "start": 250,
+      "end": 253,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "лся, что не заметил, как при упоминании Е Цю все в комнате посмотрели на кого-то другого."
+    },
+    {
+      "paragraph": 24,
+      "paragraph_id": "p-4a76513c3a363fcb-1",
+      "start": 112,
+      "end": 115,
+      "from": "лет",
+      "kind": "ambiguous",
+      "variants": [
+        "лет",
+        "лёт"
+      ],
+      "context": "чных секретов Славы. Неужели, после стольких лет загадок, он, наконец, получит ответ?"
+    },
+    {
+      "paragraph": 35,
+      "paragraph_id": "p-890d0f1c094a0e23-1",
+      "start": 88,
+      "end": 91,
+      "from": "чем",
+      "kind": "ambiguous",
+      "variants": [
+        "чем",
+        "чём"
+      ],
+      "context": " лучше взять интервью у кого-нибудь другого, чем у этого \"старикашки\". Ему нужно было найти и"
+    },
+    {
+      "paragraph": 37,
+      "paragraph_id": "p-0b082011c5e04a5d-1",
+      "start": 365,
+      "end": 368,
+      "from": "тем",
+      "kind": "ambiguous",
+      "variants": [
+        "тем",
+        "тём"
+      ],
+      "context": "получил предложений от других команд. Он был тем, кого отвергла про сцена. В завершении всего"
+    },
+    {
+      "paragraph": 39,
+      "paragraph_id": "p-8f9bee35f6a0b340-1",
+      "start": 134,
+      "end": 137,
+      "from": "чем",
+      "kind": "ambiguous",
+      "variants": [
+        "чем",
+        "чём"
+      ],
+      "context": " воды и привел свои эмоции в порядок, прежде чем начать говорить, — До того, как я пришел к в"
+    },
+    {
+      "paragraph": 46,
+      "paragraph_id": "p-04e5891129f1ab92-1",
+      "start": 286,
+      "end": 289,
+      "from": "чем",
+      "kind": "ambiguous",
+      "variants": [
+        "чем",
+        "чём"
+      ],
+      "context": "г Хиань не знал более захватывающих историй, чем их прошлое."
+    },
+    {
+      "paragraph": 54,
+      "paragraph_id": "p-72265b9f9941cf59-1",
+      "start": 25,
+      "end": 28,
+      "from": "Все",
+      "kind": "ambiguous",
+      "variants": [
+        "Все",
+        "Всё"
+      ],
+      "context": "Никто здесь не был глуп. Все они понимали, что статья «прекрасная капитан"
+    },
+    {
+      "paragraph": 55,
+      "paragraph_id": "p-6912ebf757d15709-1",
+      "start": 2,
+      "end": 8,
+      "from": "Хехехе",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": "— Хехехе, всё нормально, делай свои фото, если так хо"
+    },
+    {
+      "paragraph": 55,
+      "paragraph_id": "p-6912ebf757d15709-1",
+      "start": 130,
+      "end": 133,
+      "from": "тем",
+      "kind": "ambiguous",
+      "variants": [
+        "тем",
+        "тём"
+      ],
+      "context": "аголовок «прекрасная начальница» было именно тем, что она использовала в своём интернет-кафе."
+    }
+  ],
+  "attribution_paragraphs": 43
+}

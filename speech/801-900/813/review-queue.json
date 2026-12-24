@@ -1,0 +1,212 @@
+{
+  "status": "pending",
+  "yo_issues": [
+    {
+      "paragraph": 3,
+      "paragraph_id": "p-d1c784690531b208-1",
+      "start": 0,
+      "end": 3,
+      "from": "Тем",
+      "kind": "ambiguous",
+      "variants": [
+        "Тем",
+        "Тём"
+      ],
+      "context": "Тем не менее, первый шаг Небесной Ярости был оче"
+    },
+    {
+      "paragraph": 3,
+      "paragraph_id": "p-d1c784690531b208-1",
+      "start": 356,
+      "end": 359,
+      "from": "чем",
+      "kind": "ambiguous",
+      "variants": [
+        "чем",
+        "чём"
+      ],
+      "context": "е, мастера Ци имели больший радиус действия, чем у Боевых Магов. Первым, кто сделает первый ш"
+    },
+    {
+      "paragraph": 7,
+      "paragraph_id": "p-4bbf481dc8d073a3-1",
+      "start": 146,
+      "end": 150,
+      "from": "небо",
+      "kind": "ambiguous",
+      "variants": [
+        "небо",
+        "нёбо"
+      ],
+      "context": "х и выставил две руки: AoE атака, пронзающий небо удар!"
+    },
+    {
+      "paragraph": 14,
+      "paragraph_id": "p-8ae39763d51f67dd-1",
+      "start": 108,
+      "end": 112,
+      "from": "небо",
+      "kind": "ambiguous",
+      "variants": [
+        "небо",
+        "нёбо"
+      ],
+      "context": " двигаться вперёд. В таком случае пронзающий небо удар, несомненно, должен был сбить Мягкую Мг"
+    },
+    {
+      "paragraph": 16,
+      "paragraph_id": "p-2466b5c6756efec5-1",
+      "start": 11,
+      "end": 15,
+      "from": "небо",
+      "kind": "ambiguous",
+      "variants": [
+        "небо",
+        "нёбо"
+      ],
+      "context": "Пронзающий небо удар покрыл этот участок террасы. Окружающая"
+    },
+    {
+      "paragraph": 30,
+      "paragraph_id": "p-8d4cc2102cc69e73-1",
+      "start": 73,
+      "end": 79,
+      "from": "дебафф",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": "онья Волна ударила Мягкую Мглу, на ней повис дебафф. Тем не менее, ее Дракон Разрушающий Ранги п"
+    },
+    {
+      "paragraph": 30,
+      "paragraph_id": "p-8d4cc2102cc69e73-1",
+      "start": 81,
+      "end": 84,
+      "from": "Тем",
+      "kind": "ambiguous",
+      "variants": [
+        "Тем",
+        "Тём"
+      ],
+      "context": "на ударила Мягкую Мглу, на ней повис дебафф. Тем не менее, ее Дракон Разрушающий Ранги продол"
+    },
+    {
+      "paragraph": 34,
+      "paragraph_id": "p-f5e27d7c1c86667c-1",
+      "start": 106,
+      "end": 110,
+      "from": "Небо",
+      "kind": "ambiguous",
+      "variants": [
+        "Небо",
+        "Нёбо"
+      ],
+      "context": "окого уровня: Восходящим Драконом Пронзающим Небо. Казалось, что между двумя навыками не было "
+    },
+    {
+      "paragraph": 38,
+      "paragraph_id": "p-e2060aafdc09e972-1",
+      "start": 28,
+      "end": 36,
+      "from": "дебаффом",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": "На таком расстоянии, даже с дебаффом от Драконьей Волны, Небесная Ярость не могла"
+    },
+    {
+      "paragraph": 39,
+      "paragraph_id": "p-921a12e00717d012-1",
+      "start": 21,
+      "end": 24,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "Как раз тогда, когда все уже могли представить себе взрыв от Восходящ"
+    },
+    {
+      "paragraph": 43,
+      "paragraph_id": "p-75e884a3befaab8f-1",
+      "start": 88,
+      "end": 91,
+      "from": "Тем",
+      "kind": "ambiguous",
+      "variants": [
+        "Тем",
+        "Тём"
+      ],
+      "context": " Она думала, что Мягкая Мгла сделала ошибку. Тем не менее, Восходящий Дракон, Пронзающий Небе"
+    },
+    {
+      "paragraph": 45,
+      "paragraph_id": "p-018401ffea9b8bd2-1",
+      "start": 71,
+      "end": 79,
+      "from": "дебаффом",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": "нён, но Мягкая Мгла не прекратила атаку. Под дебаффом Драконьей Волны, Мягкая Мгла шагнула вперёд."
+    },
+    {
+      "paragraph": 46,
+      "paragraph_id": "p-f021d63101425301-1",
+      "start": 18,
+      "end": 21,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "Чэнь Го, наконец, все поняла."
+    },
+    {
+      "paragraph": 47,
+      "paragraph_id": "p-8cb22307ca81c6f6-1",
+      "start": 397,
+      "end": 400,
+      "from": "чем",
+      "kind": "ambiguous",
+      "variants": [
+        "чем",
+        "чём"
+      ],
+      "context": "ация явно позволила ей нанести больше урона, чем был бы от Восходящего Дракона Пронзающего Не"
+    },
+    {
+      "paragraph": 47,
+      "paragraph_id": "p-8cb22307ca81c6f6-1",
+      "start": 542,
+      "end": 549,
+      "from": "дебаффа",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": "тво после использования комбо, избавляясь от дебаффа Драконьей Волны. Если бы она завершила атаку"
+    },
+    {
+      "paragraph": 47,
+      "paragraph_id": "p-8cb22307ca81c6f6-1",
+      "start": 767,
+      "end": 773,
+      "from": "дебафф",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": "ла бы на новый уровень, но у неё также будет дебафф от Драконьей Волны."
+    },
+    {
+      "paragraph": 50,
+      "paragraph_id": "p-8261d15cb6b792ea-1",
+      "start": 102,
+      "end": 105,
+      "from": "нее",
+      "kind": "ambiguous",
+      "variants": [
+        "нее",
+        "неё"
+      ],
+      "context": " хотела быть богом в Славе. К сожалению, для нее, это было невозможно. Она могла только возла"
+    }
+  ],
+  "attribution_paragraphs": 1
+}

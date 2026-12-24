@@ -1,0 +1,429 @@
+{
+  "status": "pending",
+  "yo_issues": [
+    {
+      "paragraph": 0,
+      "paragraph_id": "p-36c9f5913c98bb54-1",
+      "start": 19,
+      "end": 23,
+      "from": "Шлем",
+      "kind": "ambiguous",
+      "variants": [
+        "Шлем",
+        "Шлём"
+      ],
+      "context": "Глава 900. Большой Шлем"
+    },
+    {
+      "paragraph": 2,
+      "paragraph_id": "p-e77d94c7057569e2-1",
+      "start": 337,
+      "end": 340,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "ела всего 31 носок, которые были получены за все три раунда."
+    },
+    {
+      "paragraph": 3,
+      "paragraph_id": "p-3dbeda8b09ad796b-1",
+      "start": 51,
+      "end": 54,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "ерь Е Сю и Вторжение Парной Булочки получили все 20 носков. Услышав вопрос Е Сю, Вэй Чэнь был"
+    },
+    {
+      "paragraph": 7,
+      "paragraph_id": "p-246af5f563c72a3f-1",
+      "start": 166,
+      "end": 169,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "и Мрачного Лорда и Вторжение Парной Булочки, все были разбросаны по карте. Это будет не два и"
+    },
+    {
+      "paragraph": 9,
+      "paragraph_id": "p-756ee9f62bbb0675-1",
+      "start": 118,
+      "end": 121,
+      "from": "чем",
+      "kind": "ambiguous",
+      "variants": [
+        "чем",
+        "чём"
+      ],
+      "context": "ду ними. Потребуется некоторое время, прежде чем он доберется до него. Мрачный Лорд немедленн"
+    },
+    {
+      "paragraph": 19,
+      "paragraph_id": "p-3f56873673c826fc-1",
+      "start": 24,
+      "end": 27,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "В такой ситуации, когда все были сосредоточены на достижении Мрачного Ло"
+    },
+    {
+      "paragraph": 19,
+      "paragraph_id": "p-3f56873673c826fc-1",
+      "start": 121,
+      "end": 124,
+      "from": "Все",
+      "kind": "ambiguous",
+      "variants": [
+        "Все",
+        "Всё"
+      ],
+      "context": " Парной Булочке было очень легко спрятаться. Все спешили. Когда игроки вдалеке увидят фигуру,"
+    },
+    {
+      "paragraph": 20,
+      "paragraph_id": "p-23493bc67c7d20f6-1",
+      "start": 95,
+      "end": 98,
+      "from": "Все",
+      "kind": "ambiguous",
+      "variants": [
+        "Все",
+        "Всё"
+      ],
+      "context": "но безопасное пребывание. Что касается Е Сю? Все игроки с энтузиазмом мчались в его сторону. "
+    },
+    {
+      "paragraph": 21,
+      "paragraph_id": "p-fc921962d25293d2-1",
+      "start": 36,
+      "end": 39,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "За спиной Мрачного Лорда появлялось все больше игроков. Обратный отсчет продолжал ти"
+    },
+    {
+      "paragraph": 26,
+      "paragraph_id": "p-a6bd790598553857-1",
+      "start": 100,
+      "end": 106,
+      "from": "ивенте",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": " достижением Большого Шлема в Рождественском ивенте."
+    },
+    {
+      "paragraph": 28,
+      "paragraph_id": "p-ea554d104131f3cd-1",
+      "start": 142,
+      "end": 145,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "риятие, ни одной команде не удалось получить все двадцать носков в раунде."
+    },
+    {
+      "paragraph": 29,
+      "paragraph_id": "p-f09f1afb8a7ea1d6-1",
+      "start": 28,
+      "end": 32,
+      "from": "Шлем",
+      "kind": "ambiguous",
+      "variants": [
+        "Шлем",
+        "Шлём"
+      ],
+      "context": "Получить достижение Большой Шлем* было нелегко. Увидев индивидуальное объявле"
+    },
+    {
+      "paragraph": 30,
+      "paragraph_id": "p-64c3b118f6311f05-1",
+      "start": 89,
+      "end": 93,
+      "from": "Шлем",
+      "kind": "ambiguous",
+      "variants": [
+        "Шлем",
+        "Шлём"
+      ],
+      "context": "ом с выходом из карты и, конечно же, Большой Шлем пришел с наградами. В отличие от того, как н"
+    },
+    {
+      "paragraph": 32,
+      "paragraph_id": "p-40bda5699c961522-1",
+      "start": 35,
+      "end": 39,
+      "from": "Шлем",
+      "kind": "ambiguous",
+      "variants": [
+        "Шлем",
+        "Шлём"
+      ],
+      "context": "Игрок Мрачный Лорд получил Большой Шлем в Рождественском ивенте и был вознагражден: "
+    },
+    {
+      "paragraph": 32,
+      "paragraph_id": "p-40bda5699c961522-1",
+      "start": 57,
+      "end": 63,
+      "from": "ивенте",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": "й Лорд получил Большой Шлем в Рождественском ивенте и был вознагражден: Звезда Апокалипсиса."
+    },
+    {
+      "paragraph": 33,
+      "paragraph_id": "p-1306fe71d8abbdaa-1",
+      "start": 0,
+      "end": 3,
+      "from": "Все",
+      "kind": "ambiguous",
+      "variants": [
+        "Все",
+        "Всё"
+      ],
+      "context": "Все с нетерпением проверили награду. Появилось п"
+    },
+    {
+      "paragraph": 33,
+      "paragraph_id": "p-1306fe71d8abbdaa-1",
+      "start": 185,
+      "end": 188,
+      "from": "Тем",
+      "kind": "ambiguous",
+      "variants": [
+        "Тем",
+        "Тём"
+      ],
+      "context": "о ни одну из четырех основных характеристик. Тем не менее оно увеличивало физическую и магиче"
+    },
+    {
+      "paragraph": 39,
+      "paragraph_id": "p-73878ef47fa5c78f-1",
+      "start": 0,
+      "end": 3,
+      "from": "Все",
+      "kind": "ambiguous",
+      "variants": [
+        "Все",
+        "Всё"
+      ],
+      "context": "Все, естественно, пошли посмотреть. Это в очеред"
+    },
+    {
+      "paragraph": 54,
+      "paragraph_id": "p-e429235bd3cfbacf-1",
+      "start": 149,
+      "end": 152,
+      "from": "Тем",
+      "kind": "ambiguous",
+      "variants": [
+        "Тем",
+        "Тём"
+      ],
+      "context": "то означало, что это оружие увеличивало обе. Тем не менее существовала разница между «атакой "
+    },
+    {
+      "paragraph": 54,
+      "paragraph_id": "p-e429235bd3cfbacf-1",
+      "start": 232,
+      "end": 238,
+      "from": "Звезды",
+      "kind": "ambiguous",
+      "variants": [
+        "Звезды",
+        "Звёзды"
+      ],
+      "context": "у «атакой оружия + 10%» и «физической атакой Звезды Апокалипсиса + 10%»."
+    },
+    {
+      "paragraph": 56,
+      "paragraph_id": "p-07d8f09715d5f03e-1",
+      "start": 40,
+      "end": 46,
+      "from": "Звезды",
+      "kind": "ambiguous",
+      "variants": [
+        "Звезды",
+        "Звёзды"
+      ],
+      "context": "С другой стороны, физическая атака +10% Звезды Апокалипсиса означала, что общая физическая "
+    },
+    {
+      "paragraph": 56,
+      "paragraph_id": "p-07d8f09715d5f03e-1",
+      "start": 214,
+      "end": 217,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "а сумме базовых характеристик персонажа плюс все другие характеристики оснащенного снаряжения"
+    },
+    {
+      "paragraph": 56,
+      "paragraph_id": "p-07d8f09715d5f03e-1",
+      "start": 338,
+      "end": 344,
+      "from": "Звезды",
+      "kind": "ambiguous",
+      "variants": [
+        "Звезды",
+        "Звёзды"
+      ],
+      "context": "рения, +10% к физической и магической атакам Звезды Апокалипсиса были намного более ценными, чем"
+    },
+    {
+      "paragraph": 56,
+      "paragraph_id": "p-07d8f09715d5f03e-1",
+      "start": 386,
+      "end": 389,
+      "from": "чем",
+      "kind": "ambiguous",
+      "variants": [
+        "чем",
+        "чём"
+      ],
+      "context": "зды Апокалипсиса были намного более ценными, чем атака оружием +10%."
+    },
+    {
+      "paragraph": 57,
+      "paragraph_id": "p-3eed2b7a8926604f-1",
+      "start": 0,
+      "end": 3,
+      "from": "Тем",
+      "kind": "ambiguous",
+      "variants": [
+        "Тем",
+        "Тём"
+      ],
+      "context": "Тем не менее это был не единственный бонус к ста"
+    },
+    {
+      "paragraph": 58,
+      "paragraph_id": "p-6f6e14f7259d07d2-1",
+      "start": 81,
+      "end": 84,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "ь мощным бонусом. Это описание показало, что все баффы от атак будут увеличены. У хулиганов б"
+    },
+    {
+      "paragraph": 60,
+      "paragraph_id": "p-8fdcc9eaac587be6-1",
+      "start": 136,
+      "end": 139,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "м, что это было пассивное умение, потому что все, что оно делало, это увеличивало силу навыко"
+    },
+    {
+      "paragraph": 65,
+      "paragraph_id": "p-24a49dfe873fdc6b-1",
+      "start": 26,
+      "end": 29,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "Среди троих Мо Фан сделал все возможное. Он получил только 11 носков. След"
+    },
+    {
+      "paragraph": 65,
+      "paragraph_id": "p-24a49dfe873fdc6b-1",
+      "start": 116,
+      "end": 119,
+      "from": "Тем",
+      "kind": "ambiguous",
+      "variants": [
+        "Тем",
+        "Тём"
+      ],
+      "context": "ледующим был Ву Чэнь, который взял 9 носков. Тем не менее, отчасти это было потому, что Ву Чэ"
+    },
+    {
+      "paragraph": 65,
+      "paragraph_id": "p-24a49dfe873fdc6b-1",
+      "start": 371,
+      "end": 374,
+      "from": "чем",
+      "kind": "ambiguous",
+      "variants": [
+        "чем",
+        "чём"
+      ],
+      "context": "редине, она получила только 6 носков, прежде чем раунд на ее карте завершился."
+    },
+    {
+      "paragraph": 66,
+      "paragraph_id": "p-f46ebfd47d79a208-1",
+      "start": 123,
+      "end": 127,
+      "from": "Шлем",
+      "kind": "ambiguous",
+      "variants": [
+        "Шлем",
+        "Шлём"
+      ],
+      "context": "мум. Команда Вэй Чэня почти получила Большой Шлем. Что касается остальных троих, то как для ин"
+    },
+    {
+      "paragraph": 67,
+      "paragraph_id": "p-b7c55cb80a8433b1-1",
+      "start": 27,
+      "end": 30,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "Но после этой первой волны все, по крайней мере, кое-что поняли: лучше не в"
+    },
+    {
+      "paragraph": 70,
+      "paragraph_id": "p-473693e367536d76-1",
+      "start": 9,
+      "end": 13,
+      "from": "Шлем",
+      "kind": "ambiguous",
+      "variants": [
+        "Шлем",
+        "Шлём"
+      ],
+      "context": "*Большой Шлем (англ. Grand Slam) - специальный термин в сп"
+    }
+  ],
+  "attribution_paragraphs": 10
+}

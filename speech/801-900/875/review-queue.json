@@ -1,0 +1,617 @@
+{
+  "status": "pending",
+  "yo_issues": [
+    {
+      "paragraph": 1,
+      "paragraph_id": "p-3c8e7848502c9337-1",
+      "start": 101,
+      "end": 106,
+      "from": "данже",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": " подумал, что сказать, Е Сю вышел из игры. В данже для десяти игроков Е Сю, очевидно, решил исп"
+    },
+    {
+      "paragraph": 4,
+      "paragraph_id": "p-d31a5788dbbbd5e5-1",
+      "start": 152,
+      "end": 158,
+      "from": "данжей",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": "йонов и тот, в котором находится большинство данжей. "
+    },
+    {
+      "paragraph": 6,
+      "paragraph_id": "p-20a1415941d22699-1",
+      "start": 0,
+      "end": 3,
+      "from": "Все",
+      "kind": "ambiguous",
+      "variants": [
+        "Все",
+        "Всё"
+      ],
+      "context": "Все шесть новых областей открылись одновременно,"
+    },
+    {
+      "paragraph": 7,
+      "paragraph_id": "p-8f7f72b5200821b9-1",
+      "start": 277,
+      "end": 293,
+      "from": "телепортационную",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": "было весьма непросто. Если вы пройдете через телепортационную точку в город, то вы сумеете найти его довол"
+    },
+    {
+      "paragraph": 10,
+      "paragraph_id": "p-e1fa9c81a0824d31-1",
+      "start": 248,
+      "end": 254,
+      "from": "данжей",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": "авнению с предыдущими часами, особенно возле данжей для десяти игроков. Осталось мало желающих п"
+    },
+    {
+      "paragraph": 10,
+      "paragraph_id": "p-e1fa9c81a0824d31-1",
+      "start": 377,
+      "end": 380,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "вы попали туда, чтобы изучить местность, это все равно было бы засчитано как использование по"
+    },
+    {
+      "paragraph": 12,
+      "paragraph_id": "p-637ebacaaa527077-1",
+      "start": 126,
+      "end": 129,
+      "from": "тем",
+      "kind": "ambiguous",
+      "variants": [
+        "тем",
+        "тём"
+      ],
+      "context": "в которых они участвовали, ничем не уступали тем сражениям, которые пришлось пережить в Блоки"
+    },
+    {
+      "paragraph": 12,
+      "paragraph_id": "p-637ebacaaa527077-1",
+      "start": 282,
+      "end": 285,
+      "from": "Все",
+      "kind": "ambiguous",
+      "variants": [
+        "Все",
+        "Всё"
+      ],
+      "context": "атегии. Мрачный Лорд принял на себя роль МТ. Все с осторожностью сражались против мобов, как "
+    },
+    {
+      "paragraph": 12,
+      "paragraph_id": "p-637ebacaaa527077-1",
+      "start": 496,
+      "end": 501,
+      "from": "данже",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": " медленно увеличивала скорость продвижения в данже. "
+    },
+    {
+      "paragraph": 13,
+      "paragraph_id": "p-31b7a5fde37bcb0a-1",
+      "start": 224,
+      "end": 227,
+      "from": "чем",
+      "kind": "ambiguous",
+      "variants": [
+        "чем",
+        "чём"
+      ],
+      "context": "манды уже провели около сорока минут, прежде чем встретиться с первым боссом. "
+    },
+    {
+      "paragraph": 14,
+      "paragraph_id": "p-f0e2a6a61451d0fa-1",
+      "start": 123,
+      "end": 126,
+      "from": "чем",
+      "kind": "ambiguous",
+      "variants": [
+        "чем",
+        "чём"
+      ],
+      "context": "больше перспектив в будущем в качестве вора, чем торговца. Когда этот парень появился, он был"
+    },
+    {
+      "paragraph": 15,
+      "paragraph_id": "p-71c40c93bdb4397e-1",
+      "start": 87,
+      "end": 90,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "ность. Вэй Чэнь проклял глупость системы, но все, что им оставалось, так это смириться и всту"
+    },
+    {
+      "paragraph": 17,
+      "paragraph_id": "p-61d9c877d184f359-1",
+      "start": 402,
+      "end": 405,
+      "from": "чем",
+      "kind": "ambiguous",
+      "variants": [
+        "чем",
+        "чём"
+      ],
+      "context": "пил в битву, нападая на своих врагов. Прежде чем обе стороны столкнулись, он поднял руки и яр"
+    },
+    {
+      "paragraph": 17,
+      "paragraph_id": "p-61d9c877d184f359-1",
+      "start": 499,
+      "end": 502,
+      "from": "Тем",
+      "kind": "ambiguous",
+      "variants": [
+        "Тем",
+        "Тём"
+      ],
+      "context": "о взревел. Внезапно от него оторвалась тень. Тем временем на противоположной стороне вскрикну"
+    },
+    {
+      "paragraph": 17,
+      "paragraph_id": "p-61d9c877d184f359-1",
+      "start": 567,
+      "end": 570,
+      "from": "Еху",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": "положной стороне вскрикнул Парная Булочка: - Еху! "
+    },
+    {
+      "paragraph": 20,
+      "paragraph_id": "p-06cfdaeaead962c4-1",
+      "start": 9,
+      "end": 12,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "При этом все остальные молчали. "
+    },
+    {
+      "paragraph": 24,
+      "paragraph_id": "p-0d07bb9ce145c9c5-1",
+      "start": 142,
+      "end": 145,
+      "from": "нем",
+      "kind": "ambiguous",
+      "variants": [
+        "нем",
+        "нём"
+      ],
+      "context": " с ним, сказав: - Хорошо, босс! Позаботься о нем для меня! "
+    },
+    {
+      "paragraph": 27,
+      "paragraph_id": "p-522d5ec2c37343d7-1",
+      "start": 24,
+      "end": 27,
+      "from": "чем",
+      "kind": "ambiguous",
+      "variants": [
+        "чем",
+        "чём"
+      ],
+      "context": "Ожидания были страшнее, чем результат. Помимо босса, его девять последов"
+    },
+    {
+      "paragraph": 27,
+      "paragraph_id": "p-522d5ec2c37343d7-1",
+      "start": 209,
+      "end": 212,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "вии, он скорректировал построение команды, и все атаковали. Все прошло весьма гладко. Вскоре "
+    },
+    {
+      "paragraph": 27,
+      "paragraph_id": "p-522d5ec2c37343d7-1",
+      "start": 224,
+      "end": 227,
+      "from": "Все",
+      "kind": "ambiguous",
+      "variants": [
+        "Все",
+        "Всё"
+      ],
+      "context": "тировал построение команды, и все атаковали. Все прошло весьма гладко. Вскоре босс достиг Уро"
+    },
+    {
+      "paragraph": 27,
+      "paragraph_id": "p-522d5ec2c37343d7-1",
+      "start": 341,
+      "end": 344,
+      "from": "чем",
+      "kind": "ambiguous",
+      "variants": [
+        "чем",
+        "чём"
+      ],
+      "context": "ждал момента, пока босс не обернулся, прежде чем убежать, а все остальные отступили в первую "
+    },
+    {
+      "paragraph": 27,
+      "paragraph_id": "p-522d5ec2c37343d7-1",
+      "start": 356,
+      "end": 359,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "ока босс не обернулся, прежде чем убежать, а все остальные отступили в первую очередь. Тем не"
+    },
+    {
+      "paragraph": 27,
+      "paragraph_id": "p-522d5ec2c37343d7-1",
+      "start": 398,
+      "end": 401,
+      "from": "Тем",
+      "kind": "ambiguous",
+      "variants": [
+        "Тем",
+        "Тём"
+      ],
+      "context": " а все остальные отступили в первую очередь. Тем не менее, ярость Найлза не поставила команду"
+    },
+    {
+      "paragraph": 29,
+      "paragraph_id": "p-4426d275fb5fbe29-1",
+      "start": 75,
+      "end": 80,
+      "from": "данже",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": "во появилось для промежуточного босса в этом данже. Команда была довольна результатом. Сторонни"
+    },
+    {
+      "paragraph": 31,
+      "paragraph_id": "p-b7ad674dc69bd248-1",
+      "start": 136,
+      "end": 141,
+      "from": "данже",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": "ет проверить статистику, как он это сделал в данже для пяти игроков. "
+    },
+    {
+      "paragraph": 34,
+      "paragraph_id": "p-4d32483e2c627d29-1",
+      "start": 0,
+      "end": 3,
+      "from": "Все",
+      "kind": "ambiguous",
+      "variants": [
+        "Все",
+        "Всё"
+      ],
+      "context": "Все казалось таким же, как в Блокированном Горно"
+    },
+    {
+      "paragraph": 35,
+      "paragraph_id": "p-4e92ca5dd7cf5b46-1",
+      "start": 117,
+      "end": 125,
+      "from": "Лаунчеры",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": "ы. Он постоянно практиковал свое мастерство. Лаунчеры были персонажами с максимально выдаваемым ДП"
+    },
+    {
+      "paragraph": 36,
+      "paragraph_id": "p-84d8641eef3124e6-1",
+      "start": 62,
+      "end": 65,
+      "from": "чем",
+      "kind": "ambiguous",
+      "variants": [
+        "чем",
+        "чём"
+      ],
+      "context": "ыл Мрачный Лорд. На этот раз он был не выше, чем Восход Солнца, но его уровень аггро был очен"
+    },
+    {
+      "paragraph": 39,
+      "paragraph_id": "p-8e3735f6b1fb9d10-1",
+      "start": 0,
+      "end": 3,
+      "from": "Тем",
+      "kind": "ambiguous",
+      "variants": [
+        "Тем",
+        "Тём"
+      ],
+      "context": "Тем не менее, Скрытый Свет и Туманная Мгла облад"
+    },
+    {
+      "paragraph": 40,
+      "paragraph_id": "p-9b20a014d82cae04-1",
+      "start": 0,
+      "end": 3,
+      "from": "Тем",
+      "kind": "ambiguous",
+      "variants": [
+        "Тем",
+        "Тём"
+      ],
+      "context": "Тем временем Мо Фан просто хотел крепко приложит"
+    },
+    {
+      "paragraph": 40,
+      "paragraph_id": "p-9b20a014d82cae04-1",
+      "start": 203,
+      "end": 208,
+      "from": "данже",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": "похоже на тот результат, который я выдавал в данже для пятерых игроков!\" "
+    },
+    {
+      "paragraph": 41,
+      "paragraph_id": "p-8165d8134c7553a9-1",
+      "start": 136,
+      "end": 139,
+      "from": "чем",
+      "kind": "ambiguous",
+      "variants": [
+        "чем",
+        "чём"
+      ],
+      "context": "уманная Мгла Чень Го была лишь немного ниже, чем Обман и Скрытый Свет. Хотя Скрытый Свет прои"
+    },
+    {
+      "paragraph": 41,
+      "paragraph_id": "p-8165d8134c7553a9-1",
+      "start": 191,
+      "end": 196,
+      "from": "перед",
+      "kind": "ambiguous",
+      "variants": [
+        "перед",
+        "перёд"
+      ],
+      "context": "и Скрытый Свет. Хотя Скрытый Свет проигрывал перед Обманом совсем немного, Мо Фан прекрасно зна"
+    },
+    {
+      "paragraph": 43,
+      "paragraph_id": "p-709887c4467867ab-1",
+      "start": 21,
+      "end": 24,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "- Мм, статистика ДПС все еще без особых изменений: тут просто нечего "
+    },
+    {
+      "paragraph": 44,
+      "paragraph_id": "p-61cdbff0a0d311a4-1",
+      "start": 0,
+      "end": 3,
+      "from": "Все",
+      "kind": "ambiguous",
+      "variants": [
+        "Все",
+        "Всё"
+      ],
+      "context": "Все знали, на кого он указывает. Участники игры "
+    },
+    {
+      "paragraph": 47,
+      "paragraph_id": "p-c23cf458b1652dc3-1",
+      "start": 289,
+      "end": 292,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": " то, что хотел этот парень? Mo Фан готов был все выдержать и перенести. Он поклялся, что найд"
+    },
+    {
+      "paragraph": 49,
+      "paragraph_id": "p-5353d1010ba8c1f7-1",
+      "start": 126,
+      "end": 131,
+      "from": "данже",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": "конце концов, смерть была обычным явлением в данже, поэтому штраф был намного меньше, чтобы чре"
+    },
+    {
+      "paragraph": 52,
+      "paragraph_id": "p-6080c6ca9b6fc68d-1",
+      "start": 12,
+      "end": 15,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "В это время все спокойно сражались с четвертым боссом. Никто"
+    },
+    {
+      "paragraph": 53,
+      "paragraph_id": "p-fceccbf3cfdd92bf-1",
+      "start": 0,
+      "end": 3,
+      "from": "Тем",
+      "kind": "ambiguous",
+      "variants": [
+        "Тем",
+        "Тём"
+      ],
+      "context": "Тем более, потеря Обмана не сильно повлияла на б"
+    },
+    {
+      "paragraph": 56,
+      "paragraph_id": "p-da6f6ecd2f64b03a-1",
+      "start": 37,
+      "end": 40,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "Обман, словно прибывая в оцепенении, все еще стоял у входа в данж. В это время Мо Фан"
+    },
+    {
+      "paragraph": 57,
+      "paragraph_id": "p-0b13749fb9419990-1",
+      "start": 6,
+      "end": 9,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "Зачем все это? "
+    },
+    {
+      "paragraph": 59,
+      "paragraph_id": "p-a9665a83f9711268-1",
+      "start": 7,
+      "end": 10,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "Мо Фан все еще думал о своем ДПС. "
+    },
+    {
+      "paragraph": 60,
+      "paragraph_id": "p-f07cfce0bbe597cc-1",
+      "start": 22,
+      "end": 31,
+      "from": "четвертую",
+      "kind": "ambiguous",
+      "variants": [
+        "четвертую",
+        "четвёртую"
+      ],
+      "context": "Хотя он не мог видеть четвертую статистику босса, он не думал, что будет бол"
+    },
+    {
+      "paragraph": 65,
+      "paragraph_id": "p-2d424928a86a2f48-1",
+      "start": 91,
+      "end": 94,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": ". Приподнятые брови, веселый смех в глазах - все говорило о том, что он был несказанно счастл"
+    },
+    {
+      "paragraph": 66,
+      "paragraph_id": "p-cec15f2c3f3ce1f1-1",
+      "start": 56,
+      "end": 59,
+      "from": "чем",
+      "kind": "ambiguous",
+      "variants": [
+        "чем",
+        "чём"
+      ],
+      "context": "ог дольше оглядываться. Почему его ДПС ниже, чем у них? Что он делал не так? "
+    },
+    {
+      "paragraph": 67,
+      "paragraph_id": "p-dbcfc7acdf5cbd19-1",
+      "start": 182,
+      "end": 185,
+      "from": "чем",
+      "kind": "ambiguous",
+      "variants": [
+        "чем",
+        "чём"
+      ],
+      "context": "ьше усилий на поиск проблемы самостоятельно, чем обратится с вопросом к этому человеку. "
+    },
+    {
+      "paragraph": 68,
+      "paragraph_id": "p-6f2e87d5a65b6d78-1",
+      "start": 0,
+      "end": 3,
+      "from": "Все",
+      "kind": "ambiguous",
+      "variants": [
+        "Все",
+        "Всё"
+      ],
+      "context": "Все продолжали зачистку данжа. Мо Фан начал прос"
+    },
+    {
+      "paragraph": 71,
+      "paragraph_id": "p-6c58d4a4eeec14b5-1",
+      "start": 105,
+      "end": 113,
+      "from": "Лаунчеру",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": ". Даже несмотря на то, что он также проиграл Лаунчеру Восход Солнца Ву Чена, разница была не такой"
+    },
+    {
+      "paragraph": 74,
+      "paragraph_id": "p-00448c6a39db7a62-1",
+      "start": 150,
+      "end": 153,
+      "from": "чем",
+      "kind": "ambiguous",
+      "variants": [
+        "чем",
+        "чём"
+      ],
+      "context": "Данж для десяти игроков был намного сложнее, чем данж для пяти игроков. "
+    },
+    {
+      "paragraph": 75,
+      "paragraph_id": "p-664b99d250b84ca4-1",
+      "start": 20,
+      "end": 25,
+      "from": "данже",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": "Но как же другие? В данже для десяти игроков не только не упал их ДПС,"
+    }
+  ],
+  "attribution_paragraphs": 9
+}

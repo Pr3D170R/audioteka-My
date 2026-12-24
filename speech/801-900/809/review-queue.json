@@ -1,0 +1,334 @@
+{
+  "status": "pending",
+  "yo_issues": [
+    {
+      "paragraph": 1,
+      "paragraph_id": "p-eec3c9620a4992a3-1",
+      "start": 189,
+      "end": 192,
+      "from": "Тем",
+      "kind": "ambiguous",
+      "variants": [
+        "Тем",
+        "Тём"
+      ],
+      "context": "ром туре определенно не была благословением. Тем не менее немногие сожалели. Вместо этого на "
+    },
+    {
+      "paragraph": 2,
+      "paragraph_id": "p-91bceb3cd3077955-1",
+      "start": 146,
+      "end": 149,
+      "from": "Все",
+      "kind": "ambiguous",
+      "variants": [
+        "Все",
+        "Всё"
+      ],
+      "context": "де, опасаясь, что это повлияет на их эмоции. Все усердно работали над тем, чтобы ознакомиться"
+    },
+    {
+      "paragraph": 2,
+      "paragraph_id": "p-91bceb3cd3077955-1",
+      "start": 171,
+      "end": 174,
+      "from": "тем",
+      "kind": "ambiguous",
+      "variants": [
+        "тем",
+        "тём"
+      ],
+      "context": "лияет на их эмоции. Все усердно работали над тем, чтобы ознакомиться с новым набором оборудов"
+    },
+    {
+      "paragraph": 3,
+      "paragraph_id": "p-7a2007863d3ceea3-1",
+      "start": 251,
+      "end": 254,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "видели Счастливых как злодеев. В этот момент все они были сторонниками команды Вечности, кото"
+    },
+    {
+      "paragraph": 4,
+      "paragraph_id": "p-4d6122d71922ce1d-1",
+      "start": 0,
+      "end": 3,
+      "from": "Все",
+      "kind": "ambiguous",
+      "variants": [
+        "Все",
+        "Всё"
+      ],
+      "context": "Все в Соревновательной Лиге автоматически провер"
+    },
+    {
+      "paragraph": 10,
+      "paragraph_id": "p-6f3138fa84a797c4-1",
+      "start": 63,
+      "end": 66,
+      "from": "лет",
+      "kind": "ambiguous",
+      "variants": [
+        "лет",
+        "лёт"
+      ],
+      "context": "це-капитаном команды Вечность в течение трех лет работы в Альянсе. Персонаж, которым он польз"
+    },
+    {
+      "paragraph": 12,
+      "paragraph_id": "p-2d8b6ae385cd4135-1",
+      "start": 167,
+      "end": 170,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "лся, если первоначальный капитан команды был все еще там. Если Ву Чэнь был назначен капитаном"
+    },
+    {
+      "paragraph": 12,
+      "paragraph_id": "p-2d8b6ae385cd4135-1",
+      "start": 307,
+      "end": 317,
+      "from": "Квентинкин",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": "оманды, основной игрок и владелец заклинания Квентинкин, Юй Хунлиан уже не был в команде."
+    },
+    {
+      "paragraph": 14,
+      "paragraph_id": "p-5b48625c5590af20-1",
+      "start": 236,
+      "end": 239,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": " личностью, как Танг Ро, может на самом деле все испортить, пока он думает о том, как бы сдел"
+    },
+    {
+      "paragraph": 16,
+      "paragraph_id": "p-24f3b184a2aa77e0-1",
+      "start": 71,
+      "end": 81,
+      "from": "Риверсайда",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": "цену, была показана выбранная карта: Веранда Риверсайда. Матч начнется, как только два игрока нажмут"
+    },
+    {
+      "paragraph": 23,
+      "paragraph_id": "p-d752c74e6a8b803d-1",
+      "start": 8,
+      "end": 17,
+      "from": "Риверсайд",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": "Веранда Риверсайд была частично водной картой. Разница между п"
+    },
+    {
+      "paragraph": 26,
+      "paragraph_id": "p-3c8477216923e134-1",
+      "start": 26,
+      "end": 29,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "Булочка не мог обдумывать все это. Как только матч начался, его персонаж б"
+    },
+    {
+      "paragraph": 28,
+      "paragraph_id": "p-e3ac1ac0b98c2b23-1",
+      "start": 8,
+      "end": 11,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "Ву Чэнь все еще оставался спокойным. Во время движения о"
+    },
+    {
+      "paragraph": 28,
+      "paragraph_id": "p-e3ac1ac0b98c2b23-1",
+      "start": 280,
+      "end": 288,
+      "from": "Лаунчеры",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": "азон атаки среди всех классов. В результате, Лаунчеры обычно первыми делали ход, особенно при стол"
+    },
+    {
+      "paragraph": 30,
+      "paragraph_id": "p-17ddfad67df12355-1",
+      "start": 34,
+      "end": 37,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "Расстояние между ними становилось все меньше и меньше. Его мышь уже нацелилась на "
+    },
+    {
+      "paragraph": 37,
+      "paragraph_id": "p-de630b85409a1c3b-1",
+      "start": 52,
+      "end": 55,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "ьтате расстояние между двумя сторонами стало все увеличиваться и увеличиваться..."
+    },
+    {
+      "paragraph": 39,
+      "paragraph_id": "p-5acf48c66fc7de7a-1",
+      "start": 180,
+      "end": 188,
+      "from": "Лаунчеры",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": "таковать, этот матч также не может засчитан. Лаунчеры имели больший радиус действия. Разве он не п"
+    },
+    {
+      "paragraph": 55,
+      "paragraph_id": "p-3ef29b928001a4c4-1",
+      "start": 7,
+      "end": 10,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": " - Это все твоя вина... - Чэнь Го посмотрел на Е Сю. - "
+    },
+    {
+      "paragraph": 56,
+      "paragraph_id": "p-d9e7ca1726eca78a-1",
+      "start": 3,
+      "end": 6,
+      "from": "Все",
+      "kind": "ambiguous",
+      "variants": [
+        "Все",
+        "Всё"
+      ],
+      "context": " - Все кончено... Тск... - Е Сю тоже стало жаль."
+    },
+    {
+      "paragraph": 58,
+      "paragraph_id": "p-8b90975fd44b9724-1",
+      "start": 16,
+      "end": 19,
+      "from": "чем",
+      "kind": "ambiguous",
+      "variants": [
+        "чем",
+        "чём"
+      ],
+      "context": "1. Я не знаю, о чем тут речь, в анлейте стоит Point, возможность"
+    },
+    {
+      "paragraph": 58,
+      "paragraph_id": "p-8b90975fd44b9724-1",
+      "start": 32,
+      "end": 39,
+      "from": "анлейте",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": "1. Я не знаю, о чем тут речь, в анлейте стоит Point, возможность перевода - наконечн"
+    },
+    {
+      "paragraph": 64,
+      "paragraph_id": "p-8835ae8505e01c3f-1",
+      "start": 23,
+      "end": 28,
+      "from": "самое",
+      "kind": "ambiguous",
+      "variants": [
+        "самое",
+        "самоё"
+      ],
+      "context": "Риофундокусари - то же самое, но с двумя грузиками."
+    },
+    {
+      "paragraph": 66,
+      "paragraph_id": "p-6bc51ba4d6422fc5-1",
+      "start": 40,
+      "end": 54,
+      "from": "четырехгранный",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": "Синкакусуй - пирамидообразный трех- или четырехгранный грузик."
+    },
+    {
+      "paragraph": 67,
+      "paragraph_id": "p-72985b34d80eb99b-1",
+      "start": 12,
+      "end": 24,
+      "from": "шестигранный",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": "Рокакусуй - шестигранный грузик."
+    },
+    {
+      "paragraph": 70,
+      "paragraph_id": "p-0b76d1348fa9b328-1",
+      "start": 0,
+      "end": 9,
+      "from": "Надекакку",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": "Надекакку - прямоуольные звенья цепи."
+    },
+    {
+      "paragraph": 70,
+      "paragraph_id": "p-0b76d1348fa9b328-1",
+      "start": 12,
+      "end": 24,
+      "from": "прямоуольные",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": "Надекакку - прямоуольные звенья цепи."
+    },
+    {
+      "paragraph": 72,
+      "paragraph_id": "p-f8ec43ee415d2d96-1",
+      "start": 11,
+      "end": 25,
+      "from": "коконообразные",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": "Маюгатта - коконообразные звенья цепи."
+    },
+    {
+      "paragraph": 73,
+      "paragraph_id": "p-e991142d80a44e14-1",
+      "start": 0,
+      "end": 9,
+      "from": "Даенгатта",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": "Даенгатта - овальные звенья цепи."
+    }
+  ],
+  "attribution_paragraphs": 9
+}

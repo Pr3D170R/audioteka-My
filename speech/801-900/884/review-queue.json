@@ -1,0 +1,341 @@
+{
+  "status": "pending",
+  "yo_issues": [
+    {
+      "paragraph": 14,
+      "paragraph_id": "p-2a9deaa171b9337d-1",
+      "start": 65,
+      "end": 68,
+      "from": "нее",
+      "kind": "ambiguous",
+      "variants": [
+        "нее",
+        "неё"
+      ],
+      "context": " Го почувствовала волнение. На самом деле, у нее не было никакой информации, чтобы дать ему. "
+    },
+    {
+      "paragraph": 14,
+      "paragraph_id": "p-2a9deaa171b9337d-1",
+      "start": 206,
+      "end": 212,
+      "from": "Хианем",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": "а на себя инициативу, чтобы связаться с Чанг Хианем, но возвращение Е Цю... Чень Го не была увер"
+    },
+    {
+      "paragraph": 18,
+      "paragraph_id": "p-ddfedad5d95c3fcb-1",
+      "start": 101,
+      "end": 108,
+      "from": "узнаете",
+      "kind": "ambiguous",
+      "variants": [
+        "узнаете",
+        "узнаёте"
+      ],
+      "context": "вил его дальше. Другая сторона ответила: «Вы узнаете, когда придёт время.»"
+    },
+    {
+      "paragraph": 23,
+      "paragraph_id": "p-61117f58d3190a2a-1",
+      "start": 98,
+      "end": 102,
+      "from": "тему",
+      "kind": "ambiguous",
+      "variants": [
+        "тему",
+        "тёму"
+      ],
+      "context": "а то, что он не поднимал вопроса, он раскрыл тему их разговора. Теперь ему нужно было увидеть,"
+    },
+    {
+      "paragraph": 31,
+      "paragraph_id": "p-3e59a552fe721e7a-1",
+      "start": 2,
+      "end": 5,
+      "from": "Все",
+      "kind": "ambiguous",
+      "variants": [
+        "Все",
+        "Всё"
+      ],
+      "context": "– Все надеются, что этот день скоро наступит, – пр"
+    },
+    {
+      "paragraph": 35,
+      "paragraph_id": "p-12478535f3605dfe-1",
+      "start": 40,
+      "end": 43,
+      "from": "чем",
+      "kind": "ambiguous",
+      "variants": [
+        "чем",
+        "чём"
+      ],
+      "context": "– Это… Я должна спросить у него прежде, чем смогу дать ответ, – сказала Чень Го."
+    },
+    {
+      "paragraph": 36,
+      "paragraph_id": "p-3d5b9b04ee7c86fc-1",
+      "start": 283,
+      "end": 286,
+      "from": "лет",
+      "kind": "ambiguous",
+      "variants": [
+        "лет",
+        "лёт"
+      ],
+      "context": " что его старший Цао Гаучэн в течении восьми лет отчитывался о Великолепной Эре, но интервью "
+    },
+    {
+      "paragraph": 40,
+      "paragraph_id": "p-95f6f6d2c44584fc-1",
+      "start": 66,
+      "end": 69,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "Чень Го не спешила спрашивать. В этот момент все в Счастливом кафе, вероятно, еще спали! Чень"
+    },
+    {
+      "paragraph": 45,
+      "paragraph_id": "p-28486eebc61325c9-1",
+      "start": 34,
+      "end": 37,
+      "from": "лет",
+      "kind": "ambiguous",
+      "variants": [
+        "лет",
+        "лёт"
+      ],
+      "context": "Его чувства были сложными. Восемь лет. Как ближайший репортер к Е Цю, самое лучшее"
+    },
+    {
+      "paragraph": 45,
+      "paragraph_id": "p-28486eebc61325c9-1",
+      "start": 70,
+      "end": 75,
+      "from": "самое",
+      "kind": "ambiguous",
+      "variants": [
+        "самое",
+        "самоё"
+      ],
+      "context": ". Восемь лет. Как ближайший репортер к Е Цю, самое лучшее, что он смог получить, это интервью в"
+    },
+    {
+      "paragraph": 52,
+      "paragraph_id": "p-38294ba2710486c5-1",
+      "start": 56,
+      "end": 59,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "не знал об особом настроении Цао Гаучэна. Он все еще был в восторге от проверки местонахожден"
+    },
+    {
+      "paragraph": 54,
+      "paragraph_id": "p-1a7210408dab73ca-1",
+      "start": 6,
+      "end": 9,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "Когда все встали, был уже поздний вечер. Они не спали "
+    },
+    {
+      "paragraph": 55,
+      "paragraph_id": "p-0f1461b1a8eb2df1-1",
+      "start": 12,
+      "end": 15,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "Помыв руки, все пошли в тренировочную комнату один за другим"
+    },
+    {
+      "paragraph": 56,
+      "paragraph_id": "p-ad3addf2af0f9889-1",
+      "start": 19,
+      "end": 22,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "После входа в игру все подсознательно отправились проверять записи "
+    },
+    {
+      "paragraph": 57,
+      "paragraph_id": "p-bc9d59dc12360ccb-1",
+      "start": 27,
+      "end": 30,
+      "from": "Все",
+      "kind": "ambiguous",
+      "variants": [
+        "Все",
+        "Всё"
+      ],
+      "context": "Перерыв еще не закончился. Все оставшиеся первые убийства для двадцати игро"
+    },
+    {
+      "paragraph": 58,
+      "paragraph_id": "p-1e5b420ee6d59b7e-1",
+      "start": 79,
+      "end": 82,
+      "from": "чем",
+      "kind": "ambiguous",
+      "variants": [
+        "чем",
+        "чём"
+      ],
+      "context": "и человек можно запускать больше раз в день, чем для десяти. Эти команды будут проходить их с"
+    },
+    {
+      "paragraph": 58,
+      "paragraph_id": "p-1e5b420ee6d59b7e-1",
+      "start": 202,
+      "end": 205,
+      "from": "нем",
+      "kind": "ambiguous",
+      "variants": [
+        "нем",
+        "нём"
+      ],
+      "context": "крытого босса, они, очевидно, позаботились о нем."
+    },
+    {
+      "paragraph": 61,
+      "paragraph_id": "p-a6aa307262927edd-1",
+      "start": 130,
+      "end": 133,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "ускали подземелья. Как они могли не взять их все?"
+    },
+    {
+      "paragraph": 74,
+      "paragraph_id": "p-c21613eb7d859840-1",
+      "start": 2,
+      "end": 6,
+      "from": "Черт",
+      "kind": "ambiguous",
+      "variants": [
+        "Черт",
+        "Чёрт"
+      ],
+      "context": "– Черт, не говорите глупости. Это было бы слишком с"
+    },
+    {
+      "paragraph": 77,
+      "paragraph_id": "p-bcc4aefe54803a20-1",
+      "start": 6,
+      "end": 9,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "Когда все увидели имя, на мгновение все замолчали."
+    },
+    {
+      "paragraph": 77,
+      "paragraph_id": "p-bcc4aefe54803a20-1",
+      "start": 36,
+      "end": 39,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "Когда все увидели имя, на мгновение все замолчали."
+    },
+    {
+      "paragraph": 79,
+      "paragraph_id": "p-594dff5efa68c842-1",
+      "start": 0,
+      "end": 3,
+      "from": "Все",
+      "kind": "ambiguous",
+      "variants": [
+        "Все",
+        "Всё"
+      ],
+      "context": "Все знали, что человек, играющий за Мрачного Лор"
+    },
+    {
+      "paragraph": 82,
+      "paragraph_id": "p-f0541627f877136a-1",
+      "start": 94,
+      "end": 97,
+      "from": "чем",
+      "kind": "ambiguous",
+      "variants": [
+        "чем",
+        "чём"
+      ],
+      "context": "подземельях. С точки зрения опыта, это хуже, чем бегать по подземельям 70-го уровня, – ответи"
+    },
+    {
+      "paragraph": 87,
+      "paragraph_id": "p-6e12fd6c78465659-1",
+      "start": 2,
+      "end": 6,
+      "from": "Черт",
+      "kind": "ambiguous",
+      "variants": [
+        "Черт",
+        "Чёрт"
+      ],
+      "context": "– Черт, мы, наконец, сможем получить больше очков н"
+    },
+    {
+      "paragraph": 89,
+      "paragraph_id": "p-a0a8cf37787aa0f1-1",
+      "start": 44,
+      "end": 53,
+      "from": "обыденное",
+      "kind": "ambiguous",
+      "variants": [
+        "обыденное",
+        "обыдённое"
+      ],
+      "context": "Разговор снова переключился на что-то более обыденное. Более нормальные темы заставили игроков, ко"
+    },
+    {
+      "paragraph": 89,
+      "paragraph_id": "p-a0a8cf37787aa0f1-1",
+      "start": 72,
+      "end": 76,
+      "from": "темы",
+      "kind": "ambiguous",
+      "variants": [
+        "темы",
+        "тёмы"
+      ],
+      "context": " на что-то более обыденное. Более нормальные темы заставили игроков, которые обычно сражались "
+    }
+  ],
+  "attribution_paragraphs": 55
+}

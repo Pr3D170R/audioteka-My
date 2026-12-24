@@ -1,0 +1,12 @@
+{
+  "verified_chapters": 100,
+  "duration_seconds": 64664.727041666665,
+  "checks": [
+    "all_mp3_sha256",
+    "all_cue_text_and_roles",
+    "all_full_decode_evidence",
+    "fresh_full_decode_900",
+    "local_http_page_and_900"
+  ],
+  "listening_review": "pending"
+}

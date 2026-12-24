@@ -1,0 +1,509 @@
+{
+  "status": "pending",
+  "yo_issues": [
+    {
+      "paragraph": 2,
+      "paragraph_id": "p-c9190ce7468582f6-1",
+      "start": 189,
+      "end": 192,
+      "from": "чем",
+      "kind": "ambiguous",
+      "variants": [
+        "чем",
+        "чём"
+      ],
+      "context": "ный звук, который издавали парни, тяжело над чем-то вздыхая. "
+    },
+    {
+      "paragraph": 3,
+      "paragraph_id": "p-9fed14a6b6ea19a9-1",
+      "start": 32,
+      "end": 35,
+      "from": "чем",
+      "kind": "ambiguous",
+      "variants": [
+        "чем",
+        "чём"
+      ],
+      "context": "Е Сю замер на мгновение, прежде чем понял, что произошло. "
+    },
+    {
+      "paragraph": 4,
+      "paragraph_id": "p-5eb8a806951d6829-1",
+      "start": 43,
+      "end": 48,
+      "from": "данже",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": "Команда Вэй Чэня уже убила первого босса в данже, но системного объявления не было. Неудивите"
+    },
+    {
+      "paragraph": 7,
+      "paragraph_id": "p-4d09a5bda161c1de-1",
+      "start": 216,
+      "end": 219,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": " неудачи: - На самом деле, нам даже не нужны все эти примочки в виде наушников и микрофонов. "
+    },
+    {
+      "paragraph": 8,
+      "paragraph_id": "p-f025f7ad35a9a6f3-1",
+      "start": 61,
+      "end": 64,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "то, действительно, было так. В конце концов, все сидели в одной комнате, поэтому они могли пр"
+    },
+    {
+      "paragraph": 9,
+      "paragraph_id": "p-3da7085379f95a86-1",
+      "start": 6,
+      "end": 9,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "Затем все сняли наушники. Группа Вэй Чэня уже перешла "
+    },
+    {
+      "paragraph": 10,
+      "paragraph_id": "p-d80e2d1ea5adb39e-1",
+      "start": 67,
+      "end": 70,
+      "from": "тем",
+      "kind": "ambiguous",
+      "variants": [
+        "тем",
+        "тём"
+      ],
+      "context": "ец, был на приемлемом уровне, по сравнению с тем, каким он был в Блокированном Горном Укрытии"
+    },
+    {
+      "paragraph": 10,
+      "paragraph_id": "p-d80e2d1ea5adb39e-1",
+      "start": 123,
+      "end": 126,
+      "from": "Тем",
+      "kind": "ambiguous",
+      "variants": [
+        "Тем",
+        "Тём"
+      ],
+      "context": "он был в Блокированном Горном Укрытии Воров. Тем не менее, Мо Фан был все еще недоволен своим"
+    },
+    {
+      "paragraph": 10,
+      "paragraph_id": "p-d80e2d1ea5adb39e-1",
+      "start": 148,
+      "end": 151,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "рном Укрытии Воров. Тем не менее, Мо Фан был все еще недоволен своим показателем, потому что "
+    },
+    {
+      "paragraph": 11,
+      "paragraph_id": "p-429f5c7ae249fd6e-1",
+      "start": 29,
+      "end": 32,
+      "from": "чем",
+      "kind": "ambiguous",
+      "variants": [
+        "чем",
+        "чём"
+      ],
+      "context": "ДПС Обмана был немного хуже, чем Восхода Солнца, но не так уж и сильно. Тем н"
+    },
+    {
+      "paragraph": 11,
+      "paragraph_id": "p-429f5c7ae249fd6e-1",
+      "start": 72,
+      "end": 75,
+      "from": "Тем",
+      "kind": "ambiguous",
+      "variants": [
+        "Тем",
+        "Тём"
+      ],
+      "context": ", чем Восхода Солнца, но не так уж и сильно. Тем не менее, ДПС Парной Булочки, который следов"
+    },
+    {
+      "paragraph": 11,
+      "paragraph_id": "p-429f5c7ae249fd6e-1",
+      "start": 251,
+      "end": 254,
+      "from": "нее",
+      "kind": "ambiguous",
+      "variants": [
+        "нее",
+        "неё"
+      ],
+      "context": "асстоянии от них. Мо Фан не стал смотреть на нее, хотя в его глазах Чень Го даже не считалась"
+    },
+    {
+      "paragraph": 14,
+      "paragraph_id": "p-23877f4cc82f5fb7-1",
+      "start": 29,
+      "end": 32,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "При виде такого безразличия, все воодушевление Мо Фана полностью пропало. "
+    },
+    {
+      "paragraph": 19,
+      "paragraph_id": "p-f1baa6ebc7db53b5-1",
+      "start": 23,
+      "end": 29,
+      "from": "данжей",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": "В отличие от командных данжей, которые часто позволяли персонажам лишь оди"
+    },
+    {
+      "paragraph": 20,
+      "paragraph_id": "p-e780f84aed35b814-1",
+      "start": 0,
+      "end": 3,
+      "from": "Все",
+      "kind": "ambiguous",
+      "variants": [
+        "Все",
+        "Всё"
+      ],
+      "context": "Все игроки в мировом чате восхищались этим, и не"
+    },
+    {
+      "paragraph": 20,
+      "paragraph_id": "p-e780f84aed35b814-1",
+      "start": 145,
+      "end": 160,
+      "from": "показушничество",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": "лидеры клубных гильдий. Разве это не простое показушничество? Три Первых Прохождения были связаны с гильд"
+    },
+    {
+      "paragraph": 21,
+      "paragraph_id": "p-f13e4fad0a072246-1",
+      "start": 105,
+      "end": 111,
+      "from": "данжей",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": "бору своих наград за Первые Прохождения двух данжей, Вэй Чэнь заставил Е Сю нервно курить в стор"
+    },
+    {
+      "paragraph": 21,
+      "paragraph_id": "p-f13e4fad0a072246-1",
+      "start": 208,
+      "end": 211,
+      "from": "чем",
+      "kind": "ambiguous",
+      "variants": [
+        "чем",
+        "чём"
+      ],
+      "context": "огда их награды оказались значительно лучше, чем у его команды. "
+    },
+    {
+      "paragraph": 22,
+      "paragraph_id": "p-20bf32dad5c5881d-1",
+      "start": 45,
+      "end": 49,
+      "from": "всем",
+      "kind": "ambiguous",
+      "variants": [
+        "всем",
+        "всём"
+      ],
+      "context": "- Хахахахахаха! - Вэй Чэнь со смехом показал всем полученную награду за Первое Прохождение. "
+    },
+    {
+      "paragraph": 23,
+      "paragraph_id": "p-e8a3bb1d08f29956-1",
+      "start": 191,
+      "end": 194,
+      "from": "чем",
+      "kind": "ambiguous",
+      "variants": [
+        "чем",
+        "чём"
+      ],
+      "context": "ьку именно оружие было гораздо более ценным, чем другие части снаряжения. "
+    },
+    {
+      "paragraph": 28,
+      "paragraph_id": "p-685acb648edb45c6-1",
+      "start": 11,
+      "end": 25,
+      "from": "трехпроцентный",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": "Шип Крови: трехпроцентный шанс нанести удар Шипом Крови с эффектом уме"
+    },
+    {
+      "paragraph": 32,
+      "paragraph_id": "p-1a77ae779f089b2f-1",
+      "start": 372,
+      "end": 375,
+      "from": "чем",
+      "kind": "ambiguous",
+      "variants": [
+        "чем",
+        "чём"
+      ],
+      "context": "оторое время босс уже давно потеряет больше, чем жалкий процент от своего здоровья - и эффект"
+    },
+    {
+      "paragraph": 36,
+      "paragraph_id": "p-902d80a6983a4cc3-1",
+      "start": 15,
+      "end": 18,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "- Хм, если это все так... - Вэй Чэнь пребывал в небольших сомне"
+    },
+    {
+      "paragraph": 40,
+      "paragraph_id": "p-80c63e584c65e938-1",
+      "start": 145,
+      "end": 151,
+      "from": "данжей",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": "были несравнимы с вознаграждениями командных данжей. Блокированное Горное Укрытие Воров предоста"
+    },
+    {
+      "paragraph": 40,
+      "paragraph_id": "p-80c63e584c65e938-1",
+      "start": 476,
+      "end": 481,
+      "from": "данже",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": "Первое Убийство отдельного босса в командном данже. "
+    },
+    {
+      "paragraph": 42,
+      "paragraph_id": "p-a31afca13897d7b9-1",
+      "start": 51,
+      "end": 55,
+      "from": "Небо",
+      "kind": "ambiguous",
+      "variants": [
+        "Небо",
+        "Нёбо"
+      ],
+      "context": "ение оранжевого качества: Безоблачное Лунное Небо."
+    },
+    {
+      "paragraph": 45,
+      "paragraph_id": "p-d53d42ad7298f069-1",
+      "start": 19,
+      "end": 23,
+      "from": "Небо",
+      "kind": "ambiguous",
+      "variants": [
+        "Небо",
+        "Нёбо"
+      ],
+      "context": "Безоблачное Лунное Небо было копьем, и в команде Счастья именно Мягк"
+    },
+    {
+      "paragraph": 46,
+      "paragraph_id": "p-e5c5502db7d91cec-1",
+      "start": 19,
+      "end": 23,
+      "from": "Небо",
+      "kind": "ambiguous",
+      "variants": [
+        "Небо",
+        "Нёбо"
+      ],
+      "context": "Безоблачное Лунное Небо. "
+    },
+    {
+      "paragraph": 55,
+      "paragraph_id": "p-e5e76367c93cfbb3-1",
+      "start": 67,
+      "end": 81,
+      "from": "пятипроцентный",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": " при атаке с помощью Истребления существовал пятипроцентный шанс, что создастся дополнительный одноэлеме"
+    },
+    {
+      "paragraph": 55,
+      "paragraph_id": "p-e5e76367c93cfbb3-1",
+      "start": 117,
+      "end": 131,
+      "from": "одноэлементный",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": "роцентный шанс, что создастся дополнительный одноэлементный чэйсер и сразу же попадет в цель, нанося бро"
+    },
+    {
+      "paragraph": 55,
+      "paragraph_id": "p-e5e76367c93cfbb3-1",
+      "start": 132,
+      "end": 138,
+      "from": "чэйсер",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": " что создастся дополнительный одноэлементный чэйсер и сразу же попадет в цель, нанося бронебойны"
+    },
+    {
+      "paragraph": 56,
+      "paragraph_id": "p-c40548b42c8544db-1",
+      "start": 68,
+      "end": 73,
+      "from": "копье",
+      "kind": "ambiguous",
+      "variants": [
+        "копье",
+        "копьё"
+      ],
+      "context": "ом скорости атаки, равным трем единицам, это копье было быстрее в сравнении с самым медленным, "
+    },
+    {
+      "paragraph": 57,
+      "paragraph_id": "p-0f23e3ac4b71aa38-1",
+      "start": 107,
+      "end": 111,
+      "from": "Небо",
+      "kind": "ambiguous",
+      "variants": [
+        "Небо",
+        "Нёбо"
+      ],
+      "context": "распространены на копьях. Безоблачное Лунное Небо имело характеристику, которую заслуживало ег"
+    },
+    {
+      "paragraph": 57,
+      "paragraph_id": "p-0f23e3ac4b71aa38-1",
+      "start": 598,
+      "end": 606,
+      "from": "уменьшен",
+      "kind": "ambiguous",
+      "variants": [
+        "уменьшен",
+        "уменьшён"
+      ],
+      "context": "чивость к Свету, то ущерб был бы значительно уменьшен. Лед и Огонь не влияли непосредственно на ат"
+    },
+    {
+      "paragraph": 57,
+      "paragraph_id": "p-0f23e3ac4b71aa38-1",
+      "start": 709,
+      "end": 712,
+      "from": "чем",
+      "kind": "ambiguous",
+      "variants": [
+        "чем",
+        "чём"
+      ],
+      "context": "о урон от элементной атаки был немного выше, чем урон от не элементной атаки. В целом, оружие"
+    },
+    {
+      "paragraph": 59,
+      "paragraph_id": "p-45bc2043a29694ef-1",
+      "start": 28,
+      "end": 32,
+      "from": "Небо",
+      "kind": "ambiguous",
+      "variants": [
+        "Небо",
+        "Нёбо"
+      ],
+      "context": "В целом, Безоблачное Лунное Небо не был таким привлекательным, как Тигриная П"
+    },
+    {
+      "paragraph": 59,
+      "paragraph_id": "p-45bc2043a29694ef-1",
+      "start": 196,
+      "end": 199,
+      "from": "чем",
+      "kind": "ambiguous",
+      "variants": [
+        "чем",
+        "чём"
+      ],
+      "context": "хорошим бонусом, и даже Элемент Света не был чем-то, что могло бы навредить своему владельцу."
+    },
+    {
+      "paragraph": 62,
+      "paragraph_id": "p-cb8ab0e3bb8b7426-1",
+      "start": 101,
+      "end": 104,
+      "from": "Тем",
+      "kind": "ambiguous",
+      "variants": [
+        "Тем",
+        "Тём"
+      ],
+      "context": "Барьерных Горах был данж для десяти игроков. Тем не менее, все теперь знали, что в других тре"
+    },
+    {
+      "paragraph": 62,
+      "paragraph_id": "p-cb8ab0e3bb8b7426-1",
+      "start": 115,
+      "end": 118,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "х был данж для десяти игроков. Тем не менее, все теперь знали, что в других трех областях, ко"
+    },
+    {
+      "paragraph": 63,
+      "paragraph_id": "p-b58ed8aac1f62092-1",
+      "start": 0,
+      "end": 3,
+      "from": "Все",
+      "kind": "ambiguous",
+      "variants": [
+        "Все",
+        "Всё"
+      ],
+      "context": "Все готовились к забегу в данж для десяти игроко"
+    },
+    {
+      "paragraph": 63,
+      "paragraph_id": "p-b58ed8aac1f62092-1",
+      "start": 202,
+      "end": 207,
+      "from": "самое",
+      "kind": "ambiguous",
+      "variants": [
+        "самое",
+        "самоё"
+      ],
+      "context": "о, но его ДПС был на значительном уровне. Но самое худшее было то, что Е Сю вообще не говорил о"
+    }
+  ],
+  "attribution_paragraphs": 19
+}

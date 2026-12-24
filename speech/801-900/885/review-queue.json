@@ -1,0 +1,397 @@
+{
+  "status": "pending",
+  "yo_issues": [
+    {
+      "paragraph": 3,
+      "paragraph_id": "p-47d4e58f61c42e43-1",
+      "start": 42,
+      "end": 46,
+      "from": "моем",
+      "kind": "ambiguous",
+      "variants": [
+        "моем",
+        "моём"
+      ],
+      "context": "– Но сейчас нет необходимости объявлять о моем возвращении. В любом случае, я не смогу прис"
+    },
+    {
+      "paragraph": 3,
+      "paragraph_id": "p-47d4e58f61c42e43-1",
+      "start": 175,
+      "end": 179,
+      "from": "лета",
+      "kind": "ambiguous",
+      "variants": [
+        "лета",
+        "лёта"
+      ],
+      "context": "ом сезоне. Мне нужно подождать до следующего лета, – сказал Е Сю."
+    },
+    {
+      "paragraph": 5,
+      "paragraph_id": "p-920ef7bb74463d84-1",
+      "start": 185,
+      "end": 188,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "отерял надежду на получение интервью с Е Цю, все те, у кого была заинтересованность в новостя"
+    },
+    {
+      "paragraph": 6,
+      "paragraph_id": "p-11f6a1a3d902c1f3-1",
+      "start": 355,
+      "end": 358,
+      "from": "Все",
+      "kind": "ambiguous",
+      "variants": [
+        "Все",
+        "Всё"
+      ],
+      "context": "вновательной лиге только удвоила имидж Е Цю. Все это было причиной того, что многие люди след"
+    },
+    {
+      "paragraph": 7,
+      "paragraph_id": "p-949e2121a4c2a93f-1",
+      "start": 13,
+      "end": 16,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "К сожалению, все ждали сегодня зря. Никаких известий о том, ч"
+    },
+    {
+      "paragraph": 7,
+      "paragraph_id": "p-949e2121a4c2a93f-1",
+      "start": 124,
+      "end": 127,
+      "from": "Все",
+      "kind": "ambiguous",
+      "variants": [
+        "Все",
+        "Всё"
+      ],
+      "context": "з отставки, не появились ни на одном канале. Все остальное было всего лишь бесконечными догад"
+    },
+    {
+      "paragraph": 9,
+      "paragraph_id": "p-110f07f592828e4b-1",
+      "start": 415,
+      "end": 419,
+      "from": "всем",
+      "kind": "ambiguous",
+      "variants": [
+        "всем",
+        "всём"
+      ],
+      "context": " решения этой проблемы. Он косвенно напомнил всем, что если интервьюер задаст любые, связанные"
+    },
+    {
+      "paragraph": 12,
+      "paragraph_id": "p-b6492a5bdaf74603-1",
+      "start": 11,
+      "end": 14,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "Когда Е Цю все еще был здесь, никто бы никогда не подумал, "
+    },
+    {
+      "paragraph": 13,
+      "paragraph_id": "p-4ca40094e5577c4c-1",
+      "start": 30,
+      "end": 33,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "Но сейчас? В то время как она все еще серьезно относилась к своим матчам, пред"
+    },
+    {
+      "paragraph": 14,
+      "paragraph_id": "p-88d563892e099a0c-1",
+      "start": 78,
+      "end": 82,
+      "from": "Ехуй",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": " отвращения к Великолепной Эре. Сун Сян, Чен Ехуй, Цуй Ли и Тао Сюан натолкнулись на ее отказы"
+    },
+    {
+      "paragraph": 15,
+      "paragraph_id": "p-72ebc38614f4a824-1",
+      "start": 57,
+      "end": 60,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "я, Цуй Ли терпел ее уже давно. Он становился все менее вежливым с Су Мученг. Цуй Ли очень хор"
+    },
+    {
+      "paragraph": 15,
+      "paragraph_id": "p-72ebc38614f4a824-1",
+      "start": 204,
+      "end": 208,
+      "from": "лета",
+      "kind": "ambiguous",
+      "variants": [
+        "лета",
+        "лёта"
+      ],
+      "context": "переведется и уйдет. На самом деле, в начале лета Великолепная Эра подумывала о том, чтобы отп"
+    },
+    {
+      "paragraph": 15,
+      "paragraph_id": "p-72ebc38614f4a824-1",
+      "start": 343,
+      "end": 346,
+      "from": "нее",
+      "kind": "ambiguous",
+      "variants": [
+        "нее",
+        "неё"
+      ],
+      "context": "чинам это не свершилось. Теперь, взглянув на нее, он понимал, что как только этот сезон закон"
+    },
+    {
+      "paragraph": 16,
+      "paragraph_id": "p-a221e0abb035e234-1",
+      "start": 431,
+      "end": 434,
+      "from": "нее",
+      "kind": "ambiguous",
+      "variants": [
+        "нее",
+        "неё"
+      ],
+      "context": "г соответствовать тому, что Цуй Ли ожидал от нее?"
+    },
+    {
+      "paragraph": 23,
+      "paragraph_id": "p-52e182f2fd291bd6-1",
+      "start": 189,
+      "end": 193,
+      "from": "тема",
+      "kind": "ambiguous",
+      "variants": [
+        "тема",
+        "тёма"
+      ],
+      "context": " Эре, когда он упоминал что-либо о Е Цю, эта тема казалась табу. Казалось, что этот вопрос бро"
+    },
+    {
+      "paragraph": 30,
+      "paragraph_id": "p-986c8c32aff8c919-1",
+      "start": 7,
+      "end": 10,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "Цуй Ли все еще ощущал противоречивость по поводу Су Муч"
+    },
+    {
+      "paragraph": 31,
+      "paragraph_id": "p-592b6c6b19ebdf6d-1",
+      "start": 192,
+      "end": 195,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "ый игрок и очень профессионален. Он посвятил все Славе, соревнованиям. Ты думал, что раз ты т"
+    },
+    {
+      "paragraph": 31,
+      "paragraph_id": "p-592b6c6b19ebdf6d-1",
+      "start": 392,
+      "end": 395,
+      "from": "тем",
+      "kind": "ambiguous",
+      "variants": [
+        "тем",
+        "тём"
+      ],
+      "context": "н соперничает с вами, потому что разочарован тем, что вы, парни, упали так низко, что попали "
+    },
+    {
+      "paragraph": 31,
+      "paragraph_id": "p-592b6c6b19ebdf6d-1",
+      "start": 527,
+      "end": 530,
+      "from": "тем",
+      "kind": "ambiguous",
+      "variants": [
+        "тем",
+        "тём"
+      ],
+      "context": "ам как к противнику не имеет ничего общего с тем, что вы, мальчики, – Великолепная Эра, и это"
+    },
+    {
+      "paragraph": 31,
+      "paragraph_id": "p-592b6c6b19ebdf6d-1",
+      "start": 601,
+      "end": 604,
+      "from": "тем",
+      "kind": "ambiguous",
+      "variants": [
+        "тем",
+        "тём"
+      ],
+      "context": "колепная Эра, и это не имеет ничего общего с тем, что вы, мальчики, вынудили его уйти в отста"
+    },
+    {
+      "paragraph": 32,
+      "paragraph_id": "p-e74efd20648f1131-1",
+      "start": 31,
+      "end": 40,
+      "from": "конференц",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": "Су Мученг поднялась и вышла из конференц-зала."
+    },
+    {
+      "paragraph": 33,
+      "paragraph_id": "p-46699b4b3eb134fb-1",
+      "start": 46,
+      "end": 49,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": " комнате было совершенно тихо. Просто, когда все задавались вопросом, как долго эта тишина пр"
+    },
+    {
+      "paragraph": 37,
+      "paragraph_id": "p-b37af0ac586bb9c1-1",
+      "start": 54,
+      "end": 63,
+      "from": "конференц",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": "я внимания на всех остальных, Цю Фэй покинул конференц-зал. Остальные люди смотрели друг на друга, "
+    },
+    {
+      "paragraph": 40,
+      "paragraph_id": "p-6b802a5d64cf3dc2-1",
+      "start": 0,
+      "end": 4,
+      "from": "Черт",
+      "kind": "ambiguous",
+      "variants": [
+        "Черт",
+        "Чёрт"
+      ],
+      "context": "Черт! Каждый стукнул себя по лбу. Бро, я думаю, т"
+    },
+    {
+      "paragraph": 43,
+      "paragraph_id": "p-e41ec3a2d8e9bbf3-1",
+      "start": 16,
+      "end": 19,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "– Хорошо, тогда все могут разойтись! – Цуй Ли использовал это ка"
+    },
+    {
+      "paragraph": 43,
+      "paragraph_id": "p-e41ec3a2d8e9bbf3-1",
+      "start": 75,
+      "end": 78,
+      "from": "Все",
+      "kind": "ambiguous",
+      "variants": [
+        "Все",
+        "Всё"
+      ],
+      "context": "йтись! – Цуй Ли использовал это как предлог. Все игроки уходили один за другим. Мрачный Цуй Л"
+    },
+    {
+      "paragraph": 44,
+      "paragraph_id": "p-012bf9fe275f9002-1",
+      "start": 115,
+      "end": 118,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": " я хочу поговорить, – Сяо Шицинь увидел, что все ушли и сразу начал говорить."
+    },
+    {
+      "paragraph": 45,
+      "paragraph_id": "p-4191b218002c8f1e-1",
+      "start": 116,
+      "end": 120,
+      "from": "смел",
+      "kind": "ambiguous",
+      "variants": [
+        "смел",
+        "смёл"
+      ],
+      "context": "л приглашали к себе в этом сезоне, Цуй Ли не смел пренебрегать."
+    },
+    {
+      "paragraph": 49,
+      "paragraph_id": "p-ff622675ac11eeea-1",
+      "start": 448,
+      "end": 451,
+      "from": "тем",
+      "kind": "ambiguous",
+      "variants": [
+        "тем",
+        "тём"
+      ],
+      "context": " Е Цю как к любому другому противнику, как к тем командам игроков, которых они побеждали рань"
+    },
+    {
+      "paragraph": 50,
+      "paragraph_id": "p-bb9cdd83bd89cf4a-1",
+      "start": 67,
+      "end": 70,
+      "from": "чем",
+      "kind": "ambiguous",
+      "variants": [
+        "чем",
+        "чём"
+      ],
+      "context": "? Цуй Ли подумал об этом и вдруг вспомнил, о чем говорила Су Мученг несколько минут назад. Вн"
+    },
+    {
+      "paragraph": 53,
+      "paragraph_id": "p-bf723bb23156392d-1",
+      "start": 100,
+      "end": 104,
+      "from": "Ехуя",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": "ться с этим вице-капитаном. Что касается Чен Ехуя, ему нужно было позвонить и напомнить ему."
+    }
+  ],
+  "attribution_paragraphs": 18
+}

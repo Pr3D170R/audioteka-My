@@ -1,0 +1,240 @@
+{
+  "status": "pending",
+  "yo_issues": [
+    {
+      "paragraph": 1,
+      "paragraph_id": "p-bbdf10e6ac51f16b-1",
+      "start": 39,
+      "end": 42,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "После рабочего дня и ночи они получили все необходимые Первые убийства с подземелий Неб"
+    },
+    {
+      "paragraph": 1,
+      "paragraph_id": "p-bbdf10e6ac51f16b-1",
+      "start": 100,
+      "end": 103,
+      "from": "Все",
+      "kind": "ambiguous",
+      "variants": [
+        "Все",
+        "Всё"
+      ],
+      "context": "Первые убийства с подземелий Небесной сферы. Все, что осталось - подземелья большего масштаба"
+    },
+    {
+      "paragraph": 2,
+      "paragraph_id": "p-8f6e3daea3661d5d-1",
+      "start": 124,
+      "end": 127,
+      "from": "чем",
+      "kind": "ambiguous",
+      "variants": [
+        "чем",
+        "чём"
+      ],
+      "context": "тить эти подземелья на более высоком уровне, чем они сами, потому что до этого никто не пытал"
+    },
+    {
+      "paragraph": 4,
+      "paragraph_id": "p-1d1b76223b6665f4-1",
+      "start": 2,
+      "end": 5,
+      "from": "Чем",
+      "kind": "ambiguous",
+      "variants": [
+        "Чем",
+        "Чём"
+      ],
+      "context": "– Чем мы сегодня займемся? – спросили все."
+    },
+    {
+      "paragraph": 4,
+      "paragraph_id": "p-1d1b76223b6665f4-1",
+      "start": 38,
+      "end": 41,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "– Чем мы сегодня займемся? – спросили все."
+    },
+    {
+      "paragraph": 6,
+      "paragraph_id": "p-b40a674bf72346df-1",
+      "start": 10,
+      "end": 13,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "– Гайд? – все непонимающе на него посмотрели."
+    },
+    {
+      "paragraph": 8,
+      "paragraph_id": "p-d1fbc7131cc1294f-1",
+      "start": 6,
+      "end": 9,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "Потом все разошлись. Увидев, что они не собираются в п"
+    },
+    {
+      "paragraph": 11,
+      "paragraph_id": "p-971697bf8c2f0d39-1",
+      "start": 138,
+      "end": 141,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "и, которое проходили про-команды. Вот почему все их учебные материалы были достигнуты путем м"
+    },
+    {
+      "paragraph": 12,
+      "paragraph_id": "p-6fb8a34f807a5ac2-1",
+      "start": 238,
+      "end": 241,
+      "from": "Все",
+      "kind": "ambiguous",
+      "variants": [
+        "Все",
+        "Всё"
+      ],
+      "context": "товило дополнительные аккаунты всех классов. Все будут использовать сторонние аккаунты, снаря"
+    },
+    {
+      "paragraph": 15,
+      "paragraph_id": "p-32499f7a0c75cc09-1",
+      "start": 281,
+      "end": 284,
+      "from": "чем",
+      "kind": "ambiguous",
+      "variants": [
+        "чем",
+        "чём"
+      ],
+      "context": "мущества. Мы проводим в игре больше времени, чем большинство игроков."
+    },
+    {
+      "paragraph": 16,
+      "paragraph_id": "p-48b4f44b4105f7f8-1",
+      "start": 196,
+      "end": 199,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": " Счастье не совсем была на нуле, поэтому они все еще могли позвать кого-то занять это место. "
+    },
+    {
+      "paragraph": 16,
+      "paragraph_id": "p-48b4f44b4105f7f8-1",
+      "start": 244,
+      "end": 247,
+      "from": "Тем",
+      "kind": "ambiguous",
+      "variants": [
+        "Тем",
+        "Тём"
+      ],
+      "context": " еще могли позвать кого-то занять это место. Тем не менее, обычный игрок не смог бы взять на "
+    },
+    {
+      "paragraph": 16,
+      "paragraph_id": "p-48b4f44b4105f7f8-1",
+      "start": 297,
+      "end": 302,
+      "from": "объем",
+      "kind": "ambiguous",
+      "variants": [
+        "объем",
+        "объём"
+      ],
+      "context": "енее, обычный игрок не смог бы взять на себя объем, который охватывал Е Сю, в боевых способност"
+    },
+    {
+      "paragraph": 19,
+      "paragraph_id": "p-f22d71e58d5291af-1",
+      "start": 384,
+      "end": 387,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "лой ночью те люди из Счастья смогли получить все виды записей Первого убийства. Это вызвало б"
+    },
+    {
+      "paragraph": 29,
+      "paragraph_id": "p-c1d9ea8bea67c825-1",
+      "start": 0,
+      "end": 3,
+      "from": "Тем",
+      "kind": "ambiguous",
+      "variants": [
+        "Тем",
+        "Тём"
+      ],
+      "context": "Тем не менее, для новичка в обучении, как Мо Фан"
+    },
+    {
+      "paragraph": 29,
+      "paragraph_id": "p-c1d9ea8bea67c825-1",
+      "start": 105,
+      "end": 108,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "самого по себе было недостаточно, так что он все еще делал ошибки и ошибался постоянно. Спосо"
+    },
+    {
+      "paragraph": 31,
+      "paragraph_id": "p-8b9f4c4df85c2091-1",
+      "start": 251,
+      "end": 254,
+      "from": "чем",
+      "kind": "ambiguous",
+      "variants": [
+        "чем",
+        "чём"
+      ],
+      "context": "в этом подземелье Мо Фан нанес больше урона, чем Чень Го и Ло Цзи, когда он сражался в одиноч"
+    },
+    {
+      "paragraph": 34,
+      "paragraph_id": "p-803b0171152b426a-1",
+      "start": 206,
+      "end": 209,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "Цзи в рейтинге. Хотя пока что его достижения все еще оставались посредственными."
+    }
+  ],
+  "attribution_paragraphs": 7
+}

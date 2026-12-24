@@ -1,0 +1,459 @@
+{
+  "status": "pending",
+  "yo_issues": [
+    {
+      "paragraph": 1,
+      "paragraph_id": "p-42a911b03ba3ef6b-1",
+      "start": 43,
+      "end": 47,
+      "from": "Ехуй",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": "Когда слова Сяо Шициня упали, Цуй Ли и Чен Ехуй не могли не взглянуть друг на друга."
+    },
+    {
+      "paragraph": 4,
+      "paragraph_id": "p-94d9f6e5ef599530-1",
+      "start": 13,
+      "end": 17,
+      "from": "Ехуй",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": "Цуй Ли и Чен Ехуй поняли, что нет, им не нужно было вкладывать"
+    },
+    {
+      "paragraph": 5,
+      "paragraph_id": "p-9273b7efbdc734fc-1",
+      "start": 58,
+      "end": 61,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "х выражениях были приняты Сяо Шицинем, но он все же добавил из вежливости:"
+    },
+    {
+      "paragraph": 7,
+      "paragraph_id": "p-3a3dc52738d94d71-1",
+      "start": 42,
+      "end": 45,
+      "from": "чем",
+      "kind": "ambiguous",
+      "variants": [
+        "чем",
+        "чём"
+      ],
+      "context": "– Хорошо, – Цуй Ли сначала кивнул, прежде чем сказать Чен Ехую, – Лидер гильдии Чен, не мо"
+    },
+    {
+      "paragraph": 7,
+      "paragraph_id": "p-3a3dc52738d94d71-1",
+      "start": 58,
+      "end": 62,
+      "from": "Ехую",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": "уй Ли сначала кивнул, прежде чем сказать Чен Ехую, – Лидер гильдии Чен, не могли бы вы устроит"
+    },
+    {
+      "paragraph": 7,
+      "paragraph_id": "p-3a3dc52738d94d71-1",
+      "start": 109,
+      "end": 112,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "– Лидер гильдии Чен, не могли бы вы устроить все с вашей стороны?"
+    },
+    {
+      "paragraph": 8,
+      "paragraph_id": "p-c54f3b55b574817f-1",
+      "start": 17,
+      "end": 21,
+      "from": "Ехуй",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": "– Конечно, – Чен Ехуй больше не стал спорить. Его дебаты с Сяо Шиц"
+    },
+    {
+      "paragraph": 9,
+      "paragraph_id": "p-1623d40db2664709-1",
+      "start": 11,
+      "end": 14,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "– Я сделаю все возможное, – улыбнулся Сяо Шицинь."
+    },
+    {
+      "paragraph": 10,
+      "paragraph_id": "p-ee1ddb03959a08d9-1",
+      "start": 55,
+      "end": 59,
+      "from": "Ехуй",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": "продолжу подготовку, – сказав эти слова, Чен Ехуй ушел первым."
+    },
+    {
+      "paragraph": 12,
+      "paragraph_id": "p-862cc2fdc84de393-1",
+      "start": 315,
+      "end": 318,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "разбитыми и опустошенными. В настоящее время все сидели молча в тренажерном зале без настроен"
+    },
+    {
+      "paragraph": 13,
+      "paragraph_id": "p-012b448b639be946-1",
+      "start": 75,
+      "end": 78,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "ы пойти, когда они были в подземелье, но она все еще была здесь; Су Мученг была здесь, чтобы "
+    },
+    {
+      "paragraph": 19,
+      "paragraph_id": "p-fd0d636a1db29100-1",
+      "start": 85,
+      "end": 88,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "енг знала, что он не это имел в виду, но она все равно дала ему такой поверхностный ответ. Он"
+    },
+    {
+      "paragraph": 19,
+      "paragraph_id": "p-fd0d636a1db29100-1",
+      "start": 278,
+      "end": 281,
+      "from": "Тем",
+      "kind": "ambiguous",
+      "variants": [
+        "Тем",
+        "Тём"
+      ],
+      "context": "сознавать, что она уедет после этого сезона. Тем не менее, Великолепная Эра уверяла его, что "
+    },
+    {
+      "paragraph": 27,
+      "paragraph_id": "p-ec7b70fe95d030e6-1",
+      "start": 2,
+      "end": 5,
+      "from": "Все",
+      "kind": "ambiguous",
+      "variants": [
+        "Все",
+        "Всё"
+      ],
+      "context": "– Все, неплохо! – улыбка Цуй Ли казалась странно и"
+    },
+    {
+      "paragraph": 29,
+      "paragraph_id": "p-eea42088905ce4cb-1",
+      "start": 83,
+      "end": 86,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "ко подземелий, заставив Счастье использовать все свои возможности, чтобы отыграть рекорды и н"
+    },
+    {
+      "paragraph": 29,
+      "paragraph_id": "p-eea42088905ce4cb-1",
+      "start": 209,
+      "end": 212,
+      "from": "Все",
+      "kind": "ambiguous",
+      "variants": [
+        "Все",
+        "Всё"
+      ],
+      "context": ", неоднократно побеждая собственные рекорды. Все вы сделали очень хорошо, – Цуй Ли носил выра"
+    },
+    {
+      "paragraph": 31,
+      "paragraph_id": "p-4766cd0000f63dca-1",
+      "start": 327,
+      "end": 330,
+      "from": "чем",
+      "kind": "ambiguous",
+      "variants": [
+        "чем",
+        "чём"
+      ],
+      "context": "х, на соревнованиях, которые гораздо важнее, чем что-то вроде рекордов подземелий. В следующи"
+    },
+    {
+      "paragraph": 32,
+      "paragraph_id": "p-d8ff9b59b842e415-1",
+      "start": 179,
+      "end": 182,
+      "from": "чем",
+      "kind": "ambiguous",
+      "variants": [
+        "чем",
+        "чём"
+      ],
+      "context": "лжать. Он поспешно взглянул на время, прежде чем сказать:"
+    },
+    {
+      "paragraph": 34,
+      "paragraph_id": "p-39fed0c7c976c23a-1",
+      "start": 143,
+      "end": 146,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "ерживать успокаивающее настроение. Су Мученг все еще жевала свою грушу, когда Цуй Ли вышел из"
+    },
+    {
+      "paragraph": 35,
+      "paragraph_id": "p-5f9a642c6ea20eda-1",
+      "start": 46,
+      "end": 49,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": " Э-э ... Итак, давайте начнем тренироваться, все ... – Сяо Шицинь был немного обеспокоен, рас"
+    },
+    {
+      "paragraph": 38,
+      "paragraph_id": "p-da4cd90825e79654-1",
+      "start": 0,
+      "end": 3,
+      "from": "Все",
+      "kind": "ambiguous",
+      "variants": [
+        "Все",
+        "Всё"
+      ],
+      "context": "Все кивали, как сумасшедшие. Это было действител"
+    },
+    {
+      "paragraph": 39,
+      "paragraph_id": "p-80450afac5241d91-1",
+      "start": 183,
+      "end": 186,
+      "from": "тем",
+      "kind": "ambiguous",
+      "variants": [
+        "тем",
+        "тём"
+      ],
+      "context": ". Однако менеджер Цуй оказался очень доволен тем, что мы уже сделали. Знаете ли вы, почему? –"
+    },
+    {
+      "paragraph": 40,
+      "paragraph_id": "p-eec86978a4d69785-1",
+      "start": 0,
+      "end": 3,
+      "from": "Все",
+      "kind": "ambiguous",
+      "variants": [
+        "Все",
+        "Всё"
+      ],
+      "context": "Все замолчали."
+    },
+    {
+      "paragraph": 41,
+      "paragraph_id": "p-c9d6fec9085f9323-1",
+      "start": 86,
+      "end": 89,
+      "from": "Все",
+      "kind": "ambiguous",
+      "variants": [
+        "Все",
+        "Всё"
+      ],
+      "context": "но с победой или проигрышем с самого начала. Все, что нам нужно было сделать, это прийти и ос"
+    },
+    {
+      "paragraph": 42,
+      "paragraph_id": "p-c93681c829d39374-1",
+      "start": 200,
+      "end": 203,
+      "from": "чем",
+      "kind": "ambiguous",
+      "variants": [
+        "чем",
+        "чём"
+      ],
+      "context": "й они не смогли бежать в подземелье быстрее, чем Счастье; следующие слова сказали им, что это"
+    },
+    {
+      "paragraph": 42,
+      "paragraph_id": "p-c93681c829d39374-1",
+      "start": 347,
+      "end": 350,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "тому, что это не стоило их времени. Наконец, все оправились от замешательства похвалы Цуй Ли "
+    },
+    {
+      "paragraph": 45,
+      "paragraph_id": "p-dfffdf44a9bc6262-1",
+      "start": 8,
+      "end": 11,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "– Ок! – все согласились, вернувшись за свои рабочие стол"
+    },
+    {
+      "paragraph": 51,
+      "paragraph_id": "p-d2f4f7b8dbeff45a-1",
+      "start": 212,
+      "end": 215,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "верен, что Су Мученг будет продолжать делать все возможное на поле, но он был не на поле, о к"
+    },
+    {
+      "paragraph": 53,
+      "paragraph_id": "p-8c672fcf1fa9a853-1",
+      "start": 181,
+      "end": 184,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "й мог посмотреть на это с лучшей стороны, то все было бы намного проще. К сожалению, влияние "
+    },
+    {
+      "paragraph": 61,
+      "paragraph_id": "p-81ce754f48a78831-1",
+      "start": 28,
+      "end": 31,
+      "from": "нее",
+      "kind": "ambiguous",
+      "variants": [
+        "нее",
+        "неё"
+      ],
+      "context": "Сяо Шицинь молча смотрел на нее. Су Мученг не обратила на это внимания. Вмес"
+    },
+    {
+      "paragraph": 62,
+      "paragraph_id": "p-df8edcbba5188bbf-1",
+      "start": 171,
+      "end": 174,
+      "from": "чем",
+      "kind": "ambiguous",
+      "variants": [
+        "чем",
+        "чём"
+      ],
+      "context": "Шицинь действовал - и с ним общались больше, чем с капитаном. Для Сун Сяна капитан был скорее"
+    },
+    {
+      "paragraph": 62,
+      "paragraph_id": "p-df8edcbba5188bbf-1",
+      "start": 229,
+      "end": 232,
+      "from": "чем",
+      "kind": "ambiguous",
+      "variants": [
+        "чем",
+        "чём"
+      ],
+      "context": "ом. Для Сун Сяна капитан был скорее титулом, чем реальной позицией."
+    },
+    {
+      "paragraph": 65,
+      "paragraph_id": "p-3a4063d79145d60b-1",
+      "start": 4,
+      "end": 7,
+      "from": "чем",
+      "kind": "ambiguous",
+      "variants": [
+        "чем",
+        "чём"
+      ],
+      "context": "– О чем?"
+    },
+    {
+      "paragraph": 70,
+      "paragraph_id": "p-905ad692228b81c7-1",
+      "start": 58,
+      "end": 61,
+      "from": "чем",
+      "kind": "ambiguous",
+      "variants": [
+        "чем",
+        "чём"
+      ],
+      "context": "сто маленькая вещь, – Сун Сян кивнул, прежде чем вдруг остановился, как будто что-то понял."
+    },
+    {
+      "paragraph": 72,
+      "paragraph_id": "p-472270dd943c24ab-1",
+      "start": 123,
+      "end": 126,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "Сун Сяна внезапно наступило просветление, но все, что он заметил, был этот омофон."
+    },
+    {
+      "paragraph": 74,
+      "paragraph_id": "p-2c0f2b1d48ba97d8-1",
+      "start": 98,
+      "end": 101,
+      "from": "Тем",
+      "kind": "ambiguous",
+      "variants": [
+        "Тем",
+        "Тём"
+      ],
+      "context": "того, что Сяо Шицинь получил новое прозвище. Тем не менее, Сяо Шицинь был вице-капитаном, так"
+    }
+  ],
+  "attribution_paragraphs": 51
+}
