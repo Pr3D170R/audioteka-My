@@ -1,0 +1,9 @@
+{
+  "chapters_requested": 100,
+  "audio_generated": 100,
+  "failed": {},
+  "editorial_review": "pending_for_candidates",
+  "listening_review": "pending",
+  "voice_family": "legacy",
+  "website_deployed": false
+}
