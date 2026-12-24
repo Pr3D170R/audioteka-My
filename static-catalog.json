@@ -4568,5 +4568,1005 @@
     "version": "sha256:a561c3f9cbdb41fb2e527d77212524c66dd6b9ce245585970fdb0ca326f4170a",
     "cues": "/cues/800.json",
     "cueVersion": "cf7e65004452d7fff20868a189c3d30a2822e7675d1074eb7dc9a345e5dabf0c"
+  },
+  {
+    "number": 801,
+    "title": "Новый сезон",
+    "duration": 562.7582083333333,
+    "path": "/801.mp3",
+    "size": 9005612,
+    "version": "sha256:bed6cd3665beffe35e12adeb761a689c92f6a675f056cf6c14320a1a1b30d512",
+    "cues": "/cues/801.json",
+    "cueVersion": "c458dd00fe9185f79f2058e8e457959af87eafc675b57b1129ced3abcafa1920"
+  },
+  {
+    "number": 802,
+    "title": "Соревновательная лига: раунд один",
+    "duration": 642.9585,
+    "path": "/802.mp3",
+    "size": 10288556,
+    "version": "sha256:9f5a794d3854966790da4d0e3baf77fb13b94002f3b70e688d97f3d2d691aff0",
+    "cues": "/cues/802.json",
+    "cueVersion": "b58b93257e38fa46c3207bb146af87e41a3d50f12356d3a305993b01326de827"
+  },
+  {
+    "number": 803,
+    "title": "Открывающие матчи",
+    "duration": 591.8941666666667,
+    "path": "/803.mp3",
+    "size": 9471788,
+    "version": "sha256:ed0d37c8cd117c5a5466382e934b5ba857502d5af15322beca7b6939e560529a",
+    "cues": "/cues/803.json",
+    "cueVersion": "b50bfe180825f00c935ef03a1a6d7ab0cf48879d8673cabc64d9404930bd4bea"
+  },
+  {
+    "number": 804,
+    "title": "Нескончаемые темы",
+    "duration": 638.8299583333334,
+    "path": "/804.mp3",
+    "size": 10222508,
+    "version": "sha256:c8cc3ab45853acc5decfd4356d23217650d72aba414f998812f2db9a5f6b4fbc",
+    "cues": "/cues/804.json",
+    "cueVersion": "b61414e1f04ee646438cb0e6a4a5e49e22d218020719a81bf1bf1514bf6d114c"
+  },
+  {
+    "number": 805,
+    "title": "Немного легкомысленно",
+    "duration": 639.162375,
+    "path": "/805.mp3",
+    "size": 10227884,
+    "version": "sha256:5a09ff395d7c586c91562d73024164daa40fc37b30d93f34733ad4e25d5710fd",
+    "cues": "/cues/805.json",
+    "cueVersion": "b751510386f6c1d090cd748eac5cfd9e606c8abd7602d83475f36558cc333157"
+  },
+  {
+    "number": 806,
+    "title": "Снаряжение определено",
+    "duration": 656.1842916666667,
+    "path": "/806.mp3",
+    "size": 10500524,
+    "version": "sha256:4926ef04b88058a28f1f7ce9306815e2e899f2c444ba4fedccae40899f3689b4",
+    "cues": "/cues/806.json",
+    "cueVersion": "b1258abf7222a201ede9c96793a7cb3cb88525f9452ab102dcdd13cd93ac5ae6"
+  },
+  {
+    "number": 807,
+    "title": "Команда Вечности",
+    "duration": 595.6924583333333,
+    "path": "/807.mp3",
+    "size": 9532460,
+    "version": "sha256:061f8ed7cc451b0fd5ee751ecb21d9dd3ad5027b751da232f0205067744ba9dc",
+    "cues": "/cues/807.json",
+    "cueVersion": "b61f2489d10e2666f71527bcbfc98acf313602cd5eebce42714a9c83c5ec43b0"
+  },
+  {
+    "number": 808,
+    "title": "Чувство превосходства профессиональной команды",
+    "duration": 577.9950833333334,
+    "path": "/808.mp3",
+    "size": 9249452,
+    "version": "sha256:058522abb6020be8e18deb9007efe09354028f078193aeb6304f8ec712160bfd",
+    "cues": "/cues/808.json",
+    "cueVersion": "de86ac4a3232fde9fff5f946cb7af4c8e2909bc6e0972d690b78c9886b31eb87"
+  },
+  {
+    "number": 809,
+    "title": "Прибрежная терраса",
+    "duration": 678.3999166666666,
+    "path": "/809.mp3",
+    "size": 10855724,
+    "version": "sha256:1e754567f6a434789cd19b4de6f3e80697830c7e2c535a88d92c39e1b80045a1",
+    "cues": "/cues/809.json",
+    "cueVersion": "fe48e479e2caefa77e5d6293e1283a23536de7a9cb9e143ef7eb1af019170cbc"
+  },
+  {
+    "number": 810,
+    "title": "Один удар, одно убийство",
+    "duration": 558.449375,
+    "path": "/810.mp3",
+    "size": 8936492,
+    "version": "sha256:49cef3eb0cd8f137ba04bbc5eb2ece7c75493f5e83ce52b8f64b36d745a31c7e",
+    "cues": "/cues/810.json",
+    "cueVersion": "ecb588dd67a0a2b9fea3c9f2bbdf6ebb75f1ad046807093b7373475899953214"
+  },
+  {
+    "number": 811,
+    "title": "Преимущество Персонажа",
+    "duration": 547.7467083333333,
+    "path": "/811.mp3",
+    "size": 8765228,
+    "version": "sha256:46a577d5dd7cea5fd1cd5aeb21be152c109ffc2019e7ad923dff1fc5cda0c748",
+    "cues": "/cues/811.json",
+    "cueVersion": "a809a5eaab1d112ba26b939e2fc6cb412440bf35b358e48bac88fe35a9fe58fc"
+  },
+  {
+    "number": 812,
+    "title": "Шутка в Выборе Карты",
+    "duration": 583.268,
+    "path": "/812.mp3",
+    "size": 9333548,
+    "version": "sha256:9915192d6d1b558a5cbd33696e788d037ad80bf3b980a5434ad4086ca8d55b94",
+    "cues": "/cues/812.json",
+    "cueVersion": "d82ba41fc7810bb530b59a403fdb7a03f00f4af9b5ff6142d1b6a7d048b8611c"
+  },
+  {
+    "number": 813,
+    "title": "Дух профессионала",
+    "duration": 532.7100833333334,
+    "path": "/813.mp3",
+    "size": 8524844,
+    "version": "sha256:ad4156a37f809f118fb6415cda242508aaca133691278c95b27868fc52b94599",
+    "cues": "/cues/813.json",
+    "cueVersion": "b782afce91dd85dfc5aa43513f987bb6ace57811e65c438c5bff8ed4d1d8a867"
+  },
+  {
+    "number": 814,
+    "title": "Ас команды Вечности",
+    "duration": 564.616375,
+    "path": "/814.mp3",
+    "size": 9035180,
+    "version": "sha256:68c11a0fcd47ceb6e8681171d6959df3970feb9323f73e041550eb0bc8ad8641",
+    "cues": "/cues/814.json",
+    "cueVersion": "d3027afb3ae06701395a4606a0b760d49904ecad3b5e6cc28a102d84524f0ba8"
+  },
+  {
+    "number": 815,
+    "title": "Осторожный Хэ Ань",
+    "duration": 581.8872083333333,
+    "path": "/815.mp3",
+    "size": 9311660,
+    "version": "sha256:fefe29b362358aea6dc56f5bc2e23d659a2d332f0cdfb117883009cc16f591eb",
+    "cues": "/cues/815.json",
+    "cueVersion": "3986893a857e70b3bb00558c235356844dcb720a922c4a71e889bfacfba1bfff"
+  },
+  {
+    "number": 816,
+    "title": "Слишком Наивно",
+    "duration": 516.2816666666666,
+    "path": "/816.mp3",
+    "size": 8261804,
+    "version": "sha256:b1c296d7704e06208437c8f5a20c23b0f45a72a0ef2953e10cdf47d0bae895c3",
+    "cues": "/cues/816.json",
+    "cueVersion": "29fc3341cdcb14c0fd2c0854010f5ecd1b9552955b4cc5f215d9c3a61931792b"
+  },
+  {
+    "number": 817,
+    "title": "Невиданное Ранее Комбо",
+    "duration": 571.6090416666667,
+    "path": "/817.mp3",
+    "size": 9147308,
+    "version": "sha256:94ceff3c442f78f92da1515832f30105a535505521f6e95794bd88f0e807b578",
+    "cues": "/cues/817.json",
+    "cueVersion": "0a7d5b811a4a06a4ef5b1004bc0d6a5a62d5e54730b64b12776ecedb93105576"
+  },
+  {
+    "number": 818,
+    "title": "Красная Кровь!",
+    "duration": 573.8646666666667,
+    "path": "/818.mp3",
+    "size": 9183404,
+    "version": "sha256:a8bf558ffda51e943524e0857f16846a2f226876f68791ab37d4349668bc2473",
+    "cues": "/cues/818.json",
+    "cueVersion": "157ad2c58dba8cd678eb2dc906b825bf53dfbc2aea4d0192b1cf52ca44c56365"
+  },
+  {
+    "number": 819,
+    "title": "Отчаяние",
+    "duration": 533.5544166666666,
+    "path": "/819.mp3",
+    "size": 8538284,
+    "version": "sha256:3fc9f77a90c9f21842e61143a944d39a1d2fb0d114d38d6f1146fdac2dbbbdd2",
+    "cues": "/cues/819.json",
+    "cueVersion": "01994e0e022104360a9fa8bed46fefe72a60936c6c56c31320b62384bf3bbf1c"
+  },
+  {
+    "number": 820,
+    "title": "Неужели они победят?",
+    "duration": 573.6052083333333,
+    "path": "/820.mp3",
+    "size": 9179180,
+    "version": "sha256:6fe23f274419ef8ba4e0ff563e138b23a464f0049300cb73777a95c70abe2fe3",
+    "cues": "/cues/820.json",
+    "cueVersion": "f585de7c975ed0c04cc411edc9a15862490274b6baf1a8f0356a67450cef7d9c"
+  },
+  {
+    "number": 821,
+    "title": "Особенности ландшафта",
+    "duration": 522.9560416666667,
+    "path": "/821.mp3",
+    "size": 8368556,
+    "version": "sha256:ee5b031f57e1fdb7015e3400a6629dd0841745b821b1074a4d67d91b679c855e",
+    "cues": "/cues/821.json",
+    "cueVersion": "f37b024b7838b4b72fa7f4c408b77f2d3fa7edc5c4a2b84622108dc47c9bad3f"
+  },
+  {
+    "number": 822,
+    "title": "Нужна помощь!",
+    "duration": 592.5937083333333,
+    "path": "/822.mp3",
+    "size": 9482924,
+    "version": "sha256:651574b46022295cddeefe1e3eb6eac1a713f808872d2e939385cf245fac6bef",
+    "cues": "/cues/822.json",
+    "cueVersion": "c4ba610c0013197675ad5a17f439c9022452b93426434be7d40456f2cea0ec6a"
+  },
+  {
+    "number": 823,
+    "title": "Резервная уловка",
+    "duration": 582.769125,
+    "path": "/823.mp3",
+    "size": 9325868,
+    "version": "sha256:d9d8c6307b66de308d39dff6c6faf80ec9f0a263d961fc9beb1cdf4107072b53",
+    "cues": "/cues/823.json",
+    "cueVersion": "072c5b03d186cbf25aa673467716ece07542e76f6450425e7d34ff80e028aaff"
+  },
+  {
+    "number": 824,
+    "title": "Они настолько сильны?",
+    "duration": 605.3909583333333,
+    "path": "/824.mp3",
+    "size": 9687596,
+    "version": "sha256:06130a3880d0877ff9d94f6b2ea14ea105b0285b998fef17ec51a897322f10da",
+    "cues": "/cues/824.json",
+    "cueVersion": "b951360fde21d0530bc04790910b8995d3e4245358d4195a68d146458fcc1a39"
+  },
+  {
+    "number": 825,
+    "title": "Интервью со станции города Н",
+    "duration": 595.9182083333334,
+    "path": "/825.mp3",
+    "size": 9535916,
+    "version": "sha256:6b108d9f1b28067252a1a11b352d5b190c1935a9612dcabcaf62b917197a6fd7",
+    "cues": "/cues/825.json",
+    "cueVersion": "0555f3beae8186169b508d0971a2835019f2346212bb968b7e8af7ce4e63e421"
+  },
+  {
+    "number": 826,
+    "title": "Интервью команды Счастье",
+    "duration": 501.64,
+    "path": "/826.mp3",
+    "size": 8027564,
+    "version": "sha256:1608c42a84b02d5018b9ea7e250ff85b3173350daf76d4652cf0809fa5dd43e3",
+    "cues": "/cues/826.json",
+    "cueVersion": "83d54b99eaf7e3df7e9096d3ab6f0643152f987c3f4f6f529f2847051ff8a78f"
+  },
+  {
+    "number": 827,
+    "title": "Они очень впечатляют",
+    "duration": 529.253375,
+    "path": "/827.mp3",
+    "size": 8469548,
+    "version": "sha256:1058dafcc380c408117109e7510b8c5af8e13f66798e223da6f863afb1acc44b",
+    "cues": "/cues/827.json",
+    "cueVersion": "408def87da6ae43c1778b64c0e653adb1b9b417f564aac24746153c5f9d83eeb"
+  },
+  {
+    "number": 828,
+    "title": "У меня когда-то был друг...",
+    "duration": 535.3266666666667,
+    "path": "/828.mp3",
+    "size": 8566700,
+    "version": "sha256:aa1a298224c01b13dcfc0213b3391b02353eb228e273931753e70ff3e7e1e9c1",
+    "cues": "/cues/828.json",
+    "cueVersion": "7a35dbe6d54a5c842db4fd326bdb939469bfd1b35482ed0c162bcc9f9b061cb7"
+  },
+  {
+    "number": 829,
+    "title": "Этого достаточно",
+    "duration": 552.6415833333333,
+    "path": "/829.mp3",
+    "size": 8843564,
+    "version": "sha256:5632a7b5fbcf884877bcf87ac812f11f13d4a42345dafbce76b02aad48c6c576",
+    "cues": "/cues/829.json",
+    "cueVersion": "0fc75ce6242415b8f70b9b6024d4a66408257908b53fba52cc155d2eb48216c1"
+  },
+  {
+    "number": 830,
+    "title": "Временно не публикуется",
+    "duration": 591.249625,
+    "path": "/830.mp3",
+    "size": 9461420,
+    "version": "sha256:88eb663254d31a7a020abf47a1b54ce35435ef0c6660111ce20f1b0582576950",
+    "cues": "/cues/830.json",
+    "cueVersion": "3ce7b7c331316093d6d6f26954cb119d05b1ebb6aa665b773b08341acb316230"
+  },
+  {
+    "number": 831,
+    "title": "Блок новичков",
+    "duration": 579.1675,
+    "path": "/831.mp3",
+    "size": 9267884,
+    "version": "sha256:09808b3b63422d9ea7353a6ce30340985954a127115bdb9df9f53d5ad73fa28b",
+    "cues": "/cues/831.json",
+    "cueVersion": "e8f8a3372b272065f644be12ee9a19d3c759bde2b46c4d9f9df86d75ede8f6c8"
+  },
+  {
+    "number": 832,
+    "title": "Альянс в хаосе",
+    "duration": 616.5002083333334,
+    "path": "/832.mp3",
+    "size": 9865388,
+    "version": "sha256:5e04ffa5c5fd53fafb32da43781b4c884dacf68cdf4b7c1a3d168f08f974544d",
+    "cues": "/cues/832.json",
+    "cueVersion": "5d73cb140e5c69e97a98835ede4fc6ffa35a1127797722a088afec655792b326"
+  },
+  {
+    "number": 833,
+    "title": "Контроль",
+    "duration": 600.97675,
+    "path": "/833.mp3",
+    "size": 9616940,
+    "version": "sha256:892e651331f1dc7082be27546f131f1964f1e038c05053cc6e124eca19e2cdea",
+    "cues": "/cues/833.json",
+    "cueVersion": "73433e5d6eee6b563c366fa4adbfac629a463e2bcaecd88579713b4101684b46"
+  },
+  {
+    "number": 834,
+    "title": "Подготовка",
+    "duration": 539.177875,
+    "path": "/834.mp3",
+    "size": 8628140,
+    "version": "sha256:26e6c9af2e8c937e943bfbe4ba08c292764b409c841cbec659cc5ec168588cd2",
+    "cues": "/cues/834.json",
+    "cueVersion": "557d912c5f6d955e163fcacd764795890159b8179c1c3c44ae8b572bff00329a"
+  },
+  {
+    "number": 835,
+    "title": "Беспомощный",
+    "duration": 569.6407083333334,
+    "path": "/835.mp3",
+    "size": 9115820,
+    "version": "sha256:cbd80b6e5872f399b55005afb0f1fc052c2ca0bda560262024c1761ee158fc00",
+    "cues": "/cues/835.json",
+    "cueVersion": "07c8951f8c1e88e1d98edde3b3efc764d364c0ee9bf05c91794ad531d768d7b5"
+  },
+  {
+    "number": 836,
+    "title": "Всё ещё нужна практика",
+    "duration": 692.333,
+    "path": "/836.mp3",
+    "size": 11078828,
+    "version": "sha256:641478e320096c47e39ccd9a552fc820e3a33231e9b9960dc87278a8f2ab6f18",
+    "cues": "/cues/836.json",
+    "cueVersion": "515144c8e48e8eaba5eba5f34b0a76c158ce572156ee90fa358e1894b499cc7d"
+  },
+  {
+    "number": 837,
+    "title": "Не опуская рук",
+    "duration": 659.5450833333333,
+    "path": "/837.mp3",
+    "size": 10554284,
+    "version": "sha256:300957f9639332b56339196f8ed8fde53611ed4823bd821d3c08afb54bb43cff",
+    "cues": "/cues/837.json",
+    "cueVersion": "8c87067b3f9a10cdce1100f7debd44704e258460db92246152846e5470b9d284"
+  },
+  {
+    "number": 838,
+    "title": "Извинения не нужны",
+    "duration": 678.313875,
+    "path": "/838.mp3",
+    "size": 10854572,
+    "version": "sha256:af3aee48702999fa7061cf4987107aff9297e4563713d0ac71080477e88d1016",
+    "cues": "/cues/838.json",
+    "cueVersion": "ad47a7aea1a55df724ebb07d7da8acba205499d90046800a6f6de1f4b7d53b28"
+  },
+  {
+    "number": 839,
+    "title": "Запустив волка в свой дом",
+    "duration": 722.8796666666667,
+    "path": "/839.mp3",
+    "size": 11567276,
+    "version": "sha256:b4e5fe03f74bfacc1be56b7a0ea94561763142cfb2e59c58360a4b90903e0edc",
+    "cues": "/cues/839.json",
+    "cueVersion": "3fc68533cab3cf127b035386b8911d4681b081b2f37d66592a24454869d99059"
+  },
+  {
+    "number": 840,
+    "title": "Изъян Мрачного Лорда",
+    "duration": 679.0467083333333,
+    "path": "/840.mp3",
+    "size": 10866092,
+    "version": "sha256:e7ea19601a1741ea9eee93c3ccc2d72b42b77e76a59efaa00c1d1cf3211b7c80",
+    "cues": "/cues/840.json",
+    "cueVersion": "69b2b5604387ffd82ad120889be79fec930a3f9561437eb2dd4bb87c2250626e"
+  },
+  {
+    "number": 841,
+    "title": "Потребление маны",
+    "duration": 671.007,
+    "path": "/841.mp3",
+    "size": 10737452,
+    "version": "sha256:03e57702067c034a69a17d6d8de99ae4c251a90c42bf9834520a6f328d657185",
+    "cues": "/cues/841.json",
+    "cueVersion": "8213cddc5c5a9cfa2e926df9fd7b5ff4f90b2eef4cd772abbe846953b62d40ea"
+  },
+  {
+    "number": 842,
+    "title": "Мана почти закончилась",
+    "duration": 682.3618333333334,
+    "path": "/842.mp3",
+    "size": 10919084,
+    "version": "sha256:e8618c909305726228d3ef9b78fdfc126fa59bdfb0de95e1b847691f7ba54eba",
+    "cues": "/cues/842.json",
+    "cueVersion": "4388bd0c45aabdb47a553330803f0e369b2c55ea3e7d649b69069511f2c67d32"
+  },
+  {
+    "number": 843,
+    "title": "Смена экипировки и контрнаступление",
+    "duration": 697.4730833333333,
+    "path": "/843.mp3",
+    "size": 11161004,
+    "version": "sha256:defd48c3f96c2313f2fd21f13667c0fc75e05326de7d6847c838dac4cf3c8468",
+    "cues": "/cues/843.json",
+    "cueVersion": "fabdc9d4da75acbf18ddd5a1bc26b2325c3135f0d611b36355837bc855376075"
+  },
+  {
+    "number": 844,
+    "title": "Долгожданный выпуск статьи",
+    "duration": 639.2407083333334,
+    "path": "/844.mp3",
+    "size": 10229420,
+    "version": "sha256:71116b9c0431da930d5b0e09b6726c6a90271b561886769b62e7135ff92f0381",
+    "cues": "/cues/844.json",
+    "cueVersion": "fba881061bfe9f5eeda27d9a9b24d8b0300cc73bac43e30bc0def622b089e8bd"
+  },
+  {
+    "number": 845,
+    "title": "Разница в радиусе каста равная одна целая четыре десятых единицы",
+    "duration": 881.3997083333334,
+    "path": "/845.mp3",
+    "size": 14103596,
+    "version": "sha256:d08fb158241563c4175ce69f581b47d47cabc36acf965f800b64a33906b1e860",
+    "cues": "/cues/845.json",
+    "cueVersion": "ce824d7c8eca349b4cac33facc43d002c7fb7477c5da58d981c30ec1dc9f0497"
+  },
+  {
+    "number": 846,
+    "title": "Воспользуйся моментом чужого несчастья",
+    "duration": 692.6184166666667,
+    "path": "/846.mp3",
+    "size": 11083436,
+    "version": "sha256:4c6bd52b04e22fefd861d8ca06f0881ba8a361fd37d0f7a6bc67ad2ce58a3d73",
+    "cues": "/cues/846.json",
+    "cueVersion": "e1bbccadbf11f3fd9b4eac0aaac6074ae38b6ef220f780f4d789cc990299e4ba"
+  },
+  {
+    "number": 847,
+    "title": "Также имея много предложений",
+    "duration": 615.044125,
+    "path": "/847.mp3",
+    "size": 9841964,
+    "version": "sha256:989deb167cf6d912b7df3e72b5d592676f0d3caddd9e36276db7f574282877a4",
+    "cues": "/cues/847.json",
+    "cueVersion": "41a207c3fa666b6f18346883b49c187c23a99c84595fed7a508723ef26016ee2"
+  },
+  {
+    "number": 848,
+    "title": "Без запросов",
+    "duration": 708.2744583333333,
+    "path": "/848.mp3",
+    "size": 11333804,
+    "version": "sha256:f88ffa39bedb92bd4ab83554ad8718ad37d843a747acb099a3cb7e7992e32243",
+    "cues": "/cues/848.json",
+    "cueVersion": "3b937470c5bcbebadf8226506574e32c9273b201e2b6e849c8cf268ee8553cc3"
+  },
+  {
+    "number": 849,
+    "title": "Сотрудничество без подтекста",
+    "duration": 729.5407916666667,
+    "path": "/849.mp3",
+    "size": 11674028,
+    "version": "sha256:1238887376f5012f45f87afa41d8a387c11741a29562e4db1b2a3e7a2b24cb3f",
+    "cues": "/cues/849.json",
+    "cueVersion": "a6c89343ca8a2a08f84fbc5f7ad8ecaf55645f88c09a9a2e6bbe5e5cf0123b6f"
+  },
+  {
+    "number": 850,
+    "title": "Вы хотите оставить Славу?",
+    "duration": 681.8862083333333,
+    "path": "/850.mp3",
+    "size": 10911404,
+    "version": "sha256:17326501404fad2fc02becec92586171c446ca868a3e890ffbe2bd2f2079404b",
+    "cues": "/cues/850.json",
+    "cueVersion": "435e2b27174a259daee1ebc8c2009bbcb229d9a7b2dcbc1f98349034dda11d3f"
+  },
+  {
+    "number": 851,
+    "title": "Счастливый случай",
+    "duration": 809.7079583333333,
+    "path": "/851.mp3",
+    "size": 12956588,
+    "version": "sha256:153f52f4016bab06b4ba40a66a1c38ed4ac2881e5ad9525eae0ac2800126281c",
+    "cues": "/cues/851.json",
+    "cueVersion": "f464f7a3579be3307e2b5913d45ae047bf6cfa488d940f49424e31b54c9dd33c"
+  },
+  {
+    "number": 852,
+    "title": "Давайте вместе станем сильнее",
+    "duration": 881.697125,
+    "path": "/852.mp3",
+    "size": 14108588,
+    "version": "sha256:e86f85f30306b9f08686828a0107ba3640e4eb60a8cc63c6729e467d07b0c9dd",
+    "cues": "/cues/852.json",
+    "cueVersion": "fb2a439bac4ec282bb15f70832190791201b7ebf09b50a87c732a601b2a367c7"
+  },
+  {
+    "number": 853,
+    "title": "Делать больше, чем нужно",
+    "duration": 663.5055416666667,
+    "path": "/853.mp3",
+    "size": 10617644,
+    "version": "sha256:a3234f853455b148d3c1c9df3b9b68717c12991257b55b57e35cdf3c9a0178a5",
+    "cues": "/cues/853.json",
+    "cueVersion": "f5767810289f925ff08cdf7337f9d5ccd39e9348e2ed36d471e858c4e4ec7819"
+  },
+  {
+    "number": 854,
+    "title": "Два с половиной месяца",
+    "duration": 820.5107083333334,
+    "path": "/854.mp3",
+    "size": 13129388,
+    "version": "sha256:aac10eda80a1d853f379e9837431a61449af509c5d6967b071f3e40dfad3e5f4",
+    "cues": "/cues/854.json",
+    "cueVersion": "7224ecab0ef895328f8dcb39e2ad54a11710481a98d55753c45f47f91328bbf6"
+  },
+  {
+    "number": 855,
+    "title": "Тяжёлые новости",
+    "duration": 720.4314166666667,
+    "path": "/855.mp3",
+    "size": 11528108,
+    "version": "sha256:156573a330fbe332b8cb0333b68ed08217bb658d45356c66445c20ed9f7bebf9",
+    "cues": "/cues/855.json",
+    "cueVersion": "ca23c0c7abede0c2402258d0aa0357c1396fb6a2139935c664bf2ead38e9bbc7"
+  },
+  {
+    "number": 856,
+    "title": "Изменение Встречи",
+    "duration": 774.912375,
+    "path": "/856.mp3",
+    "size": 12400172,
+    "version": "sha256:ae37bf6d1613757b1f304defe57d1e0430bc764cf264057bf75be533bc01064a",
+    "cues": "/cues/856.json",
+    "cueVersion": "a324bffa67322e548f2e9eae029f0130ac6c5300959cd846264505cf03d2f1fa"
+  },
+  {
+    "number": 857,
+    "title": "Повышенная тренировка",
+    "duration": 734.110375,
+    "path": "/857.mp3",
+    "size": 11746988,
+    "version": "sha256:df37a3592b384c6e6e2dfe2a9329a96e8005872c7eb92adc0b715f031bcda3a8",
+    "cues": "/cues/857.json",
+    "cueVersion": "fb3cad4206393f9b21987577f0635419e9f8917ceb4ec170409444039042aac9"
+  },
+  {
+    "number": 858,
+    "title": "Блокированное Укрытие Горных Воров",
+    "duration": 936.34275,
+    "path": "/858.mp3",
+    "size": 14982956,
+    "version": "sha256:7c5d398474ad9523dbceed4cc0a73feef395a4d2a513ffdb4533018a8e922d4c",
+    "cues": "/cues/858.json",
+    "cueVersion": "406931a0c679760b8c98c0528f7e46a4c177abd16a67f289a01d286450b033d3"
+  },
+  {
+    "number": 859,
+    "title": "Цепь Агро",
+    "duration": 829.0242916666666,
+    "path": "/859.mp3",
+    "size": 13265708,
+    "version": "sha256:ec5fadd633609bff7d8d0c569e74a2912f4cef3d6e6966d9f19d1af1bf25c0ca",
+    "cues": "/cues/859.json",
+    "cueVersion": "cccaf05849d9b187ccd6487924813bbe5b3dd8b4eca83b4db9d756397e3dcb65"
+  },
+  {
+    "number": 860,
+    "title": "Братец Волк в авангарде",
+    "duration": 853.81975,
+    "path": "/860.mp3",
+    "size": 13662380,
+    "version": "sha256:ac9f549f81ee853cedf07e1c7431eae37a0671842007f02f98ec58143b189eb1",
+    "cues": "/cues/860.json",
+    "cueVersion": "a605463e47eb6614a702688e7a570f75ce78462e290e0dc338b79ffa0aa5fab8"
+  },
+  {
+    "number": 861,
+    "title": "Чёткий расчёт",
+    "duration": 776.5612916666666,
+    "path": "/861.mp3",
+    "size": 12426284,
+    "version": "sha256:b2aa83d4350ed4ef83c265d575983cf3ba94c89b815ee725d0c8d976736c184f",
+    "cues": "/cues/861.json",
+    "cueVersion": "6451a814e3d825011ee80f956bd18006432ffc8d9998277e1664cc7ff8446533"
+  },
+  {
+    "number": 862,
+    "title": "Первое убийство!",
+    "duration": 754.790625,
+    "path": "/862.mp3",
+    "size": 12077996,
+    "version": "sha256:2ed6d302266e94637be701c8a4f1e03e9e2e9fa551169a9341c87ba46484cdd6",
+    "cues": "/cues/862.json",
+    "cueVersion": "d2169a388d4642599dc0b4fee184ee12879753beda9039d7771fb853d63bbf60"
+  },
+  {
+    "number": 863,
+    "title": "Показатель ДПС",
+    "duration": 763.8769583333333,
+    "path": "/863.mp3",
+    "size": 12223532,
+    "version": "sha256:2539f92a5666bf6e0b59e948ab1234aca8faaf840ba921ab744f438cd5038d4e",
+    "cues": "/cues/863.json",
+    "cueVersion": "f7f25024d08bc314777d8941e22ac51620065a216f40e2633cdd9c66aece124a"
+  },
+  {
+    "number": 864,
+    "title": "Командир обороны Песчаный Леопард",
+    "duration": 861.7970416666667,
+    "path": "/864.mp3",
+    "size": 13790252,
+    "version": "sha256:413364fd5988240842e2d04fe3fe8b25a961925054a8fda8af19495549db768b",
+    "cues": "/cues/864.json",
+    "cueVersion": "7794575439a6c245804f73b571314c4bf5ba91fa8c1b250335efa4acce0da7e2"
+  },
+  {
+    "number": 865,
+    "title": "Тактик Снежный Орёл",
+    "duration": 736.22475,
+    "path": "/865.mp3",
+    "size": 11781164,
+    "version": "sha256:f0700b453b2b35373734aa0a2799f11059384b7b051c1a18c86c25337464a9d6",
+    "cues": "/cues/865.json",
+    "cueVersion": "71d8ac9feff3ad4729aebd9c2d21c9a12ceead5df1234dda392459d5faac8279"
+  },
+  {
+    "number": 866,
+    "title": "После засады",
+    "duration": 674.52675,
+    "path": "/866.mp3",
+    "size": 10793900,
+    "version": "sha256:0b88fa00e78f0f8432dfe1515ea5fefbd723f8689b072a49dc7c4c2a16576127",
+    "cues": "/cues/866.json",
+    "cueVersion": "a713b7fa615d47ef2d027e79e3a8dfdf21bb5d67f90f550da4ec7502930161a3"
+  },
+  {
+    "number": 867,
+    "title": "Изоляция",
+    "duration": 737.5092083333333,
+    "path": "/867.mp3",
+    "size": 11801516,
+    "version": "sha256:739dd1a1ef948cd7277fb58db8456652aa3cb4b00f8ba2e95ac583c01988f954",
+    "cues": "/cues/867.json",
+    "cueVersion": "5c5b4dc7521f06d6657594df84148eb16c10a4d2028c41bcddd15482ba774f23"
+  },
+  {
+    "number": 868,
+    "title": "Комбинированное убийство",
+    "duration": 673.8795416666667,
+    "path": "/868.mp3",
+    "size": 10783532,
+    "version": "sha256:9d1f97fd5948c9f7cb0b7e6df90cd8b92a6709c3988841e557e7a1048ac3da72",
+    "cues": "/cues/868.json",
+    "cueVersion": "4699d57ef0b94304ec7de722483ae649574bad142989889d7d18c2a79ee62982"
+  },
+  {
+    "number": 869,
+    "title": "Лидер Блокированных Горный Тигр",
+    "duration": 722.7455833333333,
+    "path": "/869.mp3",
+    "size": 11565356,
+    "version": "sha256:0f3a3d883c006564c8a3a869d57251a7c4b7ada40c7bcfc721aaff8c7b4f7e0a",
+    "cues": "/cues/869.json",
+    "cueVersion": "26a9e2a6d4336a24548ccb7340d9a5f13643fc10359ea108995444df570d340e"
+  },
+  {
+    "number": 870,
+    "title": "Объединение",
+    "duration": 706.3826666666666,
+    "path": "/870.mp3",
+    "size": 11303468,
+    "version": "sha256:8822d8769c08e81b7eca6786d662a922722624a6852edcbab94b77cce6b66b4c",
+    "cues": "/cues/870.json",
+    "cueVersion": "6e190e6ff0c405b7a9e1132168117468bda071217c6ef34112887bfb5935c156"
+  },
+  {
+    "number": 871,
+    "title": "Награды за Первое Убийство. Часть первая",
+    "duration": 671.5634166666666,
+    "path": "/871.mp3",
+    "size": 10746284,
+    "version": "sha256:4ca9d120984e68122d28c80243005db750eb7902c9f848a7a570ebfd393f12d5",
+    "cues": "/cues/871.json",
+    "cueVersion": "f1818f1cc8d6c81cfaaf39760a3088f31f2161e246b65e40abbe81486b9d25e7"
+  },
+  {
+    "number": 872,
+    "title": "Награды за Первое Убийство. Часть вторая",
+    "duration": 744.4917916666667,
+    "path": "/872.mp3",
+    "size": 11913260,
+    "version": "sha256:3e67c89a03ddc8320c982e8b08331e7a554a2012d7be7cedecda99b9af4800bb",
+    "cues": "/cues/872.json",
+    "cueVersion": "911289a4dd6a5f5c123c55afdcba223f8cd0a1a50db8c9c3657b34b8f550be0c"
+  },
+  {
+    "number": 873,
+    "title": "Мрачный Котёнок",
+    "duration": 682.755375,
+    "path": "/873.mp3",
+    "size": 10925612,
+    "version": "sha256:bacdeb27e8c8c890d510c26ec7b4cc5243e66d2bb53012f35348df9b12a929e8",
+    "cues": "/cues/873.json",
+    "cueVersion": "b8153ba4102deba074fd069920839eabd7c64194f538dd563dce25e4ae15bbf8"
+  },
+  {
+    "number": 874,
+    "title": "Только две первых зачистки",
+    "duration": 701.9850833333334,
+    "path": "/874.mp3",
+    "size": 11233196,
+    "version": "sha256:73293ca1f30ad26c4e2e535ebbd1b9042312215ec4a08984223dcb85ba458564",
+    "cues": "/cues/874.json",
+    "cueVersion": "599d1e0ccc6bd1c1789bedb216ed88d0306ea446261fffc1a77c086027a70d3c"
+  },
+  {
+    "number": 875,
+    "title": "Проверка ДПС",
+    "duration": 729.379625,
+    "path": "/875.mp3",
+    "size": 11671340,
+    "version": "sha256:69eecb23e3be0f3b81ee3e3ac9a8b276069bcefab96d821dd5a8ba90792e9530",
+    "cues": "/cues/875.json",
+    "cueVersion": "59b4ca509defb9e96727b4264ff8e6c7e5edbc50d9bf909b686467733febfbbd"
+  },
+  {
+    "number": 876,
+    "title": "Проблема найдена",
+    "duration": 640.5609583333334,
+    "path": "/876.mp3",
+    "size": 10250540,
+    "version": "sha256:c688e16e877a1312e6ea98b46522bf301e853159857a435aaa781f3fb9c6e057",
+    "cues": "/cues/876.json",
+    "cueVersion": "14620e6fcec40c67fdff1f245bff749800365e64288b736644f4f9820adbd666"
+  },
+  {
+    "number": 877,
+    "title": "Подземелье для двадцати-ти игроков, если вы за, нажмите один!",
+    "duration": 612.5310833333333,
+    "path": "/877.mp3",
+    "size": 9802028,
+    "version": "sha256:b132bad71698750c06be36b4a9ac1c4980b7c8541166b219dbb21b49da191021",
+    "cues": "/cues/877.json",
+    "cueVersion": "a90b8d57324e8f1a645d2f9071e3fb906effbe2cce4523fbfd545891e3cce158"
+  },
+  {
+    "number": 878,
+    "title": "Подземелье для двадцати-ти игроков. Старт",
+    "duration": 617.4700416666667,
+    "path": "/878.mp3",
+    "size": 9880748,
+    "version": "sha256:052073a732f26de65005946ce0c6ace1b726c406c0e57a03a3475419efb37703",
+    "cues": "/cues/878.json",
+    "cueVersion": "a371a999cf434f0e009d2cf71936e5aa6602c786153293d030690373e62160a1"
+  },
+  {
+    "number": 879,
+    "title": "Командная работа",
+    "duration": 584.5943333333333,
+    "path": "/879.mp3",
+    "size": 9355052,
+    "version": "sha256:d2c4950f57580fdb71004d07001123d100ad54a197ef1e5bb5c28bb785bfe022",
+    "cues": "/cues/879.json",
+    "cueVersion": "1ccdbe029f9932a15c19fed1cc9d49b73bfee7b9de5733fa19cadeae0bea01f2"
+  },
+  {
+    "number": 880,
+    "title": "Слишком медленно",
+    "duration": 576.3452083333333,
+    "path": "/880.mp3",
+    "size": 9222956,
+    "version": "sha256:9775ed436b12d180ec07961fb71ce7d67b13b6f163b514e459ed5dd46ca76241",
+    "cues": "/cues/880.json",
+    "cueVersion": "d3d53b6d9b212d4df3657b98406fbda876a2821b083dfda79b238090e491b0b5"
+  },
+  {
+    "number": 881,
+    "title": "Самоучка",
+    "duration": 584.34475,
+    "path": "/881.mp3",
+    "size": 9350828,
+    "version": "sha256:b0dbf2a737ed44ecf8fcca1c93c4c34bbe7c0ad78e7b394872089e6916137d56",
+    "cues": "/cues/881.json",
+    "cueVersion": "934ee5d4a9875a4d73df8f2981d19f41f88c9e801214aa639be178e20a72779a"
+  },
+  {
+    "number": 882,
+    "title": "Награда с подземелья для двадцати игроков",
+    "duration": 727.416125,
+    "path": "/882.mp3",
+    "size": 11640236,
+    "version": "sha256:4b717687f6485898ca19aa8523c670fa74a2b07f4a0df9c2f11e75f200ef16af",
+    "cues": "/cues/882.json",
+    "cueVersion": "85adb8a6f113f0dd3b8973d86a26ba9cbf822bea72cc47a77d8b18e7d331a2e7"
+  },
+  {
+    "number": 883,
+    "title": "Итог Первого убийства",
+    "duration": 609.9291666666667,
+    "path": "/883.mp3",
+    "size": 9760172,
+    "version": "sha256:8c32c654fe1a29dfa7b687bb00ca9f5ce81423821ea0380e9d70576406a89688",
+    "cues": "/cues/883.json",
+    "cueVersion": "e12c28940f8ee86c2be3b199ce575102f76def71999155b91824c9c3cc37d741"
+  },
+  {
+    "number": 884,
+    "title": "День возвращения",
+    "duration": 579.2535416666667,
+    "path": "/884.mp3",
+    "size": 9269420,
+    "version": "sha256:cbe4e54a7263e8358f1836630dd994f9c831fe23c388ef89eedadbfa74fcb453",
+    "cues": "/cues/884.json",
+    "cueVersion": "d13fb834cf3dde1e0df6c8cfeee682f4c68f7a2164420d43b12ccfa02576789f"
+  },
+  {
+    "number": 885,
+    "title": "Психологическое давление",
+    "duration": 596.0598333333334,
+    "path": "/885.mp3",
+    "size": 9538220,
+    "version": "sha256:7b945fbf9d26abce09cbf3cc113f49d0e50a035924aeb6859c3ea890b041de99",
+    "cues": "/cues/885.json",
+    "cueVersion": "c7f5f64ffd702a7dcec6b8a610b8f4bbcbec91935f93ab116f16967e94b2a30a"
+  },
+  {
+    "number": 886,
+    "title": "На Шаг Ближе",
+    "duration": 446.67533333333336,
+    "path": "/886.mp3",
+    "size": 7148204,
+    "version": "sha256:5f3bfdef665e2ab30e0bee86e7478329d019a3965b684a622e0a5b4e60cdbc93",
+    "cues": "/cues/886.json",
+    "cueVersion": "7d639e31c3bc70817541f08369b623bca7e29dacff980e48440bf46b67fc5ba9"
+  },
+  {
+    "number": 887,
+    "title": "Гайд",
+    "duration": 603.291625,
+    "path": "/887.mp3",
+    "size": 9654188,
+    "version": "sha256:661c80db526714ef225caca3a3f8bee7abe5bbed4ce5cf82ba192dde7f1aedb4",
+    "cues": "/cues/887.json",
+    "cueVersion": "7d2e39c9ee83e041989657b4eca4f4a161f15f7747b79e33d52f95cc64662a9d"
+  },
+  {
+    "number": 888,
+    "title": "Смести прочь",
+    "duration": 678.6102916666666,
+    "path": "/888.mp3",
+    "size": 10859180,
+    "version": "sha256:f184df97c76a6e39e3a2dfa0e144349fcf8ebb0e0abb7ea5c1a4879ad05d4aa8",
+    "cues": "/cues/888.json",
+    "cueVersion": "49367d597d31883f945f1023686db1cfe39517aa3416014b7a227cf80e3b621b"
+  },
+  {
+    "number": 889,
+    "title": "Невозможно терпеть",
+    "duration": 640.0308333333334,
+    "path": "/889.mp3",
+    "size": 10241708,
+    "version": "sha256:247762098c97508543ce9336e1e22959055729652b3600fe0bb57017cbb05b84",
+    "cues": "/cues/889.json",
+    "cueVersion": "80aac2d2650ee9c87404a9c8f910a5b39cffed3ddac36bc8d9710738001d4fff"
+  },
+  {
+    "number": 890,
+    "title": "Где находится ключевой момент",
+    "duration": 618.4680833333333,
+    "path": "/890.mp3",
+    "size": 9896876,
+    "version": "sha256:073771b4f315ea6a8678373fee9be2a852ecaa513963d17e57142845d18e0da0",
+    "cues": "/cues/890.json",
+    "cueVersion": "c7acb782660f236f15a2189ed030758807aa5364ad129a8ca06fe1d467cd2d84"
+  },
+  {
+    "number": 891,
+    "title": "Непрекращающиеся проблемы",
+    "duration": 412.30445833333334,
+    "path": "/891.mp3",
+    "size": 6598316,
+    "version": "sha256:7ac5d859a1ea3ed7349b1d840f4c11ca1a24f239a7e15b7bec5f770bfd68f2b0",
+    "cues": "/cues/891.json",
+    "cueVersion": "8dc0c18f743f605aeb2a86b0982550aec1191d99f5dbc1aa2d03da607e1ae2e4"
+  },
+  {
+    "number": 892,
+    "title": "Это не должно быть так",
+    "duration": 615.83025,
+    "path": "/892.mp3",
+    "size": 9854636,
+    "version": "sha256:d2defb2fe244025a18437ce7eead24bc8e103a56ccee1b689b15deb335efcc69",
+    "cues": "/cues/892.json",
+    "cueVersion": "48a6e969af84bcd2ba4e9651e349d3b16a705b26bbea7ced76e16fb8d0a930ca"
+  },
+  {
+    "number": 893,
+    "title": "Маленькая вещь",
+    "duration": 646.3870833333333,
+    "path": "/893.mp3",
+    "size": 10343468,
+    "version": "sha256:8f2a3ba0bfef2bd68784c0f48eb9f5737617109ec2571b411376d86ecf1ddcfd",
+    "cues": "/cues/893.json",
+    "cueVersion": "60b69700e4e96248b26aec35f2bf096f1dc937005c010905aab1325ecb9e4099"
+  },
+  {
+    "number": 894,
+    "title": "Новые Возможности",
+    "duration": 427.3030416666667,
+    "path": "/894.mp3",
+    "size": 6838316,
+    "version": "sha256:615f8a47d04213747316d09483a54fb8638f011c2b9baf2ea35f4eb764fbf3b9",
+    "cues": "/cues/894.json",
+    "cueVersion": "9877bc08d03b2f93ff41f60bbc36e3f77395e5d3acab6d562bc5e80f758c13df"
+  },
+  {
+    "number": 895,
+    "title": "Ночь исследований",
+    "duration": 621.7210416666667,
+    "path": "/895.mp3",
+    "size": 9949100,
+    "version": "sha256:49e1c64c2b73bb966bb166179504c6ad834918912740c5abcd3b6f81d9071135",
+    "cues": "/cues/895.json",
+    "cueVersion": "f3a97034e9f4948c062f3c6c208a5e1d4c2b8429101e68a211a12566e700e62c"
+  },
+  {
+    "number": 896,
+    "title": "Команда из двух игроков",
+    "duration": 621.7854583333333,
+    "path": "/896.mp3",
+    "size": 9949868,
+    "version": "sha256:3c21dfac09bb04c1f2a7f198a093114bbefe74ce8ec7b842205079bc7ef89366",
+    "cues": "/cues/896.json",
+    "cueVersion": "f603701e1ba18dce76838bf54cdf9e26bf197571ea094de9261b15f7372f1593"
+  },
+  {
+    "number": 897,
+    "title": "Не слышно, ветер слишком сильный",
+    "duration": 686.2711666666667,
+    "path": "/897.mp3",
+    "size": 10981676,
+    "version": "sha256:a9cb1d74729a1b95240d4b16e9154ece7eac0ad35013b6e6ceb359c55bdf0560",
+    "cues": "/cues/897.json",
+    "cueVersion": "6fd33286906199dff4a5662f82b63899deeb14873b19f11fc9ad7f41e515be6a"
+  },
+  {
+    "number": 898,
+    "title": "Кража носков",
+    "duration": 600.2182916666667,
+    "path": "/898.mp3",
+    "size": 9605036,
+    "version": "sha256:3a2c4f47a946a2a4562861c95a6b60be7019388d3f07a588d77a7f763aa08c77",
+    "cues": "/cues/898.json",
+    "cueVersion": "6c360d8ea99e1bef71e49fa4d99badc7e9f0dabda14ac6cb4606e6ce71532731"
+  },
+  {
+    "number": 899,
+    "title": "Нанести ответный удар, когда придёт время",
+    "duration": 659.6193333333333,
+    "path": "/899.mp3",
+    "size": 10555436,
+    "version": "sha256:95048969c39e926c120b0e73da0ea2f71a849b50e3b7b1dd1a3cf0768e7b9963",
+    "cues": "/cues/899.json",
+    "cueVersion": "bc50462d347b9a5d70339e20d508692565e456ae80fd978111564b32f7965531"
+  },
+  {
+    "number": 900,
+    "title": "Большой Шлем",
+    "duration": 627.539,
+    "path": "/900.mp3",
+    "size": 10042028,
+    "version": "sha256:15bb0ecfc25923bafc455ab5da46ed0d773d8b931c6f8aba1e0fa6ee88842411",
+    "cues": "/cues/900.json",
+    "cueVersion": "4cdd008779872d403a7707f78486a1e3e02bc365bbf21c1af5b9e49d082a6363"
   }
 ]
