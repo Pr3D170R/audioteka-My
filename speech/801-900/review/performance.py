@@ -5,7 +5,7 @@ from performance import template,validate
 R=Path(__file__).resolve().parents[1]
 CAST=json.loads((R/'cast.json').read_text())['voices']
 for n in (list(map(int,sys.argv[1:])) if len(sys.argv)>1 else range(801,901)):
- folder=R/str(n);data=json.loads((folder/'prepared.json').read_text());plan=template(data);plan['voices']={r:CAST[r] for r in plan['voices']};plan['direction_method']='Авторские ремарки и контекст сцены; явные параметры SSML, без прямого управления нейронными эмоциями';plan['listening_review']='pending'
+ folder=R/str(n);data=json.loads((folder/'prepared.json').read_text());plan=template(data);plan['voices']={r:CAST[r] for r in plan['voices']};plan['direction_method']='Авторские ремарки и контекст сцены; явные параметры SSML, без прямого управления нейронными эмоциями';plan['listening_review']='pending';plan['review_method']='automatic_first_candidate' if n!=801 else 'chapter801_context_pass'
  for index,row in enumerate(data['segments']):
   note=plan['segments'][row['id']];role=row['role'];p=row['paragraph'];cue=''
   if index+1<len(data['segments']):

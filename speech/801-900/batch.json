@@ -23,795 +23,1113 @@
     },
     "802": {
       "title": "Глава 802. Соревновательная лига: раунд 1",
-      "state": "text_review_pending",
+      "state": "audio_candidate_generated",
       "source_sha256": "be1472d2e42fbd632b9ea35821a0b39c74004ac9a1dbfe2be6a8bd433a238eb1",
       "paragraphs": 39,
       "yo_issues": 11,
-      "attribution_paragraphs": 7
+      "attribution_paragraphs": 7,
+      "segments": 43,
+      "speaker_fallbacks": 3,
+      "human_review": "pending",
+      "duration_seconds": 642.9585,
+      "audio_sha256": "9f5a794d3854966790da4d0e3baf77fb13b94002f3b70e688d97f3d2d691aff0",
+      "text_checked": false,
+      "full_decode_checked": true,
+      "listening_review": "pending",
+      "text_integrity_checked": true,
+      "editorial_review": "pending"
     },
     "803": {
       "title": "Глава 803. Открывающие матчи",
-      "state": "text_review_pending",
+      "state": "audio_candidate_generated",
       "source_sha256": "1122b08d7b3ddef50f8b0aba49e2577ba4a328077ececf5bb30902804e6c7fae",
       "paragraphs": 38,
       "yo_issues": 13,
-      "attribution_paragraphs": 4
+      "attribution_paragraphs": 4,
+      "segments": 39,
+      "speaker_fallbacks": 0,
+      "human_review": "pending",
+      "duration_seconds": 591.8941666666667,
+      "audio_sha256": "ed0d37c8cd117c5a5466382e934b5ba857502d5af15322beca7b6939e560529a",
+      "text_checked": false,
+      "full_decode_checked": true,
+      "listening_review": "pending",
+      "text_integrity_checked": true,
+      "editorial_review": "pending"
     },
     "804": {
       "title": "Глава 804. Нескончаемые темы",
-      "state": "text_review_pending",
+      "state": "audio_candidate_generated",
       "source_sha256": "2541f448070a3fa74f484a60ada0953516cd0cc60e09f3ca186f8e6fa896539e",
       "paragraphs": 44,
       "yo_issues": 17,
-      "attribution_paragraphs": 4
+      "attribution_paragraphs": 4,
+      "segments": 44,
+      "speaker_fallbacks": 1,
+      "human_review": "pending",
+      "duration_seconds": 638.8299583333334,
+      "audio_sha256": "c8cc3ab45853acc5decfd4356d23217650d72aba414f998812f2db9a5f6b4fbc",
+      "text_checked": false,
+      "full_decode_checked": true,
+      "listening_review": "pending",
+      "text_integrity_checked": true,
+      "editorial_review": "pending"
     },
     "805": {
       "title": "Глава 805. Немного легкомысленно",
-      "state": "text_review_pending",
+      "state": "candidate_text_prepared",
       "source_sha256": "5337a8de0584fc5a5895a9f2d7de9204befe63a25b51cd397e54129696abcbf8",
       "paragraphs": 66,
       "yo_issues": 19,
-      "attribution_paragraphs": 40
+      "attribution_paragraphs": 40,
+      "segments": 102,
+      "speaker_fallbacks": 17,
+      "human_review": "pending"
     },
     "806": {
       "title": "Глава 806. Снаряжение определено",
-      "state": "text_review_pending",
+      "state": "candidate_text_prepared",
       "source_sha256": "b1c1de19058c492cb256bba13654e4fc665836ee225b5d7deb314f1946ee22ae",
       "paragraphs": 57,
       "yo_issues": 21,
-      "attribution_paragraphs": 28
+      "attribution_paragraphs": 28,
+      "segments": 84,
+      "speaker_fallbacks": 11,
+      "human_review": "pending"
     },
     "807": {
       "title": "Глава 807. Команда Вечности",
-      "state": "text_review_pending",
+      "state": "candidate_text_prepared",
       "source_sha256": "cea1c92f88ff775cc01a906c96330054ecd5f3f21105b5b1f57d167f7d761989",
       "paragraphs": 56,
       "yo_issues": 15,
-      "attribution_paragraphs": 24
+      "attribution_paragraphs": 24,
+      "segments": 77,
+      "speaker_fallbacks": 11,
+      "human_review": "pending"
     },
     "808": {
       "title": "Глава 808. Чувство превосходства профессиональной команды",
-      "state": "text_review_pending",
+      "state": "candidate_text_prepared",
       "source_sha256": "07647e455a12e6bd397d46aaff3f8579e11def94c9c6555a4ceef09bb793da18",
       "paragraphs": 67,
       "yo_issues": 16,
-      "attribution_paragraphs": 43
+      "attribution_paragraphs": 43,
+      "segments": 100,
+      "speaker_fallbacks": 18,
+      "human_review": "pending"
     },
     "809": {
       "title": "Глава 809. Прибрежная терраса",
-      "state": "text_review_pending",
+      "state": "candidate_text_prepared",
       "source_sha256": "a9e15c19e4ea8fa35638af48da5e6d34989a1d65aef128d8bd9f7d2f4d0f4a39",
       "paragraphs": 76,
       "yo_issues": 28,
-      "attribution_paragraphs": 9
+      "attribution_paragraphs": 9,
+      "segments": 86,
+      "speaker_fallbacks": 2,
+      "human_review": "pending"
     },
     "810": {
       "title": "Глава 810. Один удар, одно убийство",
-      "state": "text_review_pending",
+      "state": "candidate_text_prepared",
       "source_sha256": "68537626bf8446d0708b768bce2073c6564ab04cc513ffe90e2d53baf3c9c8af",
       "paragraphs": 52,
       "yo_issues": 14,
-      "attribution_paragraphs": 5
+      "attribution_paragraphs": 5,
+      "segments": 55,
+      "speaker_fallbacks": 3,
+      "human_review": "pending"
     },
     "811": {
       "title": "Глава 811. Преимущество Персонажа",
-      "state": "text_review_pending",
+      "state": "candidate_text_prepared",
       "source_sha256": "d3a6f249ba8bcb7f46adfe153fa0cf37a3d4db09cf90a29be878d1a66a08187d",
       "paragraphs": 53,
       "yo_issues": 16,
-      "attribution_paragraphs": 2
+      "attribution_paragraphs": 2,
+      "segments": 55,
+      "speaker_fallbacks": 2,
+      "human_review": "pending"
     },
     "812": {
       "title": "Глава 812. Шутка в Выборе Карты",
-      "state": "text_review_pending",
+      "state": "candidate_text_prepared",
       "source_sha256": "8e0a1c52a60495c5052f34065acb742535e3046b87e9f749ffeb191409697437",
       "paragraphs": 44,
       "yo_issues": 11,
-      "attribution_paragraphs": 2
+      "attribution_paragraphs": 2,
+      "segments": 46,
+      "speaker_fallbacks": 2,
+      "human_review": "pending"
     },
     "813": {
       "title": "Глава 813. Дух профессионала",
-      "state": "text_review_pending",
+      "state": "candidate_text_prepared",
       "source_sha256": "095cd0fcff057ae78b869540bee7c9c1b624ef8ea4f878f465ce0b591104a8ac",
       "paragraphs": 53,
       "yo_issues": 17,
-      "attribution_paragraphs": 1
+      "attribution_paragraphs": 1,
+      "segments": 54,
+      "speaker_fallbacks": 0,
+      "human_review": "pending"
     },
     "814": {
       "title": "Глава 814. Ас команды Вечности",
-      "state": "text_review_pending",
+      "state": "candidate_text_prepared",
       "source_sha256": "e9143fb4eef2014db431561a2bb8fb74a8007046798c2b809430560340342400",
       "paragraphs": 56,
       "yo_issues": 13,
-      "attribution_paragraphs": 2
+      "attribution_paragraphs": 2,
+      "segments": 58,
+      "speaker_fallbacks": 2,
+      "human_review": "pending"
     },
     "815": {
       "title": "Глава 815. Осторожный Хэ Ань",
-      "state": "text_review_pending",
+      "state": "candidate_text_prepared",
       "source_sha256": "04a69feec6d8f2be4d0e0dd251a1a0f4bee622a3793f36d8ab96d6818b6d13d3",
       "paragraphs": 50,
       "yo_issues": 25,
-      "attribution_paragraphs": 5
+      "attribution_paragraphs": 5,
+      "segments": 53,
+      "speaker_fallbacks": 3,
+      "human_review": "pending"
     },
     "816": {
       "title": "Глава 816. Слишком Наивно",
-      "state": "text_review_pending",
+      "state": "candidate_text_prepared",
       "source_sha256": "1d25dbe66eb7fc765eaa9f9d0117290f3e5ef9155121a35c5d59c37c460e052b",
       "paragraphs": 51,
       "yo_issues": 12,
-      "attribution_paragraphs": 2
+      "attribution_paragraphs": 2,
+      "segments": 51,
+      "speaker_fallbacks": 1,
+      "human_review": "pending"
     },
     "817": {
       "title": "Глава 817. Невиданное Ранее Комбо",
-      "state": "text_review_pending",
+      "state": "candidate_text_prepared",
       "source_sha256": "8d9eec226a38d4a7897eb790a9d17c727e0041d794e1c17fb9e21591a309ba7d",
       "paragraphs": 46,
       "yo_issues": 23,
-      "attribution_paragraphs": 3
+      "attribution_paragraphs": 3,
+      "segments": 46,
+      "speaker_fallbacks": 1,
+      "human_review": "pending"
     },
     "818": {
       "title": "Глава 818. Красная Кровь!",
-      "state": "text_review_pending",
+      "state": "candidate_text_prepared",
       "source_sha256": "9bcf995219b6efaebbf97b0f566920714f53a411defc99a9a731140ccf2cae74",
       "paragraphs": 54,
       "yo_issues": 18,
-      "attribution_paragraphs": 6
+      "attribution_paragraphs": 6,
+      "segments": 54,
+      "speaker_fallbacks": 1,
+      "human_review": "pending"
     },
     "819": {
       "title": "Глава 819. Отчаяние",
-      "state": "text_review_pending",
+      "state": "candidate_text_prepared",
       "source_sha256": "ad47eba6dc5084623d7c13f4fcd456e774cb7f5d58579f5fbe2e5e13a3c57678",
       "paragraphs": 47,
       "yo_issues": 10,
-      "attribution_paragraphs": 4
+      "attribution_paragraphs": 4,
+      "segments": 51,
+      "speaker_fallbacks": 4,
+      "human_review": "pending"
     },
     "820": {
       "title": "Глава 820. Неужели они победят?",
-      "state": "text_review_pending",
+      "state": "candidate_text_prepared",
       "source_sha256": "65e2f3f2c2f06dfc6d31f729e715cd7c87cbe9ee035c589cbe7a81fcd4326c44",
       "paragraphs": 57,
       "yo_issues": 28,
-      "attribution_paragraphs": 8
+      "attribution_paragraphs": 8,
+      "segments": 61,
+      "speaker_fallbacks": 1,
+      "human_review": "pending"
     },
     "821": {
       "title": "Глава 821. Особенности ландшафта",
-      "state": "text_review_pending",
+      "state": "candidate_text_prepared",
       "source_sha256": "03973b7671254b02f68343d380c4fa821235ab45b9c016cd2088f3a0b4284dd1",
       "paragraphs": 50,
       "yo_issues": 27,
-      "attribution_paragraphs": 17
+      "attribution_paragraphs": 17,
+      "segments": 60,
+      "speaker_fallbacks": 7,
+      "human_review": "pending"
     },
     "822": {
       "title": "Глава 822. Нужна помощь!",
-      "state": "text_review_pending",
+      "state": "candidate_text_prepared",
       "source_sha256": "a7ad59df5c35ca9b1dd176b7779f6d5a89c2451ee64071cd875c2150de79840a",
       "paragraphs": 60,
       "yo_issues": 12,
-      "attribution_paragraphs": 20
+      "attribution_paragraphs": 20,
+      "segments": 73,
+      "speaker_fallbacks": 15,
+      "human_review": "pending"
     },
     "823": {
       "title": "Глава 823. Резервная уловка",
-      "state": "text_review_pending",
+      "state": "candidate_text_prepared",
       "source_sha256": "f9bf7ea31dae21940f6543dbd85e4dd681bd9c9f8d3ac71339d47072d157c678",
       "paragraphs": 57,
       "yo_issues": 9,
-      "attribution_paragraphs": 13
+      "attribution_paragraphs": 13,
+      "segments": 64,
+      "speaker_fallbacks": 13,
+      "human_review": "pending"
     },
     "824": {
       "title": "Глава 824. Они настолько сильны?",
-      "state": "text_review_pending",
+      "state": "candidate_text_prepared",
       "source_sha256": "505306929d465504d91d8d28f79d34279940ea445c37272f21dbcc8aea7e5440",
       "paragraphs": 62,
       "yo_issues": 18,
-      "attribution_paragraphs": 12
+      "attribution_paragraphs": 12,
+      "segments": 67,
+      "speaker_fallbacks": 5,
+      "human_review": "pending"
     },
     "825": {
       "title": "Глава 825. Интервью со станции города Н",
-      "state": "text_review_pending",
+      "state": "candidate_text_prepared",
       "source_sha256": "b5c0cf63541afaf7cb6dad8167f274760aca263d9f725d1251933f9a971a293f",
       "paragraphs": 50,
       "yo_issues": 16,
-      "attribution_paragraphs": 14
+      "attribution_paragraphs": 14,
+      "segments": 60,
+      "speaker_fallbacks": 11,
+      "human_review": "pending"
     },
     "826": {
       "title": "Глава 826. Интервью команды Счастье",
-      "state": "text_review_pending",
+      "state": "candidate_text_prepared",
       "source_sha256": "f0319fd00141ceeda6648b188a40a0bae3915c25e2cd9d1c6d44c6b90ebeee8f",
       "paragraphs": 56,
       "yo_issues": 15,
-      "attribution_paragraphs": 21
+      "attribution_paragraphs": 21,
+      "segments": 75,
+      "speaker_fallbacks": 6,
+      "human_review": "pending"
     },
     "827": {
       "title": "Глава 827. Они очень впечатляют",
-      "state": "text_review_pending",
+      "state": "candidate_text_prepared",
       "source_sha256": "6797bdc2e3d84ffc24ad093a5493c8690d88b3385846df6a0b133fe9b5f9e92d",
       "paragraphs": 56,
       "yo_issues": 28,
-      "attribution_paragraphs": 28
+      "attribution_paragraphs": 28,
+      "segments": 81,
+      "speaker_fallbacks": 18,
+      "human_review": "pending"
     },
     "828": {
       "title": "Глава 828. У меня когда-то был друг...",
-      "state": "text_review_pending",
+      "state": "candidate_text_prepared",
       "source_sha256": "c30488164e49bf20de92eb9ac38a84db8892d88b9d74c9c752577997aa3d9042",
       "paragraphs": 47,
       "yo_issues": 8,
-      "attribution_paragraphs": 22
+      "attribution_paragraphs": 22,
+      "segments": 64,
+      "speaker_fallbacks": 17,
+      "human_review": "pending"
     },
     "829": {
       "title": "Глава 829. Этого достаточно",
-      "state": "text_review_pending",
+      "state": "candidate_text_prepared",
       "source_sha256": "047800a115966e3cdd669a8b28032ad7d407a17f1b50d476482d0ea73fb11a7b",
       "paragraphs": 56,
       "yo_issues": 20,
-      "attribution_paragraphs": 43
+      "attribution_paragraphs": 43,
+      "segments": 95,
+      "speaker_fallbacks": 21,
+      "human_review": "pending"
     },
     "830": {
       "title": "Глава 830. Временно не публикуется",
-      "state": "text_review_pending",
+      "state": "candidate_text_prepared",
       "source_sha256": "aa3068765fef13cb5ed8a471d3f0524d1badd65bead196eba0ea2a7953a913f1",
       "paragraphs": 60,
       "yo_issues": 16,
-      "attribution_paragraphs": 39
+      "attribution_paragraphs": 39,
+      "segments": 97,
+      "speaker_fallbacks": 37,
+      "human_review": "pending"
     },
     "831": {
       "title": "Глава 831. Блок новичков",
-      "state": "text_review_pending",
+      "state": "candidate_text_prepared",
       "source_sha256": "c6f93630d470b6c27439f327edca44d286f10ea559da987a54c192d6439185f4",
       "paragraphs": 35,
       "yo_issues": 24,
-      "attribution_paragraphs": 0
+      "attribution_paragraphs": 0,
+      "segments": 35,
+      "speaker_fallbacks": 0,
+      "human_review": "pending"
     },
     "832": {
       "title": "Глава 832. Альянс в хаосе",
-      "state": "text_review_pending",
+      "state": "candidate_text_prepared",
       "source_sha256": "3813fddd86197a1c617f9298787a74c7f8fb6dab86041302b30e56e430e3d00d",
       "paragraphs": 44,
       "yo_issues": 24,
-      "attribution_paragraphs": 14
+      "attribution_paragraphs": 14,
+      "segments": 56,
+      "speaker_fallbacks": 5,
+      "human_review": "pending"
     },
     "833": {
       "title": "Глава 833. Контроль",
-      "state": "text_review_pending",
+      "state": "candidate_text_prepared",
       "source_sha256": "aaa397090b75c10c89836030e8f5e68afb3282db211d159b13008abe2e763133",
       "paragraphs": 42,
       "yo_issues": 19,
-      "attribution_paragraphs": 5
+      "attribution_paragraphs": 5,
+      "segments": 46,
+      "speaker_fallbacks": 4,
+      "human_review": "pending"
     },
     "834": {
       "title": "Глава 834. Подготовка",
-      "state": "text_review_pending",
+      "state": "candidate_text_prepared",
       "source_sha256": "3401759d09eb27fc750ca115830e67ae0d480f6c31a143a434bc317fa2c38230",
       "paragraphs": 42,
       "yo_issues": 19,
-      "attribution_paragraphs": 4
+      "attribution_paragraphs": 4,
+      "segments": 46,
+      "speaker_fallbacks": 1,
+      "human_review": "pending"
     },
     "835": {
       "title": "Глава 835. Беспомощный",
-      "state": "text_review_pending",
+      "state": "candidate_text_prepared",
       "source_sha256": "414b2999048b2e35190bbd4e7e1acd40b7f425b000dc6918c84ffa3856b0fd22",
       "paragraphs": 44,
       "yo_issues": 22,
-      "attribution_paragraphs": 4
+      "attribution_paragraphs": 4,
+      "segments": 46,
+      "speaker_fallbacks": 4,
+      "human_review": "pending"
     },
     "836": {
       "title": "Глава 836. Всё ещё нужна практика",
-      "state": "text_review_pending",
+      "state": "candidate_text_prepared",
       "source_sha256": "47d31b924ea1cd9b24f5a23e9c52596eae708d994b288ae975e95e58d25ad968",
       "paragraphs": 48,
       "yo_issues": 15,
-      "attribution_paragraphs": 11
+      "attribution_paragraphs": 11,
+      "segments": 53,
+      "speaker_fallbacks": 4,
+      "human_review": "pending"
     },
     "837": {
       "title": "Глава 837. Не опуская рук",
-      "state": "text_review_pending",
+      "state": "candidate_text_prepared",
       "source_sha256": "d775d4d7bb1bc01bee0339b0b42dc484d442898288e58816e06bf006d33676f7",
       "paragraphs": 58,
       "yo_issues": 18,
-      "attribution_paragraphs": 6
+      "attribution_paragraphs": 6,
+      "segments": 58,
+      "speaker_fallbacks": 4,
+      "human_review": "pending"
     },
     "838": {
       "title": "Глава 838. Извинения не нужны",
-      "state": "text_review_pending",
+      "state": "candidate_text_prepared",
       "source_sha256": "9378fee3d0e2274a8572a660f53939f262f2c53eb4b87454b1952553155ec112",
       "paragraphs": 61,
       "yo_issues": 33,
-      "attribution_paragraphs": 19
+      "attribution_paragraphs": 19,
+      "segments": 77,
+      "speaker_fallbacks": 10,
+      "human_review": "pending"
     },
     "839": {
       "title": "Глава 839. Запустив волка в свой дом",
-      "state": "text_review_pending",
+      "state": "candidate_text_prepared",
       "source_sha256": "96d7737018d8a1981041c6dc324f9a940812505d0c064521f6d77e2e640ec8ce",
       "paragraphs": 67,
       "yo_issues": 27,
-      "attribution_paragraphs": 3
+      "attribution_paragraphs": 3,
+      "segments": 67,
+      "speaker_fallbacks": 1,
+      "human_review": "pending"
     },
     "840": {
       "title": "Глава 840. Изъян Мрачного Лорда",
-      "state": "text_review_pending",
+      "state": "candidate_text_prepared",
       "source_sha256": "79887513df87001baf82ed00ff9d66acdbe6d4aaa4ed3201d0332b6fff8fbfdc",
       "paragraphs": 50,
       "yo_issues": 21,
-      "attribution_paragraphs": 8
+      "attribution_paragraphs": 8,
+      "segments": 58,
+      "speaker_fallbacks": 8,
+      "human_review": "pending"
     },
     "841": {
       "title": "Глава 841. Потребление маны",
-      "state": "text_review_pending",
+      "state": "candidate_text_prepared",
       "source_sha256": "61f1ee7913a4716f29503091943106f9d89979359fc95f123c5363c0d1028fb4",
       "paragraphs": 52,
       "yo_issues": 29,
-      "attribution_paragraphs": 2
+      "attribution_paragraphs": 2,
+      "segments": 52,
+      "speaker_fallbacks": 0,
+      "human_review": "pending"
     },
     "842": {
       "title": "Глава 842. Мана почти закончилась",
-      "state": "text_review_pending",
+      "state": "candidate_text_prepared",
       "source_sha256": "b5ff2a92abe4b50d318c9fb84d1f328bba10447110c64969ba6883045c74afba",
       "paragraphs": 60,
       "yo_issues": 32,
-      "attribution_paragraphs": 4
+      "attribution_paragraphs": 4,
+      "segments": 64,
+      "speaker_fallbacks": 2,
+      "human_review": "pending"
     },
     "843": {
       "title": "Глава 843. Смена экипировки и контрнаступление",
-      "state": "text_review_pending",
+      "state": "candidate_text_prepared",
       "source_sha256": "c2822b6e6439ee67f16e6e8b02dfab409c2a1617d6e48183ef333e50659b3ef3",
       "paragraphs": 54,
       "yo_issues": 32,
-      "attribution_paragraphs": 0
+      "attribution_paragraphs": 0,
+      "segments": 54,
+      "speaker_fallbacks": 0,
+      "human_review": "pending"
     },
     "844": {
       "title": "Глава 844. Долгожданный выпуск статьи",
-      "state": "text_review_pending",
+      "state": "candidate_text_prepared",
       "source_sha256": "6d63a8f31b3b59e5fcc721882c062687fd53ca8e004a81bcfedb7ad83b17cb81",
       "paragraphs": 49,
       "yo_issues": 29,
-      "attribution_paragraphs": 17
+      "attribution_paragraphs": 17,
+      "segments": 65,
+      "speaker_fallbacks": 17,
+      "human_review": "pending"
     },
     "845": {
       "title": "Глава 845. Разница в радиусе каста равная 1.4 единицы",
-      "state": "text_review_pending",
+      "state": "candidate_text_prepared",
       "source_sha256": "9cbfc5652dbd9a8d84df489ee4ff1b2936feeeb66070ed68c4e37f87fc6630b2",
       "paragraphs": 58,
       "yo_issues": 41,
-      "attribution_paragraphs": 24
+      "attribution_paragraphs": 24,
+      "segments": 82,
+      "speaker_fallbacks": 8,
+      "human_review": "pending"
     },
     "846": {
       "title": "Глава 846. Воспользуйся моментом чужого несчастья",
-      "state": "text_review_pending",
+      "state": "candidate_text_prepared",
       "source_sha256": "1b493d135ceb5d6c5f3e8aa1242036650354fc76a4f72475e97a2b20bcf2819a",
       "paragraphs": 40,
       "yo_issues": 33,
-      "attribution_paragraphs": 14
+      "attribution_paragraphs": 14,
+      "segments": 52,
+      "speaker_fallbacks": 8,
+      "human_review": "pending"
     },
     "847": {
       "title": "Глава 847. Также имея много предложений",
-      "state": "text_review_pending",
+      "state": "candidate_text_prepared",
       "source_sha256": "c184fd692dbc579736784e10313838f42a0b5bf49222c9a62fb0afc35c2fd38f",
       "paragraphs": 48,
       "yo_issues": 34,
-      "attribution_paragraphs": 25
+      "attribution_paragraphs": 25,
+      "segments": 73,
+      "speaker_fallbacks": 21,
+      "human_review": "pending"
     },
     "848": {
       "title": "Глава 848. Без запросов",
-      "state": "text_review_pending",
+      "state": "candidate_text_prepared",
       "source_sha256": "ca97e4e40e951b12badda78dfffddf244c529d6e09e00cf5122402bcf1a65695",
       "paragraphs": 56,
       "yo_issues": 50,
-      "attribution_paragraphs": 35
+      "attribution_paragraphs": 35,
+      "segments": 92,
+      "speaker_fallbacks": 19,
+      "human_review": "pending"
     },
     "849": {
       "title": "Глава 849. Сотрудничество без подтекста",
-      "state": "text_review_pending",
+      "state": "candidate_text_prepared",
       "source_sha256": "e85ee73379b9fd37937faa156025dd0008f4bd37a47fd02b7f9913ff700825c4",
       "paragraphs": 39,
       "yo_issues": 23,
-      "attribution_paragraphs": 2
+      "attribution_paragraphs": 2,
+      "segments": 40,
+      "speaker_fallbacks": 1,
+      "human_review": "pending"
     },
     "850": {
       "title": "Глава 850. Вы хотите оставить Славу?",
-      "state": "text_review_pending",
+      "state": "candidate_text_prepared",
       "source_sha256": "0ca81ee5bae233cf5b7eb0691e560981ac2649ac7c2f3b947000b839f6b223e8",
       "paragraphs": 48,
       "yo_issues": 24,
-      "attribution_paragraphs": 17
+      "attribution_paragraphs": 17,
+      "segments": 64,
+      "speaker_fallbacks": 10,
+      "human_review": "pending"
     },
     "851": {
       "title": "Глава 851. Счастливый случай",
-      "state": "text_review_pending",
+      "state": "candidate_text_prepared",
       "source_sha256": "42a6b207df9a3d39dec45a2cd31bdb6b34bae9af47552fce9401384dd2789ef9",
       "paragraphs": 60,
       "yo_issues": 33,
-      "attribution_paragraphs": 31
+      "attribution_paragraphs": 31,
+      "segments": 93,
+      "speaker_fallbacks": 31,
+      "human_review": "pending"
     },
     "852": {
       "title": "Глава 852. Давайте вместе станем сильнее",
-      "state": "text_review_pending",
+      "state": "candidate_text_prepared",
       "source_sha256": "ac4dde017c18f5b39606be799e7265ee27126830ae0e7de8e57b9c93fa859baa",
       "paragraphs": 64,
       "yo_issues": 46,
-      "attribution_paragraphs": 48
+      "attribution_paragraphs": 48,
+      "segments": 110,
+      "speaker_fallbacks": 28,
+      "human_review": "pending"
     },
     "853": {
       "title": "Глава 853. Делать больше, чем нужно",
-      "state": "text_review_pending",
+      "state": "candidate_text_prepared",
       "source_sha256": "82b26c393124d99afad1370ad10f3d9d19a4f2528494264cc5f9be701c1b8d14",
       "paragraphs": 47,
       "yo_issues": 36,
-      "attribution_paragraphs": 10
+      "attribution_paragraphs": 10,
+      "segments": 56,
+      "speaker_fallbacks": 2,
+      "human_review": "pending"
     },
     "854": {
       "title": "Глава 854. Два с половиной месяца",
-      "state": "text_review_pending",
+      "state": "candidate_text_prepared",
       "source_sha256": "50f420ad5491a5657df50f6db8bfedddd9688fd009e40863b8c1985c9c4ef0a0",
       "paragraphs": 35,
       "yo_issues": 38,
-      "attribution_paragraphs": 15
+      "attribution_paragraphs": 15,
+      "segments": 51,
+      "speaker_fallbacks": 7,
+      "human_review": "pending"
     },
     "855": {
       "title": "Глава 855. Тяжелые новости",
-      "state": "text_review_pending",
+      "state": "candidate_text_prepared",
       "source_sha256": "4db2b6b0a3d534ba3db08943988f76a8a70d1447546eca46c73f4954df07184a",
       "paragraphs": 30,
       "yo_issues": 40,
-      "attribution_paragraphs": 3
+      "attribution_paragraphs": 3,
+      "segments": 31,
+      "speaker_fallbacks": 2,
+      "human_review": "pending"
     },
     "856": {
       "title": "Глава 856. Изменение Встречи",
-      "state": "text_review_pending",
+      "state": "candidate_text_prepared",
       "source_sha256": "a4ae9a783a797282a337b218fe321ad12afefdd8bd486323c35bb05f564acedf",
       "paragraphs": 38,
       "yo_issues": 51,
-      "attribution_paragraphs": 6
+      "attribution_paragraphs": 6,
+      "segments": 44,
+      "speaker_fallbacks": 2,
+      "human_review": "pending"
     },
     "857": {
       "title": "Глава 857. Повышенная тренировка",
-      "state": "text_review_pending",
+      "state": "candidate_text_prepared",
       "source_sha256": "3cf1498aa3e6a5408392c6eb5c5a3d3e0ce9e4e1ad913bcaec3a945d073fd138",
       "paragraphs": 45,
       "yo_issues": 46,
-      "attribution_paragraphs": 10
+      "attribution_paragraphs": 10,
+      "segments": 55,
+      "speaker_fallbacks": 6,
+      "human_review": "pending"
     },
     "858": {
       "title": "Глава 858. Блокированное Укрытие Горных Воров",
-      "state": "text_review_pending",
+      "state": "candidate_text_prepared",
       "source_sha256": "9464f704cfb21a6654682bea489951a90d69978fe400e74eebf5b4b53fe99f21",
       "paragraphs": 71,
       "yo_issues": 57,
-      "attribution_paragraphs": 26
+      "attribution_paragraphs": 26,
+      "segments": 101,
+      "speaker_fallbacks": 7,
+      "human_review": "pending"
     },
     "859": {
       "title": "Глава 859. Цепь Агро",
-      "state": "text_review_pending",
+      "state": "candidate_text_prepared",
       "source_sha256": "be54f11ec7b694bd88b6fb8f384f327507e98a29d861ba3807398f2d6b74e0d4",
       "paragraphs": 56,
       "yo_issues": 49,
-      "attribution_paragraphs": 20
+      "attribution_paragraphs": 20,
+      "segments": 74,
+      "speaker_fallbacks": 10,
+      "human_review": "pending"
     },
     "860": {
       "title": "Глава 860. Братец Волк в авангарде",
-      "state": "text_review_pending",
+      "state": "candidate_text_prepared",
       "source_sha256": "78ebbe1d044f249d8d9657e2862ffdb6d515b6e4d54f757583d2b6815f18fcd5",
       "paragraphs": 42,
       "yo_issues": 60,
-      "attribution_paragraphs": 5
+      "attribution_paragraphs": 5,
+      "segments": 46,
+      "speaker_fallbacks": 1,
+      "human_review": "pending"
     },
     "861": {
       "title": "Глава 861. Чёткий расчёт",
-      "state": "text_review_pending",
+      "state": "candidate_text_prepared",
       "source_sha256": "8d2a452897d5b8efaade9280c367d03b916ae1520a66af58c50ecd1526e99a13",
       "paragraphs": 53,
       "yo_issues": 37,
-      "attribution_paragraphs": 16
+      "attribution_paragraphs": 16,
+      "segments": 67,
+      "speaker_fallbacks": 6,
+      "human_review": "pending"
     },
     "862": {
       "title": "Глава 862. Первое убийство!",
-      "state": "text_review_pending",
+      "state": "candidate_text_prepared",
       "source_sha256": "7f8987796163600d4dab6c3f825af753731d58f9daff058be22261ad7a558e51",
       "paragraphs": 51,
       "yo_issues": 47,
-      "attribution_paragraphs": 6
+      "attribution_paragraphs": 6,
+      "segments": 56,
+      "speaker_fallbacks": 2,
+      "human_review": "pending"
     },
     "863": {
       "title": "Глава 863. Показатель ДПС",
-      "state": "text_review_pending",
+      "state": "candidate_text_prepared",
       "source_sha256": "8d970e9e9b4edd2d04607a033b853a651a1d22d0d3dac6bad89f89315529eb3e",
       "paragraphs": 49,
       "yo_issues": 44,
-      "attribution_paragraphs": 14
+      "attribution_paragraphs": 14,
+      "segments": 60,
+      "speaker_fallbacks": 7,
+      "human_review": "pending"
     },
     "864": {
       "title": "Глава 864. Командир обороны Песчаный Леопард",
-      "state": "text_review_pending",
+      "state": "candidate_text_prepared",
       "source_sha256": "e0ee464cbfc6ad7f2376aa8f837d21e24ac19cd40b9a2ea8a1f6b29f7074061d",
       "paragraphs": 52,
       "yo_issues": 36,
-      "attribution_paragraphs": 22
+      "attribution_paragraphs": 22,
+      "segments": 69,
+      "speaker_fallbacks": 8,
+      "human_review": "pending"
     },
     "865": {
       "title": "Глава 865. Тактик Снежный Орел",
-      "state": "text_review_pending",
+      "state": "candidate_text_prepared",
       "source_sha256": "eaa7a228f5c701cd12f1b2a9db3d7de1333817397ce1fb16f0983fb3b5c0ee22",
       "paragraphs": 53,
       "yo_issues": 34,
-      "attribution_paragraphs": 22
+      "attribution_paragraphs": 22,
+      "segments": 72,
+      "speaker_fallbacks": 6,
+      "human_review": "pending"
     },
     "866": {
       "title": "Глава 866. После засады",
-      "state": "text_review_pending",
+      "state": "candidate_text_prepared",
       "source_sha256": "dd6565d3aacd976eb181ebeb9ec534fde072ef14fd635d6ad8e0ed6bfbc77f9b",
       "paragraphs": 44,
       "yo_issues": 45,
-      "attribution_paragraphs": 21
+      "attribution_paragraphs": 21,
+      "segments": 67,
+      "speaker_fallbacks": 3,
+      "human_review": "pending"
     },
     "867": {
       "title": "Глава 867. Изоляция",
-      "state": "text_review_pending",
+      "state": "candidate_text_prepared",
       "source_sha256": "e96b8bd535fd14d277ce39ae0d36357cb0270e7496aa075904cfeb628ab195e3",
       "paragraphs": 55,
       "yo_issues": 31,
-      "attribution_paragraphs": 26
+      "attribution_paragraphs": 26,
+      "segments": 80,
+      "speaker_fallbacks": 5,
+      "human_review": "pending"
     },
     "868": {
       "title": "Глава 868. Комбинированное убийство",
-      "state": "text_review_pending",
+      "state": "candidate_text_prepared",
       "source_sha256": "5df9db0dcda8ca9c89b0d87ac525ba831314c81d4a8ea0122cbd444622ece7df",
       "paragraphs": 44,
       "yo_issues": 31,
-      "attribution_paragraphs": 9
+      "attribution_paragraphs": 9,
+      "segments": 52,
+      "speaker_fallbacks": 0,
+      "human_review": "pending"
     },
     "869": {
       "title": "Глава 869. Лидер Блокированных Горный Тигр",
-      "state": "text_review_pending",
+      "state": "candidate_text_prepared",
       "source_sha256": "9f5886d87be62df8d08ab9ca663399ff5218b26c9c414889cea3e8f47ecbd282",
       "paragraphs": 53,
       "yo_issues": 35,
-      "attribution_paragraphs": 5
+      "attribution_paragraphs": 5,
+      "segments": 57,
+      "speaker_fallbacks": 2,
+      "human_review": "pending"
     },
     "870": {
       "title": "Глава 870. Объединение",
-      "state": "text_review_pending",
+      "state": "candidate_text_prepared",
       "source_sha256": "52dd3b959cf305b17ff1989c93cc707454b4fd989421c81cc79fedc44a954fea",
       "paragraphs": 53,
       "yo_issues": 35,
-      "attribution_paragraphs": 21
+      "attribution_paragraphs": 21,
+      "segments": 73,
+      "speaker_fallbacks": 5,
+      "human_review": "pending"
     },
     "871": {
       "title": "Глава 871. Награды за Первое Убийство. Часть первая",
-      "state": "text_review_pending",
+      "state": "candidate_text_prepared",
       "source_sha256": "b161b70bea1a84fc377ea4414a62d857e1645f3d46f52496c873b1566b993f27",
       "paragraphs": 66,
       "yo_issues": 26,
-      "attribution_paragraphs": 14
+      "attribution_paragraphs": 14,
+      "segments": 78,
+      "speaker_fallbacks": 5,
+      "human_review": "pending"
     },
     "872": {
       "title": "Глава 872. Награды за Первое Убийство. Часть вторая",
-      "state": "text_review_pending",
+      "state": "candidate_text_prepared",
       "source_sha256": "95c4eba649a923496e89eee6332867fb351c7e0ed82308efb93c6d83da2a7ccf",
       "paragraphs": 86,
       "yo_issues": 37,
-      "attribution_paragraphs": 26
+      "attribution_paragraphs": 26,
+      "segments": 113,
+      "speaker_fallbacks": 6,
+      "human_review": "pending"
     },
     "873": {
       "title": "Глава 873. Мрачный Котёнок",
-      "state": "text_review_pending",
+      "state": "candidate_text_prepared",
       "source_sha256": "c1c750cff095a580cd21d0fa0fcb18cdeba223d7b50a288c1db4cb9dbc050136",
       "paragraphs": 54,
       "yo_issues": 24,
-      "attribution_paragraphs": 10
+      "attribution_paragraphs": 10,
+      "segments": 64,
+      "speaker_fallbacks": 2,
+      "human_review": "pending"
     },
     "874": {
       "title": "Глава 874. Только две первых зачистки",
-      "state": "text_review_pending",
+      "state": "candidate_text_prepared",
       "source_sha256": "bed4d53f19c7e9c1e6a5f3b6a5cccbf20184a744acd830e77703c6df8d7f7944",
       "paragraphs": 65,
       "yo_issues": 41,
-      "attribution_paragraphs": 19
+      "attribution_paragraphs": 19,
+      "segments": 84,
+      "speaker_fallbacks": 4,
+      "human_review": "pending"
     },
     "875": {
       "title": "Глава 875. Проверка ДПС",
-      "state": "text_review_pending",
+      "state": "candidate_text_prepared",
       "source_sha256": "728bf05edc352bcb8b294424964c5e5cdea8afc983d00eed2b1ee6a376c5f3ca",
       "paragraphs": 77,
       "yo_issues": 50,
-      "attribution_paragraphs": 9
+      "attribution_paragraphs": 9,
+      "segments": 85,
+      "speaker_fallbacks": 4,
+      "human_review": "pending"
     },
     "876": {
       "title": "Глава 876. Проблема найдена",
-      "state": "text_review_pending",
+      "state": "candidate_text_prepared",
       "source_sha256": "8c1330b51325ddbde49ea3286a18007821e870313aa0c1a948af592fa72ed992",
       "paragraphs": 61,
       "yo_issues": 31,
-      "attribution_paragraphs": 12
+      "attribution_paragraphs": 12,
+      "segments": 70,
+      "speaker_fallbacks": 6,
+      "human_review": "pending"
     },
     "877": {
       "title": "Глава 877. Подземелье для 20-ти игроков, если вы за, нажмите 1!",
-      "state": "text_review_pending",
+      "state": "candidate_text_prepared",
       "source_sha256": "76e6e8a24591c6d6385a330f0842f5fb5972be2121124c8e982e1c08b827b8bb",
       "paragraphs": 60,
       "yo_issues": 33,
-      "attribution_paragraphs": 27
+      "attribution_paragraphs": 27,
+      "segments": 86,
+      "speaker_fallbacks": 4,
+      "human_review": "pending"
     },
     "878": {
       "title": "Глава 878. Подземелье для 20-ти игроков. Старт",
-      "state": "text_review_pending",
+      "state": "candidate_text_prepared",
       "source_sha256": "b1496cef0c2076bc76b544ae403d3333726fdd724406ebaf9d522543ee963a53",
       "paragraphs": 89,
       "yo_issues": 37,
-      "attribution_paragraphs": 57
+      "attribution_paragraphs": 57,
+      "segments": 141,
+      "speaker_fallbacks": 27,
+      "human_review": "pending"
     },
     "879": {
       "title": "Глава 879. Командная работа",
-      "state": "text_review_pending",
+      "state": "candidate_text_prepared",
       "source_sha256": "d7f6e115097b53577ff267674597a3314f756c11f838a76b3458c8cf6843b5d3",
       "paragraphs": 68,
       "yo_issues": 40,
-      "attribution_paragraphs": 34
+      "attribution_paragraphs": 34,
+      "segments": 96,
+      "speaker_fallbacks": 21,
+      "human_review": "pending"
     },
     "880": {
       "title": "Глава 880. Слишком медленно",
-      "state": "text_review_pending",
+      "state": "candidate_text_prepared",
       "source_sha256": "5cf54e0abf59663d48e8628be28d1971c9472be5e5b77f5073f09f78524324fb",
       "paragraphs": 56,
       "yo_issues": 23,
-      "attribution_paragraphs": 9
+      "attribution_paragraphs": 9,
+      "segments": 61,
+      "speaker_fallbacks": 3,
+      "human_review": "pending"
     },
     "881": {
       "title": "Глава 881. Самоучка",
-      "state": "text_review_pending",
+      "state": "candidate_text_prepared",
       "source_sha256": "5eae24fffcf19e7b8fda9256ba74f3af9927311167a8be600f60f482cedc0d03",
       "paragraphs": 62,
       "yo_issues": 44,
-      "attribution_paragraphs": 18
+      "attribution_paragraphs": 18,
+      "segments": 79,
+      "speaker_fallbacks": 8,
+      "human_review": "pending"
     },
     "882": {
       "title": "Глава 882. Награда с подземелья для двадцати игроков",
-      "state": "text_review_pending",
+      "state": "candidate_text_prepared",
       "source_sha256": "0d460ad6f4328588c84ffa5cf7d2e24ad24da74e2fe2bf14cadc2b74fc14f759",
       "paragraphs": 115,
       "yo_issues": 35,
-      "attribution_paragraphs": 45
+      "attribution_paragraphs": 45,
+      "segments": 156,
+      "speaker_fallbacks": 22,
+      "human_review": "pending"
     },
     "883": {
       "title": "Глава 883. Итог Первого убийства",
-      "state": "text_review_pending",
+      "state": "candidate_text_prepared",
       "source_sha256": "b720592dd4f3dd55334f49439aa84312cc15c511527c279bd1ffa9baa63030bd",
       "paragraphs": 80,
       "yo_issues": 25,
-      "attribution_paragraphs": 46
+      "attribution_paragraphs": 46,
+      "segments": 118,
+      "speaker_fallbacks": 23,
+      "human_review": "pending"
     },
     "884": {
       "title": "Глава 884. День возвращения",
-      "state": "text_review_pending",
+      "state": "candidate_text_prepared",
       "source_sha256": "0b5c90e37e420a2e7b5a8effce41f328b9acaeacb1668c15f76f1feb90a18307",
       "paragraphs": 92,
       "yo_issues": 26,
-      "attribution_paragraphs": 55
+      "attribution_paragraphs": 55,
+      "segments": 119,
+      "speaker_fallbacks": 43,
+      "human_review": "pending"
     },
     "885": {
       "title": "Глава 885. Психологическое давление",
-      "state": "text_review_pending",
+      "state": "candidate_text_prepared",
       "source_sha256": "58a64adef956400262ac32fddde01c45dd3eb0ef939ac8a9a28ef61498596b86",
       "paragraphs": 54,
       "yo_issues": 31,
-      "attribution_paragraphs": 18
+      "attribution_paragraphs": 18,
+      "segments": 68,
+      "speaker_fallbacks": 4,
+      "human_review": "pending"
     },
     "886": {
       "title": "Глава 886. На Шаг Ближе",
-      "state": "text_review_pending",
+      "state": "candidate_text_prepared",
       "source_sha256": "7f38466faa6e102956424ebdcd635bad7e53d2d15631e4bbdb2bdec1d464ecbd",
       "paragraphs": 37,
       "yo_issues": 18,
-      "attribution_paragraphs": 7
+      "attribution_paragraphs": 7,
+      "segments": 44,
+      "speaker_fallbacks": 3,
+      "human_review": "pending"
     },
     "887": {
       "title": "Глава 887. Гайд",
-      "state": "text_review_pending",
+      "state": "candidate_text_prepared",
       "source_sha256": "64f965fe8e7e2466c5ef616729644b5eeb7b4bc97da90ced52b28f503b6b422d",
       "paragraphs": 68,
       "yo_issues": 35,
-      "attribution_paragraphs": 33
+      "attribution_paragraphs": 33,
+      "segments": 88,
+      "speaker_fallbacks": 20,
+      "human_review": "pending"
     },
     "888": {
       "title": "Глава 888. Смести прочь",
-      "state": "text_review_pending",
+      "state": "candidate_text_prepared",
       "source_sha256": "16494a370b621297bc43eee7f6d030a1725023846f0ddde40f23cf3bfc2c0a47",
       "paragraphs": 59,
       "yo_issues": 34,
-      "attribution_paragraphs": 5
+      "attribution_paragraphs": 5,
+      "segments": 61,
+      "speaker_fallbacks": 3,
+      "human_review": "pending"
     },
     "889": {
       "title": "Глава 889. Невозможно терпеть",
-      "state": "text_review_pending",
+      "state": "candidate_text_prepared",
       "source_sha256": "d5eb56b78505c371d1e4da1990619df37670aed1dd162061f4aa0e1c5fe4fe31",
       "paragraphs": 49,
       "yo_issues": 20,
-      "attribution_paragraphs": 0
+      "attribution_paragraphs": 0,
+      "segments": 49,
+      "speaker_fallbacks": 0,
+      "human_review": "pending"
     },
     "890": {
       "title": "Глава 890. Где находится ключевой момент",
-      "state": "text_review_pending",
+      "state": "candidate_text_prepared",
       "source_sha256": "abf59ac218f07586ada459197d0cafb98ef9b39d7cc277ec92909a6a052132d3",
       "paragraphs": 58,
       "yo_issues": 35,
-      "attribution_paragraphs": 18
+      "attribution_paragraphs": 18,
+      "segments": 74,
+      "speaker_fallbacks": 6,
+      "human_review": "pending"
     },
     "891": {
       "title": "Глава 891. Непрекращающиеся проблемы",
-      "state": "text_review_pending",
+      "state": "candidate_text_prepared",
       "source_sha256": "f5966b8566f839a409667075d5cd0bbfd3d1ac82e2fe3d888e775411be4d921d",
       "paragraphs": 31,
       "yo_issues": 20,
-      "attribution_paragraphs": 6
+      "attribution_paragraphs": 6,
+      "segments": 37,
+      "speaker_fallbacks": 2,
+      "human_review": "pending"
     },
     "892": {
       "title": "Глава 892. Это не должно быть так",
-      "state": "text_review_pending",
+      "state": "candidate_text_prepared",
       "source_sha256": "66ff01337f88b61d67c3c923b68f23a8f72081154fb5a0ddc84f92bf4d698786",
       "paragraphs": 58,
       "yo_issues": 40,
-      "attribution_paragraphs": 15
+      "attribution_paragraphs": 15,
+      "segments": 68,
+      "speaker_fallbacks": 5,
+      "human_review": "pending"
     },
     "893": {
       "title": "Глава 893. Маленькая вещь",
-      "state": "text_review_pending",
+      "state": "candidate_text_prepared",
       "source_sha256": "983d183b0c4702aaeda8d0173f6ffa6a86f6316f64f0479c76fae7915f57607b",
       "paragraphs": 79,
       "yo_issues": 36,
-      "attribution_paragraphs": 51
+      "attribution_paragraphs": 51,
+      "segments": 119,
+      "speaker_fallbacks": 18,
+      "human_review": "pending"
     },
     "894": {
       "title": "Глава 894. Новые Возможности",
-      "state": "text_review_pending",
+      "state": "candidate_text_prepared",
       "source_sha256": "11570f2a23ea71ea351f287c3b63a4857ae19e30d881e3e0c746fce8fd5b0700",
       "paragraphs": 33,
       "yo_issues": 15,
-      "attribution_paragraphs": 17
+      "attribution_paragraphs": 17,
+      "segments": 48,
+      "speaker_fallbacks": 2,
+      "human_review": "pending"
     },
     "895": {
       "title": "Глава 895. Ночь исследований",
-      "state": "text_review_pending",
+      "state": "candidate_text_prepared",
       "source_sha256": "ff23d5d117ee9cffee8fe6511c4e97f345c67533d5775f4061de8eada4caeaca",
       "paragraphs": 43,
       "yo_issues": 25,
-      "attribution_paragraphs": 12
+      "attribution_paragraphs": 12,
+      "segments": 49,
+      "speaker_fallbacks": 10,
+      "human_review": "pending"
     },
     "896": {
       "title": "Глава 896. Команда из двух игроков",
-      "state": "text_review_pending",
+      "state": "candidate_text_prepared",
       "source_sha256": "d3ba1c925e4ad935b272471b53bc51923d4f7405f49a256d33a70a75073550fd",
       "paragraphs": 53,
       "yo_issues": 29,
-      "attribution_paragraphs": 17
+      "attribution_paragraphs": 17,
+      "segments": 68,
+      "speaker_fallbacks": 4,
+      "human_review": "pending"
     },
     "897": {
       "title": "Глава 897. Не слышно, ветер слишком сильный",
-      "state": "text_review_pending",
+      "state": "candidate_text_prepared",
       "source_sha256": "bf4982237eaa4b00b4529ec5c1dad12e4307962a2422e5d3772b68d3358e2b35",
       "paragraphs": 79,
       "yo_issues": 16,
-      "attribution_paragraphs": 46
+      "attribution_paragraphs": 46,
+      "segments": 110,
+      "speaker_fallbacks": 27,
+      "human_review": "pending"
     },
     "898": {
       "title": "Глава 898. Кража носков",
-      "state": "text_review_pending",
+      "state": "candidate_text_prepared",
       "source_sha256": "74322dca9cb18ae80730d07794b394c08569639c7441e3f6524a273438287f35",
       "paragraphs": 57,
       "yo_issues": 18,
-      "attribution_paragraphs": 21
+      "attribution_paragraphs": 21,
+      "segments": 73,
+      "speaker_fallbacks": 8,
+      "human_review": "pending"
     },
     "899": {
       "title": "Глава 899. Нанести ответный удар, когда придет время",
-      "state": "text_review_pending",
+      "state": "candidate_text_prepared",
       "source_sha256": "5114c7e49b2eb0009330e25d452d7e2b568c99892537a9f4db693345b14d5864",
       "paragraphs": 65,
       "yo_issues": 27,
-      "attribution_paragraphs": 29
+      "attribution_paragraphs": 29,
+      "segments": 86,
+      "speaker_fallbacks": 12,
+      "human_review": "pending"
     },
     "900": {
       "title": "Глава 900. Большой Шлем",
-      "state": "text_review_pending",
+      "state": "candidate_text_prepared",
       "source_sha256": "fe6ce4222fae78620aec99f83f9df4eaf222a5144a8476a4241761a0c072f62b",
       "paragraphs": 71,
       "yo_issues": 33,
-      "attribution_paragraphs": 10
+      "attribution_paragraphs": 10,
+      "segments": 79,
+      "speaker_fallbacks": 2,
+      "human_review": "pending"
     }
   }
 }
