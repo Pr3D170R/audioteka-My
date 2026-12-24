@@ -1,0 +1,172 @@
+{
+  "status": "pending",
+  "yo_issues": [
+    {
+      "paragraph": 3,
+      "paragraph_id": "p-d4c19d30a0c85666-1",
+      "start": 59,
+      "end": 62,
+      "from": "чем",
+      "kind": "ambiguous",
+      "variants": [
+        "чем",
+        "чём"
+      ],
+      "context": "го класса, такая как Исчезающий Шаг, не была чем-то, что могла использовать Танг Ро. Но даже "
+    },
+    {
+      "paragraph": 15,
+      "paragraph_id": "p-88180947243e9698-1",
+      "start": 364,
+      "end": 367,
+      "from": "чем",
+      "kind": "ambiguous",
+      "variants": [
+        "чем",
+        "чём"
+      ],
+      "context": "команды Вечности, на групповой арене с более чем тремя четвертями её здоровья. Если она проиг"
+    },
+    {
+      "paragraph": 15,
+      "paragraph_id": "p-88180947243e9698-1",
+      "start": 508,
+      "end": 511,
+      "from": "чем",
+      "kind": "ambiguous",
+      "variants": [
+        "чем",
+        "чём"
+      ],
+      "context": " Они должны были хорошенько подумать, прежде чем что-то сказать! Ведь она уже обыграла одного"
+    },
+    {
+      "paragraph": 16,
+      "paragraph_id": "p-b9411182707f9cce-1",
+      "start": 0,
+      "end": 3,
+      "from": "Тем",
+      "kind": "ambiguous",
+      "variants": [
+        "Тем",
+        "Тём"
+      ],
+      "context": "Тем не менее, прежде чем они могли подумать о то"
+    },
+    {
+      "paragraph": 16,
+      "paragraph_id": "p-b9411182707f9cce-1",
+      "start": 21,
+      "end": 24,
+      "from": "чем",
+      "kind": "ambiguous",
+      "variants": [
+        "чем",
+        "чём"
+      ],
+      "context": "Тем не менее, прежде чем они могли подумать о том, как поиздеваться н"
+    },
+    {
+      "paragraph": 18,
+      "paragraph_id": "p-5c3811688c4f83ff-1",
+      "start": 0,
+      "end": 3,
+      "from": "Все",
+      "kind": "ambiguous",
+      "variants": [
+        "Все",
+        "Всё"
+      ],
+      "context": "Все смотрели в шоке."
+    },
+    {
+      "paragraph": 21,
+      "paragraph_id": "p-9489505fb05520a5-1",
+      "start": 15,
+      "end": 28,
+      "from": "Элементалисту",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": "Но на этот раз Элементалисту не удастся найти ещё один шанс, чтобы вырват"
+    },
+    {
+      "paragraph": 25,
+      "paragraph_id": "p-a92cc92ad4d51ca8-1",
+      "start": 317,
+      "end": 326,
+      "from": "униженной",
+      "kind": "ambiguous",
+      "variants": [
+        "униженной",
+        "унижённой"
+      ],
+      "context": "рителей, которые просто ждали, чтобы увидеть униженной команду Счастливых! Небольшой группе сторонн"
+    },
+    {
+      "paragraph": 27,
+      "paragraph_id": "p-b4a2d573c26091e2-1",
+      "start": 74,
+      "end": 77,
+      "from": "чем",
+      "kind": "ambiguous",
+      "variants": [
+        "чем",
+        "чём"
+      ],
+      "context": "эта поддержка была еще более отвратительной, чем съесть муху, но они никак не ответили. После"
+    },
+    {
+      "paragraph": 29,
+      "paragraph_id": "p-869b0a6d7becd00c-1",
+      "start": 9,
+      "end": 14,
+      "from": "черта",
+      "kind": "ambiguous",
+      "variants": [
+        "черта",
+        "чёрта"
+      ],
+      "context": "- Какого черта!!! - Хэ Ань, будучи спокойным на протяжении "
+    },
+    {
+      "paragraph": 47,
+      "paragraph_id": "p-0e34a5778a6c5e3c-1",
+      "start": 14,
+      "end": 17,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "Казалось, что все преимущества команды Вечности были разрушены"
+    },
+    {
+      "paragraph": 47,
+      "paragraph_id": "p-0e34a5778a6c5e3c-1",
+      "start": 145,
+      "end": 149,
+      "from": "всем",
+      "kind": "ambiguous",
+      "variants": [
+        "всем",
+        "всём"
+      ],
+      "context": " планировал восстановить свое имя и показать всем, что они ни что иное, как пушечное мясо."
+    },
+    {
+      "paragraph": 51,
+      "paragraph_id": "p-ee51a4b9713aa1fc-1",
+      "start": 56,
+      "end": 59,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "г Ро не собиралась этого делать. Мягкая Мгла все еще двигалась вдоль террасы, но шаг за шагом"
+    }
+  ],
+  "attribution_paragraphs": 2
+}

@@ -1,0 +1,110 @@
+{
+  "status": "pending",
+  "yo_issues": [
+    {
+      "paragraph": 4,
+      "paragraph_id": "p-afa5cde05c8fea93-1",
+      "start": 345,
+      "end": 350,
+      "from": "перед",
+      "kind": "ambiguous",
+      "variants": [
+        "перед",
+        "перёд"
+      ],
+      "context": "на в Счастье, его гнев вернулся. И всё-таки, перед лицом команды Счастье он должен был быть бол"
+    },
+    {
+      "paragraph": 6,
+      "paragraph_id": "p-3ea13bfd1e85cd37-1",
+      "start": 0,
+      "end": 3,
+      "from": "Все",
+      "kind": "ambiguous",
+      "variants": [
+        "Все",
+        "Всё"
+      ],
+      "context": "Все, кто это видел, были поражены. Было сложно п"
+    },
+    {
+      "paragraph": 6,
+      "paragraph_id": "p-3ea13bfd1e85cd37-1",
+      "start": 94,
+      "end": 97,
+      "from": "Все",
+      "kind": "ambiguous",
+      "variants": [
+        "Все",
+        "Всё"
+      ],
+      "context": "едставить, чтобы произошло такое совпадение. Все цокнули языком от удивления, но никто ничего"
+    },
+    {
+      "paragraph": 16,
+      "paragraph_id": "p-87f93cafdd82f0b2-1",
+      "start": 0,
+      "end": 3,
+      "from": "Все",
+      "kind": "ambiguous",
+      "variants": [
+        "Все",
+        "Всё"
+      ],
+      "context": "Все были ошарашены. Что за дурацкая сцена!"
+    },
+    {
+      "paragraph": 28,
+      "paragraph_id": "p-1da93a1a4674875a-1",
+      "start": 28,
+      "end": 31,
+      "from": "Все",
+      "kind": "ambiguous",
+      "variants": [
+        "Все",
+        "Всё"
+      ],
+      "context": "Чень Го посмотрела на Е Сю. Все посмотрели на Е Сю. Всем было интересно, как"
+    },
+    {
+      "paragraph": 28,
+      "paragraph_id": "p-1da93a1a4674875a-1",
+      "start": 52,
+      "end": 56,
+      "from": "Всем",
+      "kind": "ambiguous",
+      "variants": [
+        "Всем",
+        "Всём"
+      ],
+      "context": " посмотрела на Е Сю. Все посмотрели на Е Сю. Всем было интересно, как же он ответит на этот во"
+    },
+    {
+      "paragraph": 32,
+      "paragraph_id": "p-8148dd44b2fcbe91-1",
+      "start": 11,
+      "end": 14,
+      "from": "Все",
+      "kind": "ambiguous",
+      "variants": [
+        "Все",
+        "Всё"
+      ],
+      "context": "Как ловко! Все были удивлены. Всё-таки он ушел от ответа. Р"
+    },
+    {
+      "paragraph": 44,
+      "paragraph_id": "p-6a77ba566074c90c-1",
+      "start": 0,
+      "end": 3,
+      "from": "Все",
+      "kind": "ambiguous",
+      "variants": [
+        "Все",
+        "Всё"
+      ],
+      "context": "Все посмотрели на Е Сю."
+    }
+  ],
+  "attribution_paragraphs": 22
+}

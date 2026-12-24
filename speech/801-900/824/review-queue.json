@@ -1,0 +1,234 @@
+{
+  "status": "pending",
+  "yo_issues": [
+    {
+      "paragraph": 5,
+      "paragraph_id": "p-e03d57ceec69e5b8-1",
+      "start": 260,
+      "end": 263,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "о Дюйма Пепла. С появлением Ледяной Границы, все пять игроков команды Вечность были с треском"
+    },
+    {
+      "paragraph": 14,
+      "paragraph_id": "p-1c210191fb777f19-1",
+      "start": 199,
+      "end": 202,
+      "from": "Все",
+      "kind": "ambiguous",
+      "variants": [
+        "Все",
+        "Всё"
+      ],
+      "context": " который ударил прямо в затылок Идти Вперёд. Все остальные были заморожены, но бедняга Хэ Ань"
+    },
+    {
+      "paragraph": 15,
+      "paragraph_id": "p-273f2f4971308786-1",
+      "start": 57,
+      "end": 62,
+      "from": "перед",
+      "kind": "ambiguous",
+      "variants": [
+        "перед",
+        "перёд"
+      ],
+      "context": "нных членов команды Вечность были беспомощны перед лицом Врат Смерти. Тёмная энергия начала про"
+    },
+    {
+      "paragraph": 15,
+      "paragraph_id": "p-273f2f4971308786-1",
+      "start": 454,
+      "end": 457,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "в после применения её навыков с каждым разом все больше увеличивалось, после чего отлетало от"
+    },
+    {
+      "paragraph": 20,
+      "paragraph_id": "p-1ff3e83ffcbf9b44-1",
+      "start": 126,
+      "end": 131,
+      "from": "полет",
+      "kind": "ambiguous",
+      "variants": [
+        "полет",
+        "полёт"
+      ],
+      "context": "ва Врат Смерти он не умер, а был отправлен в полет, где его перехватил Мрачный Лорд. Он кинул В"
+    },
+    {
+      "paragraph": 24,
+      "paragraph_id": "p-fae8900292641a8a-1",
+      "start": 113,
+      "end": 116,
+      "from": "Все",
+      "kind": "ambiguous",
+      "variants": [
+        "Все",
+        "Всё"
+      ],
+      "context": "чате и в чате матча повисла гробовая тишина. Все молча смотрели на мониторы."
+    },
+    {
+      "paragraph": 26,
+      "paragraph_id": "p-4ae4cb68385974d7-1",
+      "start": 113,
+      "end": 116,
+      "from": "тем",
+      "kind": "ambiguous",
+      "variants": [
+        "тем",
+        "тём"
+      ],
+      "context": "о, используя ландшафт карты. Это было именно тем, что показал этот матч."
+    },
+    {
+      "paragraph": 35,
+      "paragraph_id": "p-6c5a0017fa75a1ad-1",
+      "start": 0,
+      "end": 3,
+      "from": "Все",
+      "kind": "ambiguous",
+      "variants": [
+        "Все",
+        "Всё"
+      ],
+      "context": "Все недоброжелатели команды Счастье пребывали в "
+    },
+    {
+      "paragraph": 36,
+      "paragraph_id": "p-37f26b25bf441138-1",
+      "start": 25,
+      "end": 28,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "Немного подумав об этом, все покачали головами."
+    },
+    {
+      "paragraph": 38,
+      "paragraph_id": "p-9d375a8d9e1587d0-1",
+      "start": 137,
+      "end": 140,
+      "from": "чем",
+      "kind": "ambiguous",
+      "variants": [
+        "чем",
+        "чём"
+      ],
+      "context": "остаток понимания их силы - это именно то, с чем раз за разом сталкиваются недоброжелатели ко"
+    },
+    {
+      "paragraph": 40,
+      "paragraph_id": "p-d4091178c1acc25f-1",
+      "start": 201,
+      "end": 204,
+      "from": "тем",
+      "kind": "ambiguous",
+      "variants": [
+        "тем",
+        "тём"
+      ],
+      "context": "ередной раз перевернула ситуацию, отвешивая, тем самым, им смачную пощёчину и возвращая им их"
+    },
+    {
+      "paragraph": 49,
+      "paragraph_id": "p-70628eba7d974bcd-1",
+      "start": 24,
+      "end": 27,
+      "from": "Все",
+      "kind": "ambiguous",
+      "variants": [
+        "Все",
+        "Всё"
+      ],
+      "context": "Висела гробовая тишина. Все молчали, и никто не двигался, пока не открыл"
+    },
+    {
+      "paragraph": 49,
+      "paragraph_id": "p-70628eba7d974bcd-1",
+      "start": 83,
+      "end": 86,
+      "from": "Все",
+      "kind": "ambiguous",
+      "variants": [
+        "Все",
+        "Всё"
+      ],
+      "context": " никто не двигался, пока не открылась дверь. Все они рефлекторно повернулись и увидели грустн"
+    },
+    {
+      "paragraph": 55,
+      "paragraph_id": "p-e172c3bd9de393a4-1",
+      "start": 45,
+      "end": 48,
+      "from": "чем",
+      "kind": "ambiguous",
+      "variants": [
+        "чем",
+        "чём"
+      ],
+      "context": "— С Е Цю, их сила действительно куда больше, чем у любой обычной команды. — Цуй Ли заставил с"
+    },
+    {
+      "paragraph": 57,
+      "paragraph_id": "p-5f5100dd5320193a-1",
+      "start": 4,
+      "end": 8,
+      "from": "Ехуй",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": "Чен Ехуй посмотрел на Цуй Ли с симпатией. На этот воп"
+    },
+    {
+      "paragraph": 58,
+      "paragraph_id": "p-03fdaa25226bc79c-1",
+      "start": 99,
+      "end": 102,
+      "from": "чем",
+      "kind": "ambiguous",
+      "variants": [
+        "чем",
+        "чём"
+      ],
+      "context": "ишь в прошлом году, их силы стали куда ниже, чем были, когда они были частью Альянса. В этом "
+    },
+    {
+      "paragraph": 58,
+      "paragraph_id": "p-03fdaa25226bc79c-1",
+      "start": 414,
+      "end": 417,
+      "from": "Все",
+      "kind": "ambiguous",
+      "variants": [
+        "Все",
+        "Всё"
+      ],
+      "context": "ловек из прошлого профессионального состава. Все остальные были найдены в спешке, и даже их м"
+    },
+    {
+      "paragraph": 59,
+      "paragraph_id": "p-9da774b82a6c529f-1",
+      "start": 4,
+      "end": 8,
+      "from": "Ехуй",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": "Чен Ехуй был очень удивлен таким анализом. Этот челов"
+    }
+  ],
+  "attribution_paragraphs": 12
+}

@@ -1,0 +1,316 @@
+{
+  "status": "pending",
+  "yo_issues": [
+    {
+      "paragraph": 1,
+      "paragraph_id": "p-126ff562bd231cf3-1",
+      "start": 9,
+      "end": 21,
+      "from": "Электроволны",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": "Формация Электроволны!"
+    },
+    {
+      "paragraph": 2,
+      "paragraph_id": "p-9888ac09c6cdefa6-1",
+      "start": 91,
+      "end": 103,
+      "from": "Электроволны",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": "ту, когда Танг Ро его заметила, шар Формации Электроволны уже принял свою форму. Область размером в пя"
+    },
+    {
+      "paragraph": 2,
+      "paragraph_id": "p-9888ac09c6cdefa6-1",
+      "start": 437,
+      "end": 449,
+      "from": "Электроволны",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": "ягкая Мгла попыталась покинуть зону Формации Электроволны кратчайшим маршрутом."
+    },
+    {
+      "paragraph": 3,
+      "paragraph_id": "p-a2529402851d48b5-1",
+      "start": 143,
+      "end": 146,
+      "from": "чем",
+      "kind": "ambiguous",
+      "variants": [
+        "чем",
+        "чём"
+      ],
+      "context": "вину фигуры Мягкой Мглы, но этого было более чем достаточно. Вторая Формация была отправлена,"
+    },
+    {
+      "paragraph": 6,
+      "paragraph_id": "p-03c6c2db9bc75f2a-1",
+      "start": 29,
+      "end": 34,
+      "from": "перед",
+      "kind": "ambiguous",
+      "variants": [
+        "перед",
+        "перёд"
+      ],
+      "context": "Поток воды разделился надвое перед Мягкой Мглой. В воде скорость Дракона Разруш"
+    },
+    {
+      "paragraph": 11,
+      "paragraph_id": "p-42bb8c49e8908219-1",
+      "start": 132,
+      "end": 135,
+      "from": "нее",
+      "kind": "ambiguous",
+      "variants": [
+        "нее",
+        "неё"
+      ],
+      "context": "стала отменять Дракона Разрушающего Ранги. У нее не было атак, способных поразить на такой ди"
+    },
+    {
+      "paragraph": 11,
+      "paragraph_id": "p-42bb8c49e8908219-1",
+      "start": 240,
+      "end": 243,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "ерёд. Если она сейчас отменит заклинание, ей все равно придется сблизится с Идти Вперёд. Испо"
+    },
+    {
+      "paragraph": 12,
+      "paragraph_id": "p-6471e9e399572930-1",
+      "start": 70,
+      "end": 73,
+      "from": "нее",
+      "kind": "ambiguous",
+      "variants": [
+        "нее",
+        "неё"
+      ],
+      "context": "н, так как других вариантов у неё не было. У нее было крайне невыгодное положение, а Хэ Ань д"
+    },
+    {
+      "paragraph": 12,
+      "paragraph_id": "p-6471e9e399572930-1",
+      "start": 284,
+      "end": 287,
+      "from": "нее",
+      "kind": "ambiguous",
+      "variants": [
+        "нее",
+        "неё"
+      ],
+      "context": "перед и избавит Мягкую Мглу от оставшегося у нее здоровья. Однако, Хэ Ань выбрал более безопа"
+    },
+    {
+      "paragraph": 15,
+      "paragraph_id": "p-5a4d97cf0409a0d4-1",
+      "start": 2,
+      "end": 8,
+      "from": "Хехехе",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": "— Хехехе, это было неплохо! - повернулся Хэ Ань к дру"
+    },
+    {
+      "paragraph": 15,
+      "paragraph_id": "p-5a4d97cf0409a0d4-1",
+      "start": 360,
+      "end": 363,
+      "from": "Чем",
+      "kind": "ambiguous",
+      "variants": [
+        "Чем",
+        "Чём"
+      ],
+      "context": "л вид, будто это ничего для него не значило. Чем легче покажется эта победа, тем сильнее это "
+    },
+    {
+      "paragraph": 15,
+      "paragraph_id": "p-5a4d97cf0409a0d4-1",
+      "start": 392,
+      "end": 395,
+      "from": "тем",
+      "kind": "ambiguous",
+      "variants": [
+        "тем",
+        "тём"
+      ],
+      "context": " не значило. Чем легче покажется эта победа, тем сильнее это поднимет моральный дух команды."
+    },
+    {
+      "paragraph": 16,
+      "paragraph_id": "p-3bb34c2f3fec94e1-1",
+      "start": 122,
+      "end": 125,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": ", у команды Счастье было два игрока, которые все ещё не участвовали. Будучи в таком невыгодно"
+    },
+    {
+      "paragraph": 17,
+      "paragraph_id": "p-711803f1e950bb60-1",
+      "start": 95,
+      "end": 98,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "но, что всего одно поражение здесь похоронит все старания команды Вечность за этот год. Кто и"
+    },
+    {
+      "paragraph": 18,
+      "paragraph_id": "p-dba524f806dbb439-1",
+      "start": 9,
+      "end": 12,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "Это было все, что Хэ Ань мог сделать сейчас. Ему нужна бы"
+    },
+    {
+      "paragraph": 21,
+      "paragraph_id": "p-3a1d94513cf6bd88-1",
+      "start": 71,
+      "end": 80,
+      "from": "лаунчером",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": "е преимущество в дальности атаки. Сражаясь с лаунчером, противник всегда получает удар первым. Для "
+    },
+    {
+      "paragraph": 22,
+      "paragraph_id": "p-1e0548a88efa0fb3-1",
+      "start": 53,
+      "end": 56,
+      "from": "чем",
+      "kind": "ambiguous",
+      "variants": [
+        "чем",
+        "чём"
+      ],
+      "context": " индивидуальное состязание, Хэ Ань бы , ни о чем не волнуясь, помчался вперед, но соревновани"
+    },
+    {
+      "paragraph": 23,
+      "paragraph_id": "p-2858854e3f6977e1-1",
+      "start": 58,
+      "end": 61,
+      "from": "чем",
+      "kind": "ambiguous",
+      "variants": [
+        "чем",
+        "чём"
+      ],
+      "context": "л, что его противник нервничает даже больше, чем он сам."
+    },
+    {
+      "paragraph": 24,
+      "paragraph_id": "p-5da63a83fd1ff423-1",
+      "start": 160,
+      "end": 165,
+      "from": "Перед",
+      "kind": "ambiguous",
+      "variants": [
+        "Перед",
+        "Перёд"
+      ],
+      "context": " пальцев. Её сознание было полностью пустым. Перед её глазами мелькали различные вещи, но, каже"
+    },
+    {
+      "paragraph": 27,
+      "paragraph_id": "p-783568b77957c1f0-1",
+      "start": 263,
+      "end": 266,
+      "from": "чем",
+      "kind": "ambiguous",
+      "variants": [
+        "чем",
+        "чём"
+      ],
+      "context": "испытываемое на поле боя, оказалось сильнее, чем она думала. Думая о том, насколько важен это"
+    },
+    {
+      "paragraph": 31,
+      "paragraph_id": "p-a93c17fd18bdb4a6-1",
+      "start": 0,
+      "end": 3,
+      "from": "Все",
+      "kind": "ambiguous",
+      "variants": [
+        "Все",
+        "Всё"
+      ],
+      "context": "Все посмотрели на неё с серьезными лицами, но ни"
+    },
+    {
+      "paragraph": 37,
+      "paragraph_id": "p-ebbedf7354a13a91-1",
+      "start": 8,
+      "end": 11,
+      "from": "чем",
+      "kind": "ambiguous",
+      "variants": [
+        "чем",
+        "чём"
+      ],
+      "context": "Прежде, чем она смогла что-то сказать, улыбка Е Сю исчез"
+    },
+    {
+      "paragraph": 38,
+      "paragraph_id": "p-1dab65790c59ed7e-1",
+      "start": 32,
+      "end": 35,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "— Удачи! Даже если проиграешь - все ок. Я тебя прикрою!"
+    },
+    {
+      "paragraph": 39,
+      "paragraph_id": "p-b67d43f2c6c4c5f2-1",
+      "start": 23,
+      "end": 26,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "— Ты... - Чэнь Го была все еще недовольна, но не могла ничего сказать. "
+    },
+    {
+      "paragraph": 47,
+      "paragraph_id": "p-cff5de161fa3f9d4-1",
+      "start": 146,
+      "end": 149,
+      "from": "чем",
+      "kind": "ambiguous",
+      "variants": [
+        "чем",
+        "чём"
+      ],
+      "context": " в цель, и Туманная Мгла замешкалась, прежде чем нашла позицию Идти Вперед, но Хэ Ань уже уви"
+    }
+  ],
+  "attribution_paragraphs": 5
+}

@@ -1,0 +1,466 @@
+{
+  "status": "pending",
+  "yo_issues": [
+    {
+      "paragraph": 4,
+      "paragraph_id": "p-8822b5f39640b27c-1",
+      "start": 122,
+      "end": 125,
+      "from": "лет",
+      "kind": "ambiguous",
+      "variants": [
+        "лет",
+        "лёт"
+      ],
+      "context": "они, казалось, забыли, что восемь или девять лет назад, когда Великолепная Эра только что сфо"
+    },
+    {
+      "paragraph": 7,
+      "paragraph_id": "p-8b7884ca117f6e09-1",
+      "start": 154,
+      "end": 157,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "бо сделать. Тревога в его сердце становилась все сильнее и сильнее. Он начинал задаваться воп"
+    },
+    {
+      "paragraph": 8,
+      "paragraph_id": "p-10c94e2efc0f8cd6-1",
+      "start": 379,
+      "end": 382,
+      "from": "чем",
+      "kind": "ambiguous",
+      "variants": [
+        "чем",
+        "чём"
+      ],
+      "context": "Цю, Великолепная Эра была еще менее уверена, чем он, возможно потому, что они слишком хорошо "
+    },
+    {
+      "paragraph": 14,
+      "paragraph_id": "p-c9f8458567cd0864-1",
+      "start": 17,
+      "end": 32,
+      "from": "перефокусировал",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": "Когда Сяо Шицинь перефокусировал свои мысли, он увидел, как сердце команды бы"
+    },
+    {
+      "paragraph": 14,
+      "paragraph_id": "p-c9f8458567cd0864-1",
+      "start": 85,
+      "end": 88,
+      "from": "нем",
+      "kind": "ambiguous",
+      "variants": [
+        "нем",
+        "нём"
+      ],
+      "context": "сли, он увидел, как сердце команды было не в нем. Его сердце подскочило. Ему казалось, что он"
+    },
+    {
+      "paragraph": 15,
+      "paragraph_id": "p-e7ea72ef0dfe791d-1",
+      "start": 121,
+      "end": 124,
+      "from": "тем",
+      "kind": "ambiguous",
+      "variants": [
+        "тем",
+        "тём"
+      ],
+      "context": "сстановить равновесие команды, именно он был тем, кто его расшатывал. Он полностью откололся "
+    },
+    {
+      "paragraph": 21,
+      "paragraph_id": "p-7d1e2368b65b851d-1",
+      "start": 102,
+      "end": 105,
+      "from": "чем",
+      "kind": "ambiguous",
+      "variants": [
+        "чем",
+        "чём"
+      ],
+      "context": "ьше не знал о событиях, происходящих в игре, чем Чен Ехуй, а у Чен Ехуя были очень тесные отн"
+    },
+    {
+      "paragraph": 21,
+      "paragraph_id": "p-7d1e2368b65b851d-1",
+      "start": 110,
+      "end": 114,
+      "from": "Ехуй",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": "нал о событиях, происходящих в игре, чем Чен Ехуй, а у Чен Ехуя были очень тесные отношения с "
+    },
+    {
+      "paragraph": 21,
+      "paragraph_id": "p-7d1e2368b65b851d-1",
+      "start": 124,
+      "end": 128,
+      "from": "Ехуя",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": ", происходящих в игре, чем Чен Ехуй, а у Чен Ехуя были очень тесные отношения с Цуй Ли."
+    },
+    {
+      "paragraph": 22,
+      "paragraph_id": "p-1d7e24db3fb16c56-1",
+      "start": 80,
+      "end": 83,
+      "from": "тем",
+      "kind": "ambiguous",
+      "variants": [
+        "тем",
+        "тём"
+      ],
+      "context": "Цуй Ли считал, что это должно быть связано с тем, что только что произошло. Кто бы мог подума"
+    },
+    {
+      "paragraph": 23,
+      "paragraph_id": "p-00b5ad3f94569309-1",
+      "start": 94,
+      "end": 97,
+      "from": "Все",
+      "kind": "ambiguous",
+      "variants": [
+        "Все",
+        "Всё"
+      ],
+      "context": "не сезона? СМИ говорили об этом как о тайне. Все пытались проанализировать это влево и вправо"
+    },
+    {
+      "paragraph": 23,
+      "paragraph_id": "p-00b5ad3f94569309-1",
+      "start": 215,
+      "end": 218,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": " к выводу, что причиной был новичок, который все еще был включен в команду. Когда отдел внутр"
+    },
+    {
+      "paragraph": 24,
+      "paragraph_id": "p-0328d2e87ffb71a0-1",
+      "start": 200,
+      "end": 203,
+      "from": "чем",
+      "kind": "ambiguous",
+      "variants": [
+        "чем",
+        "чём"
+      ],
+      "context": "совершенно очевидно, что он имел в виду под \"чем-то другим\"."
+    },
+    {
+      "paragraph": 29,
+      "paragraph_id": "p-ea3b6b5eefff6323-1",
+      "start": 47,
+      "end": 52,
+      "from": "Ехуем",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": "залось, ему нужно проконсультироваться с Чен Ехуем."
+    },
+    {
+      "paragraph": 31,
+      "paragraph_id": "p-f86388fbc098d756-1",
+      "start": 46,
+      "end": 50,
+      "from": "Ехую",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": "н сказал Сяо Шициню подождать и позвонил Чен Ехую."
+    },
+    {
+      "paragraph": 32,
+      "paragraph_id": "p-b34abe78829ab0ed-1",
+      "start": 74,
+      "end": 78,
+      "from": "Ехую",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": "ем телефонном звонке. Он просто позвонил Чен Ехую, чтобы тот немедленно пришел."
+    },
+    {
+      "paragraph": 33,
+      "paragraph_id": "p-640865fc17b28161-1",
+      "start": 63,
+      "end": 67,
+      "from": "Ехуй",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": "нут раздался стук из-за двери его офиса. Чен Ехуй торопился."
+    },
+    {
+      "paragraph": 35,
+      "paragraph_id": "p-88ef1ce3c861d5b5-1",
+      "start": 11,
+      "end": 15,
+      "from": "Ехуя",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": "Сердце Чен Ехуя пропустило удар. Раньше такая ситуация была."
+    },
+    {
+      "paragraph": 36,
+      "paragraph_id": "p-e9b1de5a5771c710-1",
+      "start": 4,
+      "end": 8,
+      "from": "Ехуй",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": "Чен Ехуй начал паниковать. В то время они делали это "
+    },
+    {
+      "paragraph": 36,
+      "paragraph_id": "p-e9b1de5a5771c710-1",
+      "start": 249,
+      "end": 254,
+      "from": "темой",
+      "kind": "ambiguous",
+      "variants": [
+        "темой",
+        "тёмой"
+      ],
+      "context": "ил причины их вылета, они не занимались этой темой, поэтому все участники вздохнули с облегчени"
+    },
+    {
+      "paragraph": 36,
+      "paragraph_id": "p-e9b1de5a5771c710-1",
+      "start": 264,
+      "end": 267,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "ылета, они не занимались этой темой, поэтому все участники вздохнули с облегчением. Кто бы мо"
+    },
+    {
+      "paragraph": 36,
+      "paragraph_id": "p-e9b1de5a5771c710-1",
+      "start": 334,
+      "end": 343,
+      "from": "полсезона",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": " облегчением. Кто бы мог подумать, что через полсезона эта тема снова всплывет?"
+    },
+    {
+      "paragraph": 36,
+      "paragraph_id": "p-e9b1de5a5771c710-1",
+      "start": 348,
+      "end": 352,
+      "from": "тема",
+      "kind": "ambiguous",
+      "variants": [
+        "тема",
+        "тёма"
+      ],
+      "context": "Кто бы мог подумать, что через полсезона эта тема снова всплывет?"
+    },
+    {
+      "paragraph": 37,
+      "paragraph_id": "p-a19b89d04edf1910-1",
+      "start": 4,
+      "end": 8,
+      "from": "Ехуй",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": "Чен Ехуй увидел Сяо Шициня в комнате. Этот парень был"
+    },
+    {
+      "paragraph": 38,
+      "paragraph_id": "p-d552a7c6ab344588-1",
+      "start": 4,
+      "end": 8,
+      "from": "Ехуй",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": "Чен Ехуй замолчал, и его выражение лица побледнело. О"
+    },
+    {
+      "paragraph": 38,
+      "paragraph_id": "p-d552a7c6ab344588-1",
+      "start": 288,
+      "end": 292,
+      "from": "Ехуй",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": "ать интеллект своего босса. Беспомощный, Чен Ехуй мог только сказать правду. Что касается того"
+    },
+    {
+      "paragraph": 38,
+      "paragraph_id": "p-d552a7c6ab344588-1",
+      "start": 368,
+      "end": 371,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": " касается того, кто виноват, он явно толкнул все это на Ли Хао. Он объяснил, что это была иде"
+    },
+    {
+      "paragraph": 40,
+      "paragraph_id": "p-33b094c35734731d-1",
+      "start": 96,
+      "end": 100,
+      "from": "Ехуя",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": "нул по столу и вдруг встал. Он указал на Чен Ехуя и сказал:"
+    },
+    {
+      "paragraph": 43,
+      "paragraph_id": "p-34cbaba0813f3d8b-1",
+      "start": 201,
+      "end": 205,
+      "from": "Ехуй",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": "ое наказание. Для такого сотрудника, как Чен Ехуй, он даже мог быть уволен."
+    },
+    {
+      "paragraph": 45,
+      "paragraph_id": "p-0e1db5bd140b1971-1",
+      "start": 4,
+      "end": 8,
+      "from": "Ехуй",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": "Чен Ехуй жалобно отступил в сторону. Он не смел дышат"
+    },
+    {
+      "paragraph": 45,
+      "paragraph_id": "p-0e1db5bd140b1971-1",
+      "start": 43,
+      "end": 47,
+      "from": "смел",
+      "kind": "ambiguous",
+      "variants": [
+        "смел",
+        "смёл"
+      ],
+      "context": "Чен Ехуй жалобно отступил в сторону. Он не смел дышать. Прямо сейчас, только менеджер знал. "
+    },
+    {
+      "paragraph": 45,
+      "paragraph_id": "p-0e1db5bd140b1971-1",
+      "start": 102,
+      "end": 108,
+      "from": "узнает",
+      "kind": "ambiguous",
+      "variants": [
+        "узнает",
+        "узнаёт"
+      ],
+      "context": "рямо сейчас, только менеджер знал. Если босс узнает, каков будет результат?"
+    },
+    {
+      "paragraph": 46,
+      "paragraph_id": "p-cec6c50fe0494ae5-1",
+      "start": 186,
+      "end": 190,
+      "from": "Ехуй",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": "то эффект, - сказал Сяо Шицинь. Цуй Ли и Чен Ехуй услышали его слова и были тронуты тем, наско"
+    },
+    {
+      "paragraph": 46,
+      "paragraph_id": "p-cec6c50fe0494ae5-1",
+      "start": 225,
+      "end": 228,
+      "from": "тем",
+      "kind": "ambiguous",
+      "variants": [
+        "тем",
+        "тём"
+      ],
+      "context": "и Чен Ехуй услышали его слова и были тронуты тем, насколько надежен был этот человек. Он дава"
+    },
+    {
+      "paragraph": 50,
+      "paragraph_id": "p-69d57695275cc190-1",
+      "start": 38,
+      "end": 42,
+      "from": "Ехуй",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": "- Это... я могу сказать что-то? – Чен Ехуй осторожно заговорил."
+    },
+    {
+      "paragraph": 52,
+      "paragraph_id": "p-297adb985b57615c-1",
+      "start": 519,
+      "end": 523,
+      "from": "Ехуй",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": "вать как подготовку против них! – сказал Чен Ехуй."
+    },
+    {
+      "paragraph": 54,
+      "paragraph_id": "p-83ebe367a51f858c-1",
+      "start": 370,
+      "end": 373,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "ды и сказать, что наша команда выложилась на все 100% в сегодняшних подземельях. Я доволен на"
+    },
+    {
+      "paragraph": 54,
+      "paragraph_id": "p-83ebe367a51f858c-1",
+      "start": 524,
+      "end": 527,
+      "from": "чем",
+      "kind": "ambiguous",
+      "variants": [
+        "чем",
+        "чём"
+      ],
+      "context": "ина, по которой время Счастья намного лучше, чем наше, состоит в том, что они проводят весь д"
+    },
+    {
+      "paragraph": 56,
+      "paragraph_id": "p-d1079a07f553ca30-1",
+      "start": 178,
+      "end": 182,
+      "from": "Ехуй",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": "это не будет слишком пассивно? – спросил Чен Ехуй."
+    },
+    {
+      "paragraph": 57,
+      "paragraph_id": "p-cea333d2558a87d6-1",
+      "start": 616,
+      "end": 619,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": " приведу их в подземелья и потренируюсь. Это все, что нам нужно, - сказал Сяо Шицинь."
+    }
+  ],
+  "attribution_paragraphs": 15
+}

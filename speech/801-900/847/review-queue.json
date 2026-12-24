@@ -1,0 +1,424 @@
+{
+  "status": "pending",
+  "yo_issues": [
+    {
+      "paragraph": 1,
+      "paragraph_id": "p-76bdaf2638dee2d6-1",
+      "start": 298,
+      "end": 301,
+      "from": "Тем",
+      "kind": "ambiguous",
+      "variants": [
+        "Тем",
+        "Тём"
+      ],
+      "context": "е ненавидел Счастье за то, что проиграли им. Тем не менее, теперь, когда Счастье связалось с "
+    },
+    {
+      "paragraph": 1,
+      "paragraph_id": "p-76bdaf2638dee2d6-1",
+      "start": 529,
+      "end": 534,
+      "from": "Ченем",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": "ному самообладанию, гнев не смог овладеть Ву Ченем."
+    },
+    {
+      "paragraph": 2,
+      "paragraph_id": "p-bff2d556495cb1ea-1",
+      "start": 86,
+      "end": 89,
+      "from": "чем",
+      "kind": "ambiguous",
+      "variants": [
+        "чем",
+        "чём"
+      ],
+      "context": "ак капитан, он видел его гораздо отчетливей, чем остальные участники команды. В настоящее вре"
+    },
+    {
+      "paragraph": 3,
+      "paragraph_id": "p-ef0fcad7e283731a-1",
+      "start": 543,
+      "end": 546,
+      "from": "чем",
+      "kind": "ambiguous",
+      "variants": [
+        "чем",
+        "чём"
+      ],
+      "context": "щество. Кроме того, команда Вечности не была чем-то впечатляющим, поэтому их товары не присут"
+    },
+    {
+      "paragraph": 3,
+      "paragraph_id": "p-ef0fcad7e283731a-1",
+      "start": 648,
+      "end": 651,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "рынке. Возможно, они даже не смогут очистить все, невзирая на высокую выставленную цену."
+    },
+    {
+      "paragraph": 5,
+      "paragraph_id": "p-2407cbba836b32df-1",
+      "start": 24,
+      "end": 27,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "Хотя так оно и было, он все еще был очень сердитым, что у Счастья была н"
+    },
+    {
+      "paragraph": 6,
+      "paragraph_id": "p-618a546b9da831eb-1",
+      "start": 0,
+      "end": 3,
+      "from": "Тем",
+      "kind": "ambiguous",
+      "variants": [
+        "Тем",
+        "Тём"
+      ],
+      "context": "Тем не менее, Е Сю продолжал говорить: - Не дума"
+    },
+    {
+      "paragraph": 11,
+      "paragraph_id": "p-18f65770be5c1ad4-1",
+      "start": 33,
+      "end": 36,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "- Если бы мы хотели купить у вас все, как ты считаешь, в какую стоимость это бы м"
+    },
+    {
+      "paragraph": 14,
+      "paragraph_id": "p-df64050ba779d0c4-1",
+      "start": 119,
+      "end": 124,
+      "from": "перед",
+      "kind": "ambiguous",
+      "variants": [
+        "перед",
+        "перёд"
+      ],
+      "context": "ника потемнело. Ву Чень сидел, ошеломленный, перед своим ноутбуком и долгое время просто пялилс"
+    },
+    {
+      "paragraph": 16,
+      "paragraph_id": "p-a1092b0429639bc9-1",
+      "start": 10,
+      "end": 14,
+      "from": "Ченя",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": "Взгляд Ву Ченя переместился на карту аккаунта Восхода Солнц"
+    },
+    {
+      "paragraph": 17,
+      "paragraph_id": "p-41f96d2ab4ea41fa-1",
+      "start": 155,
+      "end": 164,
+      "from": "конференц",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": "комнаты, в которой находился, и направился к конференц-залу. "
+    },
+    {
+      "paragraph": 19,
+      "paragraph_id": "p-35240e6eed19f147-1",
+      "start": 104,
+      "end": 108,
+      "from": "Ченя",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": "дних встреч. В качестве капитана команды, Ву Ченя попросили уйти, но он отказался. Это было по"
+    },
+    {
+      "paragraph": 20,
+      "paragraph_id": "p-c1e921626135604d-1",
+      "start": 80,
+      "end": 84,
+      "from": "Ченю",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": "тоже знали об этом, поэтому они позволили Ву Ченю отказаться. Итак, когда Ву Чень ворвался в з"
+    },
+    {
+      "paragraph": 20,
+      "paragraph_id": "p-c1e921626135604d-1",
+      "start": 143,
+      "end": 146,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "так, когда Ву Чень ворвался в зал заседаний, все были удивлены. "
+    },
+    {
+      "paragraph": 21,
+      "paragraph_id": "p-3735660fb875f9b7-1",
+      "start": 32,
+      "end": 35,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "Встреча была в самом разгаре, и все участники были руководителями различных отде"
+    },
+    {
+      "paragraph": 21,
+      "paragraph_id": "p-3735660fb875f9b7-1",
+      "start": 163,
+      "end": 167,
+      "from": "Ченя",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": "не должен был быть здесь, и это заставило Ву Ченя почувствовать еще одну волну опустошения. Он"
+    },
+    {
+      "paragraph": 22,
+      "paragraph_id": "p-7306c33b48b18356-1",
+      "start": 32,
+      "end": 36,
+      "from": "Ченя",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": "Вопрос босса рассеял тревоги Ву Ченя, позволив ему собраться с мыслями. - Мы уже "
+    },
+    {
+      "paragraph": 23,
+      "paragraph_id": "p-591e5a75a1968f01-1",
+      "start": 56,
+      "end": 60,
+      "from": "Ченю",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": "- Хотя босс был немного смущен, с чего бы Ву Ченю вдруг об этом так беспокоиться, но все же ре"
+    },
+    {
+      "paragraph": 23,
+      "paragraph_id": "p-591e5a75a1968f01-1",
+      "start": 96,
+      "end": 99,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "ы Ву Ченю вдруг об этом так беспокоиться, но все же решил дать более ясный ответ игроку, что "
+    },
+    {
+      "paragraph": 23,
+      "paragraph_id": "p-591e5a75a1968f01-1",
+      "start": 410,
+      "end": 413,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "ю очередь, тогда мы сможем свести к минимуму все наши риски и убытки. "
+    },
+    {
+      "paragraph": 24,
+      "paragraph_id": "p-200adfeaff793d92-1",
+      "start": 46,
+      "end": 49,
+      "from": "чем",
+      "kind": "ambiguous",
+      "variants": [
+        "чем",
+        "чём"
+      ],
+      "context": " настоящее время в клубе не было ничего, над чем можно было бы работать, поэтому они сосредот"
+    },
+    {
+      "paragraph": 24,
+      "paragraph_id": "p-200adfeaff793d92-1",
+      "start": 250,
+      "end": 253,
+      "from": "чем",
+      "kind": "ambiguous",
+      "variants": [
+        "чем",
+        "чём"
+      ],
+      "context": "переходить на гораздо более высокую прибыль, чем если бы им пришлось рекламировать свои актив"
+    },
+    {
+      "paragraph": 26,
+      "paragraph_id": "p-ee46e1a94a58d88d-1",
+      "start": 7,
+      "end": 10,
+      "from": "Все",
+      "kind": "ambiguous",
+      "variants": [
+        "Все",
+        "Всё"
+      ],
+      "context": "- И? - Все были ошеломлены на мгновение, но потом на их"
+    },
+    {
+      "paragraph": 28,
+      "paragraph_id": "p-d03ebb29d7bae9e6-1",
+      "start": 39,
+      "end": 42,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "Комната внезапно погрузилась в тишину, все просто замерли на своих местах. Тот, кто нар"
+    },
+    {
+      "paragraph": 35,
+      "paragraph_id": "p-ff3c4879ebb84dd5-1",
+      "start": 116,
+      "end": 119,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "что они искренни в своих намерениях выкупить все наши активы, - ответил Ву Чен."
+    },
+    {
+      "paragraph": 39,
+      "paragraph_id": "p-6fb3bd30691bcce5-1",
+      "start": 47,
+      "end": 50,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "сле того, как кто-то подтвердил эту новость, все снова погрузились в тишину. "
+    },
+    {
+      "paragraph": 40,
+      "paragraph_id": "p-baa82b723dfc3267-1",
+      "start": 284,
+      "end": 288,
+      "from": "всем",
+      "kind": "ambiguous",
+      "variants": [
+        "всем",
+        "всём"
+      ],
+      "context": "мого покупателя на ту или иную вещь. Но, при всем при этом, все же следует учесть то, готовы л"
+    },
+    {
+      "paragraph": 40,
+      "paragraph_id": "p-baa82b723dfc3267-1",
+      "start": 299,
+      "end": 302,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": " на ту или иную вещь. Но, при всем при этом, все же следует учесть то, готовы ли обе стороны "
+    },
+    {
+      "paragraph": 44,
+      "paragraph_id": "p-eddf1eb9c57178a2-1",
+      "start": 166,
+      "end": 169,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "жны были обладать, раз они захотели выкупить все, что могла предложить команда Вечность?"
+    },
+    {
+      "paragraph": 45,
+      "paragraph_id": "p-695ff8c04104c42d-1",
+      "start": 41,
+      "end": 44,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "Вечность прожила не долгое время, но они все еще были командой, которая в течение трех ле"
+    },
+    {
+      "paragraph": 45,
+      "paragraph_id": "p-695ff8c04104c42d-1",
+      "start": 87,
+      "end": 90,
+      "from": "лет",
+      "kind": "ambiguous",
+      "variants": [
+        "лет",
+        "лёт"
+      ],
+      "context": "се еще были командой, которая в течение трех лет сумела выжить в Про-Лиге. Слава процветала, "
+    },
+    {
+      "paragraph": 45,
+      "paragraph_id": "p-695ff8c04104c42d-1",
+      "start": 182,
+      "end": 185,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "этому, даже если им пришлось бы распродавать все свое имущество, это не стало бы походить на "
+    },
+    {
+      "paragraph": 45,
+      "paragraph_id": "p-695ff8c04104c42d-1",
+      "start": 396,
+      "end": 399,
+      "from": "Все",
+      "kind": "ambiguous",
+      "variants": [
+        "Все",
+        "Всё"
+      ],
+      "context": "то, что они предлагали по смехотворной цене. Все здесь знали, что снаряжение и материалы, кот"
+    },
+    {
+      "paragraph": 46,
+      "paragraph_id": "p-1910cfa02bb0cb19-1",
+      "start": 4,
+      "end": 7,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "Но, все же, это было исключительно их предположение,"
+    }
+  ],
+  "attribution_paragraphs": 25
+}

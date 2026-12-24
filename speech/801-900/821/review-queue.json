@@ -1,0 +1,309 @@
+{
+  "status": "pending",
+  "yo_issues": [
+    {
+      "paragraph": 1,
+      "paragraph_id": "p-285ed8a8dd83dd9e-1",
+      "start": 64,
+      "end": 68,
+      "from": "Ехуй",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": "работает очень слаженно! — казалось, что Чен Ехуй сказал это случайно, но на самом деле он дол"
+    },
+    {
+      "paragraph": 3,
+      "paragraph_id": "p-b239200de11aca19-1",
+      "start": 33,
+      "end": 37,
+      "from": "Ехуй",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": "— Эх... Это слишком плохо! — Чен Ехуй заметил опасный момент и, растягивая слова, "
+    },
+    {
+      "paragraph": 4,
+      "paragraph_id": "p-9c6c231d6bc5bb1e-1",
+      "start": 41,
+      "end": 45,
+      "from": "Ехуя",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": "Тао Сюань не мог больше игнорировать Чен Ехуя. Он ведь позвал его сюда не для того, чтобы "
+    },
+    {
+      "paragraph": 6,
+      "paragraph_id": "p-10ecafbde685deb6-1",
+      "start": 21,
+      "end": 25,
+      "from": "Ехуй",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": "— Значит… так! — Чен Ехуй уловил момент, чтобы сформулировать свой отв"
+    },
+    {
+      "paragraph": 8,
+      "paragraph_id": "p-73c056cb3d452a3c-1",
+      "start": 167,
+      "end": 171,
+      "from": "Ехуя",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": "ишком увлечён матчем и не вникал в слова Чен Ехуя. Тао Сюань просто взглянул на него, как бы н"
+    },
+    {
+      "paragraph": 11,
+      "paragraph_id": "p-0faeb93b8ad91d0a-1",
+      "start": 18,
+      "end": 22,
+      "from": "Ехуй",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": "Этого вопроса Чен Ехуй боялся больше всего! Прибыль Великолепной Ди"
+    },
+    {
+      "paragraph": 11,
+      "paragraph_id": "p-0faeb93b8ad91d0a-1",
+      "start": 628,
+      "end": 632,
+      "from": "Ехуй",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": "ьдией, кто испытывал такие же трудности. Чен Ехуй вкратце рассказал обо всём, что происходило "
+    },
+    {
+      "paragraph": 11,
+      "paragraph_id": "p-0faeb93b8ad91d0a-1",
+      "start": 677,
+      "end": 682,
+      "from": "летом",
+      "kind": "ambiguous",
+      "variants": [
+        "летом",
+        "лётом"
+      ],
+      "context": " вкратце рассказал обо всём, что происходило летом. О том, сколько про-игроков также как и Е Цю"
+    },
+    {
+      "paragraph": 12,
+      "paragraph_id": "p-2facffb7f95493ea-1",
+      "start": 296,
+      "end": 299,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "ственно, длиннее, но во время этого «отдыха» все про-игроки заходили в игру, чтобы сражаться "
+    },
+    {
+      "paragraph": 12,
+      "paragraph_id": "p-2facffb7f95493ea-1",
+      "start": 440,
+      "end": 443,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "ё серебряное снаряжение было очень редким, и все команды, в основном, использовали оранжевое "
+    },
+    {
+      "paragraph": 13,
+      "paragraph_id": "p-cb2105e954f80292-1",
+      "start": 51,
+      "end": 54,
+      "from": "лет",
+      "kind": "ambiguous",
+      "variants": [
+        "лет",
+        "лёт"
+      ],
+      "context": "побед Великолепной Эры в течение первых трёх лет была, отчасти, благодаря фундаменту, созданн"
+    },
+    {
+      "paragraph": 14,
+      "paragraph_id": "p-9acc59ac76f847bb-1",
+      "start": 70,
+      "end": 74,
+      "from": "Ехуй",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": "кущей ситуации, вспоминая былые времена. Чен Ехуй продолжил что-то говорить, но Тао Сюань уже "
+    },
+    {
+      "paragraph": 14,
+      "paragraph_id": "p-9acc59ac76f847bb-1",
+      "start": 181,
+      "end": 185,
+      "from": "Ехуя",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": "этот момент подошел Цуй Ли с отчётами от Чен Ехуя. Тао Сюань быстро пролистал их. Не было похо"
+    },
+    {
+      "paragraph": 18,
+      "paragraph_id": "p-0c431582475e540d-1",
+      "start": 204,
+      "end": 207,
+      "from": "АОЕ",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": "успешно окружить своих врагов и атаковать их АОЕ способностями."
+    },
+    {
+      "paragraph": 19,
+      "paragraph_id": "p-97558c7e97550992-1",
+      "start": 116,
+      "end": 119,
+      "from": "тем",
+      "kind": "ambiguous",
+      "variants": [
+        "тем",
+        "тём"
+      ],
+      "context": "своего Клерика на запасного игрока, добавив, тем самым, урона. В настоящее время, команда Сча"
+    },
+    {
+      "paragraph": 19,
+      "paragraph_id": "p-97558c7e97550992-1",
+      "start": 256,
+      "end": 260,
+      "from": "Ехуй",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": "особенностей карты, — вступил в разговор Чен Ехуй."
+    },
+    {
+      "paragraph": 20,
+      "paragraph_id": "p-94bd1c68e53ae866-1",
+      "start": 129,
+      "end": 132,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "аря всепроникающему обзору, они могли видеть все передвижения Клерика команды Вечность. Под п"
+    },
+    {
+      "paragraph": 20,
+      "paragraph_id": "p-94bd1c68e53ae866-1",
+      "start": 252,
+      "end": 256,
+      "from": "Ехуй",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": "лся местами с Элементалистом. Как сказал Чен Ехуй, имея преимущество над противником, они могл"
+    },
+    {
+      "paragraph": 21,
+      "paragraph_id": "p-63aee432a09e2b97-1",
+      "start": 54,
+      "end": 57,
+      "from": "АОЕ",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": "классов, каждый из которых был очень силён в АОЕ атаках. Ударная мощь команды Вечность возрос"
+    },
+    {
+      "paragraph": 23,
+      "paragraph_id": "p-e88cf2f0fa16e90e-1",
+      "start": 54,
+      "end": 58,
+      "from": "Ехуй",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": "ерик весьма плох, — высказал своё мнение Чен Ехуй. Он был очень доволен тем, сколько сил Е Цю "
+    },
+    {
+      "paragraph": 23,
+      "paragraph_id": "p-e88cf2f0fa16e90e-1",
+      "start": 81,
+      "end": 84,
+      "from": "тем",
+      "kind": "ambiguous",
+      "variants": [
+        "тем",
+        "тём"
+      ],
+      "context": "л своё мнение Чен Ехуй. Он был очень доволен тем, сколько сил Е Цю прикладывал для компенсаци"
+    },
+    {
+      "paragraph": 24,
+      "paragraph_id": "p-d1ff180b5fb2925b-1",
+      "start": 102,
+      "end": 106,
+      "from": "Ехуй",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": "ерик с таким простым суждением? — сказал Чен Ехуй с небольшой улыбкой."
+    },
+    {
+      "paragraph": 34,
+      "paragraph_id": "p-6437e510c1ef7d94-1",
+      "start": 118,
+      "end": 121,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "Клерика. Выбор умений, время использования - все заклинания были точны и правильны. Ни одно и"
+    },
+    {
+      "paragraph": 35,
+      "paragraph_id": "p-7a8db55f236531f4-1",
+      "start": 22,
+      "end": 27,
+      "from": "точен",
+      "kind": "ambiguous",
+      "variants": [
+        "точен",
+        "точён"
+      ],
+      "context": "Этот Клерик был очень точен в своих расчётах… или же, он был очень остор"
+    },
+    {
+      "paragraph": 39,
+      "paragraph_id": "p-0cb932858156160e-1",
+      "start": 171,
+      "end": 174,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "е самые опытные игроки не могли запомнить их все, но не у всех карт были свои уникальные особ"
+    },
+    {
+      "paragraph": 41,
+      "paragraph_id": "p-77de329097eae3a8-1",
+      "start": 24,
+      "end": 28,
+      "from": "Ехуй",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": "Тао Сюань, Цуй Ли и Чен Ехуй надеялись, что не нашёл, но в глубине своих "
+    },
+    {
+      "paragraph": 48,
+      "paragraph_id": "p-7dd55d6c43a5646e-1",
+      "start": 131,
+      "end": 134,
+      "from": "чем",
+      "kind": "ambiguous",
+      "variants": [
+        "чем",
+        "чём"
+      ],
+      "context": "нальных сражений у него было намного больше, чем у Хэ Аня."
+    }
+  ],
+  "attribution_paragraphs": 17
+}

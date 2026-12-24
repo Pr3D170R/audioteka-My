@@ -1,0 +1,117 @@
+{
+  "status": "pending",
+  "yo_issues": [
+    {
+      "paragraph": 7,
+      "paragraph_id": "p-fdefad1883bccc4b-1",
+      "start": 113,
+      "end": 116,
+      "from": "чем",
+      "kind": "ambiguous",
+      "variants": [
+        "чем",
+        "чём"
+      ],
+      "context": "то их проблемы могли быть намного серьезнее, чем он предполагал."
+    },
+    {
+      "paragraph": 12,
+      "paragraph_id": "p-0bb9643df9140e8e-1",
+      "start": 108,
+      "end": 111,
+      "from": "тем",
+      "kind": "ambiguous",
+      "variants": [
+        "тем",
+        "тём"
+      ],
+      "context": "кая команда отправилась за Хэ Анем. Это было тем, чего Ву Чэнь никак не мог предугадать."
+    },
+    {
+      "paragraph": 13,
+      "paragraph_id": "p-c0d08b1143f73803-1",
+      "start": 128,
+      "end": 131,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": ", где те находились. За нескольких мгновений все враги стянулись к Идущему Впереди. Ву Чэнь н"
+    },
+    {
+      "paragraph": 16,
+      "paragraph_id": "p-58b3486d61481a59-1",
+      "start": 116,
+      "end": 119,
+      "from": "чем",
+      "kind": "ambiguous",
+      "variants": [
+        "чем",
+        "чём"
+      ],
+      "context": "роны команды Вечность, была намного сложнее, чем Ву Чэнь мог себе представить."
+    },
+    {
+      "paragraph": 17,
+      "paragraph_id": "p-87c0006aec8a51bf-1",
+      "start": 93,
+      "end": 96,
+      "from": "тем",
+      "kind": "ambiguous",
+      "variants": [
+        "тем",
+        "тём"
+      ],
+      "context": "и был ближе всех к безопасной зоне. Это было тем, что было спланировано вражеской командой, ч"
+    },
+    {
+      "paragraph": 23,
+      "paragraph_id": "p-8011f7a3a7afdbbd-1",
+      "start": 473,
+      "end": 476,
+      "from": "АОЕ",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": "ись и контратаковали. У всех их классов были АОЕ навыки, поэтому они получили небольшое преим"
+    },
+    {
+      "paragraph": 31,
+      "paragraph_id": "p-cc429ac72c374fea-1",
+      "start": 88,
+      "end": 91,
+      "from": "Все",
+      "kind": "ambiguous",
+      "variants": [
+        "Все",
+        "Всё"
+      ],
+      "context": "и вскоре пришел пятый член команды Вечность. Все зрители уже решили, что команда Вечность сей"
+    },
+    {
+      "paragraph": 36,
+      "paragraph_id": "p-bcee5eaf4b6857fc-1",
+      "start": 365,
+      "end": 368,
+      "from": "АОЕ",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": "ет бесполезно против мощи пяти одновременных АОЕ атак. Одному целителю будет сложно поддержив"
+    },
+    {
+      "paragraph": 52,
+      "paragraph_id": "p-9932c85fdef2481e-1",
+      "start": 29,
+      "end": 34,
+      "from": "Весны",
+      "kind": "ambiguous",
+      "variants": [
+        "Весны",
+        "Вёсны"
+      ],
+      "context": "На этой карте Флаги Огненной Весны раньше невозможно было воспользоваться резер"
+    }
+  ],
+  "attribution_paragraphs": 13
+}

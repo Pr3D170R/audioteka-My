@@ -1,0 +1,150 @@
+{
+  "status": "pending",
+  "yo_issues": [
+    {
+      "paragraph": 3,
+      "paragraph_id": "p-6d4ff9fcfca70437-1",
+      "start": 382,
+      "end": 387,
+      "from": "Весны",
+      "kind": "ambiguous",
+      "variants": [
+        "Весны",
+        "Вёсны"
+      ],
+      "context": "новое, непохожее на оригинал Флагов Огненной Весны."
+    },
+    {
+      "paragraph": 4,
+      "paragraph_id": "p-63a383f82cfe90f0-1",
+      "start": 2,
+      "end": 5,
+      "from": "Все",
+      "kind": "ambiguous",
+      "variants": [
+        "Все",
+        "Всё"
+      ],
+      "context": "— Все, будьте осторожны! — Ву Чэнь немедленно пред"
+    },
+    {
+      "paragraph": 5,
+      "paragraph_id": "p-66e1e5d89f7d74b6-1",
+      "start": 211,
+      "end": 217,
+      "from": "хилера",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": "омное преимущество. Они даже отозвали своего хилера, чтобы увеличить дпс команды и давление на к"
+    },
+    {
+      "paragraph": 11,
+      "paragraph_id": "p-713770fa01723936-1",
+      "start": 59,
+      "end": 63,
+      "from": "Ехуй",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": "тчем, такие люди как Тао Сюань, Цуй Ли и Чен Ехуй также кое-что поняли, услышав эти слова. Они"
+    },
+    {
+      "paragraph": 15,
+      "paragraph_id": "p-dd95e49dd5c586ef-1",
+      "start": 51,
+      "end": 54,
+      "from": "тем",
+      "kind": "ambiguous",
+      "variants": [
+        "тем",
+        "тём"
+      ],
+      "context": " понимал всю критичность ситуации. Он не был тем, кто переживал только за себя и совсем не за"
+    },
+    {
+      "paragraph": 20,
+      "paragraph_id": "p-baadaa373290de87-1",
+      "start": 21,
+      "end": 27,
+      "from": "далеки",
+      "kind": "ambiguous",
+      "variants": [
+        "далеки",
+        "далёки"
+      ],
+      "context": "Но они были довольно далеки друг от друга. У Меча Земляной Волны была не"
+    },
+    {
+      "paragraph": 31,
+      "paragraph_id": "p-5e855a6f4bd13617-1",
+      "start": 176,
+      "end": 179,
+      "from": "чем",
+      "kind": "ambiguous",
+      "variants": [
+        "чем",
+        "чём"
+      ],
+      "context": "Мечника этот показатель был 3,5. Это больше, чем у Хулигана – 2,5. Если добавить к этому разн"
+    },
+    {
+      "paragraph": 40,
+      "paragraph_id": "p-b4aaf8cf4881110a-1",
+      "start": 96,
+      "end": 101,
+      "from": "полет",
+      "kind": "ambiguous",
+      "variants": [
+        "полет",
+        "полёт"
+      ],
+      "context": " Булочки, который секунду назад был послан в полет Мечом Огненной Волны, внезапно похвалил Хэ А"
+    },
+    {
+      "paragraph": 50,
+      "paragraph_id": "p-e2fdbea1af181fb4-1",
+      "start": 18,
+      "end": 33,
+      "from": "обездвиживающий",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": "Удушение - навык, обездвиживающий цель. Из-за слишком большой разницы в показа"
+    },
+    {
+      "paragraph": 54,
+      "paragraph_id": "p-8919db745ac5f1ae-1",
+      "start": 15,
+      "end": 18,
+      "from": "чем",
+      "kind": "ambiguous",
+      "variants": [
+        "чем",
+        "чём"
+      ],
+      "context": "— Помочь мне с чем? Я задержу их. Вам нужно поторопиться, и пом"
+    },
+    {
+      "paragraph": 57,
+      "paragraph_id": "p-aaee4fd50c5b27d4-1",
+      "start": 141,
+      "end": 155,
+      "from": "обездвиживание",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": "Вторжению Парной Булочки немало урона. Когда обездвиживание закончится, он собирался показать свою силу "
+    },
+    {
+      "paragraph": 58,
+      "paragraph_id": "p-9a6e0b3f91f62ff2-1",
+      "start": 95,
+      "end": 98,
+      "from": "Все",
+      "kind": "ambiguous",
+      "variants": [
+        "Все",
+        "Всё"
+      ],
+      "context": "да Счастье решила плотно позаботиться о нём. Все 5 персонажей прибежали сюда, чтобы атаковать"
+    }
+  ],
+  "attribution_paragraphs": 20
+}

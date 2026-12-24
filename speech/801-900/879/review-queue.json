@@ -1,0 +1,508 @@
+{
+  "status": "pending",
+  "yo_issues": [
+    {
+      "paragraph": 2,
+      "paragraph_id": "p-4ef2150fa6f9d466-1",
+      "start": 78,
+      "end": 87,
+      "from": "лаунчером",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": "л боевым магом, а Туманная Мгла Чень Го была лаунчером. Как только началось сражение, то два персон"
+    },
+    {
+      "paragraph": 2,
+      "paragraph_id": "p-4ef2150fa6f9d466-1",
+      "start": 316,
+      "end": 324,
+      "from": "лаунчеры",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": ". Если бы он побежал к месту, где находились лаунчеры, то в итоге просто бы стал наблюдателем. Нес"
+    },
+    {
+      "paragraph": 2,
+      "paragraph_id": "p-4ef2150fa6f9d466-1",
+      "start": 485,
+      "end": 488,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "му обучению, даже их капитан Ванг Екси делал все для ДПС, поэтому Ксяо Юн не осмелился бросит"
+    },
+    {
+      "paragraph": 2,
+      "paragraph_id": "p-4ef2150fa6f9d466-1",
+      "start": 591,
+      "end": 599,
+      "from": "издалека",
+      "kind": "ambiguous",
+      "variants": [
+        "издалека",
+        "издалёка"
+      ],
+      "context": "е. В конце концов, он мог только восхищаться издалека и вздыхать. Возвращаясь к мобам, он решил по"
+    },
+    {
+      "paragraph": 4,
+      "paragraph_id": "p-bb9c1e7ac8697e1a-1",
+      "start": 63,
+      "end": 66,
+      "from": "тем",
+      "kind": "ambiguous",
+      "variants": [
+        "тем",
+        "тём"
+      ],
+      "context": "ники Маленькой Травы, он был слишком поражен тем, насколько Мягкая Мгла улучшались, после наб"
+    },
+    {
+      "paragraph": 11,
+      "paragraph_id": "p-6707c06876d0ca2b-1",
+      "start": 22,
+      "end": 29,
+      "from": "лаунчер",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": "– Этот чернокнижник и лаунчер кажутся очень знакомыми с их ролями, они оба"
+    },
+    {
+      "paragraph": 13,
+      "paragraph_id": "p-8d1c1745f9745ca5-1",
+      "start": 8,
+      "end": 16,
+      "from": "лаунчера",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": "– Этого лаунчера зовут Восход Солнца. Как получилось, что я в"
+    },
+    {
+      "paragraph": 20,
+      "paragraph_id": "p-c82dff3241841d6f-1",
+      "start": 175,
+      "end": 178,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "Мгла, которых Ванг Екси не прокомментировал, все еще наблюдая за ними."
+    },
+    {
+      "paragraph": 21,
+      "paragraph_id": "p-96c65ade3b39bad6-1",
+      "start": 244,
+      "end": 247,
+      "from": "чем",
+      "kind": "ambiguous",
+      "variants": [
+        "чем",
+        "чём"
+      ],
+      "context": "тот сезон Соревновательной лиги был не более чем турниром по возрождению Великолепной Эры, Ва"
+    },
+    {
+      "paragraph": 22,
+      "paragraph_id": "p-64888525f2cd68b3-1",
+      "start": 79,
+      "end": 82,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "г Екси, который смотрел на аутсайдера, когда все остальные были уверены в победе Великолепной"
+    },
+    {
+      "paragraph": 27,
+      "paragraph_id": "p-da037cddda1e1fbf-1",
+      "start": 59,
+      "end": 62,
+      "from": "Все",
+      "kind": "ambiguous",
+      "variants": [
+        "Все",
+        "Всё"
+      ],
+      "context": "босса. Целители, следите за нашим здоровьем. Все остальные, готовьтесь нанести урон, – сказал"
+    },
+    {
+      "paragraph": 28,
+      "paragraph_id": "p-122af7f9bdcf5e5b-1",
+      "start": 24,
+      "end": 27,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "С новым разделением это все, что он должен был сказать команде. Тем не м"
+    },
+    {
+      "paragraph": 28,
+      "paragraph_id": "p-122af7f9bdcf5e5b-1",
+      "start": 64,
+      "end": 67,
+      "from": "Тем",
+      "kind": "ambiguous",
+      "variants": [
+        "Тем",
+        "Тём"
+      ],
+      "context": " это все, что он должен был сказать команде. Тем не менее, те, кто слушал, могли сказать, что"
+    },
+    {
+      "paragraph": 28,
+      "paragraph_id": "p-122af7f9bdcf5e5b-1",
+      "start": 114,
+      "end": 118,
+      "from": "всем",
+      "kind": "ambiguous",
+      "variants": [
+        "всем",
+        "всём"
+      ],
+      "context": "е менее, те, кто слушал, могли сказать, что «всем остальным – нанести урон», стало «всем остал"
+    },
+    {
+      "paragraph": 28,
+      "paragraph_id": "p-122af7f9bdcf5e5b-1",
+      "start": 153,
+      "end": 157,
+      "from": "всем",
+      "kind": "ambiguous",
+      "variants": [
+        "всем",
+        "всём"
+      ],
+      "context": " что «всем остальным – нанести урон», стало «всем остальным – подготовиться нанести урон». С д"
+    },
+    {
+      "paragraph": 28,
+      "paragraph_id": "p-122af7f9bdcf5e5b-1",
+      "start": 289,
+      "end": 292,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "ся. Итак, когда Ангелика Сюй Биня атаковала, все оставались там, где они и были, вместо того,"
+    },
+    {
+      "paragraph": 29,
+      "paragraph_id": "p-9b97873779ddfbd1-1",
+      "start": 7,
+      "end": 10,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "Однако все они были экспертами. Возможно, они столкнули"
+    },
+    {
+      "paragraph": 29,
+      "paragraph_id": "p-9b97873779ddfbd1-1",
+      "start": 177,
+      "end": 180,
+      "from": "Лев",
+      "kind": "ambiguous",
+      "variants": [
+        "Лев",
+        "Лёв"
+      ],
+      "context": "ока ждали. В мгновение Острый Клинок Капитан Лев занял рыцаря Маленькой Травы и двух целителе"
+    },
+    {
+      "paragraph": 29,
+      "paragraph_id": "p-9b97873779ddfbd1-1",
+      "start": 317,
+      "end": 320,
+      "from": "Все",
+      "kind": "ambiguous",
+      "variants": [
+        "Все",
+        "Всё"
+      ],
+      "context": "х пор не поступило никаких приказов от Е Сю. Все задавались вопросом, разве этого должно быть"
+    },
+    {
+      "paragraph": 31,
+      "paragraph_id": "p-87aef1605d37757c-1",
+      "start": 0,
+      "end": 3,
+      "from": "Тем",
+      "kind": "ambiguous",
+      "variants": [
+        "Тем",
+        "Тём"
+      ],
+      "context": "Тем не менее, Е Сю не ответил, а вместо него про"
+    },
+    {
+      "paragraph": 33,
+      "paragraph_id": "p-813f9b8c2c5cd1b5-1",
+      "start": 2,
+      "end": 6,
+      "from": "Черт",
+      "kind": "ambiguous",
+      "variants": [
+        "Черт",
+        "Чёрт"
+      ],
+      "context": "– Черт! – голос Юань Бокинга стал злым."
+    },
+    {
+      "paragraph": 39,
+      "paragraph_id": "p-3de9359dc7e8310e-1",
+      "start": 9,
+      "end": 14,
+      "from": "черта",
+      "kind": "ambiguous",
+      "variants": [
+        "черта",
+        "чёрта"
+      ],
+      "context": "– Какого черта, мужик! – Юань Бокинг психовал."
+    },
+    {
+      "paragraph": 40,
+      "paragraph_id": "p-593b27bcf39c2fde-1",
+      "start": 2,
+      "end": 6,
+      "from": "Черт",
+      "kind": "ambiguous",
+      "variants": [
+        "Черт",
+        "Чёрт"
+      ],
+      "context": "– Черт возьми, ты собираешься меня бросить? – с ужа"
+    },
+    {
+      "paragraph": 40,
+      "paragraph_id": "p-593b27bcf39c2fde-1",
+      "start": 119,
+      "end": 122,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "Если ты злишься, не срывайся на мне! Я делаю все, что могу!"
+    },
+    {
+      "paragraph": 46,
+      "paragraph_id": "p-c61025c0b9fa20af-1",
+      "start": 102,
+      "end": 105,
+      "from": "нем",
+      "kind": "ambiguous",
+      "variants": [
+        "нем",
+        "нём"
+      ],
+      "context": "сказывать вам, как бороться с этим боссом. В нем нет ничего удивительного, – сказал Е Сю."
+    },
+    {
+      "paragraph": 47,
+      "paragraph_id": "p-99820c3b6bf35c24-1",
+      "start": 15,
+      "end": 18,
+      "from": "чем",
+      "kind": "ambiguous",
+      "variants": [
+        "чем",
+        "чём"
+      ],
+      "context": "Это было то, с чем согласились все, кто наблюдал за боссом, поэ"
+    },
+    {
+      "paragraph": 47,
+      "paragraph_id": "p-99820c3b6bf35c24-1",
+      "start": 31,
+      "end": 34,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "Это было то, с чем согласились все, кто наблюдал за боссом, поэтому никто из ни"
+    },
+    {
+      "paragraph": 47,
+      "paragraph_id": "p-99820c3b6bf35c24-1",
+      "start": 106,
+      "end": 109,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "оэтому никто из них больше ничего не сказал, все устремились в бой, нанося как можно больше Д"
+    },
+    {
+      "paragraph": 50,
+      "paragraph_id": "p-6666daf89992acc0-1",
+      "start": 103,
+      "end": 106,
+      "from": "Чем",
+      "kind": "ambiguous",
+      "variants": [
+        "Чем",
+        "Чём"
+      ],
+      "context": "х команд были сложнее, была частично в этом. Чем больше было людей, тем сложнее было сражатьс"
+    },
+    {
+      "paragraph": 50,
+      "paragraph_id": "p-6666daf89992acc0-1",
+      "start": 126,
+      "end": 129,
+      "from": "тем",
+      "kind": "ambiguous",
+      "variants": [
+        "тем",
+        "тём"
+      ],
+      "context": "была частично в этом. Чем больше было людей, тем сложнее было сражаться в одиночку, в результ"
+    },
+    {
+      "paragraph": 52,
+      "paragraph_id": "p-61a124d43c287306-1",
+      "start": 0,
+      "end": 3,
+      "from": "Тем",
+      "kind": "ambiguous",
+      "variants": [
+        "Тем",
+        "Тём"
+      ],
+      "context": "Тем не менее, эта команда также была заполнена э"
+    },
+    {
+      "paragraph": 52,
+      "paragraph_id": "p-61a124d43c287306-1",
+      "start": 85,
+      "end": 88,
+      "from": "чем",
+      "kind": "ambiguous",
+      "variants": [
+        "чем",
+        "чём"
+      ],
+      "context": "олнена экспертами, и могла справиться лучше, чем обычные игроки. Как только Е Сю заговорил, в"
+    },
+    {
+      "paragraph": 52,
+      "paragraph_id": "p-61a124d43c287306-1",
+      "start": 132,
+      "end": 135,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "м обычные игроки. Как только Е Сю заговорил, все стали уделять этому больше внимания. Даже бе"
+    },
+    {
+      "paragraph": 53,
+      "paragraph_id": "p-6699d1f319ec3324-1",
+      "start": 121,
+      "end": 124,
+      "from": "Тем",
+      "kind": "ambiguous",
+      "variants": [
+        "Тем",
+        "Тём"
+      ],
+      "context": "команды Счастья были не очень хороши в этом. Тем более, что Маленькая Трава заняла половину п"
+    },
+    {
+      "paragraph": 57,
+      "paragraph_id": "p-2859575f171776d3-1",
+      "start": 17,
+      "end": 22,
+      "from": "черта",
+      "kind": "ambiguous",
+      "variants": [
+        "черта",
+        "чёрта"
+      ],
+      "context": "– Эй, ты! Какого черта ты делаешь? – берсерк Маленькой Травы, Лян Ф"
+    },
+    {
+      "paragraph": 57,
+      "paragraph_id": "p-2859575f171776d3-1",
+      "start": 37,
+      "end": 44,
+      "from": "берсерк",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": "– Эй, ты! Какого черта ты делаешь? – берсерк Маленькой Травы, Лян Фан, был парнем с довол"
+    },
+    {
+      "paragraph": 62,
+      "paragraph_id": "p-93893ab0ead711e1-1",
+      "start": 33,
+      "end": 39,
+      "from": "клерик",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": "– Лидер, ты не забыл о ком-то? – клерик Юань Бокинг также высказался."
+    },
+    {
+      "paragraph": 63,
+      "paragraph_id": "p-cbe5910ee4f26d24-1",
+      "start": 29,
+      "end": 32,
+      "from": "тем",
+      "kind": "ambiguous",
+      "variants": [
+        "тем",
+        "тём"
+      ],
+      "context": "Хотя он не мог быть затронут тем, что делал Обман напрямую, он испортил темп "
+    },
+    {
+      "paragraph": 63,
+      "paragraph_id": "p-cbe5910ee4f26d24-1",
+      "start": 258,
+      "end": 261,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "фонии. Когда ритм команды находится в хаосе, все его методы теряют смысл, а он сам сильно изм"
+    },
+    {
+      "paragraph": 67,
+      "paragraph_id": "p-0054711114b47bc1-1",
+      "start": 200,
+      "end": 203,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "к - пишем в комментариях, будем исправляться все вместе с Вашей помощью)) Приятного чтения!"
+    }
+  ],
+  "attribution_paragraphs": 34
+}

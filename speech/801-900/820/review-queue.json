@@ -1,0 +1,331 @@
+{
+  "status": "pending",
+  "yo_issues": [
+    {
+      "paragraph": 1,
+      "paragraph_id": "p-8fbd32d333091cc8-1",
+      "start": 15,
+      "end": 19,
+      "from": "всем",
+      "kind": "ambiguous",
+      "variants": [
+        "всем",
+        "всём"
+      ],
+      "context": "(П.П.: Спасибо всем, кто помог разобраться с названиями классов!"
+    },
+    {
+      "paragraph": 1,
+      "paragraph_id": "p-8fbd32d333091cc8-1",
+      "start": 65,
+      "end": 68,
+      "from": "Все",
+      "kind": "ambiguous",
+      "variants": [
+        "Все",
+        "Всё"
+      ],
+      "context": " кто помог разобраться с названиями классов! Все классы исправлены, стараюсь сверяться с вики"
+    },
+    {
+      "paragraph": 1,
+      "paragraph_id": "p-8fbd32d333091cc8-1",
+      "start": 125,
+      "end": 129,
+      "from": "тема",
+      "kind": "ambiguous",
+      "variants": [
+        "тема",
+        "тёма"
+      ],
+      "context": "авлены, стараюсь сверяться с вики. Отдельная тема - зонт Мрачного Лорда. В английском варианте"
+    },
+    {
+      "paragraph": 11,
+      "paragraph_id": "p-cd53100fca098d78-1",
+      "start": 23,
+      "end": 32,
+      "from": "конференц",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": "Клуб Великолепная Эра, конференц-зал."
+    },
+    {
+      "paragraph": 17,
+      "paragraph_id": "p-b7ccebed3c741a81-1",
+      "start": 115,
+      "end": 120,
+      "from": "счета",
+      "kind": "ambiguous",
+      "variants": [
+        "счета",
+        "счёта"
+      ],
+      "context": "неджеру и директору, нужно было быть в курсе счета матчей своих оппонентов. Они использовали пе"
+    },
+    {
+      "paragraph": 23,
+      "paragraph_id": "p-95432104f00c9ae3-1",
+      "start": 33,
+      "end": 41,
+      "from": "погружен",
+      "kind": "ambiguous",
+      "variants": [
+        "погружен",
+        "погружён"
+      ],
+      "context": "— Что случилось? — Тао Сюань был погружен в свои мысли, но после крика товарища вернул"
+    },
+    {
+      "paragraph": 24,
+      "paragraph_id": "p-e79acbdd98005189-1",
+      "start": 26,
+      "end": 29,
+      "from": "тем",
+      "kind": "ambiguous",
+      "variants": [
+        "тем",
+        "тём"
+      ],
+      "context": "Они оба были потрясены. И тем, что их потрясло – было снаряжение команды С"
+    },
+    {
+      "paragraph": 26,
+      "paragraph_id": "p-a9776aed5200c5e9-1",
+      "start": 0,
+      "end": 3,
+      "from": "Тем",
+      "kind": "ambiguous",
+      "variants": [
+        "Тем",
+        "Тём"
+      ],
+      "context": "Тем, кто хотел изучить персонажей Соревновательн"
+    },
+    {
+      "paragraph": 31,
+      "paragraph_id": "p-b97bedcd4f59d101-1",
+      "start": 16,
+      "end": 20,
+      "from": "Ехую",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": "— Позвоните Чен Ехую, и позовите его сюда. — внезапно приказал Та"
+    },
+    {
+      "paragraph": 32,
+      "paragraph_id": "p-3f080390f48e6520-1",
+      "start": 113,
+      "end": 117,
+      "from": "Ехую",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": "ника. Он быстро достал телефон, позвонил Чен Ехую и даже отдал ему приказы, которые ещё не озв"
+    },
+    {
+      "paragraph": 33,
+      "paragraph_id": "p-b29d18811c4ff8b2-1",
+      "start": 4,
+      "end": 8,
+      "from": "Ехуй",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": "Чен Ехуй тоже наблюдал за матчем команды Счастье, но,"
+    },
+    {
+      "paragraph": 33,
+      "paragraph_id": "p-b29d18811c4ff8b2-1",
+      "start": 225,
+      "end": 228,
+      "from": "тем",
+      "kind": "ambiguous",
+      "variants": [
+        "тем",
+        "тём"
+      ],
+      "context": " командами Вечность и Счастье. Он был тронут тем, что многие болельщики разделяли его чувства"
+    },
+    {
+      "paragraph": 35,
+      "paragraph_id": "p-b9b807b253e02a4f-1",
+      "start": 4,
+      "end": 8,
+      "from": "Ехуй",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": "Чен Ехуй уже достаточно давно осмотрел персонажей ком"
+    },
+    {
+      "paragraph": 37,
+      "paragraph_id": "p-17e7c6ffe2a9cf5c-1",
+      "start": 4,
+      "end": 8,
+      "from": "Ехуй",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": "Чен Ехуй покачал головой, просматривая собранные ими "
+    },
+    {
+      "paragraph": 37,
+      "paragraph_id": "p-17e7c6ffe2a9cf5c-1",
+      "start": 123,
+      "end": 126,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "ил звонок от Цуй Ли, который просил принести все отчеты по убитым редким боссам. Услышав это,"
+    },
+    {
+      "paragraph": 37,
+      "paragraph_id": "p-17e7c6ffe2a9cf5c-1",
+      "start": 176,
+      "end": 180,
+      "from": "Ехуй",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": "ты по убитым редким боссам. Услышав это, Чен Ехуй всё понял, нашел все нужные материалы и тут "
+    },
+    {
+      "paragraph": 37,
+      "paragraph_id": "p-17e7c6ffe2a9cf5c-1",
+      "start": 198,
+      "end": 201,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "ссам. Услышав это, Чен Ехуй всё понял, нашел все нужные материалы и тут же отправился в конфе"
+    },
+    {
+      "paragraph": 37,
+      "paragraph_id": "p-17e7c6ffe2a9cf5c-1",
+      "start": 241,
+      "end": 250,
+      "from": "конференц",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": "л все нужные материалы и тут же отправился в конференц-зал."
+    },
+    {
+      "paragraph": 40,
+      "paragraph_id": "p-8b8a38df02520514-1",
+      "start": 169,
+      "end": 172,
+      "from": "чем",
+      "kind": "ambiguous",
+      "variants": [
+        "чем",
+        "чём"
+      ],
+      "context": "ерьёзно. Победа здесь была не достижением, а чем-то само собой разумеющимся."
+    },
+    {
+      "paragraph": 41,
+      "paragraph_id": "p-8cc64e8be5289da8-1",
+      "start": 31,
+      "end": 34,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "Как только их матч закончился, все члены команды, схватив свои ноутбуки, покину"
+    },
+    {
+      "paragraph": 44,
+      "paragraph_id": "p-25d611afb7e4183c-1",
+      "start": 0,
+      "end": 3,
+      "from": "Все",
+      "kind": "ambiguous",
+      "variants": [
+        "Все",
+        "Всё"
+      ],
+      "context": "Все они были шокированы, и даже немного обеспоко"
+    },
+    {
+      "paragraph": 47,
+      "paragraph_id": "p-74da143b74be1681-1",
+      "start": 229,
+      "end": 233,
+      "from": "неба",
+      "kind": "ambiguous",
+      "variants": [
+        "неба",
+        "нёба"
+      ],
+      "context": "енг прозвучали для них как гром среди ясного неба."
+    },
+    {
+      "paragraph": 49,
+      "paragraph_id": "p-f3bb7ea56eef39ff-1",
+      "start": 165,
+      "end": 168,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "стью, что и играет на чемпионатах. Внезапно, все окна чата были заполнены её сообщениями в по"
+    },
+    {
+      "paragraph": 53,
+      "paragraph_id": "p-ec7bc65872a946d9-1",
+      "start": 2,
+      "end": 11,
+      "from": "конференц",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": "В конференц-зале Тао Сюань и Цуй Ли немного успокоились,"
+    },
+    {
+      "paragraph": 53,
+      "paragraph_id": "p-ec7bc65872a946d9-1",
+      "start": 86,
+      "end": 90,
+      "from": "Ехуй",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": "го успокоились, увидев текущую ситуацию. Чен Ехуй в спешке вошел в конференц-зал, но Тао Сюань"
+    },
+    {
+      "paragraph": 53,
+      "paragraph_id": "p-ec7bc65872a946d9-1",
+      "start": 108,
+      "end": 117,
+      "from": "конференц",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": " текущую ситуацию. Чен Ехуй в спешке вошел в конференц-зал, но Тао Сюань поприветствовал его весьма"
+    },
+    {
+      "paragraph": 55,
+      "paragraph_id": "p-9bb77952e28439ed-1",
+      "start": 4,
+      "end": 8,
+      "from": "Ехуй",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": "Чен Ехуй немного растерялся, и поэтому он забыл, что "
+    },
+    {
+      "paragraph": 55,
+      "paragraph_id": "p-9bb77952e28439ed-1",
+      "start": 150,
+      "end": 154,
+      "from": "Ехуй",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": " их Цуй Ли. Пока Цуй Ли занялся чтением, Чен Ехуй начал поглядывать матч команды Вечность прот"
+    }
+  ],
+  "attribution_paragraphs": 8
+}

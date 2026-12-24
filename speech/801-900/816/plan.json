@@ -1,0 +1,17 @@
+{
+  "chapter": 816,
+  "source_sha256": "1d25dbe66eb7fc765eaa9f9d0117290f3e5ef9155121a35c5d59c37c460e052b",
+  "review_status": "unreviewed",
+  "paragraphs": {
+    "p-e1216952e7ebcabc-1": {
+      "speakers": [
+        "?"
+      ],
+      "context": "— Он сверху!"
+    },
+    "p-688b810149d6c50e-1": {
+      "needs_manual_segmentation": true,
+      "context": "«Та же карта. Та же стратегия. Как это наивно», — появилось в общем чате сообщение от Мрачного Лорда."
+    }
+  }
+}

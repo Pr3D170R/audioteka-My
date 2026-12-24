@@ -1,0 +1,472 @@
+{
+  "status": "pending",
+  "yo_issues": [
+    {
+      "paragraph": 15,
+      "paragraph_id": "p-4410de7d6efe8a05-1",
+      "start": 28,
+      "end": 31,
+      "from": "чем",
+      "kind": "ambiguous",
+      "variants": [
+        "чем",
+        "чём"
+      ],
+      "context": "Зачистка подземелий не была чем-то удивительным. Прямо сейчас все профессион"
+    },
+    {
+      "paragraph": 15,
+      "paragraph_id": "p-4410de7d6efe8a05-1",
+      "start": 62,
+      "end": 65,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "ий не была чем-то удивительным. Прямо сейчас все профессиональные игроки бегали в подземельях"
+    },
+    {
+      "paragraph": 20,
+      "paragraph_id": "p-103baa3ed530831b-1",
+      "start": 73,
+      "end": 76,
+      "from": "Все",
+      "kind": "ambiguous",
+      "variants": [
+        "Все",
+        "Всё"
+      ],
+      "context": "В любом случае, кто-то потерял хладнокровие. Все отследили звук до его источника, которым ока"
+    },
+    {
+      "paragraph": 22,
+      "paragraph_id": "p-891ce2b286eb5afe-1",
+      "start": 123,
+      "end": 126,
+      "from": "Все",
+      "kind": "ambiguous",
+      "variants": [
+        "Все",
+        "Всё"
+      ],
+      "context": " отказалась от него. Цяо Ифан не обвинял их. Все в команде Маленькой Травы были более выдающи"
+    },
+    {
+      "paragraph": 22,
+      "paragraph_id": "p-891ce2b286eb5afe-1",
+      "start": 177,
+      "end": 180,
+      "from": "чем",
+      "kind": "ambiguous",
+      "variants": [
+        "чем",
+        "чём"
+      ],
+      "context": "анде Маленькой Травы были более выдающимися, чем он. Это была реальность вещей. Тем не менее,"
+    },
+    {
+      "paragraph": 22,
+      "paragraph_id": "p-891ce2b286eb5afe-1",
+      "start": 212,
+      "end": 215,
+      "from": "Тем",
+      "kind": "ambiguous",
+      "variants": [
+        "Тем",
+        "Тём"
+      ],
+      "context": "ающимися, чем он. Это была реальность вещей. Тем не менее, он все еще надеялся, что в один пр"
+    },
+    {
+      "paragraph": 22,
+      "paragraph_id": "p-891ce2b286eb5afe-1",
+      "start": 229,
+      "end": 232,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": " Это была реальность вещей. Тем не менее, он все еще надеялся, что в один прекрасный день улу"
+    },
+    {
+      "paragraph": 24,
+      "paragraph_id": "p-ade6b76d420c6eb5-1",
+      "start": 254,
+      "end": 259,
+      "from": "самое",
+      "kind": "ambiguous",
+      "variants": [
+        "самое",
+        "самоё"
+      ],
+      "context": "слишком шокирующим. Ву Чэнь чувствовал то же самое, что и многие из людей в групповом чате про-"
+    },
+    {
+      "paragraph": 26,
+      "paragraph_id": "p-5cc85f47b5994c9b-1",
+      "start": 53,
+      "end": 56,
+      "from": "тем",
+      "kind": "ambiguous",
+      "variants": [
+        "тем",
+        "тём"
+      ],
+      "context": "еспокоился еще меньше. Он просто был доволен тем, что получил еще один шанс запустить подземе"
+    },
+    {
+      "paragraph": 27,
+      "paragraph_id": "p-b743e05bbc74cdbe-1",
+      "start": 131,
+      "end": 134,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "а как Е Сю давал в чат QQ объявление. Увидев все от начала и до конца своими глазами, ее эмоц"
+    },
+    {
+      "paragraph": 28,
+      "paragraph_id": "p-c5f39bdaed6b3093-1",
+      "start": 2,
+      "end": 5,
+      "from": "Все",
+      "kind": "ambiguous",
+      "variants": [
+        "Все",
+        "Всё"
+      ],
+      "context": "– Все, пополняем запасы и уходим! – дал указание Е"
+    },
+    {
+      "paragraph": 29,
+      "paragraph_id": "p-23e2e1bc6f63b9bb-1",
+      "start": 57,
+      "end": 62,
+      "from": "перед",
+      "kind": "ambiguous",
+      "variants": [
+        "перед",
+        "перёд"
+      ],
+      "context": " этого две команды собрались у Барьерных Гор перед входом в подземелье для 20-ти человек, Аванг"
+    },
+    {
+      "paragraph": 30,
+      "paragraph_id": "p-1a7bf10ee4314e5c-1",
+      "start": 8,
+      "end": 11,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "– Здесь все собрались? – Е Сю видел персонажей Маленькой"
+    },
+    {
+      "paragraph": 30,
+      "paragraph_id": "p-1a7bf10ee4314e5c-1",
+      "start": 98,
+      "end": 101,
+      "from": "Все",
+      "kind": "ambiguous",
+      "variants": [
+        "Все",
+        "Всё"
+      ],
+      "context": "кой Травы. Ни один из них не был незнакомым. Все они были отважными героями команды Маленькой"
+    },
+    {
+      "paragraph": 31,
+      "paragraph_id": "p-914e8d7df10ff1db-1",
+      "start": 5,
+      "end": 8,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "– Мы все здесь, – со стороны команды Маленькой Травы "
+    },
+    {
+      "paragraph": 32,
+      "paragraph_id": "p-d69b28b76f0a86cd-1",
+      "start": 9,
+      "end": 12,
+      "from": "чем",
+      "kind": "ambiguous",
+      "variants": [
+        "чем",
+        "чём"
+      ],
+      "context": "– Прежде чем мы начнем, как мы будем разделять награды? –"
+    },
+    {
+      "paragraph": 40,
+      "paragraph_id": "p-fd9e0051cb6cb191-1",
+      "start": 129,
+      "end": 132,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "аспределения, но остальные, стоящие за ними, все еще были в восхищении."
+    },
+    {
+      "paragraph": 45,
+      "paragraph_id": "p-48c4a96e35594d74-1",
+      "start": 22,
+      "end": 25,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "Чень Го была спокойна все это время, но если бы она все еще могла сдер"
+    },
+    {
+      "paragraph": 45,
+      "paragraph_id": "p-48c4a96e35594d74-1",
+      "start": 52,
+      "end": 55,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": " была спокойна все это время, но если бы она все еще могла сдерживать свое волнение, она бы н"
+    },
+    {
+      "paragraph": 46,
+      "paragraph_id": "p-d3c7e863b9690e27-1",
+      "start": 46,
+      "end": 49,
+      "from": "нее",
+      "kind": "ambiguous",
+      "variants": [
+        "нее",
+        "неё"
+      ],
+      "context": "ыцарь номер один в Славе! Подумать только, у нее будет возможность пробежать подземелье с ним"
+    },
+    {
+      "paragraph": 48,
+      "paragraph_id": "p-af7f7df219d39e58-1",
+      "start": 64,
+      "end": 71,
+      "from": "клерика",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": "й команды танк был не слишком важен, но роль клерика нельзя было игнорировать. Каким персонажем б"
+    },
+    {
+      "paragraph": 51,
+      "paragraph_id": "p-3bc0139cf1591971-1",
+      "start": 18,
+      "end": 23,
+      "from": "перед",
+      "kind": "ambiguous",
+      "variants": [
+        "перед",
+        "перёд"
+      ],
+      "context": "– Проблем нет, но перед великим целителем команды Маленькой Травы пр"
+    },
+    {
+      "paragraph": 53,
+      "paragraph_id": "p-6732ffc870295d17-1",
+      "start": 4,
+      "end": 9,
+      "from": "Веньи",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": "Ань Веньи не мог не кашлять. Говорить больше нет нужды"
+    },
+    {
+      "paragraph": 53,
+      "paragraph_id": "p-6732ffc870295d17-1",
+      "start": 56,
+      "end": 59,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "е мог не кашлять. Говорить больше нет нужды, все треп! Просто от сравнения с целителем команд"
+    },
+    {
+      "paragraph": 53,
+      "paragraph_id": "p-6732ffc870295d17-1",
+      "start": 121,
+      "end": 126,
+      "from": "Веньи",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": "сравнения с целителем команды чемпионов, Ань Веньи стало стыдно."
+    },
+    {
+      "paragraph": 59,
+      "paragraph_id": "p-3c8e04ffa41feb41-1",
+      "start": 67,
+      "end": 71,
+      "from": "Всем",
+      "kind": "ambiguous",
+      "variants": [
+        "Всем",
+        "Всём"
+      ],
+      "context": "стров. Целители, следите за нашим здоровьем. Всем остальным - наносить урон, – начал инструкта"
+    },
+    {
+      "paragraph": 61,
+      "paragraph_id": "p-9d7cc49946a4f69f-1",
+      "start": 131,
+      "end": 134,
+      "from": "сел",
+      "kind": "ambiguous",
+      "variants": [
+        "сел",
+        "сёл"
+      ],
+      "context": "тствии с их классом. Доброе Дерево Гао Инцзе сел на свою метлу и проворно перелетел к Одному "
+    },
+    {
+      "paragraph": 63,
+      "paragraph_id": "p-fcb5312a93857a27-1",
+      "start": 58,
+      "end": 63,
+      "from": "перед",
+      "kind": "ambiguous",
+      "variants": [
+        "перед",
+        "перёд"
+      ],
+      "context": " Ифан почувствовал себя немного извиняющимся перед Гао Инцзе, потому что он ушел, не сказав ни "
+    },
+    {
+      "paragraph": 68,
+      "paragraph_id": "p-9a175fb8cb571b9a-1",
+      "start": 26,
+      "end": 29,
+      "from": "чем",
+      "kind": "ambiguous",
+      "variants": [
+        "чем",
+        "чём"
+      ],
+      "context": "– Кажется, он даже лучше, чем я? – сказал Вторжение Парной Булочки Цяо Ифа"
+    },
+    {
+      "paragraph": 70,
+      "paragraph_id": "p-490a3f7d6d0be43e-1",
+      "start": 40,
+      "end": 43,
+      "from": "Все",
+      "kind": "ambiguous",
+      "variants": [
+        "Все",
+        "Всё"
+      ],
+      "context": "– Да, да, кажется, что это будет легко! Все вперед, все вперед! Ванг Екси, не будь вагон"
+    },
+    {
+      "paragraph": 70,
+      "paragraph_id": "p-490a3f7d6d0be43e-1",
+      "start": 52,
+      "end": 55,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "а, кажется, что это будет легко! Все вперед, все вперед! Ванг Екси, не будь вагоном*. Если ты"
+    },
+    {
+      "paragraph": 73,
+      "paragraph_id": "p-e98311e0d16dbc9c-1",
+      "start": 169,
+      "end": 177,
+      "from": "клериком",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": "после инструктажа танка Е Сю начал болтать с клериком."
+    },
+    {
+      "paragraph": 74,
+      "paragraph_id": "p-085367cf3abd0112-1",
+      "start": 6,
+      "end": 9,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "– Это все, что ты можешь сказать! – целитель Маленькой"
+    },
+    {
+      "paragraph": 76,
+      "paragraph_id": "p-d429641d3d9374af-1",
+      "start": 75,
+      "end": 78,
+      "from": "чем",
+      "kind": "ambiguous",
+      "variants": [
+        "чем",
+        "чём"
+      ],
+      "context": "ких монстров их уровня мастерства было более чем достаточно, но на придирчивый стиль борьбы Е"
+    },
+    {
+      "paragraph": 81,
+      "paragraph_id": "p-9584ddc8cad3d565-1",
+      "start": 40,
+      "end": 43,
+      "from": "тем",
+      "kind": "ambiguous",
+      "variants": [
+        "тем",
+        "тём"
+      ],
+      "context": "– Хорошо! – это предложение было именно тем, чего хотела Танг Ро, поэтому она с радостью"
+    },
+    {
+      "paragraph": 84,
+      "paragraph_id": "p-003e378e348d16bf-1",
+      "start": 27,
+      "end": 32,
+      "from": "Веньи",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": "– Я - парень, – усмехнулся Веньи."
+    },
+    {
+      "paragraph": 85,
+      "paragraph_id": "p-684df0f1092382fb-1",
+      "start": 0,
+      "end": 4,
+      "from": "Черт",
+      "kind": "ambiguous",
+      "variants": [
+        "Черт",
+        "Чёрт"
+      ],
+      "context": "Черт... Боевой Маг Ксяо Юна развернулся и ушел."
+    }
+  ],
+  "attribution_paragraphs": 57
+}

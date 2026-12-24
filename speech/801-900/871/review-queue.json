@@ -1,0 +1,332 @@
+{
+  "status": "pending",
+  "yo_issues": [
+    {
+      "paragraph": 3,
+      "paragraph_id": "p-69121ee426bc3c0f-1",
+      "start": 120,
+      "end": 123,
+      "from": "тем",
+      "kind": "ambiguous",
+      "variants": [
+        "тем",
+        "тём"
+      ],
+      "context": "дал проявить себя, сейчас были раздосадованы тем, что не успели оказать помощь и винили в это"
+    },
+    {
+      "paragraph": 4,
+      "paragraph_id": "p-8ab2ea87b6689425-1",
+      "start": 155,
+      "end": 158,
+      "from": "чем",
+      "kind": "ambiguous",
+      "variants": [
+        "чем",
+        "чём"
+      ],
+      "context": "рованного Горного Тигра стала более грозной, чем была у четверки призванных существ: Альфы, Б"
+    },
+    {
+      "paragraph": 6,
+      "paragraph_id": "p-aab243aadeeb2b9b-1",
+      "start": 57,
+      "end": 60,
+      "from": "чем",
+      "kind": "ambiguous",
+      "variants": [
+        "чем",
+        "чём"
+      ],
+      "context": "де никто не хотел поднимать свой ДПС больше, чем Мо Фан. "
+    },
+    {
+      "paragraph": 9,
+      "paragraph_id": "p-577acea2206fb2b4-1",
+      "start": 0,
+      "end": 3,
+      "from": "Тем",
+      "kind": "ambiguous",
+      "variants": [
+        "Тем",
+        "Тём"
+      ],
+      "context": "Тем не менее, Обман Мо Фана уже разочаровался на"
+    },
+    {
+      "paragraph": 9,
+      "paragraph_id": "p-577acea2206fb2b4-1",
+      "start": 210,
+      "end": 213,
+      "from": "Тем",
+      "kind": "ambiguous",
+      "variants": [
+        "Тем",
+        "Тём"
+      ],
+      "context": "н по-прежнему старался выложиться на полную. Тем не менее, остальные члены команды не стали с"
+    },
+    {
+      "paragraph": 19,
+      "paragraph_id": "p-ca4e3bf53d96a329-1",
+      "start": 144,
+      "end": 148,
+      "from": "всем",
+      "kind": "ambiguous",
+      "variants": [
+        "всем",
+        "всём"
+      ],
+      "context": "чень четкими и ясными. Он знал, как удержать всем безопасный уровень здоровья. Просто его умен"
+    },
+    {
+      "paragraph": 20,
+      "paragraph_id": "p-6ea12b400986344b-1",
+      "start": 51,
+      "end": 62,
+      "from": "высветилось",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": "ние о победе над Блокированным Горным Тигром высветилось в мировом чате. "
+    },
+    {
+      "paragraph": 22,
+      "paragraph_id": "p-994db30b6207b3af-1",
+      "start": 20,
+      "end": 23,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "Уже было 3:13 утра, все серверы были также переполнены, как и раньше"
+    },
+    {
+      "paragraph": 23,
+      "paragraph_id": "p-26e7a73606a3caaa-1",
+      "start": 25,
+      "end": 30,
+      "from": "данже",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": "На семидесятом уровне, в данже для десяти человек, им удалось очистить его "
+    },
+    {
+      "paragraph": 25,
+      "paragraph_id": "p-5eb0bb11d7c935de-1",
+      "start": 12,
+      "end": 18,
+      "from": "данжем",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": "С очищенным данжем настало время получить их награды за Первые "
+    },
+    {
+      "paragraph": 25,
+      "paragraph_id": "p-5eb0bb11d7c935de-1",
+      "start": 281,
+      "end": 284,
+      "from": "Тем",
+      "kind": "ambiguous",
+      "variants": [
+        "Тем",
+        "Тём"
+      ],
+      "context": "ло достаточно, чтобы они плакали от радости. Тем не менее, для команды Счастья, которая хотел"
+    },
+    {
+      "paragraph": 27,
+      "paragraph_id": "p-1b0194f70f58cffc-1",
+      "start": 29,
+      "end": 32,
+      "from": "чем",
+      "kind": "ambiguous",
+      "variants": [
+        "чем",
+        "чём"
+      ],
+      "context": "Нынешние награды - это то, о чем по-настоящему позаботилась команда Счастья. "
+    },
+    {
+      "paragraph": 46,
+      "paragraph_id": "p-33abfcaea377fdf6-1",
+      "start": 21,
+      "end": 35,
+      "from": "пятипроцентный",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": "При атаке существует пятипроцентный шанс ослабить защиту ближника на десять проц"
+    },
+    {
+      "paragraph": 47,
+      "paragraph_id": "p-86c615278068d472-1",
+      "start": 0,
+      "end": 3,
+      "from": "Все",
+      "kind": "ambiguous",
+      "variants": [
+        "Все",
+        "Всё"
+      ],
+      "context": "Все внимание было обращено на снаряжение Смертел"
+    },
+    {
+      "paragraph": 51,
+      "paragraph_id": "p-d728075b5919100f-1",
+      "start": 230,
+      "end": 233,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "о, меч, который необходим для использования, все еще зависел от бонусов, которые давали харак"
+    },
+    {
+      "paragraph": 51,
+      "paragraph_id": "p-d728075b5919100f-1",
+      "start": 450,
+      "end": 453,
+      "from": "Тем",
+      "kind": "ambiguous",
+      "variants": [
+        "Тем",
+        "Тём"
+      ],
+      "context": "Демонический Меч также были хорошим выбором. Тем не менее, Фантомный Демон и Магический Мечни"
+    },
+    {
+      "paragraph": 55,
+      "paragraph_id": "p-cad2b0efef802cc7-1",
+      "start": 145,
+      "end": 148,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "аряжение к игровым аккаунтам, поэтому оружие все еще имело определенную ценность. Возможно, о"
+    },
+    {
+      "paragraph": 56,
+      "paragraph_id": "p-d4ad2695bba607ec-1",
+      "start": 67,
+      "end": 70,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "выпала часть снаряжения оранжевого качества, все игроки были весьма довольны. Казалось, что д"
+    },
+    {
+      "paragraph": 58,
+      "paragraph_id": "p-cd21baf4877d67bd-1",
+      "start": 167,
+      "end": 170,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "т раз было три награды. Но с другой стороны, все эти награды были чем-то вроде камня, какого-"
+    },
+    {
+      "paragraph": 58,
+      "paragraph_id": "p-cd21baf4877d67bd-1",
+      "start": 188,
+      "end": 191,
+      "from": "чем",
+      "kind": "ambiguous",
+      "variants": [
+        "чем",
+        "чём"
+      ],
+      "context": "ы. Но с другой стороны, все эти награды были чем-то вроде камня, какого-то дерева; они не явл"
+    },
+    {
+      "paragraph": 58,
+      "paragraph_id": "p-cd21baf4877d67bd-1",
+      "start": 318,
+      "end": 323,
+      "from": "перед",
+      "kind": "ambiguous",
+      "variants": [
+        "перед",
+        "перёд"
+      ],
+      "context": "череди на названия, стало сразу понятно, что перед ними были три редких материала, впрочем, как"
+    },
+    {
+      "paragraph": 59,
+      "paragraph_id": "p-ab8e486d83686354-1",
+      "start": 136,
+      "end": 139,
+      "from": "Тем",
+      "kind": "ambiguous",
+      "variants": [
+        "Тем",
+        "Тём"
+      ],
+      "context": "аравне с наградами за убийства Диких Боссов. Тем не менее, из-за того, что было мало доступно"
+    },
+    {
+      "paragraph": 61,
+      "paragraph_id": "p-021ca6ea6c9ec667-1",
+      "start": 72,
+      "end": 75,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": " Орел был самым слабым человеком, но за него все еще давалась запись Первого Убийства, поэтом"
+    },
+    {
+      "paragraph": 61,
+      "paragraph_id": "p-021ca6ea6c9ec667-1",
+      "start": 263,
+      "end": 266,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "осле этого объединившись с четвертым боссом, все это стало серьезным испытанием на выносливос"
+    },
+    {
+      "paragraph": 61,
+      "paragraph_id": "p-021ca6ea6c9ec667-1",
+      "start": 440,
+      "end": 443,
+      "from": "чем",
+      "kind": "ambiguous",
+      "variants": [
+        "чем",
+        "чём"
+      ],
+      "context": "то этот раунд, вероятно, был бы еще сложнее, чем битва с финальным боссом. "
+    },
+    {
+      "paragraph": 64,
+      "paragraph_id": "p-a78facd403646867-1",
+      "start": 74,
+      "end": 77,
+      "from": "Тем",
+      "kind": "ambiguous",
+      "variants": [
+        "Тем",
+        "Тём"
+      ],
+      "context": "еллекту был отличным показателем для Ведьмы. Тем не менее, для Боевого Мага интеллект также б"
+    }
+  ],
+  "attribution_paragraphs": 14
+}

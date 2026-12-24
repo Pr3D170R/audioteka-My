@@ -1,0 +1,325 @@
+{
+  "status": "pending",
+  "yo_issues": [
+    {
+      "paragraph": 2,
+      "paragraph_id": "p-439a31dda18af0c7-1",
+      "start": 2,
+      "end": 5,
+      "from": "Все",
+      "kind": "ambiguous",
+      "variants": [
+        "Все",
+        "Всё"
+      ],
+      "context": "– Все подземелья на 20-ть человек были пройдены? –"
+    },
+    {
+      "paragraph": 7,
+      "paragraph_id": "p-f7de07385a3572d1-1",
+      "start": 173,
+      "end": 177,
+      "from": "всем",
+      "kind": "ambiguous",
+      "variants": [
+        "всем",
+        "всём"
+      ],
+      "context": "оманда не была не занята, поэтому он оставил всем некоторую свободу действий."
+    },
+    {
+      "paragraph": 8,
+      "paragraph_id": "p-50d597b76985d356-1",
+      "start": 106,
+      "end": 109,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "в игру и увидел, что команда Маленькой Травы все еще там!"
+    },
+    {
+      "paragraph": 15,
+      "paragraph_id": "p-355a8afe63ab2f03-1",
+      "start": 14,
+      "end": 17,
+      "from": "чем",
+      "kind": "ambiguous",
+      "variants": [
+        "чем",
+        "чём"
+      ],
+      "context": "В подземельях чем больше игроков требовалось для его прохожден"
+    },
+    {
+      "paragraph": 15,
+      "paragraph_id": "p-355a8afe63ab2f03-1",
+      "start": 66,
+      "end": 69,
+      "from": "тем",
+      "kind": "ambiguous",
+      "variants": [
+        "тем",
+        "тём"
+      ],
+      "context": "ьше игроков требовалось для его прохождения, тем было сложнее, тем более с подавлением на пят"
+    },
+    {
+      "paragraph": 15,
+      "paragraph_id": "p-355a8afe63ab2f03-1",
+      "start": 84,
+      "end": 87,
+      "from": "тем",
+      "kind": "ambiguous",
+      "variants": [
+        "тем",
+        "тём"
+      ],
+      "context": "алось для его прохождения, тем было сложнее, тем более с подавлением на пять уровней. Разница"
+    },
+    {
+      "paragraph": 19,
+      "paragraph_id": "p-1c2c20ea6a7ceeba-1",
+      "start": 235,
+      "end": 238,
+      "from": "тем",
+      "kind": "ambiguous",
+      "variants": [
+        "тем",
+        "тём"
+      ],
+      "context": "лов, модернизация серебряного оружия не была тем, что можно завершить за короткий промежуток "
+    },
+    {
+      "paragraph": 22,
+      "paragraph_id": "p-ae71906010dc44cd-1",
+      "start": 179,
+      "end": 182,
+      "from": "чем",
+      "kind": "ambiguous",
+      "variants": [
+        "чем",
+        "чём"
+      ],
+      "context": "чать оранжевое снаряжение была намного выше, чем у Счастья."
+    },
+    {
+      "paragraph": 23,
+      "paragraph_id": "p-cb0d8e8d274448cc-1",
+      "start": 136,
+      "end": 139,
+      "from": "лет",
+      "kind": "ambiguous",
+      "variants": [
+        "лет",
+        "лёт"
+      ],
+      "context": " но она находилась в изгнании в течении двух лет и получила удар за то, что теперь находилась"
+    },
+    {
+      "paragraph": 25,
+      "paragraph_id": "p-0cb8cb6db5855f22-1",
+      "start": 125,
+      "end": 130,
+      "from": "самое",
+      "kind": "ambiguous",
+      "variants": [
+        "самое",
+        "самоё"
+      ],
+      "context": " малой. Во всей Славе они, несомненно, имели самое современное оранжевое снаряжение 75-го уровн"
+    },
+    {
+      "paragraph": 31,
+      "paragraph_id": "p-137305e7de18b2f9-1",
+      "start": 73,
+      "end": 81,
+      "from": "клериком",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": "Бокинг в команде Маленькой Травы может и был клериком, но его личность была довольно импульсивной."
+    },
+    {
+      "paragraph": 35,
+      "paragraph_id": "p-2e6afe867caab54b-1",
+      "start": 54,
+      "end": 58,
+      "from": "всем",
+      "kind": "ambiguous",
+      "variants": [
+        "всем",
+        "всём"
+      ],
+      "context": " это, Ваккария повернулась, чтобы произнести всем:"
+    },
+    {
+      "paragraph": 37,
+      "paragraph_id": "p-198499e44bbfa920-1",
+      "start": 12,
+      "end": 15,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "– Хахаха, – все в Маленькой Траве рассмеялись."
+    },
+    {
+      "paragraph": 41,
+      "paragraph_id": "p-121e253916857639-1",
+      "start": 2,
+      "end": 6,
+      "from": "Черт",
+      "kind": "ambiguous",
+      "variants": [
+        "Черт",
+        "Чёрт"
+      ],
+      "context": "– Черт, ты собираешься драться с клериком? Что ж, т"
+    },
+    {
+      "paragraph": 41,
+      "paragraph_id": "p-121e253916857639-1",
+      "start": 33,
+      "end": 41,
+      "from": "клериком",
+      "variants": [],
+      "kind": "unknown-word",
+      "context": "– Черт, ты собираешься драться с клериком? Что ж, ты можешь хоть это честно сделать! –"
+    },
+    {
+      "paragraph": 44,
+      "paragraph_id": "p-c520c5b61ebf293a-1",
+      "start": 90,
+      "end": 93,
+      "from": "чем",
+      "kind": "ambiguous",
+      "variants": [
+        "чем",
+        "чём"
+      ],
+      "context": "ь и на других классах, возможно, даже лучше, чем большинство обычных игроков, но в сражении с"
+    },
+    {
+      "paragraph": 48,
+      "paragraph_id": "p-c65eeca60d0306e2-1",
+      "start": 214,
+      "end": 217,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": " было не важно, осмелится он или нет. Как он все так вывернул?"
+    },
+    {
+      "paragraph": 50,
+      "paragraph_id": "p-20584a976de111a5-1",
+      "start": 16,
+      "end": 20,
+      "from": "тему",
+      "kind": "ambiguous",
+      "variants": [
+        "тему",
+        "тёму"
+      ],
+      "context": "Он легко вернул тему к началу."
+    },
+    {
+      "paragraph": 53,
+      "paragraph_id": "p-920bae3de55951a2-1",
+      "start": 2,
+      "end": 6,
+      "from": "Черт",
+      "kind": "ambiguous",
+      "variants": [
+        "Черт",
+        "Чёрт"
+      ],
+      "context": "– Черт, моментальное отступление... – глупо произне"
+    },
+    {
+      "paragraph": 56,
+      "paragraph_id": "p-a91d119bbc6ef761-1",
+      "start": 47,
+      "end": 50,
+      "from": "Все",
+      "kind": "ambiguous",
+      "variants": [
+        "Все",
+        "Всё"
+      ],
+      "context": "Сю потянулся. Он встал и немного подвигался. Все в комнате смотрели на него так, как будто не"
+    },
+    {
+      "paragraph": 61,
+      "paragraph_id": "p-6e4fce6714f19515-1",
+      "start": 2,
+      "end": 5,
+      "from": "Все",
+      "kind": "ambiguous",
+      "variants": [
+        "Все",
+        "Всё"
+      ],
+      "context": "– Все, спите допоздна, – обратился ко всем Е Сю."
+    },
+    {
+      "paragraph": 61,
+      "paragraph_id": "p-6e4fce6714f19515-1",
+      "start": 38,
+      "end": 42,
+      "from": "всем",
+      "kind": "ambiguous",
+      "variants": [
+        "всем",
+        "всём"
+      ],
+      "context": "– Все, спите допоздна, – обратился ко всем Е Сю."
+    },
+    {
+      "paragraph": 65,
+      "paragraph_id": "p-86ad48ce3686290d-1",
+      "start": 146,
+      "end": 149,
+      "from": "нее",
+      "kind": "ambiguous",
+      "variants": [
+        "нее",
+        "неё"
+      ],
+      "context": "а просто обычным игроком Славы, но теперь? У нее было множество рекордов с ее именем, и они с"
+    },
+    {
+      "paragraph": 67,
+      "paragraph_id": "p-e9684cfe1504b163-1",
+      "start": 5,
+      "end": 8,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "– Ты все еще не собираешься спать?"
+    },
+    {
+      "paragraph": 78,
+      "paragraph_id": "p-79fab9de940c1eb0-1",
+      "start": 92,
+      "end": 95,
+      "from": "чем",
+      "kind": "ambiguous",
+      "variants": [
+        "чем",
+        "чём"
+      ],
+      "context": "тал с ней в интернете, это никогда не было о чем-то серьезном. Если ему нужно было обсудить д"
+    }
+  ],
+  "attribution_paragraphs": 46
+}

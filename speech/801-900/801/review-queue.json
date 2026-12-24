@@ -1,0 +1,176 @@
+{
+  "status": "resolved",
+  "yo_issues": [
+    {
+      "paragraph": 8,
+      "paragraph_id": "p-575d0280b61423e6-1",
+      "start": 38,
+      "end": 41,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "По сравнению с Великолепной Эрой, они все еще отставали, но могли бросить им вызов. Пр"
+    },
+    {
+      "paragraph": 9,
+      "paragraph_id": "p-24ae10cdaf70e5ab-1",
+      "start": 0,
+      "end": 3,
+      "from": "Все",
+      "kind": "ambiguous",
+      "variants": [
+        "Все",
+        "Всё"
+      ],
+      "context": "Все больше людей сплотились вокруг Счастья. Хотя"
+    },
+    {
+      "paragraph": 14,
+      "paragraph_id": "p-4ca7629b18156203-1",
+      "start": 2,
+      "end": 5,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "И все же, сегодня их усилия, наконец, были поддерж"
+    },
+    {
+      "paragraph": 19,
+      "paragraph_id": "p-399d417120774653-1",
+      "start": 325,
+      "end": 328,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "ленькая Трава купила у 301 команды Сюй Биня, все ждали, пока эти две команды пополнят свою си"
+    },
+    {
+      "paragraph": 19,
+      "paragraph_id": "p-399d417120774653-1",
+      "start": 576,
+      "end": 579,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "ько минимальные коррективы в свой состав, но все хотели видеть переход Бога!"
+    },
+    {
+      "paragraph": 23,
+      "paragraph_id": "p-8bf0c318ad0bd2ad-1",
+      "start": 235,
+      "end": 238,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "меньшилась. Их место в опросе показало, чего все ожидали от этих двух команд."
+    },
+    {
+      "paragraph": 24,
+      "paragraph_id": "p-696ec0f34ff006ad-1",
+      "start": 0,
+      "end": 3,
+      "from": "Тем",
+      "kind": "ambiguous",
+      "variants": [
+        "Тем",
+        "Тём"
+      ],
+      "context": "Тем не менее, были две команды, которые не могли"
+    },
+    {
+      "paragraph": 26,
+      "paragraph_id": "p-8d207bca1f3eb0a1-1",
+      "start": 222,
+      "end": 225,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "янных цветов и вызвать ностальгию у тех, кто все еще вспоминал сцены прошлых времен. Из-за эт"
+    },
+    {
+      "paragraph": 27,
+      "paragraph_id": "p-9e7aca5e0822c9e0-1",
+      "start": 175,
+      "end": 178,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": " игроков или новобранцев из учебного лагеря, все они должны были быть зарегистрированы к перв"
+    },
+    {
+      "paragraph": 29,
+      "paragraph_id": "p-ff887bb111f6b9db-1",
+      "start": 121,
+      "end": 124,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "вести некоторые специальные приготовления. И все их усилия, направленные на то, чтобы привлеч"
+    },
+    {
+      "paragraph": 31,
+      "paragraph_id": "p-9bed0e09ccab8a13-1",
+      "start": 16,
+      "end": 19,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "После того, как все составы были известны, Профессиональная Лига"
+    },
+    {
+      "paragraph": 31,
+      "paragraph_id": "p-9bed0e09ccab8a13-1",
+      "start": 362,
+      "end": 365,
+      "from": "чем",
+      "kind": "ambiguous",
+      "variants": [
+        "чем",
+        "чём"
+      ],
+      "context": " команд составило 14218, что на 1000 больше, чем в прошлом году. Естественно, это использовал"
+    },
+    {
+      "paragraph": 32,
+      "paragraph_id": "p-789a47f0eaa36dbb-1",
+      "start": 230,
+      "end": 233,
+      "from": "все",
+      "kind": "ambiguous",
+      "variants": [
+        "все",
+        "всё"
+      ],
+      "context": "пределен единственный победитель, выигравший все матчи. Чтобы убедиться, что останутся только"
+    }
+  ],
+  "attribution_paragraphs": 1,
+  "resolution": "Решения воспроизводятся review801.py; первоначальная очередь сохранена для истории"
+}
