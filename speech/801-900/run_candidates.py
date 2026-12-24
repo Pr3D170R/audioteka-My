@@ -20,7 +20,7 @@ def render(n,model,base):
  data=json.loads((f/'prepared.json').read_text());plan=json.loads((f/'performance.json').read_text());validate(data,plan)
  reproduced=prepare((f/'source.txt').read_text(),json.loads((f/'plan.json').read_text()),json.loads((f/'lexicon.json').read_text()))
  if reproduced!=data:raise ValueError('Prepared text no longer reproduces')
- if (out/'report.json').exists():
+ if (out/'report.json').exists() and (out/'chapter.mp3').exists():
   old=json.loads((out/'report.json').read_text())
   if old.get('prepared_sha256')==fingerprint(data) and old.get('performance_sha256')==fingerprint(plan) and file_hash(out/'chapter.mp3')==old['audio_sha256']:return n,str(out)
  start=time.monotonic();rows,stats=synthesize(data,plan,model,cache,engine=ENGINE)
@@ -51,3 +51,6 @@ if __name__=='__main__':
    except Exception as e:state['chapters'][str(n)]={'state':'failed','error':str(e)};print(n,'FAILED',e,flush=True)
    save()
  state['state']='finished' if all(x['state']=='audio_candidate_generated' for x in state['chapters'].values()) else 'completed_with_errors';save()
+ if min(a.chapters)==811 and max(a.chapters)==900:
+  batch=json.loads((R/'batch.json').read_text());summary={'chapters_requested':100,'audio_generated':sum(x['state'] in ['audio_generated','audio_candidate_generated'] for x in batch['chapters'].values()),'failed':{n:v for n,v in state['chapters'].items() if v['state']=='failed'},'editorial_review':'pending_for_candidates','listening_review':'pending','voice_family':'legacy','website_deployed':False}
+  (R/'completion.json').write_text(json.dumps(summary,ensure_ascii=False,indent=2)+'\n')
